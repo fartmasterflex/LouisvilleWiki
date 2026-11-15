@@ -20,7 +20,8 @@
     "Seviche A Latin Restaurant"
   ],
   "results": {
-    "R1": "AAAAAAAA"
+    "R1": "AAAAAAAA",
+    "R2": "ABBB"
   },
   "votes": {
     "R1": [
@@ -56,9 +57,28 @@
         0,
         0
       ]
+    ],
+    "R2": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
     ]
   },
   "voters": {
-    "R1": 0
+    "R1": 0,
+    "R2": 0
   }
 }
