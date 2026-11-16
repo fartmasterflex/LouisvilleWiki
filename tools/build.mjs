@@ -95,7 +95,7 @@ function page({ slug, title, emoji, desc, count, updated, appHref, body, jsonIte
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../../icon-192.png">
+<link rel="icon" type="image/png" href="../../icon-192.png">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 <style>${CSS.trim()}</style>
 </head>
@@ -140,7 +140,7 @@ write('list/index.html', `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Every list · The Louisville Wiki</title>
 <meta name="description" content="Every list on the Louisville Wiki: restaurants, bars, parks, history, oddities, events and neighborhoods in Louisville, KY.">
-<link rel="canonical" href="${SITE}list/"><link rel="icon" href="../icon-192.png">
+<link rel="canonical" href="${SITE}list/"><link rel="icon" type="image/png" href="../icon-192.png">
 <meta property="og:title" content="Every list · The Louisville Wiki"><meta property="og:image" content="${SITE}og-image.png">
 <style>${CSS.trim().replace(/\.\.\/\.\.\//g, '../')}</style></head>
 <body><main><nav class="top"><a class="brand" href="../">⚜ The Louisville Wiki</a></nav>

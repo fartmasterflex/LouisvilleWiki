@@ -1,30 +1,44 @@
 // The Louisville Wiki — offline support.
 //
-// Pages, scripts, styles and the data file are fetched NETWORK-FIRST: online,
-// you always get the latest deploy (so a stale main.js can never blank the
-// page again, the reason the old caching worker was removed); offline, the
-// last copy saved here is served instead. Vendored libraries, fonts, icons and
-// billboard ads change rarely and are served CACHE-FIRST.
+// Pages, scripts, styles and the data file are fetched NETWORK-FIRST, and every
+// request is revalidated with the server (cache: 'no-cache', a cheap 304 when
+// nothing changed). That skips the browser's 10-minute HTTP cache, so all the
+// modules always come from the same deploy and a new main.js can never meet an
+// old ui.js (that blanked the page once). Offline, the last copy saved here is
+// served; a page never visited falls back to the app shell (index.html).
+// Vendored libraries, fonts, icons and billboard ads change rarely and are
+// served CACHE-FIRST.
 //
 // Bump VERSION to drop every old cache on the next visit.
-const VERSION = '2026-11-01a';
+const VERSION = '2026-11-16a';
 const CACHE = `louwiki-${VERSION}`;
 
-// The shell: enough to open the wiki, browse every list and search with no signal
+// Same month rule as monthKey() in js/monthly-core.js (the visitor's local time)
+const monthKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+
+// The shell: enough to open the wiki, browse every list and search with no signal.
+// Not precached: the three.js bundle and js/three/* (about 700 KB; the flat skyline
+// is the fallback) and vendor/leaflet and vendor/html2canvas (cache-first on first use).
 const SHELL = [
     './',
     './index.html',
+    './404.html',
     './style.css',
     './library_data.js',
     './manifest.json',
     './icon-192.png',
+    './icon-512.png',
+    './ads/index.json',
+    './list/',
     './js/main.js', './js/ui.js', './js/data.js', './js/utils.js', './js/state.js', './js/search.js',
     './js/bracket.js', './js/crawl.js', './js/walk.js', './js/slot.js', './js/bingo.js', './js/map.js',
     './js/easter_eggs.js', './js/secrets.js', './js/audio.js', './js/ads.js', './js/coordinates.js',
-    './js/monthly.js', './js/monthly-core.js', './data/bracket/2026-11.json',
+    './js/monthly.js', './js/monthly-core.js',
     './vendor/fonts/fonts.css',
     './vendor/fonts/archivo-black-latin-400-normal.woff2',
+    './vendor/fonts/permanent-marker-latin-400-normal.woff2',
     './vendor/fonts/space-mono-latin-400-normal.woff2',
+    './vendor/fonts/space-mono-latin-400-italic.woff2',
     './vendor/fonts/space-mono-latin-700-normal.woff2',
 ];
 
@@ -34,7 +48,7 @@ self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE)
             // one missing file must not stop the worker from installing
-            .then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { }))))
+            .then(c => Promise.all([...SHELL, `./data/bracket/${monthKey()}.json`].map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { }))))
             .then(() => self.skipWaiting())
     );
 });
@@ -65,11 +79,12 @@ self.addEventListener('fetch', (event) => {
     }
 
     event.respondWith(
-        fetch(req).then(res => {
+        fetch(req, { cache: 'no-cache' }).then(res => {
             if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
             return res;
         }).catch(() =>
-            // ignoreSearch: main.js?v=… still matches the cached main.js
+            // ignoreSearch: main.js?v=… still matches the cached main.js; a visited list/…/ page
+            // matches itself, and anything else that is a page falls back to the app shell
             caches.match(req, { ignoreSearch: true }).then(hit =>
                 hit || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error()))
         )

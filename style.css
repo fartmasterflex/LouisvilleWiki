@@ -2424,6 +2424,22 @@ body.gonzo #app { animation: hue 2.4s linear infinite; }
     .crumb-actions .btn-map { width: 100%; }
 }
 
+/* Touch and small screens: every tap target in the list tables is at least 44px tall,
+   with 8px between neighbours. Desktop mouse layout is untouched. */
+@media (pointer: coarse), (max-width: 640px) {
+    .zine-table tr { row-gap: 8px; }
+    .zine-table td { padding-block: 4px; }
+    .zine-table th { min-height: 44px; padding-block: 14px; }
+    .table-link, .area-link { display: inline-flex; align-items: center; min-height: 44px; }
+    .td-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; white-space: normal; }
+    .td-links a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin: 0; padding: 0 12px; font-size: .7rem; vertical-align: baseline; }
+    .filter-chip { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 12px; }
+    .filter-group, .hood-chips { gap: 8px; }
+    .filters-toggle, .btn-map, .back-btn, .filter-clear { min-height: 44px; }
+    .filter-clear { padding: 0 8px; }
+    .been-btn { width: 44px; height: 44px; }
+}
+
 /* Then / now slider (Lost Louisville) */
 .ba { margin: 10px 0 4px; }
 .ba-frame { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border: 2px solid var(--ink); background: var(--paper-3); }

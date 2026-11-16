@@ -8,9 +8,10 @@
 // warns when a changed list still carries an old date.
 import fs from 'fs';
 import { execFileSync } from 'child_process';
+import { fileURLToPath } from 'url';
 
 const FILE = new URL('../library_data.js', import.meta.url);
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url)); // .pathname breaks on Windows and on folders with spaces
 const git = (...args) => { try { return execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch { return ''; } };
 
 const today = new Date().toISOString().slice(0, 10);

@@ -2,7 +2,7 @@
 
 **1,050+ Louisville spots, legends and dates, boiled down to one page.** The full site (search, maps, filters, a been-there tracker, generators and plenty of easter eggs) is at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**. Every heading below links to its full list.
 
-🆓 = free · $ to $$$$ = price · lists last updated Oct 30, 2026
+🆓 = free · $ to $$$$ = price · lists last updated Nov 16, 2026
 
 ---
 
@@ -1028,13 +1028,13 @@
 | **March** | St. Patrick's Day Parade 🆓 · Nulu Bock Beer Fest · Frankfort Ave Easter Parade 🆓 (Mar 27, 2027) |
 | **April** | Thunder Over Louisville 🆓 (Apr 17, 2027) · Cherokee Triangle Art Fair 🆓 (Apr 24, 2027) · Great Balloon Race (Apr 24, 2027) · Pegasus Parade (Apr 25, 2027) · Steamboat Race 🆓 (Apr 28, 2027) · Kentucky Derby Festival Marathon & miniMarathon (Apr 24, 2027) · Waterfront Wednesday 🆓 |
 | **May** | Kentucky Derby & Kentucky Oaks (May 1, 2027) · KY Shakespeare Festival 🆓 |
-| **June** | Kentuckiana Pride Festival (Jun 19, 2027) · Butchertown Art Fair · Church Picnic Season 🆓 · Kentucky Highland Renaissance Festival · WHAS Crusade for Children · Juneteenth Jubilee |
+| **June** | Kentuckiana Pride Festival (Jun 19, 2027) · Butchertown Art Fair · Church Picnic Season 🆓 · Kentucky Highland Renaissance Festival · WHAS Crusade for Children (Jun 5, 2027) · Juneteenth Jubilee (Jun 19, 2027) |
 | **July** | Waterfront Independence Festival (Jul 4, 2027) · World Championship Dainty Contest 🆓 (Jul 26, 2027) · Flyover Film Festival |
-| **August** | KY State Fair · St. Joes Picnic 🆓 |
+| **August** | KY State Fair · St. Joes Picnic 🆓 (Aug 14, 2027) |
 | **September** | World Fest · Louisville Pride Festival · Butchertown Oktoberfest · Bourbon & Beyond · Louder Than Life · NULU Fest · Kentucky Bourbon Festival |
 | **October** | St. James Court Art Show 🆓 (Oct 1, 2027) · Jack O'Lantern Spectacular · Garvin Gate Blues Festival |
-| **November** | Light Up Louisville 🆓 (Nov 27, 2026) · Lights Under Louisville |
-| **December** | Fete de Noel · Old Louisville Holiday Home Tour |
+| **November** | Light Up Louisville 🆓 (Nov 27, 2026) · Fete de Noel (Nov 27, 2026) · Lights Under Louisville |
+| **December** | Old Louisville Holiday Home Tour (Dec 5, 2026) |
 | **Year-Round** | Actors Theatre of Louisville · F.A.T. Friday Trolley Hop |
 
 *Dates in parentheses follow a rule (Thunder is two Saturdays before the Derby, the Dainty is the last Monday in July) and are the next one coming up.*
