@@ -672,6 +672,7 @@ export const manualCoords = {
     "Jays Burgers": [38.23474, -85.72997],                      // addr: 1241 E Oak St, Louisville, KY 40204
     "Come Back Inn": [38.23913, -85.73657],                     // addr: 909 Swan St, Louisville, KY 40204
     "Hammerheads": [38.23855, -85.73655],                       // OSM: Hammerheads, East Caldwell Street, Louisville
+    "TANA": [38.23295, -85.73530],                              // addr: 983 Goss Ave, Louisville, KY 40217 (approx)
     "The Post": [38.22768, -85.73539],                          // OSM: The Post, 1045, Goss Avenue, Germantown, Louisville
     "Monnik Beer Co.": [38.22256, -85.73938],                   // OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville
     "Sarino": [38.22694, -85.73553],                            // OSM: Sarino, 1030, Goss Avenue, Germantown, Louisville

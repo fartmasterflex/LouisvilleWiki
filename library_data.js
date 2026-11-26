@@ -3,7 +3,7 @@ export const wikiData = {
     "Dining Directory": {
         description: "The big list. Sort it, filter it, map it. Click a name to Google it (photos, hours, reviews). The small button next to it goes to the restaurant's own site, menu, Facebook or Instagram when it has one.",
         type: "table",
-        updated: "2026-10-30",
+        updated: "2026-11-16",
         items: [
             { name: "Selena's at Willow Lake Tavern", location: "East End", cuisine: "American (Upscale & Contemporary)", dish: "Creole Cuisine & Outdoor Patio", url: "https://selenasrestaurant.com", price: "$$", patio: true },
             { name: "koko + rae", location: "Highlands", cuisine: "Mexican Latin & Caribbean", dish: "Jerk Chicken Bowl & Oxtail", url: "", price: "$$" },
@@ -77,7 +77,7 @@ export const wikiData = {
             { name: "Nord's Bakery", location: "Germantown / Schnitzelburg", cuisine: "Bakery & Breakfast", dish: "Maple Bacon Donut", url: "https://www.facebook.com/NordsBakery/", price: "$" },
             { name: "Hauck's Corner", location: "Germantown / Schnitzelburg", cuisine: "American (Casual & Burgers)", dish: "Smashburgers", url: "https://hauckscorner.com", price: "$" },
             { name: "Jays Burgers", location: "Germantown / Schnitzelburg", cuisine: "American (Casual & Burgers)", dish: "Smashburgers", url: "https://www.eatjaysburgers.com/", price: "$" },
-            { name: "Come Back Inn", location: "Germantown / Schnitzelburg", cuisine: "Italian", dish: "Italian-American Classics", url: "", price: "$$" },
+            { name: "Come Back Inn", location: "Germantown / Schnitzelburg", cuisine: "Italian", dish: "Italian-American Classics", url: "", price: "$$", closed: "2023" },
             { name: "Four Pegs", location: "Germantown / Schnitzelburg", cuisine: "Pub & Bar", dish: "Smoked Wings & Craft Beer", url: "https://fourpegs.com", price: "$$" },
             { name: "Hammerheads", location: "Germantown / Schnitzelburg", cuisine: "Pub & Bar", dish: "Duck Fat Fries & PBLT", url: "https://louisvillehammerheads.com", price: "$$" },
             { name: "The Post", location: "Germantown / Schnitzelburg", cuisine: "Pizza", dish: "NY Style Pizza by the slice", url: "https://thepostlouisville.com", price: "$$" },
@@ -291,7 +291,8 @@ export const wikiData = {
             { name: "Peru Peruvian", location: "Middletown", cuisine: "Mexican Latin & Caribbean", dish: "Lomo saltado & pan con chicharron; live music on weekends (12338 Shelbyville Rd)", url: "", price: "$$" },
             { name: "Trujillo", location: "Okolona", cuisine: "Mexican Latin & Caribbean", dish: "Honduran baleadas (4413 St Rita Dr)", url: "", price: "$" },
             { name: "Beechmont Bakeshop", location: "South End", cuisine: "Bakery & Breakfast", dish: "Rotating breads & pastries inside Foxing Books (1314 Bluegrass Ave)", url: "", price: "$" },
-            { name: "Tha Drippin Crab", location: "West End", cuisine: "Seafood", dish: "Seafood lasagna & garlic-butter 'drip' crab", url: "", price: "$$", note: "Russell (1219 W Jefferson). Darnell 'SuperChef' Ferguson's West End seafood house." },
+            { name: "Tha Drippin Crab", location: "West End", cuisine: "Seafood", dish: "Seafood lasagna & garlic-butter 'drip' crab", url: "", price: "$$", note: "Russell (1219 W Jefferson). Darnell 'SuperChef' Ferguson's West End seafood house.", closed: "2023" },
+            { name: "TANA", location: "Germantown / Schnitzelburg", cuisine: "Asian", dish: "Mapo tofu cavatelli & whole fried chicken (TFC)", url: "", price: "$$$", note: "983 Goss Ave, in the old Eiderdown space. Chef Ming Pu's Taiwanese-Cantonese spot. Closed Tuesdays." },
             { name: "Annie's Pizza", location: "Portland", cuisine: "Pizza", dish: "The 28-inch pizza", url: "", price: "$", note: "2520 Portland Ave, since 1990." },
             { name: "Aladdin's", location: "Southern Indiana", cuisine: "International & Mediterranean", dish: "Mediterranean & Middle Eastern plates", url: "", price: "$$", note: "New Albany (37 Bank St). Family-owned since 2013." },
             { name: "Red Yeti", location: "Southern Indiana", cuisine: "American (Upscale & Contemporary)", dish: "Appalachian-inspired: prime rib, shrimp & grits, fried chicken", url: "", price: "$$$", note: "Jeffersonville, a block from the Big Four Bridge. Chef Michael Bowe was a 2026 James Beard semifinalist." },
@@ -301,7 +302,7 @@ export const wikiData = {
     "Museums & Galleries": {
         description: "The intersection of fine art, weird history, and local makers.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-11-16",
         items: [
             { header: "The Heavy Hitters" },
             { name: "Speed Art Museum", note: "The oldest and largest art museum in Kentucky. Pay-what-you-can Sundays; check which ones, since the schedule changed in 2026." },
@@ -322,7 +323,7 @@ export const wikiData = {
             { name: "AHOY Children's Museum", note: "Portland. Children's museum on the Portland Museum campus; first phase due late 2026." },
             { header: "Independent Galleries & Niche Museums" },
             { name: "21c Museum Hotel", note: "A free, 24/7 contemporary art museum disguised as a boutique hotel." },
-            { name: "American Printing House for the Blind", note: "Braille-book factory tours, plus the new Dot Experience museum opening Oct 30, 2026." },
+            { name: "American Printing House for the Blind", note: "Braille-book factory tours, plus the new Dot Experience museum, opened Oct 30, 2026." },
             { name: "Portland Museum", note: "A deep dive into the river heritage and history of the Portland neighborhood." },
             { name: "Thomas Edison House", note: "He lived in Louisville briefly; this shotgun house explores his time here." },
             { name: "Mellwood Art Center", note: "A massive former slaughterhouse turned into a maze of artist studios." },
@@ -335,7 +336,7 @@ export const wikiData = {
     "Attractions & Outings": {
         description: "Things to do when you have guests in town, or just need to get out.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Icons & Green Spaces" },
             { name: "The Belle of Louisville", note: "The oldest operating Mississippi-style steamboat in the world." },
@@ -361,7 +362,7 @@ export const wikiData = {
     "Shops & Digging": {
         description: "Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.",
         type: "custom",
-        updated: "2026-10-30",
+        updated: "2026-10-31",
         items: [
             { header: "Curated Vintage & Boutiques" },
             { name: "The Nitty Gritty", note: "The absolute godfather of Louisville vintage clothing. Incredible curation." },
@@ -404,7 +405,7 @@ export const wikiData = {
     "Active Louisville": {
         description: "How to burn off the bourbon and Hot Browns: trails, climbing, paddling, golf, and the bike shops that keep you rolling.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Parks & Trails" },
             { name: "The Louisville Loop", note: "A paved trail system planned to wrap ~100 miles around the city. About half is built.", free: true },
@@ -461,7 +462,7 @@ export const wikiData = {
     "Sports, Clubs & Activities": {
         description: "Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Teams to Watch" },
             { name: "Bellarmine Knights", note: "Knights Hall" },
@@ -521,7 +522,7 @@ export const wikiData = {
     "Oldest Restaurants": {
         description: "The survivors.",
         type: "ranked",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { name: "Wagner's Pharmacy", year: "1922", },
             { name: "English Grill at the Brown Hotel", year: "1923", },
@@ -568,7 +569,7 @@ export const wikiData = {
     "Oldest Landmarks": {
         description: "History in stone and brick.",
         type: "ranked",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { year: "1786", name: "First Public Cemetery", note: "Jefferson St between 11th and 12th, now Baxter Square" },
             { year: "1790", name: "Springfield (Zachary Taylor House)", note: "Boyhood home of the 12th president" },
@@ -620,7 +621,7 @@ export const wikiData = {
     "Parks": {
         description: "Green Spaces.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Olmsted Parks" },
             { name: "Algonquin Park", free: true },
@@ -668,7 +669,7 @@ export const wikiData = {
     "Groceries & Markets": {
         description: "Local provisions, international grocers and farmers markets. Shop local whenever you can.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Grocers & Specialty Markets" },
             { name: "Lotsa Pasta", note: "Lexington Rd. Italian specialty mini-grocery: fresh pasta, imports and a deli counter" },
@@ -713,7 +714,7 @@ export const wikiData = {
     "Music, Stage & Screen": {
         description: "Live music, theatre, dance and comedy, plus the movie houses and drive-ins.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Music Venues" },
             { name: "Mag Bar" },
@@ -815,7 +816,7 @@ export const wikiData = {
     "Bars & Late Night": {
         description: "Dives, pubs and cocktail bars, plus where to go when they close. Late hours shift, so call before a 3 AM trek.",
         type: "custom",
-        updated: "2026-10-30",
+        updated: "2026-10-31",
         items: [
             { header: "Bars" },
             { name: "21st in Germantown" },
@@ -882,7 +883,7 @@ export const wikiData = {
     "Breweries & Distilleries": {
         description: "Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.",
         type: "custom",
-        updated: "2026-10-09",
+        updated: "2026-11-16",
         items: [
             { header: "Craft Distilleries" },
             { name: "Rabbit Hole Distillery", note: "NuLu. Stunning architecture, open-concept rickhouse. The Cavehill bourbon is exceptional." },
@@ -910,11 +911,11 @@ export const wikiData = {
             { name: "Greenside Pizzeria by Gravely", note: "E Main at Campbell. Gravely's pizza-and-beer spinoff (Feb 2026)." },
             { name: "Holsopple Brewing" },
             { name: "Hop Atomica" },
-            { name: "Mile Wide Beer Co" },
+            { name: "Mile Wide Beer Co", note: "Barret Ave. Owners say they will close Dec 31, 2026 unless a buyer steps in." },
             { name: "Monnik Beer Company", note: "Germantown. Excellent European-style lagers. The Keller beer is a seasonal classic." },
             { name: "Noble Funk" },
             { name: "Old Louisville Brewery" },
-            { name: "Shippingport Brewing", note: "Portland (1221 W Main). Home of the Sally Forth Taproom." },
+            { name: "Shippingport Brewing", note: "Portland (1221 W Main). Home of the Sally Forth Taproom.", closed: "2026" },
             { name: "TEN20" },
             { name: "Trellis Brewing" },
             { name: "West Sixth Nulu" }
@@ -923,7 +924,7 @@ export const wikiData = {
     "Coffee": {
         description: "Roasters, neighborhood cafes and Yemeni coffeehouses. Where Louisville gets its caffeine.",
         type: "custom",
-        updated: "2026-10-30",
+        updated: "2026-10-31",
         items: [
             { header: "Roasters and Cafe" },
             { name: "Red Hot Roasters", note: "Irish Hill (Lexington Rd & Payne St). Organic small-batch roaster with a retro drive-thru window and retro-inspired bakery items." },
@@ -959,7 +960,7 @@ export const wikiData = {
     "Louisville Media": {
         description: "Local news, indie radio, podcasts, and blogs.",
         type: "custom",
-        updated: "2026-10-09",
+        updated: "2026-10-31",
         items: [
             { header: "Print & Digital" },
             { name: "Courier Journal", url: "https://www.courier-journal.com/", note: "The paper of record. Won 11 Pulitzer Prizes." },
@@ -990,7 +991,7 @@ export const wikiData = {
     "Books, Libraries & Schools": {
         description: "Read local, learn local. Indie bookstores, every LFPL branch, a library that lends power drills, and the colleges in town.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Bookstores" },
             { name: "A Novel Romance" },
@@ -1043,7 +1044,7 @@ export const wikiData = {
     "Day Trips": {
         description: "Worthy escapes within 3 hours. Louisville is embarrassingly well-positioned for road trips.",
         type: "custom",
-        updated: "2026-10-09",
+        updated: "2026-10-31",
         items: [
             { header: "Under 1 Hour" },
             { name: "Falls of the Ohio State Park", note: "Clarksville, IN — 10 min. Largest exposed Devonian-era fossil reef in the world. Walk on 390-million-year-old coral." },
@@ -1080,7 +1081,7 @@ export const wikiData = {
     "Neighborhoods": {
         description: "A historical guide to the distinct pockets that make up the city.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { name: "Downtown / Central Business District", note: "The original 1778 settlement at the Falls of the Ohio. Grew from a rugged river outpost to a massive commercial and shipping hub by the 1850s. Home to the second largest collection of cast-iron facades in the US (after SoHo) along West Main Street." },
             { name: "Old Louisville", note: "Originally a suburb called the 'Southern Extension'. Built primarily between 1880 and 1910, fueled by the 1883 Southern Exposition. Home to the largest contiguous collection of Victorian mansions in the US, and the third largest historic preservation district overall." },
@@ -1113,7 +1114,7 @@ export const wikiData = {
     "Louisville History Timeline": {
         description: "A deep dive into the events that shaped the Derby City.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-11-16",
         items: [
             { header: "18th Century: The Frontier" },
             { name: "1778", note: "George Rogers Clark establishes a settlement on Corn Island at the Falls of the Ohio during the Revolutionary War." },
@@ -1185,13 +1186,13 @@ export const wikiData = {
             { name: "2025", note: "UPS Flight 2976, an MD-11 cargo jet, crashes on takeoff on Nov. 4, killing 15. Baxter Avenue Theatres closes Dec. 31." },
             { name: "2026", note: "Golden Tempo wins the 152nd Derby, and Cherie DeVaux becomes the first woman to train a Derby winner (May 2)." },
             { name: "2026", note: "The Louisville Kings win the UFL title in their first season (June 13). Mid City Mall closes for redevelopment, and WDRB and WAVE merge newsrooms." },
-            { name: "2026", note: "The American Printing House for the Blind opens the Dot Experience museum (Oct 30)." }
+            { name: "2026", note: "The American Printing House for the Blind opened the Dot Experience museum (Oct 30)." }
         ]
     },
     "Eats & Lingo": {
         description: "The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Only-in-Louisville Eats" },
             { name: "Hot Brown", note: "Open-faced turkey and bacon drowned in Mornay sauce and broiled. Invented at the Brown Hotel in 1926. Get the original at the Brown." },
@@ -1224,7 +1225,7 @@ export const wikiData = {
     "Church Picnics & Fish Fries": {
         description: "Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Summer Picnics" },
             { name: "Ascension Picnic", location: "Lynnbrook Dr", note: "Late May. One of the first of the season.", free: true },
@@ -1259,7 +1260,7 @@ export const wikiData = {
     "Weird & Wonderful": {
         description: "Free oddities, giant bats, cursed trees and famous graves, plus the best sunsets, star parties and sledding hills. The sledding hills open once 2 to 3 inches stick: no sledding on golf courses, no bonfires.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { header: "Legends & Curiosities" },
             { name: "The Witches' Tree", location: "Old Louisville", note: "The gnarled tree at the northwest corner of 6th & Park. Legend says witches cursed the city when their maple was cut for an 1889 May Day maypole, and the 1890 tornado followed. Locals still leave it offerings.", free: true },
@@ -1291,7 +1292,7 @@ export const wikiData = {
     "Lost Louisville": {
         description: "Gone but not forgotten. A memorial wall for the places we still give directions by.",
         type: "custom",
-        updated: "2026-10-10",
+        updated: "2026-10-31",
         items: [
             { name: "Mazzoni's", year: "1884–c.2010", note: "Started at Third and Market, handing out a free rolled oyster with every beer. The family's last restaurant closed around 2010." },
             { name: "Fontaine Ferry Park", year: "1905–1969", note: "A riverside amusement park in the West End with 50+ rides, a pool and a skating rink. It barred Black visitors until 1964, and it closed after unrest on opening day in 1969." },
