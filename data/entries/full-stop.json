@@ -1,0 +1,10 @@
+{
+  "name": "Full Stop",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Germantown (1132 E St. Catherine). A converted gas station with coffee, vegan-friendly food, a mini market and beer after dark.",
+  "coords": [38.23425, -85.73226],
+  "coordsSource": "OSM: Full Stop Station, 1132, East Saint Catherine Street, Louisville, Kentucky, 40204, United St"
+}

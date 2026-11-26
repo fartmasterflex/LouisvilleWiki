@@ -1,0 +1,15 @@
+{
+  "name": "Holy Grale",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Highlands",
+  "cuisine": "Pub & Bar",
+  "dish": "Rare Beers & The Burger",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "",
+  "coords": [38.23949, -85.72308],
+  "coordsSource": "addr: 1034 BARDSTOWN RD, LOUISVILLE, KY, 40204"
+}

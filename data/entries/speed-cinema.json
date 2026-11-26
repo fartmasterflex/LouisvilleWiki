@@ -1,0 +1,10 @@
+{
+  "name": "Speed Cinema",
+  "tags": ["music-stage-and-screen"],
+  "sections": {
+    "music-stage-and-screen": "Movie Theaters & Drive-Ins"
+  },
+  "note": "Indie/Art films at Speed Museum",
+  "coords": [38.21788, -85.76157],
+  "coordsSource": "addr: 2035 S 3RD ST, LOUISVILLE, KY, 40208"
+}

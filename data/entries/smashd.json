@@ -1,0 +1,13 @@
+{
+  "name": "SmashD",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Double SmashD Burger",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://smashdburgersandfries.com",
+  "coords": [38.25418, -85.70829],
+  "coordsSource": "addr: 2113 Frankfort Ave, Louisville, KY 40206"
+}

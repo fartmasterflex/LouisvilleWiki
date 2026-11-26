@@ -1,0 +1,13 @@
+{
+  "name": "Taco Choza",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Birria Tacos & Margaritas",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://tacochoza.com",
+  "coords": [38.2535, -85.6546],
+  "coordsSource": "OSM: Taco Choza, 3922, Westport Road, Cherrywood Village"
+}

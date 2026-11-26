@@ -1,0 +1,10 @@
+{
+  "name": "Michter's Fort Nelson Distillery",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Distilleries"
+  },
+  "note": "Whiskey Row. In the restored Fort Nelson Building. The bar upstairs is excellent.",
+  "coords": [38.25741, -85.76321],
+  "coordsSource": "addr: 801 W MAIN ST, LOUISVILLE, KY, 40202"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Murray's Creole Pub",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "address": "1576 Bardstown Rd",
+  "cuisine": "Pub & Bar",
+  "dish": "British-style pub with Creole cooking from chef Lawrence Weeks",
+  "dishCategory": "Soul & Southern",
+  "price": "$$",
+  "url": "",
+  "coords": [38.23098, -85.70559],
+  "coordsSource": "addr: 1576 Bardstown Rd, Louisville, KY 40205"
+}

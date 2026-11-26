@@ -1,0 +1,13 @@
+{
+  "name": "Old Louisville Tavern",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Old Louisville",
+  "cuisine": "Pub & Bar",
+  "dish": "Wings & Burgers",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://oldlouisvilletavern.com",
+  "coords": [38.22509, -85.76214],
+  "coordsSource": "addr: 1532 S 4th St, Louisville, KY 40208"
+}

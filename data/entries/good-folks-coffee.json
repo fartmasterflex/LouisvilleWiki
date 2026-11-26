@@ -1,0 +1,10 @@
+{
+  "name": "Good Folks Coffee",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Roasters and Cafe"
+  },
+  "note": "A wholesale roaster with no cafe of its own. Look for the bags in grocery stores and in local bakeries' espresso machines.",
+  "coords": [38.23409, -85.74127],
+  "coordsSource": "addr: 1151 S SHELBY ST, LOUISVILLE, KY, 40203"
+}

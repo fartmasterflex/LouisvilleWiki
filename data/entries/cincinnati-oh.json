@@ -1,0 +1,10 @@
+{
+  "name": "Cincinnati, OH",
+  "tags": ["day-trips"],
+  "sections": {
+    "day-trips": "1–2 Hours"
+  },
+  "note": "1.5 hrs northeast. World-class art museum (free), Over-the-Rhine neighborhood, Skyline chili (mandatory).",
+  "coords": [39.10128, -84.51274],
+  "coordsSource": "OSM: Cincinnati, Hamilton County, Ohio"
+}

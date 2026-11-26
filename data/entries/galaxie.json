@@ -1,0 +1,9 @@
+{
+  "name": "Galaxie",
+  "tags": ["bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "coords": [38.25327, -85.73937],
+  "coordsSource": "addr: 732 E MARKET ST, LOUISVILLE, KY, 40202"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Headliners",
+  "tags": ["music-stage-and-screen"],
+  "sections": {
+    "music-stage-and-screen": "Music Venues"
+  },
+  "coords": [38.25055, -85.72078],
+  "coordsSource": "addr: 1386 LEXINGTON RD, LOUISVILLE, KY, 40204"
+}

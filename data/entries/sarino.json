@@ -1,0 +1,13 @@
+{
+  "name": "Sarino",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Italian",
+  "dish": "Neapolitan Pizza & Pasta",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://sarinolouisville.com",
+  "coords": [38.22694, -85.73553],
+  "coordsSource": "OSM: Sarino, 1030, Goss Avenue, Germantown, Louisville"
+}

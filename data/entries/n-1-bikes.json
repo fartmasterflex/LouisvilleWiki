@@ -1,0 +1,9 @@
+{
+  "name": "N+1 Bikes",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "coords": [38.24868, -85.53473],
+  "coordsSource": "addr: 12001 SHELBYVILLE RD, LOUISVILLE, KY, 40243"
+}

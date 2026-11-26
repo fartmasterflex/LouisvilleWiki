@@ -1,0 +1,14 @@
+{
+  "name": "The Fishery",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Seafood",
+  "dish": "Fried Fish Platter",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "",
+  "year": "1980",
+  "coords": [38.25144, -85.66096],
+  "coordsSource": "OSM: The Fishery, 3624, Lexington Road, Cherrywood Village, Metro Council District 9, Louisville,"
+}

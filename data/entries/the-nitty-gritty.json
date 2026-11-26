@@ -1,0 +1,10 @@
+{
+  "name": "The Nitty Gritty",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Curated Vintage & Boutiques"
+  },
+  "note": "The absolute godfather of Louisville vintage clothing. Incredible curation.",
+  "coords": [38.23654, -85.72846],
+  "coordsSource": "OSM: The Nitty Gritty, East Kentucky Street, Louisville, Kentucky, 40204"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Indi's Chicken",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Chicken",
+  "dish": "Spicy Fried Chicken & Wedges",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$",
+  "url": "https://indischicken.com",
+  "coords": [38.17452, -85.76739],
+  "coordsSource": "addr: 5009 S 3rd St, Louisville, KY 40214"
+}

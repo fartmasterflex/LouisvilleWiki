@@ -1,0 +1,13 @@
+{
+  "name": "Toastys Tavern",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Shelby Park",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "The Classic Burger",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://toastystavern.com",
+  "coords": [38.23133, -85.7419],
+  "coordsSource": "addr: 1258 S Shelby St, Louisville, KY 40203"
+}

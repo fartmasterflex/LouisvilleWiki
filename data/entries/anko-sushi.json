@@ -1,0 +1,13 @@
+{
+  "name": "Anko Sushi",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Asian",
+  "dish": "Omakase & Crunch Munch Roll",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$$$",
+  "url": "https://www.instagram.com/anko.sushi.louisville",
+  "coords": [38.18157, -85.76676],
+  "coordsSource": "addr: 304 W Woodlawn Ave, Louisville, KY 40214"
+}

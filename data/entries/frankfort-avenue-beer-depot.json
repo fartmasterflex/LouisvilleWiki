@@ -1,0 +1,13 @@
+{
+  "name": "Frankfort Avenue Beer Depot",
+  "tags": ["dining-directory", "patio"],
+  "sections": {},
+  "area": "Crescent Hill",
+  "cuisine": "Barbecue",
+  "dish": "BBQ & Patio",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$",
+  "url": "",
+  "coords": [38.25428, -85.67549],
+  "coordsSource": "addr: 3204 Frankfort Ave, Louisville, KY 40206"
+}

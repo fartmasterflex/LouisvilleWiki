@@ -1,0 +1,10 @@
+{
+  "name": "Quills Coffee",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Local roaster. The Baxter Ave original, plus a converted firehouse on E Main St in NuLu that houses the roastery.",
+  "coords": [38.2545, -85.73769],
+  "coordsSource": "addr: 802 E MAIN ST, LOUISVILLE, KY, 40206"
+}

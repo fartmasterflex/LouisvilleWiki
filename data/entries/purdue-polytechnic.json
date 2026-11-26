@@ -1,0 +1,11 @@
+{
+  "name": "Purdue Polytechnic",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Universities & Colleges"
+  },
+  "url": "https://polytechnic.purdue.edu/locations/new-albany",
+  "note": "New Albany",
+  "coords": [38.33878, -85.79875],
+  "coordsSource": "OSM: Purdue University Polytechnic Institute, 3000, Technology Avenue, Purdue Research Park of Southern Indian"
+}

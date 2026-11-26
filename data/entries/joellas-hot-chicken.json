@@ -1,0 +1,13 @@
+{
+  "name": "Joella's Hot Chicken",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Chicken",
+  "dish": "Hot Chicken & Spiked Honey",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$$",
+  "url": "https://joellas.com",
+  "coords": [38.25378, -85.6699],
+  "coordsSource": "OSM: Joella's Hot Chicken, 3400, Frankfort Avenue"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Louisville Tool Library",
+  "tags": ["sports-clubs-and-activities", "books-libraries-and-schools"],
+  "sections": {
+    "sports-clubs-and-activities": "The DIY & Maker Scene",
+    "books-libraries-and-schools": "Libraries"
+  },
+  "note": "Borrow a power drill or a ladder like you borrow a book.",
+  "notes": {
+    "books-libraries-and-schools": "Borrow a power drill or a ladder like you borrow a book. Not an LFPL branch."
+  },
+  "coords": [38.23229, -85.73979],
+  "coordsSource": "OSM: Louisville Tool Library, 1227, Logan Street, Germantown, Louisville, Kentucky, 40204, United"
+}

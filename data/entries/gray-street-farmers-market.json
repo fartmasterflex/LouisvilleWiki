@@ -1,0 +1,10 @@
+{
+  "name": "Gray Street Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "note": "Downtown medical campus. Thursday lunchtime, June through September.",
+  "coords": [38.24791, -85.74886],
+  "coordsSource": "addr: 316 E CHESTNUT ST, LOUISVILLE, KY, 40202"
+}

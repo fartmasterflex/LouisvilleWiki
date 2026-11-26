@@ -1,0 +1,13 @@
+{
+  "name": "M. Peppers",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Au Poivre Burger",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://mpeppers.com",
+  "coords": [38.23501, -85.71492],
+  "coordsSource": "addr: 1306 Bardstown Rd, Louisville, KY 40204"
+}

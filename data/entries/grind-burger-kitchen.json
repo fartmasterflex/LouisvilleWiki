@@ -1,0 +1,13 @@
+{
+  "name": "Grind Burger Kitchen",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "B&B Burger & Veggie Burger",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "https://grindburgerkitchen.com",
+  "coords": [38.25347, -85.73659],
+  "coordsSource": "OSM: Grind Burger Kitchen, 829, East Market Street, Louisville"
+}

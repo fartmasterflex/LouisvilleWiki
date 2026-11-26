@@ -1,0 +1,11 @@
+{
+  "name": "1837",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "The University of Louisville runs its first classes as the Louisville Medical Institute.",
+  "order": {
+    "louisville-history-timeline": 382
+  }
+}

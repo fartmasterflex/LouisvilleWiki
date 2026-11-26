@@ -1,0 +1,13 @@
+{
+  "name": "Danny Mac's Pizza",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Pizza",
+  "dish": "Cracksticks & Pizza",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://dannymacspizza.com",
+  "coords": [38.2635, -85.71314],
+  "coordsSource": "addr: 1860 Mellwood Ave, Louisville, KY 40206"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "St. Albert the Great Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Girard Dr",
+  "note": "Mid to late June.",
+  "coords": [38.27121, -85.62161],
+  "coordsSource": "addr: 1395 GIRARD DR, LOUISVILLE, KY, 40222"
+}

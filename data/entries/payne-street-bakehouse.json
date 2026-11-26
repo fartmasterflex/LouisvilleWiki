@@ -1,0 +1,13 @@
+{
+  "name": "Payne Street Bakehouse",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Irish Hill",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Bagels (Smoked Salmon)",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://paynestreetbakehouse.com",
+  "coords": [38.25185, -85.71877],
+  "coordsSource": "OSM: Payne Street Bakehouse, 225, South Spring Street, Clifton"
+}

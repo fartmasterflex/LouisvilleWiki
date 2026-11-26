@@ -1,0 +1,11 @@
+{
+  "name": "Holy Trinity Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Cherrywood Rd",
+  "note": "Late July into August.",
+  "coords": [38.26365, -85.65352],
+  "coordsSource": "addr: 501 CHERRYWOOD RD, LOUISVILLE, KY, 40207"
+}

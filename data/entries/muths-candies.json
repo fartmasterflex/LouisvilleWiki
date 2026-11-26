@@ -1,0 +1,11 @@
+{
+  "name": "Muth's Candies",
+  "tags": ["oldest-restaurants"],
+  "sections": {
+    "oldest-restaurants": "Honorable Mentions"
+  },
+  "year": "1921",
+  "note": "Home of the Modjeska; still family-run",
+  "coords": [38.25321, -85.74079],
+  "coordsSource": "OSM: Muth's Candies, East Market Street, Louisville, Kentucky, 40202"
+}

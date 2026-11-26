@@ -1,0 +1,11 @@
+{
+  "name": "St. Rita Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Preston Hwy",
+  "note": "The third Thursday through Saturday of July. Thursday is ride night.",
+  "coords": [38.12621, -85.67997],
+  "coordsSource": "addr: 8709 PRESTON HWY, LOUISVILLE, KY, 40219"
+}

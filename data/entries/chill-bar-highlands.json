@@ -1,0 +1,10 @@
+{
+  "name": "Chill Bar Highlands",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Bardstown Rd. Big patio, open until about 3:30 AM.",
+  "coords": [38.2381, -85.72029],
+  "coordsSource": "addr: 1117 BARDSTOWN RD, LOUISVILLE, KY, 40204"
+}

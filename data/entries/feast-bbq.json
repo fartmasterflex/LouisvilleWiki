@@ -1,0 +1,13 @@
+{
+  "name": "Feast BBQ",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "Barbecue",
+  "dish": "Brisket & Tater Tots",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$$",
+  "url": "https://feastbbq.com",
+  "coords": [38.2531, -85.73545],
+  "coordsSource": "OSM: Feast BBQ, 909, East Market Street, Louisville"
+}

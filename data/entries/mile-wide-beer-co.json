@@ -1,0 +1,10 @@
+{
+  "name": "Mile Wide Beer Co",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "Barret Ave. Owners say they will close Dec 31, 2026 unless a buyer steps in.",
+  "coords": [38.24603, -85.73293],
+  "coordsSource": "OSM: Mile Wide Beer Company, 636, Barret Avenue, Louisville, Kentucky, 40204"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "2022",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "21st Century: Modern Louisville"
+  },
+  "note": "Craig Greenberg is elected mayor.",
+  "order": {
+    "louisville-history-timeline": 432
+  }
+}

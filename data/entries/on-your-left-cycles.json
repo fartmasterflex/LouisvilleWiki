@@ -1,0 +1,9 @@
+{
+  "name": "On Your Left Cycles",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "coords": [38.2455, -85.72829],
+  "coordsSource": "addr: 625 BAXTER AVE, LOUISVILLE, KY, 40204"
+}

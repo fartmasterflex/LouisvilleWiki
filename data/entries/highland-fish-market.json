@@ -1,0 +1,15 @@
+{
+  "name": "Highland Fish Market",
+  "tags": ["dining-directory", "groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "area": "Middletown",
+  "cuisine": "Seafood",
+  "dish": "Fresh Fish & Crab Cakes",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$",
+  "url": "https://highlandfish.com/",
+  "coords": [38.2444, -85.5303],
+  "coordsSource": "addr: 12121 Shelbyville Rd, Louisville, KY 40243 (re-checked 2026-11-01)"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Iroquois Park",
+  "tags": ["active-louisville", "parks", "free"],
+  "sections": {
+    "active-louisville": ["Ball Golf Courses", "Disc Golf Courses"],
+    "parks": "Olmsted Parks"
+  },
+  "note": "Olmsted's southern giant. The overlook at dusk is the best view of the city.",
+  "coords": [38.16093, -85.78696],
+  "coordsSource": "OSM: Iroquois Park, 5216, Parkwood, Louisville, Kentucky, 40214"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Suburban Social Club Fish Fry",
+  "tags": ["dining-directory", "oldest-restaurants", "church-picnics-and-fish-fries"],
+  "sections": {
+    "oldest-restaurants": "Honorable Mentions",
+    "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
+  },
+  "area": "South End",
+  "location": "Fern Creek",
+  "cuisine": "Seafood",
+  "dish": "Green River Style Fish",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "https://suburbanfishfry.com",
+  "year": "1919",
+  "note": "Saturdays only, in season",
+  "notes": {
+    "church-picnics-and-fish-fries": "Runs well beyond Lent. See Oldest Restaurants."
+  },
+  "coords": [38.20003, -85.76482],
+  "coordsSource": "OSM: Suburban Lodge No. 740 F&AM, 3901 South 3rd Street"
+}

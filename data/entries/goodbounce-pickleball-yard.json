@@ -1,0 +1,14 @@
+{
+  "name": "GoodBounce Pickleball Yard",
+  "tags": ["attractions-and-outings", "active-louisville"],
+  "sections": {
+    "attractions-and-outings": "Entertainment & Oddities",
+    "active-louisville": "Adrenaline & Movement"
+  },
+  "note": "Outdoor and covered pickleball with a bar and food.",
+  "notes": {
+    "active-louisville": "Open-play and league pickleball with a bar attached."
+  },
+  "coords": [38.26452, -85.72752],
+  "coordsSource": "addr: 1515 RIVER SHORE DR, LOUISVILLE, KY, 40206"
+}

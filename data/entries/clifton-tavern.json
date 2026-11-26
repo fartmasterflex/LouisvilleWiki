@@ -1,0 +1,16 @@
+{
+  "name": "Clifton Tavern",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Clifton",
+  "address": "1800 Frankfort Ave",
+  "cuisine": "Pub & Bar",
+  "dish": "Neighborhood tavern in the old Hilltop space",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$",
+  "url": "",
+  "coords": [38.25672, -85.71662],
+  "coordsSource": "addr: 1800 FRANKFORT AVE, LOUISVILLE, KY, 40206"
+}

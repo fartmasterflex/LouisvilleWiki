@@ -1,0 +1,10 @@
+{
+  "name": "Brough Brothers Distillery",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Distilleries"
+  },
+  "note": "Kentucky's first Black-owned distillery, founded by three brothers.",
+  "coords": [38.2294, -85.79025],
+  "coordsSource": "OSM: Brough Brothers Distillery, 1460, Dixie Highway, Louisville, Jefferson County, Kentucky, 40210, Unit"
+}

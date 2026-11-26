@@ -1,0 +1,13 @@
+{
+  "name": "Shawarma Shack",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "International & Mediterranean",
+  "dish": "Shawarma & Kunafa",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://www.facebook.com/ShawarmaShackLou/",
+  "coords": [38.25076, -85.62994],
+  "coordsSource": "addr: 4600 Shelbyville Rd, Louisville, KY 40207"
+}

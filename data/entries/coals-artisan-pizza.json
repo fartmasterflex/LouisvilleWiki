@@ -1,0 +1,13 @@
+{
+  "name": "Coals Artisan Pizza",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Pizza",
+  "dish": "Coal-Fired Pizza (The Waverly)",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://coalsartisanpizza.com",
+  "coords": [38.2532, -85.65979],
+  "coordsSource": "addr: 3730 Frankfort Ave, Louisville, KY 40207"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Crescent Hill Community Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "note": "Crescent Hill United Methodist (201 S. Peterson Ave). Thursdays 3 to 6, June through October.",
+  "coords": [38.25284, -85.69776],
+  "coordsSource": "addr: 201 S PETERSON AVE, LOUISVILLE, KY, 40206"
+}

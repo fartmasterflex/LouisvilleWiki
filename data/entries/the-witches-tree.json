@@ -1,0 +1,11 @@
+{
+  "name": "The Witches' Tree",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Legends & Curiosities"
+  },
+  "location": "Old Louisville",
+  "note": "The gnarled tree at the northwest corner of 6th & Park. Legend says witches cursed the city when their maple was cut for an 1889 May Day maypole, and the 1890 tornado followed. Locals still leave it offerings.",
+  "coords": [38.23178, -85.76427],
+  "coordsSource": "OSM: node where S 6th St meets W Park Ave"
+}

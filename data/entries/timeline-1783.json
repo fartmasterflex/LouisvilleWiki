@@ -1,0 +1,11 @@
+{
+  "name": "1783",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "18th Century: The Frontier"
+  },
+  "note": "Evan Williams opens Louisville's first commercial distillery, beginning the city's long bourbon legacy.",
+  "order": {
+    "louisville-history-timeline": 376
+  }
+}

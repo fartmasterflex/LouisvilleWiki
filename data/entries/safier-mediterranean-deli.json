@@ -1,0 +1,13 @@
+{
+  "name": "Safier Mediterranean Deli",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "International & Mediterranean",
+  "dish": "Shawarma & Hummus",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://safierdeli.com",
+  "coords": [38.2476, -85.75798],
+  "coordsSource": "OSM: Safier Mediterranean Deli, 641, South 4th Street, Louisville"
+}

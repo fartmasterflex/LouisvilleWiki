@@ -1,0 +1,15 @@
+{
+  "name": "Simmons College of Kentucky",
+  "tags": ["oldest-landmarks", "books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Universities & Colleges"
+  },
+  "url": "https://simmonscollegeky.edu/",
+  "year": "1879",
+  "note": "HBCU founded by former slaves",
+  "notes": {
+    "books-libraries-and-schools": "Historically Black college, founded 1879"
+  },
+  "coords": [38.2397, -85.76531],
+  "coordsSource": "OSM: Simmons College of Kentucky, 1018, South 7th Street, Louisville, Kentucky, 40203, United Sta"
+}

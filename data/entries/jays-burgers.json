@@ -1,0 +1,13 @@
+{
+  "name": "Jays Burgers",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Smashburgers",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://www.eatjaysburgers.com/",
+  "coords": [38.23474, -85.72997],
+  "coordsSource": "addr: 1241 E Oak St, Louisville, KY 40204"
+}

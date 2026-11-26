@@ -1,0 +1,13 @@
+{
+  "name": "La Rosita",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Preston Hwy",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Authentic Tacos & Tortas",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "",
+  "coords": [38.17476, -85.71277],
+  "coordsSource": "addr: 5059 Preston Hwy, Louisville, KY 40213"
+}

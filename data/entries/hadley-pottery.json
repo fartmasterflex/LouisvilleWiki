@@ -1,0 +1,9 @@
+{
+  "name": "Hadley Pottery",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Made Here"
+  },
+  "coords": [38.25845, -85.72218],
+  "coordsSource": "addr: 1570 STORY AVE, LOUISVILLE, KY, 40206"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Louisville Zoo",
+  "tags": ["attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Icons & Green Spaces"
+  },
+  "note": "134 acres. The Glacier Run and Gorilla Forest are world-class.",
+  "coords": [38.20499, -85.70522],
+  "coordsSource": "OSM: Louisville zoo, Taylor Avenue, Louisville-Jefferson County, Louisville, Kentucky, 40213, Uni"
+}

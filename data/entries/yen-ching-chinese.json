@@ -1,0 +1,13 @@
+{
+  "name": "Yen Ching Chinese",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Asian",
+  "dish": "General Tso's Chicken & Crab Rangoon",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "https://yenchinglouisville.com",
+  "coords": [38.22008, -85.58205],
+  "coordsSource": "addr: 1850 S Hurstbourne Pkwy, Louisville, KY 40220"
+}

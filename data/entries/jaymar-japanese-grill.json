@@ -1,0 +1,14 @@
+{
+  "name": "Jaymar Japanese Grill",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "address": "1039 Ash St",
+  "cuisine": "Asian",
+  "dish": "Japanese grill & sushi",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$$",
+  "url": "",
+  "coords": [38.22661, -85.73662],
+  "coordsSource": "addr: 1039 Ash St, Louisville, KY 40217"
+}

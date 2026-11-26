@@ -1,0 +1,11 @@
+{
+  "name": "Cherokee Park",
+  "tags": ["active-louisville", "parks", "free"],
+  "sections": {
+    "active-louisville": "Ball Golf Courses",
+    "parks": "Olmsted Parks"
+  },
+  "note": "Olmsted's masterpiece. The 2.4-mile scenic loop is mandatory.",
+  "coords": [38.23746, -85.69698],
+  "coordsSource": "OSM: Cherokee Park, Cherokee Garden, Metro Council District 9, Louisville, Kentucky, United State"
+}

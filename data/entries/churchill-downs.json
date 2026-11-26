@@ -1,0 +1,16 @@
+{
+  "name": "Churchill Downs",
+  "tags": ["oldest-landmarks", "attractions-and-outings", "sports-clubs-and-activities"],
+  "sections": {
+    "attractions-and-outings": "Icons & Green Spaces",
+    "sports-clubs-and-activities": "Teams to Watch"
+  },
+  "year": "1875",
+  "note": "Twin Spires added in 1895",
+  "notes": {
+    "attractions-and-outings": "Live racing in the spring and fall meets, not just Derby Day. Grandstand renovated for Derby 150.",
+    "sports-clubs-and-activities": "Spring and fall racing meets, plus Derby Day"
+  },
+  "coords": [38.20227, -85.77076],
+  "coordsSource": "OSM: Churchill Downs, South 3rd Street, Louisville, Kentucky, 40292"
+}

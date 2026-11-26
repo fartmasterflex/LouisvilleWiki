@@ -1,0 +1,9 @@
+{
+  "name": "LFPL Main Branch",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "coords": [38.24411, -85.75712],
+  "coordsSource": "addr: 301 YORK ST, LOUISVILLE, KY, 40203"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Central Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.23045, -85.76284],
+  "coordsSource": "OSM: Central Park, 1340, Louisville, Kentucky, 40208"
+}

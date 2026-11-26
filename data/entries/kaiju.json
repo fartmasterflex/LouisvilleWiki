@@ -1,0 +1,10 @@
+{
+  "name": "Kaiju",
+  "tags": ["music-stage-and-screen", "bars-and-late-night"],
+  "sections": {
+    "music-stage-and-screen": "Music Venues",
+    "bars-and-late-night": "Bars"
+  },
+  "coords": [38.23267, -85.73706],
+  "coordsSource": "OSM: Kaiju, 1004, East Oak Street, Germantown, Louisville, Kentucky, 40204"
+}

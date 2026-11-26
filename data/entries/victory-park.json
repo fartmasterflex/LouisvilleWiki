@@ -1,0 +1,9 @@
+{
+  "name": "Victory Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.24173, -85.79076],
+  "coordsSource": "OSM: Victory Park, 1051, Louisville, Kentucky, 40210"
+}

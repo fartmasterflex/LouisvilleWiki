@@ -1,0 +1,15 @@
+{
+  "name": "The Outlook Inn",
+  "tags": ["oldest-restaurants", "bars-and-late-night", "late"],
+  "sections": {
+    "oldest-restaurants": "Honorable Mentions",
+    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+  },
+  "year": "1974",
+  "note": "Highlands dive",
+  "notes": {
+    "bars-and-late-night": "Highlands. A classic, gritty stop. 4 AM on Fri & Sat, 2 AM other nights."
+  },
+  "coords": [38.2421, -85.72585],
+  "coordsSource": "addr: 916 BAXTER AVE, LOUISVILLE, KY, 40204"
+}

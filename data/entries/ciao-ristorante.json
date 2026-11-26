@@ -1,0 +1,13 @@
+{
+  "name": "Ciao Ristorante",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Italian",
+  "dish": "Pasta & Italian Classics",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "https://ciaolouisville.com",
+  "coords": [38.24724, -85.72731],
+  "coordsSource": "OSM: Ciao Ristorante, 1201, Payne Street, Clifton"
+}

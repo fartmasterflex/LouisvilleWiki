@@ -1,0 +1,13 @@
+{
+  "name": "Tacolandia",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Preston Hwy",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Tacos & Tortas",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "https://tacolandiaworld.com",
+  "coords": [38.17039, -85.709],
+  "coordsSource": "addr: 5400 Preston Hwy, Louisville, KY 40213"
+}

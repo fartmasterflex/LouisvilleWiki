@@ -1,0 +1,16 @@
+{
+  "name": "Spinelli's Pizzeria",
+  "tags": ["dining-directory", "bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "Late-Night Food (Open Past 1 AM)"
+  },
+  "area": "Multiple Locations",
+  "cuisine": "Pizza",
+  "dish": "Late Night NY Style Pizza",
+  "dishCategory": "Pizza",
+  "price": "$",
+  "url": "",
+  "note": "Baxter Ave & S 4th St. NY-style slices until about 5 AM; St. Matthews keeps shorter hours.",
+  "coords": [38.2457, -85.72862],
+  "coordsSource": "addr: 614 BAXTER AVE, LOUISVILLE, KY, 40204"
+}

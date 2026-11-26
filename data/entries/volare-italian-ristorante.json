@@ -1,0 +1,13 @@
+{
+  "name": "Volare Italian Ristorante",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Italian",
+  "dish": "Sea Bass & Homemade Pastas",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$$",
+  "url": "https://volare-restaurant.com",
+  "coords": [38.25331, -85.70311],
+  "coordsSource": "addr: 2300 Frankfort Ave, Louisville, KY 40206"
+}

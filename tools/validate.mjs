@@ -9,11 +9,56 @@ import { execFileSync } from 'child_process';
 
 const ROOT = new URL('..', import.meta.url);
 const quiet = process.argv.includes('--quiet');
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const errors = [], warnings = [];
 const err = (where, msg) => errors.push(`✖ ${where}: ${msg}`);
 const warn = (where, msg) => warnings.push(`⚠ ${where}: ${msg}`);
 
-// Load the raw data first (before data.js moves closed entries around)
+// ---------------------------------------------------------------
+// The source files: data/lists/*.json and data/entries/*.json
+// ---------------------------------------------------------------
+const W = await import(new URL('tools/lib/wiki.mjs', ROOT));
+let src;
+try { src = W.loadSource(); }
+catch (e) { console.error(`✖ a file in data/ is not valid JSON:\n${e.message}`); process.exit(1); }
+{
+    const listSlugs = new Set(Object.keys(src.lists));
+    const LIST_TYPES = new Set(['table', 'ranked', 'alpha', 'events', 'custom']);
+    for (const [slug, L] of Object.entries(src.lists)) {
+        const at = `data/lists/${slug}.json`;
+        for (const f of ['title', 'emoji', 'description', 'type']) if (!L[f]) err(at, `missing "${f}"`);
+        if (!LIST_TYPES.has(L.type)) err(at, `unknown type "${L.type}"`);
+        if (!Array.isArray(L.colors) || L.colors.length !== 2 || !L.colors.every(c => /^#[0-9a-f]{6}$/i.test(c))) err(at, 'colors should be two hex inks, like ["#ff48b0", "#00838a"]');
+        if (!['name', 'year', 'order'].includes(L.sort)) err(at, `sort should be "name", "year" or "order"`);
+        if (L.parent && !listSlugs.has(L.parent)) err(at, `parent "${L.parent}" isn't a list`);
+    }
+    const DISH = new Set(W.DISH_CATEGORIES.map(d => d.name));
+    for (const [id, e] of Object.entries(src.entries)) {
+        const at = `data/entries/${id}.json`;
+        if (!e.name) { err(at, 'no name'); continue; }
+        if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) err(at, 'file name should be lowercase-with-dashes');
+        const tags = e.tags || [];
+        const onLists = tags.filter(t => listSlugs.has(t));
+        if (!onLists.length) err(at, `isn't on any list (add a list's slug to "tags": ${[...listSlugs].slice(0, 3).join(', ')}…)`);
+        for (const t of tags) if (!listSlugs.has(t) && !W.ATTRIBUTE_TAGS[t]) err(at, `unknown tag "${t}" (lists: data/lists/*.json; others: ATTRIBUTE_TAGS in tools/lib/wiki.mjs)`);
+        if (new Set(tags).size !== tags.length) err(at, 'a tag is listed twice');
+        for (const [l, s] of Object.entries(e.sections || {})) {
+            if (!onLists.includes(l)) err(at, `has a section for "${l}" but isn't tagged with it`);
+            else for (const one of [].concat(s)) if (one !== 'Honorable Mentions' && !(src.lists[l].sections || []).includes(one)) err(at, `section "${one}" isn't one of ${l}'s sections`);
+        }
+        if (onLists.includes('dining-directory') && !DISH.has(e.dishCategory)) err(at, `dishCategory "${e.dishCategory}" should be one of: ${[...DISH].join(', ')}`);
+        if (e.checked && !DATE.test(e.checked)) err(at, `checked "${e.checked}" is not YYYY-MM-DD`);
+        if (e.tips && (!Array.isArray(e.tips) || e.tips.some(t => typeof t !== 'string'))) err(at, 'tips should be a list of short sentences');
+        if (e.coords !== undefined && e.coords !== null && !(Array.isArray(e.coords) && e.coords.length === 2)) err(at, 'coords should be [lat, lng] or null');
+    }
+    // the compiled files must match the source
+    const before = [fs.readFileSync(new URL('library_data.js', ROOT), 'utf8'), fs.readFileSync(new URL('js/coordinates.js', ROOT), 'utf8')];
+    W.writeGenerated(src);
+    const after = [fs.readFileSync(new URL('library_data.js', ROOT), 'utf8'), fs.readFileSync(new URL('js/coordinates.js', ROOT), 'utf8')];
+    if (before[0] !== after[0] || before[1] !== after[1]) warn('library_data.js', 'was out of date with data/ and has been rebuilt (commit it, or let GitHub do it)');
+}
+
+// Load the compiled data (before data.js moves closed entries around)
 let raw;
 try { raw = (await import(new URL('library_data.js', ROOT))).wikiData; }
 catch (e) { console.error(`✖ library_data.js does not parse:\n${e.message}`); process.exit(1); }
@@ -24,7 +69,6 @@ const { manualCoords } = await import(new URL('js/coordinates.js', ROOT));
 
 const TYPES = new Set(['table', 'ranked', 'alpha', 'events', 'custom']);
 const FEATURE_KEYS = new Set(FEATURES.map(f => f.key));
-const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const goodUrl = (u) => { try { const x = new URL(u); return x.protocol === 'https:'; } catch { return false; } };
 
 // ---------------------------------------------------------------
@@ -144,12 +188,12 @@ if (fs.existsSync(bdir)) for (const f of fs.readdirSync(bdir).filter(f => f.ends
 // "updated" dates that didn't move with the content (local runs with git)
 // ---------------------------------------------------------------
 try {
-    const changed = execFileSync('git', ['diff', '--quiet', 'HEAD', '--', 'library_data.js'], { cwd: new URL('.', ROOT).pathname, stdio: 'ignore' });
+    const changed = execFileSync('git', ['diff', '--quiet', 'HEAD', '--', 'data/entries', 'data/lists'], { cwd: new URL('.', ROOT).pathname, stdio: 'ignore' });
 } catch (e) {
     if (e.status === 1) {
         const today = new Date().toISOString().slice(0, 10);
         const stale = Object.entries(rawCopy).filter(([, l]) => l.updated && l.updated < today).length;
-        if (stale) warn('library_data.js', 'has uncommitted changes; run node tools/stamp-updated.mjs so the changed lists show today\'s date');
+        if (stale) warn('data/', 'has uncommitted changes; run node tools/stamp-updated.mjs so the changed lists show today\'s date');
     }
 }
 

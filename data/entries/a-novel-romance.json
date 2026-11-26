@@ -1,0 +1,9 @@
+{
+  "name": "A Novel Romance",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Bookstores"
+  },
+  "coords": [38.19465, -85.56475],
+  "coordsSource": "addr: 10512 WATTERSON TRL, JEFFERSONTOWN, KY, 40299"
+}

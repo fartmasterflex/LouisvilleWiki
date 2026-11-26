@@ -1,0 +1,13 @@
+{
+  "name": "Agave & Rye",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "The 'Swipe Right' Taco",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://agaveandrye.com",
+  "coords": [38.24843, -85.73074],
+  "coordsSource": "addr: 426 Baxter Ave, Louisville, KY 40204"
+}

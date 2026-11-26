@@ -1,0 +1,14 @@
+{
+  "name": "Speed Art Museum",
+  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "year": "1927",
+  "note": "Kentucky's oldest and largest art museum",
+  "notes": {
+    "museums-and-galleries": "The oldest and largest art museum in Kentucky. Pay-what-you-can Sundays; check which ones, since the schedule changed in 2026."
+  },
+  "coords": [38.21785, -85.7608],
+  "coordsSource": "OSM: J B Speed Art Museum, 2035, South 3rd Street, Louisville, Kentucky, 40208"
+}

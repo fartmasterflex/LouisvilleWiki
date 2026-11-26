@@ -1,0 +1,10 @@
+{
+  "name": "Taylorsville Lake",
+  "tags": ["day-trips"],
+  "sections": {
+    "day-trips": "Under 1 Hour"
+  },
+  "note": "45 min. State park with a beautiful lake for kayaking, fishing, and swimming.",
+  "coords": [38.02952, -85.25104],
+  "coordsSource": "OSM: Taylorsville Lake State Park, Spencer County, Kentucky"
+}

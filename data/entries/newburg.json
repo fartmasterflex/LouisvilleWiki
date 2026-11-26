@@ -1,0 +1,9 @@
+{
+  "name": "Newburg",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "coords": [38.18132, -85.67066],
+  "coordsSource": "OSM: Newburg Branch, 4800, Exeter Avenue, Petersburg, Louisville, Kentucky, 40218"
+}

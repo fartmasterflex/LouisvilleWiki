@@ -1,0 +1,9 @@
+{
+  "name": "Tyler Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.23095, -85.71741],
+  "coordsSource": "OSM: Tyler Park, Highlands, Louisville, Kentucky"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Jack Fry's",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Shrimp & Grits & Lamb Chops",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$$",
+  "url": "https://jackfrys.com",
+  "year": "1933",
+  "note": "Jack Fry closed it in 1972; revived under his name in 1987",
+  "coords": [38.24024, -85.72373],
+  "coordsSource": "OSM: Jack Fry's Restaurant, 1007, Bardstown Road, Louisville, Kentucky, 40204"
+}

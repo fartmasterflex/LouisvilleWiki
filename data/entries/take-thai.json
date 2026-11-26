@@ -1,0 +1,13 @@
+{
+  "name": "Take Thai",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Asian",
+  "dish": "Pad Kee Mao & Curry",
+  "dishCategory": "Noodles, Pho & Ramen",
+  "price": "$",
+  "url": "https://takethaiky.com",
+  "coords": [38.28891, -85.51142],
+  "coordsSource": "addr: 12908 Factory Ln, Louisville, KY 40245"
+}

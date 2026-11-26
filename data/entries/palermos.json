@@ -1,0 +1,14 @@
+{
+  "name": "Palermo's",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "address": "938 Baxter Ave",
+  "cuisine": "Italian",
+  "dish": "Red-sauce Italian & giant calzones",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "",
+  "coords": [38.24128, -85.7252],
+  "coordsSource": "addr: 938 Baxter Ave, Louisville, KY 40204"
+}

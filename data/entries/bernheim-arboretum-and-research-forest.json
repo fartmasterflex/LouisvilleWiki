@@ -1,0 +1,14 @@
+{
+  "name": "Bernheim Arboretum & Research Forest",
+  "tags": ["parks", "day-trips"],
+  "sections": {
+    "parks": "Hidden Gems",
+    "day-trips": "Under 1 Hour"
+  },
+  "note": "30 min south. 16,000 acres of forest, art installations, and Thomas Dambo's giant wooden trolls (Mama Loumari, Little Nis & Little Elina).",
+  "notes": {
+    "day-trips": "Clermont, KY — 30 min. 16,000 acres of forest and Thomas Dambo's giant wooden trolls (Mama Loumari, Little Nis & Little Elina)."
+  },
+  "coords": [37.92434, -85.6623],
+  "coordsSource": "addr: 2075 CLERMONT RD, CLERMONT, KY, 40110"
+}

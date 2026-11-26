@@ -1,0 +1,11 @@
+{
+  "name": "2020",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "21st Century: Modern Louisville"
+  },
+  "note": "Protests for racial justice center in downtown Louisville following the death of Breonna Taylor.",
+  "order": {
+    "louisville-history-timeline": 430
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Brendon's Catch 23",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Seafood",
+  "dish": "Seafood & Steaks",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$$",
+  "url": "https://bcatch23.com",
+  "coords": [38.25071, -85.75735],
+  "coordsSource": "OSM: Brendon's Catch 23, 505, South 4th Street, Louisville"
+}

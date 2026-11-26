@@ -1,0 +1,10 @@
+{
+  "name": "Climb NuLu",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Adrenaline & Movement"
+  },
+  "note": "Bouldering gym right in the middle of the NuLu neighborhood.",
+  "coords": [38.25216, -85.73382],
+  "coordsSource": "OSM: Climb Nulu, 1000, East Market Street, Louisville, Kentucky, 40206"
+}

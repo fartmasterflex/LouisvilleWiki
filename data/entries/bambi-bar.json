@@ -1,0 +1,15 @@
+{
+  "name": "Bambi Bar",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Highlands",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "The Bambi Burger",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://www.facebook.com/TheBambiBar",
+  "coords": [38.2215, -85.6818],
+  "coordsSource": "2701 Bardstown Rd (kept: neither geocoder matched)"
+}

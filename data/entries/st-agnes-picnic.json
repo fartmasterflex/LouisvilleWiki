@@ -1,0 +1,11 @@
+{
+  "name": "St. Agnes Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Newburg Rd",
+  "note": "Mid July. Thursday is ride night.",
+  "coords": [38.22098, -85.71024],
+  "coordsSource": "addr: 1920 NEWBURG RD, LOUISVILLE, KY, 40205"
+}

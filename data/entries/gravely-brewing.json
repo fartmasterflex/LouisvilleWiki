@@ -1,0 +1,9 @@
+{
+  "name": "Gravely Brewing",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "coords": [38.25448, -85.73544],
+  "coordsSource": "OSM: Gravely Brewing Co, 905, East Main Street, Louisville, Kentucky, 40206"
+}

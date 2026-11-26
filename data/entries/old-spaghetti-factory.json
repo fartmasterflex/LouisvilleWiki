@@ -1,0 +1,18 @@
+{
+  "name": "Old Spaghetti Factory",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Italian",
+  "dish": "Mizithra Cheese & Browned Butter Pasta",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "https://www.osf.com",
+  "year": "1985",
+  "note": "In the 1893 Levy Brothers building",
+  "aka": {
+    "oldest-restaurants": "The Old Spaghetti Factory"
+  },
+  "coords": [38.25531, -85.75487],
+  "coordsSource": "OSM: The Old Spaghetti Factory, 235, West Market Street, Louisville"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Camp Spaceman",
+  "tags": ["music-stage-and-screen"],
+  "sections": {
+    "music-stage-and-screen": "Music Venues"
+  },
+  "coords": [38.24382, -85.73403],
+  "coordsSource": "addr: 710 BARRET AVE, LOUISVILLE, KY, 40204"
+}

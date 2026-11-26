@@ -1,0 +1,11 @@
+{
+  "name": "2015",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "21st Century: Modern Louisville"
+  },
+  "note": "The Abraham Lincoln Bridge opens downtown; the East End (Lewis and Clark) Bridge follows in late 2016.",
+  "order": {
+    "louisville-history-timeline": 427
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Silvio's Italian Restaurant",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Italian",
+  "dish": "Lasagna",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "https://silviositalianrestaurant.com",
+  "coords": [38.25221, -85.65143],
+  "coordsSource": "addr: 104 Fairfax Ave, Louisville, KY 40207"
+}

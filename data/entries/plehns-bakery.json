@@ -1,0 +1,19 @@
+{
+  "name": "Plehns Bakery",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {
+    "oldest-restaurants": "Honorable Mentions"
+  },
+  "area": "St. Matthews",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Christmas Cookies & Kuchen",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://plehns.com",
+  "year": "1922",
+  "aka": {
+    "oldest-restaurants": "Plehn's Bakery"
+  },
+  "coords": [38.25262, -85.65419],
+  "coordsSource": "addr: 3940 Shelbyville Rd, Louisville, KY 40207"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Kebab House",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "International & Mediterranean",
+  "dish": "Gyros",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://kebabhouseky.com/",
+  "coords": [38.24089, -85.72471],
+  "coordsSource": "addr: 969 Baxter Ave, Louisville, KY 40204"
+}

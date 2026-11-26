@@ -1,0 +1,11 @@
+{
+  "name": "1937",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "The Great Flood of 1937 devastates Louisville, submerging 70% of the city and forcing 175,000 residents from their homes.",
+  "order": {
+    "louisville-history-timeline": 407
+  }
+}

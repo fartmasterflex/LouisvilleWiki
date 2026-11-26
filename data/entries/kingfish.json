@@ -1,0 +1,14 @@
+{
+  "name": "KingFish",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "River Road",
+  "cuisine": "Seafood",
+  "dish": "Fried Fish & Hushpuppies",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$",
+  "url": "https://kingfishrestaurants.com",
+  "year": "1948",
+  "coords": [38.28113, -85.69944],
+  "coordsSource": "OSM: Kingfish Restaurant, 3021, River Road, Metro Council District 9, Louisville, Kentucky, 40207"
+}

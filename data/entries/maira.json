@@ -1,0 +1,13 @@
+{
+  "name": "Maira",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "International & Mediterranean",
+  "dish": "Gyro & Hummus",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "",
+  "coords": [38.23351, -85.63521],
+  "coordsSource": "addr: 4000 Dutchmans Ln, Louisville, KY 40207"
+}

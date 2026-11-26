@@ -1,0 +1,13 @@
+{
+  "name": "La Tropicana",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Preston Hwy",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Authentic Tacos",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "https://www.facebook.com/LaTropicanaLouisville",
+  "coords": [38.17317, -85.71109],
+  "coordsSource": "addr: 5215 Preston Hwy, Louisville, KY 40213"
+}

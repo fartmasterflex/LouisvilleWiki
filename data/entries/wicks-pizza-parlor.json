@@ -1,0 +1,13 @@
+{
+  "name": "Wick's Pizza Parlor",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Pizza",
+  "dish": "The Big Wick (Thick Crust)",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://wickspizza.com",
+  "coords": [38.24078, -85.72463],
+  "coordsSource": "addr: 975 Baxter Ave, Louisville, KY 40204"
+}

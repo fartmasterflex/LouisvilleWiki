@@ -1,0 +1,10 @@
+{
+  "name": "Country Boy Brewing Taproom",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "In Falls City Market at the Omni.",
+  "coords": [38.25265, -85.75393],
+  "coordsSource": "addr: 400 S 2ND ST, LOUISVILLE, KY, 40202"
+}

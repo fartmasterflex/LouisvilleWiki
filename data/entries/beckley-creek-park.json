@@ -1,0 +1,14 @@
+{
+  "name": "Beckley Creek Park",
+  "tags": ["active-louisville", "free", "parks"],
+  "sections": {
+    "active-louisville": "Parks & Trails",
+    "parks": "Other Notable Parks"
+  },
+  "note": "The first park of the Parklands, with the Egg Lawn, trails, and the Strand.",
+  "notes": {
+    "parks": "The Parklands' first park: the Egg Lawn, the Strand, and creek trails."
+  },
+  "coords": [38.21794, -85.47543],
+  "coordsSource": "OSM: Beckley Creek Park, 1411, Louisville, Jefferson County, Kentucky, 40245, United States"
+}

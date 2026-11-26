@@ -1,0 +1,17 @@
+{
+  "name": "Burger Girl Diner",
+  "tags": ["dining-directory", "bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "The 24/7 Legends"
+  },
+  "area": "St. Matthews",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "24/7 Diner Food & Milkshakes",
+  "dishCategory": "Diners & 24/7",
+  "price": "$",
+  "url": "https://burgergirl.com",
+  "hours": "24/7",
+  "note": "Frankfort Ave. The sister diner to Burger Boy, also open around the clock.",
+  "coords": [38.25386, -85.67088],
+  "coordsSource": "OSM: Burger Girl Diner, 3334, Frankfort Avenue, Cherokee Garden, Metro Council District 9, Louisville, Jeffers"
+}

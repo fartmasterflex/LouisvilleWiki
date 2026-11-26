@@ -1,0 +1,10 @@
+{
+  "name": "Creasey Mahan Nature Preserve",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Hidden Gems"
+  },
+  "note": "Goshen, just past the East End. 174 acres of mature mixed forest with excellent creek wading.",
+  "coords": [38.39851, -85.5797],
+  "coordsSource": "addr: 12501 HARMONY LANDING RD, GOSHEN, KY, 40026"
+}

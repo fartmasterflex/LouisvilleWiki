@@ -1,0 +1,13 @@
+{
+  "name": "Cafe Lou Lou",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Pizza",
+  "dish": "Calzones & Cajun Pizza",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "",
+  "coords": [38.22393, -85.69373],
+  "coordsSource": "addr: 2216 Dundee Rd, Louisville, KY 40205"
+}

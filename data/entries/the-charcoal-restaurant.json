@@ -1,0 +1,13 @@
+{
+  "name": "The Charcoal Restaurant",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "International & Mediterranean",
+  "dish": "Middle Eastern Chicken",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "",
+  "coords": [38.28601, -85.57032],
+  "coordsSource": "OSM: The Charcoal Restaurant, 2805, North Hurstbourne Parkway, The Meadow, Louisville"
+}

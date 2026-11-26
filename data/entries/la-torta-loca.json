@@ -1,0 +1,13 @@
+{
+  "name": "La Torta Loca",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Tortas & Tacos",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "https://www.facebook.com/LasTortasLocasLouisville",
+  "coords": [38.17319, -85.71111],
+  "coordsSource": "addr: 5213 Preston Hwy, Louisville, KY 40213"
+}

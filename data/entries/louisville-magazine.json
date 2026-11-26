@@ -1,0 +1,9 @@
+{
+  "name": "Louisville Magazine",
+  "tags": ["louisville-media"],
+  "sections": {
+    "louisville-media": "Print & Digital"
+  },
+  "url": "https://loumag.com/",
+  "note": "Monthly city magazine covering culture, dining, and long-form journalism."
+}

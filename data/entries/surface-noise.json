@@ -1,0 +1,11 @@
+{
+  "name": "Surface Noise",
+  "tags": ["shops-and-digging", "music-stage-and-screen"],
+  "sections": {
+    "shops-and-digging": "Records & Music",
+    "music-stage-and-screen": "Music Venues"
+  },
+  "note": "Intimate experimental shows at the record shop",
+  "coords": [38.24603, -85.72901],
+  "coordsSource": "OSM: Surface Noise Record Store, 600, Baxter Avenue, Louisville, Kentucky, 40204"
+}

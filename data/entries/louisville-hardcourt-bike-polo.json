@@ -1,0 +1,14 @@
+{
+  "name": "Louisville Hardcourt Bike Polo",
+  "tags": ["active-louisville", "sports-clubs-and-activities"],
+  "sections": {
+    "active-louisville": "Adrenaline & Movement",
+    "sports-clubs-and-activities": "Active & Sports Leagues"
+  },
+  "note": "Polo on fixed-gear bikes in Shelby Park. No set schedule, so ask around or check their socials.",
+  "notes": {
+    "sports-clubs-and-activities": "Shelby Park. Pickup games with no set schedule; check their socials."
+  },
+  "coords": [38.23274, -85.7457],
+  "coordsSource": "OSM: Shelby Park, 600, Germantown, Louisville, Kentucky, 40203"
+}

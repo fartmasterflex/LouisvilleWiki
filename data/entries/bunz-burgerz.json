@@ -1,0 +1,13 @@
+{
+  "name": "Bunz Burgerz",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Paristown",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Baxter Ave Burger & Fries",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "https://www.villagemarketfoodhall.com",
+  "coords": [38.24322, -85.73498],
+  "coordsSource": "addr: 712 Brent St, Louisville, KY 40204"
+}

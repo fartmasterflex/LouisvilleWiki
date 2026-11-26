@@ -1,0 +1,9 @@
+{
+  "name": "Baxter Square",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.25451, -85.76956],
+  "coordsSource": "OSM: Baxter Square, Louisville, Kentucky"
+}

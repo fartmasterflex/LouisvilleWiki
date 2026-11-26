@@ -1,0 +1,11 @@
+{
+  "name": "Ivy Tech Sellersburg",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Universities & Colleges"
+  },
+  "url": "https://www.ivytech.edu/locations/sellersburg/",
+  "note": "Community college just across the river",
+  "coords": [38.38967, -85.76535],
+  "coordsSource": "addr: 8204 STATE RD 311, SELLERSBURG, IN, 47172"
+}

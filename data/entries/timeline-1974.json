@@ -1,0 +1,11 @@
+{
+  "name": "1974",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "An F4 tornado (part of the Super Outbreak) tears through Louisville, destroying parts of Cherokee Park and the Crescent Hill neighborhood.",
+  "order": {
+    "louisville-history-timeline": 414
+  }
+}

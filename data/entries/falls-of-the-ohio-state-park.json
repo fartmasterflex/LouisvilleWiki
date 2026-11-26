@@ -1,0 +1,14 @@
+{
+  "name": "Falls of the Ohio State Park",
+  "tags": ["parks", "day-trips"],
+  "sections": {
+    "parks": "Hidden Gems",
+    "day-trips": "Under 1 Hour"
+  },
+  "note": "Just across the bridge in Clarksville. Ancient fossilized coral reef — the largest exposed Devonian reef in the world.",
+  "notes": {
+    "day-trips": "Clarksville, IN — 10 min. Largest exposed Devonian-era fossil reef in the world. Walk on 390-million-year-old coral."
+  },
+  "coords": [38.27534, -85.76288],
+  "coordsSource": "OSM: Falls of the Ohio State Park, Clarksville, Clark County, Indiana"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "WHAS Crusade for Children",
+  "tags": ["notable-annual-events"],
+  "sections": {},
+  "month": "June",
+  "monthIndex": 6,
+  "when": "The first Saturday of June, running into Sunday. A telethon on WHAS TV and radio.",
+  "rule": "nth-sat:6:1"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Shirley Mae's Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Smoketown",
+  "cuisine": "Southern & Soul Food",
+  "dish": "Soul Food (Ribs & Wings)",
+  "dishCategory": "Soul & Southern",
+  "price": "$",
+  "url": "https://shirleymaescafe.com",
+  "coords": [38.24149, -85.74219],
+  "coordsSource": "addr: 802 S Clay St, Louisville, KY 40203"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Gigi's Kitchen",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "West End",
+  "cuisine": "Southern & Soul Food",
+  "dish": "Soul rolls, fried bologna & a dozen sides (2300 W Market)",
+  "dishCategory": "Soul & Southern",
+  "price": "$",
+  "url": "",
+  "coords": [38.25884, -85.78896],
+  "coordsSource": "addr: 2300 W Market St, Louisville, KY 40212"
+}

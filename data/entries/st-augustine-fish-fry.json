@@ -1,0 +1,10 @@
+{
+  "name": "St. Augustine Fish Fry",
+  "tags": ["church-picnics-and-fish-fries"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
+  },
+  "location": "W Broadway",
+  "coords": [38.24776, -85.77348],
+  "coordsSource": "addr: 1310 W BROADWAY, LOUISVILLE, KY, 40203"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "The Louisville Loop",
+  "tags": ["active-louisville", "free"],
+  "sections": {
+    "active-louisville": "Parks & Trails"
+  },
+  "note": "A paved trail system planned to wrap ~100 miles around the city. About half is built.",
+  "coords": [38.27658, -85.81829],
+  "coordsSource": "OSM: Louisville Loop, Portland, Louisville, Kentucky, 40212"
+}

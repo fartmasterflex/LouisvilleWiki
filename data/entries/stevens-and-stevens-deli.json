@@ -1,0 +1,13 @@
+{
+  "name": "Stevens & Stevens Deli",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "The Woody Allen (Pastrami)",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$$",
+  "url": "https://stevensdeli.com",
+  "coords": [38.23807, -85.72048],
+  "coordsSource": "addr: 1114 Bardstown Rd, Louisville, KY 40204"
+}

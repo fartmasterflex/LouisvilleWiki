@@ -1,0 +1,17 @@
+{
+  "title": "Louisville Media",
+  "emoji": "📰",
+  "colors": [
+    "#ff4c3b",
+    "#3d5588"
+  ],
+  "description": "Local news, indie radio, podcasts, and blogs.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Print & Digital",
+    "Television & Broadcast",
+    "Radio"
+  ]
+}

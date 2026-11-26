@@ -1,0 +1,13 @@
+{
+  "name": "Troll Pub Under the Bridge",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Pub & Bar",
+  "dish": "Beer Cheese & 'Louie the Troll' statue",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$$",
+  "url": "https://trollpub.com/louisville",
+  "coords": [38.25689, -85.75289],
+  "coordsSource": "OSM: Troll Pub Under the Bridge, 150, West Washington Street, Louisville"
+}

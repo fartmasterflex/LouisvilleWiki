@@ -1,0 +1,13 @@
+{
+  "name": "La Suerte",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Latin Classics",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$",
+  "url": "",
+  "coords": [38.22502, -85.69502],
+  "coordsSource": "addr: 2116 Bardstown Rd, Louisville, KY 40205"
+}

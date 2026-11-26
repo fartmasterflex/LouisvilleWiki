@@ -1,0 +1,15 @@
+{
+  "name": "Moby Dick",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "Seafood",
+  "dish": "Fried Fish Sandwich",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "",
+  "year": "1967",
+  "note": "Louisville's own fish-sandwich chain",
+  "coords": [38.20992, -85.76354],
+  "coordsSource": "OSM: Moby Dick Seafood Resturant, 2700, South 3rd Street, Louisville, Kentucky, 40208, United Sta"
+}

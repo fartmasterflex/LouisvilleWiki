@@ -1,0 +1,10 @@
+{
+  "name": "La Pana Bakery",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Smoketown (991 Logan St, next to Foko). Oaxacan-rooted bakery from fourth-generation baker Diego Hernandez, with a walk-up window.",
+  "coords": [38.23668, -85.73933],
+  "coordsSource": "addr: 991 LOGAN ST, LOUISVILLE, KY, 40204"
+}

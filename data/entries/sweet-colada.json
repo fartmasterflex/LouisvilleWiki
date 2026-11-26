@@ -1,0 +1,14 @@
+{
+  "name": "Sweet Colada",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Shelby Park",
+  "address": "1113 Logan St",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Cuban cafe: cafecito & Cuban sandwiches",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$",
+  "url": "",
+  "coords": [38.23473, -85.73962],
+  "coordsSource": "addr: 1113 Logan St, Louisville, KY 40204"
+}

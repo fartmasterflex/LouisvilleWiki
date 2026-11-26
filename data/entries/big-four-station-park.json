@@ -1,0 +1,11 @@
+{
+  "name": "Big Four Station Park",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Golden Hour & Night Sky"
+  },
+  "location": "Jeffersonville, IN",
+  "note": "The best skyline view of Louisville is from Indiana. Walk across the bridge and look back.",
+  "coords": [38.27087, -85.74212],
+  "coordsSource": "OSM: Big Four Station, Jeffersonville, IN"
+}

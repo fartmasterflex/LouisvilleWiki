@@ -1,0 +1,14 @@
+{
+  "name": "Mike Linnig's",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Seafood",
+  "dish": "Fried Fish Sandwich & Onion Rings",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "https://mikelinnigsrestaurant.com",
+  "year": "1925",
+  "coords": [38.11908, -85.89727],
+  "coordsSource": "OSM: Mike Linnig's, 9308, Cane Run Road, Greenwood, Louisville, Kentucky, 40258"
+}

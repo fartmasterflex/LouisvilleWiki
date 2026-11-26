@@ -1,0 +1,9 @@
+{
+  "name": "Iroquois",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "coords": [38.18265, -85.77154],
+  "coordsSource": "OSM: Iroquois Branch Public Library, 601, West Woodlawn Avenue, Beechmont, Hazelwood, Louisville,"
+}

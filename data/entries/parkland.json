@@ -1,0 +1,10 @@
+{
+  "name": "Parkland",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "note": "Historic 1908 Carnegie branch at 28th & Virginia, being restored",
+  "coords": [38.23808, -85.79935],
+  "coordsSource": "addr: 2743 VIRGINIA AVE, LOUISVILLE, KY, 40211"
+}

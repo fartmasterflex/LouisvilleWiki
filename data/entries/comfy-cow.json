@@ -1,0 +1,13 @@
+{
+  "name": "Comfy Cow",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Local small-batch ice cream (Middletown & Westport Village)",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://thecomfycow.com",
+  "coords": [38.26824, -85.61379],
+  "coordsSource": "addr: 1301 Herr Ln, Louisville, KY 40222"
+}

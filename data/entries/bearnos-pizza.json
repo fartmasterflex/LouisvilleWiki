@@ -1,0 +1,14 @@
+{
+  "name": "Bearno's Pizza",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Taylorsville Rd",
+  "cuisine": "Pizza",
+  "dish": "Mama Bearno's Pizza",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://bearnos.com",
+  "year": "1977",
+  "coords": [38.22263, -85.6658],
+  "coordsSource": "addr: 2900 Taylorsville Rd, Louisville, KY 40205 (re-checked 2026-11-01)"
+}

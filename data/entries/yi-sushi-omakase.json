@@ -1,0 +1,13 @@
+{
+  "name": "Yi Sushi Omakase",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Asian",
+  "dish": "Omakase & Wagyu Roll",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$$$$",
+  "url": "https://yisushiomakase.com",
+  "coords": [38.23473, -85.71415],
+  "coordsSource": "addr: 1331 Bardstown Rd, Louisville, KY 40204"
+}

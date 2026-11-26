@@ -1,0 +1,9 @@
+{
+  "name": "Elliott Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.25155, -85.79878],
+  "coordsSource": "OSM: Elliott Square Park, Louisville, Kentucky"
+}

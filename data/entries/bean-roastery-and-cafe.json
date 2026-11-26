@@ -1,0 +1,10 @@
+{
+  "name": "Bean Roastery and Cafe",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Roasters and Cafe"
+  },
+  "note": "Germantown (Goss Ave). Roasts its own beans; a good laptop spot, with a community printer.",
+  "coords": [38.22587, -85.73359],
+  "coordsSource": "OSM: Bean, 1138, Goss Avenue, Germantown, Louisville, Kentucky, 40217"
+}

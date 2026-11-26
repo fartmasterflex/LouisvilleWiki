@@ -1,0 +1,11 @@
+{
+  "name": "1883",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "The Southern Exposition, a massive five-year world's fair, opens in what is now Old Louisville, largely illuminated by Thomas Edison's incandescent light bulbs.",
+  "order": {
+    "louisville-history-timeline": 392
+  }
+}

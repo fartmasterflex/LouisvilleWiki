@@ -1,0 +1,10 @@
+{
+  "name": "Wavy Kitchen",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "Late-Night Food (Open Past 1 AM)"
+  },
+  "note": "S 3rd St by UofL. Open until 2:30 AM most nights.",
+  "coords": [38.21298, -85.76252],
+  "coordsSource": "addr: 2520 S 3RD ST, LOUISVILLE, KY, 40208"
+}

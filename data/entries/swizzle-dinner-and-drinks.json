@@ -1,0 +1,13 @@
+{
+  "name": "Swizzle Dinner & Drinks",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Steakhouse",
+  "dish": "Revolving View & Pork Chops",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "",
+  "coords": [38.25747, -85.75637],
+  "coordsSource": "addr: 140 N 4th St, Louisville, KY 40202"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Oldest Landmarks",
+  "emoji": "🏛️",
+  "colors": [
+    "#3d5588",
+    "#ff6c2f"
+  ],
+  "description": "History in stone and brick.",
+  "type": "ranked",
+  "sort": "year",
+  "updated": "2026-10-31",
+  "sections": []
+}

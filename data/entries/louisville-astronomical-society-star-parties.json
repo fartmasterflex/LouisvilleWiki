@@ -1,0 +1,12 @@
+{
+  "name": "Louisville Astronomical Society Star Parties",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Golden Hour & Night Sky"
+  },
+  "location": "Tom Sawyer State Park",
+  "url": "https://louisville-astro.org/",
+  "note": "Free public star parties one Saturday a month, March to November, at the Urban Astronomy Center in Tom Sawyer Park or the dark-sky Baker Observatory in Curby, IN (about an hour). Weather decides, so check their Facebook first.",
+  "coords": [38.28007, -85.55713],
+  "coordsSource": "OSM: E.P. \"Tom\" Sawyer State Park"
+}

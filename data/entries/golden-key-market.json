@@ -1,0 +1,10 @@
+{
+  "name": "Golden Key Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "European",
+  "coords": [38.19669, -85.65554],
+  "coordsSource": "addr: 3821 BARDSTOWN RD, LOUISVILLE, KY, 40218"
+}

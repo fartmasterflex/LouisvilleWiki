@@ -1,0 +1,15 @@
+{
+  "name": "O'Shea's Irish Pub",
+  "tags": ["dining-directory", "patio", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Highlands",
+  "cuisine": "Pub & Bar",
+  "dish": "Pub Food & Patio",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$$",
+  "url": "https://osheaslouisville.com",
+  "coords": [38.24071, -85.72475],
+  "coordsSource": "addr: 956 BAXTER AVE, LOUISVILLE, KY, 40204"
+}

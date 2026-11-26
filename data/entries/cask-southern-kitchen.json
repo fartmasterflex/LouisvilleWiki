@@ -1,0 +1,13 @@
+{
+  "name": "Cask Southern Kitchen",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Southern & Soul Food",
+  "dish": "Southern Food & Bourbon",
+  "dishCategory": "Soul & Southern",
+  "price": "$$",
+  "url": "",
+  "coords": [38.22582, -85.57399],
+  "coordsSource": "addr: 9980 Linn Station Rd, Louisville, KY 40223"
+}

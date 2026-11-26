@@ -1,0 +1,13 @@
+{
+  "name": "Weekend Burger",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Smashburgers & Fried Cheesecake",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "",
+  "coords": [38.14932, -85.76178],
+  "coordsSource": "addr: 5600 National Turnpike, Louisville, KY 40214"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Filson Historical Society",
+  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "year": "1905",
+  "note": "Society founded in 1884; this is its 1905 Ferguson Mansion home",
+  "notes": {
+    "museums-and-galleries": "Kentucky's oldest historical society (1884). Exhibits, lectures, and the Ferguson Mansion."
+  },
+  "coords": [38.23223, -85.75959],
+  "coordsSource": "OSM: Filson Historical Society, 1310, South 3rd Street, Louisville, Kentucky, 40208, United State"
+}

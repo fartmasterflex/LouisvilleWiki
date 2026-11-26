@@ -1,0 +1,17 @@
+{
+  "title": "Day Trips",
+  "emoji": "🚗",
+  "colors": [
+    "#0078bf",
+    "#ffb511"
+  ],
+  "description": "Worthy escapes within 3 hours. Louisville is embarrassingly well-positioned for road trips.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Under 1 Hour",
+    "1–2 Hours",
+    "2–3 Hours"
+  ]
+}

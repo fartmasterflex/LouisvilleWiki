@@ -1,0 +1,14 @@
+{
+  "name": "Waterfront Botanical Gardens",
+  "tags": ["attractions-and-outings", "parks"],
+  "sections": {
+    "attractions-and-outings": "Icons & Green Spaces",
+    "parks": "Other Notable Parks"
+  },
+  "note": "Built on top of a former landfill, now a stunning oasis overlooking the river.",
+  "notes": {
+    "parks": "Built on a former landfill overlooking the Ohio River. Stunning."
+  },
+  "coords": [38.26409, -85.72252],
+  "coordsSource": "OSM: Waterfront Botanical Gardens, 1435, Clifton, Louisville, Kentucky, 40206"
+}

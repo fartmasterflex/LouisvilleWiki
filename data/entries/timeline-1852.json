@@ -1,0 +1,11 @@
+{
+  "name": "1852",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "Louisville annexes the rival river town of Portland.",
+  "order": {
+    "louisville-history-timeline": 385
+  }
+}

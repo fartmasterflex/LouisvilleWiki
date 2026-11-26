@@ -1,0 +1,13 @@
+{
+  "name": "Mesh",
+  "tags": ["dining-directory", "patio"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Steak Frites & Patio Dining",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$",
+  "url": "https://www.meshrestaurants.com",
+  "coords": [38.26413, -85.67141],
+  "coordsSource": "OSM: Mesh, 3608, Brownsboro Road"
+}

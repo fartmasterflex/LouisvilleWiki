@@ -1,0 +1,10 @@
+{
+  "name": "Monnik Beer Company",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "Germantown. Excellent European-style lagers. The Keller beer is a seasonal classic.",
+  "coords": [38.22256, -85.73938],
+  "coordsSource": "OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville, Kentucky, 40217, Uni"
+}

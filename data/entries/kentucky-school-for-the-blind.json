@@ -1,0 +1,11 @@
+{
+  "name": "Kentucky School for the Blind",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Universities & Colleges"
+  },
+  "url": "https://www.ksb.k12.ky.us/",
+  "note": "Founded 1842; Frankfort Ave campus",
+  "coords": [38.25608, -85.71426],
+  "coordsSource": "addr: 1867 FRANKFORT AVE, LOUISVILLE, KY, 40206"
+}

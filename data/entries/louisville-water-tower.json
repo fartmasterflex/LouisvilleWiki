@@ -1,0 +1,14 @@
+{
+  "name": "Louisville Water Tower",
+  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "year": "1860",
+  "note": "World's oldest ornamental water tower",
+  "notes": {
+    "museums-and-galleries": "WaterWorks Museum inside the 1860 pumping station, the world's oldest ornamental water tower."
+  },
+  "coords": [38.2806, -85.7012],
+  "coordsSource": "3005 River Rd (kept: the address geocoder lands ~400 m off the tower)"
+}

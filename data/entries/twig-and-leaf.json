@@ -1,0 +1,14 @@
+{
+  "name": "Twig and Leaf",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Diner Breakfast",
+  "dishCategory": "Diners & 24/7",
+  "price": "$",
+  "url": "",
+  "year": "1962",
+  "coords": [38.22459, -85.6944],
+  "coordsSource": "OSM: Twig and Leaf, 2122, Bardstown Road, Highlands Douglass Neighborhood, Louisville, Kentucky,"
+}

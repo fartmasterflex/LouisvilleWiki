@@ -1,0 +1,13 @@
+{
+  "name": "Kum's Cafe & Arirang",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Poplar Level",
+  "cuisine": "Asian",
+  "dish": "Dolsot Bibimbap & Galbi",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "",
+  "coords": [38.1853, -85.70038],
+  "coordsSource": "addr: 4544 Poplar Level Rd, Louisville, KY 40213"
+}

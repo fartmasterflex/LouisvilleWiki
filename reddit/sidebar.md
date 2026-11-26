@@ -2,7 +2,7 @@
 
 **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**
 
-1059 places, events and legends in 24 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
+1060 places, events and legends in 24 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
 
 **The Directory**
 
@@ -15,12 +15,12 @@
 
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
 * 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods) (26)
-* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (16)
+* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (19)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (44)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (17)
 * 🍺 [Bars & Late Night](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars-and-late-night) (55)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
-* 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (32)
+* 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
 * ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee) (27)
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
 * 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (35)

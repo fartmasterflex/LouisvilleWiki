@@ -1,0 +1,13 @@
+{
+  "name": "Momma's Mustard Pickles & BBQ",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Barbecue",
+  "dish": "Smoked Wings & Fried Pickles",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$$",
+  "url": "https://mommasbbq.com",
+  "coords": [38.25286, -85.66226],
+  "coordsSource": "OSM: Momma's Mustard, Pickles & BBQ, 102, Bauer Avenue, Cherrywood Village"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Buds Tavern",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Jeffersontown",
+  "cuisine": "Pub & Bar",
+  "dish": "Fried Fish & Cold Beer",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "https://budstavern.com",
+  "aka": {
+    "bars-and-late-night": "Bud's Tavern"
+  },
+  "coords": [38.19835, -85.58871],
+  "coordsSource": "addr: 9119 Galene Dr, Louisville, KY 40299"
+}

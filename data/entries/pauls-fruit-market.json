@@ -1,0 +1,9 @@
+{
+  "name": "Paul's Fruit Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "coords": [38.25515, -85.654],
+  "coordsSource": "addr: 3922 CHENOWETH SQ, LOUISVILLE, KY, 40207"
+}

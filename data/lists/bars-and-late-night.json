@@ -1,0 +1,18 @@
+{
+  "title": "Bars & Late Night",
+  "emoji": "🍺",
+  "colors": [
+    "#9d7ad2",
+    "#ff48b0"
+  ],
+  "description": "Dives, pubs and cocktail bars, plus where to go when they close. Late hours shift, so call before a 3 AM trek.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Bars",
+    "4 AM Bars (Some or All Nights)",
+    "Late-Night Food (Open Past 1 AM)",
+    "The 24/7 Legends"
+  ]
+}

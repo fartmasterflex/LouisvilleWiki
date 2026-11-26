@@ -1,0 +1,15 @@
+{
+  "title": "Oldest Restaurants",
+  "emoji": "🥘",
+  "colors": [
+    "#914e72",
+    "#ffb511"
+  ],
+  "description": "The survivors.",
+  "type": "ranked",
+  "sort": "year",
+  "updated": "2026-10-31",
+  "sections": [
+    "Honorable Mentions"
+  ]
+}

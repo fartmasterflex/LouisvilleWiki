@@ -1,0 +1,17 @@
+{
+  "name": "Mixmix Cafe",
+  "tags": ["dining-directory", "coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "area": "Highlands",
+  "address": "2240 Taylorsville Rd",
+  "cuisine": "Asian",
+  "dish": "Filipino cafe: croffles & halo-halo",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$",
+  "url": "",
+  "note": "Taylorsville Rd (2240), at the same address as My Tindahan Filipino grocery. Croffles, matcha and halo-halo.",
+  "coords": [38.22343, -85.68275],
+  "coordsSource": "addr: 2240 TAYLORSVILLE RD, LOUISVILLE, KY, 40205"
+}

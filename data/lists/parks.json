@@ -1,0 +1,17 @@
+{
+  "title": "Parks",
+  "emoji": "🌳",
+  "colors": [
+    "#407060",
+    "#67b346"
+  ],
+  "description": "Green Spaces.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Olmsted Parks",
+    "Other Notable Parks",
+    "Hidden Gems"
+  ]
+}

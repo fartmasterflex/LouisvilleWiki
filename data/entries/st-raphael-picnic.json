@@ -1,0 +1,11 @@
+{
+  "name": "St. Raphael Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Lancashire Ave",
+  "note": "Mid to late June.",
+  "coords": [38.21532, -85.67709],
+  "coordsSource": "addr: 2141 LANCASHIRE AVE, LOUISVILLE, KY, 40205"
+}

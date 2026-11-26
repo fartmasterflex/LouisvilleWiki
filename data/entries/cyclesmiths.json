@@ -1,0 +1,9 @@
+{
+  "name": "CycleSmiths",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "coords": [38.25265, -85.6545],
+  "coordsSource": "addr: 3928 SHELBYVILLE RD, LOUISVILLE, KY, 40207"
+}

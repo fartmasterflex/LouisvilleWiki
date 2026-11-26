@@ -1,0 +1,13 @@
+{
+  "name": "El Rey Market",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Mexican market & carniceria on National Turnpike",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "",
+  "coords": [38.13933, -85.75428],
+  "coordsSource": "OSM: El Rey Market, 7600, National Turnpike, Louisville"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mayan Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Tok-sel Lima Beans & Cochinita Pibil",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://themayancafe.com/dinner/",
+  "coords": [38.2533, -85.73741],
+  "coordsSource": "OSM: Mayan Cafe, East Market Street, Louisville"
+}

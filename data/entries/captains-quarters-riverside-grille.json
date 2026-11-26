@@ -1,0 +1,13 @@
+{
+  "name": "Captain's Quarters Riverside Grille",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "River Road",
+  "cuisine": "Seafood",
+  "dish": "Fried Cod & Riverside Views",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$",
+  "url": "https://cqriverside.com",
+  "coords": [38.32845, -85.64422],
+  "coordsSource": "addr: 5700 Captains Quarters Rd, Louisville, KY 40059"
+}

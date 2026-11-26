@@ -1,0 +1,16 @@
+{
+  "title": "Attractions & Outings",
+  "emoji": "🎡",
+  "colors": [
+    "#ff48b0",
+    "#5ec8e5"
+  ],
+  "description": "Things to do when you have guests in town, or just need to get out.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Icons & Green Spaces",
+    "Entertainment & Oddities"
+  ]
+}

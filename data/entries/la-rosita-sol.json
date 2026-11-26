@@ -1,0 +1,13 @@
+{
+  "name": "La Rosita Sol",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Carne Asada Tacos & Horchata",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "",
+  "coords": [38.2806, -85.59162],
+  "coordsSource": "addr: 8730 Westport Rd, Louisville, KY 40242"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Church Picnics & Fish Fries",
+  "emoji": "🐟",
+  "colors": [
+    "#5ec8e5",
+    "#e5484d"
+  ],
+  "description": "Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Summer Picnics",
+    "Lenten Fish Fries (Fridays, Late Feb to Easter)"
+  ]
+}

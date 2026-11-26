@@ -1,0 +1,11 @@
+{
+  "name": "St. Bernard Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Tangelo Dr",
+  "note": "Early June.",
+  "coords": [38.14701, -85.62281],
+  "coordsSource": "addr: 7500 TANGELO DR, LOUISVILLE, KY, 40228"
+}

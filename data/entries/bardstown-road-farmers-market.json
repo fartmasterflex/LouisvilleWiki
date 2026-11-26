@@ -1,0 +1,10 @@
+{
+  "name": "Bardstown Road Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Saturday Staples"
+  },
+  "note": "Highlands (1722 Bardstown Rd). Saturdays year-round in the church lots. The city's best-loved market.",
+  "coords": [38.22909, -85.70218],
+  "coordsSource": "addr: 1722 BARDSTOWN RD, LOUISVILLE, KY, 40205"
+}

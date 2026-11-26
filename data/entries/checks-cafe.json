@@ -1,0 +1,15 @@
+{
+  "name": "Check's Cafe",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Chili & Fish Sandwich",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "https://www.checkscafe.com",
+  "year": "1944",
+  "note": "Schnitzelburg corner institution",
+  "coords": [38.2228, -85.73872],
+  "coordsSource": "OSM: Check's Cafe, 1101, East Burnett Avenue, Germantown, Louisville, Kentucky, 40217, United Sta"
+}

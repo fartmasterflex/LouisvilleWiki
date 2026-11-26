@@ -1,0 +1,11 @@
+{
+  "name": "The Thinker",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Statues & Graves"
+  },
+  "location": "UofL Belknap",
+  "note": "In front of Grawemeyer Hall since 1949. UofL says it's the first large-scale bronze cast of Rodin's Thinker, made under Rodin's eye in 1904.",
+  "coords": [38.21505, -85.76015],
+  "coordsSource": "OSM: Grawemeyer Hall, 2301 South 3rd Street"
+}

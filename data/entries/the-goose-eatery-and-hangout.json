@@ -1,0 +1,13 @@
+{
+  "name": "The Goose Eatery & Hangout",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Hot Brown & Fried Green Tomatoes",
+  "dishCategory": "Hot Browns & Kentucky Classics",
+  "price": "$$",
+  "url": "https://thegooselyndon.com",
+  "coords": [38.26344, -85.60835],
+  "coordsSource": "addr: 812 Lyndon Ln, Louisville, KY 40222"
+}

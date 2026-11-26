@@ -1,0 +1,13 @@
+{
+  "name": "Wild Eggs",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Kalamity Katie's Border Benedict",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$$",
+  "url": "https://wildeggs.com",
+  "coords": [38.234, -85.63453],
+  "coordsSource": "OSM: Wild Eggs, 3985, Dutchmans Lane, Springlee, St. Matthews"
+}

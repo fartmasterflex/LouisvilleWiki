@@ -1,0 +1,14 @@
+{
+  "name": "TANA",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Asian",
+  "dish": "Mapo tofu cavatelli & whole fried chicken (TFC)",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$$",
+  "url": "",
+  "note": "983 Goss Ave, in the old Eiderdown space. Chef Ming Pu's Taiwanese-Cantonese spot. Closed Tuesdays.",
+  "coords": [38.23295, -85.7353],
+  "coordsSource": "addr: 983 Goss Ave, Louisville, KY 40217 (approx)"
+}

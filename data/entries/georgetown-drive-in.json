@@ -1,0 +1,10 @@
+{
+  "name": "Georgetown Drive-In",
+  "tags": ["music-stage-and-screen"],
+  "sections": {
+    "music-stage-and-screen": "Movie Theaters & Drive-Ins"
+  },
+  "note": "Georgetown, IN",
+  "coords": [38.2963, -85.96074],
+  "coordsSource": "OSM: Georgetown Drive-In, 8200, Main Street, Georgetown, Floyd County, Indiana, 47122"
+}

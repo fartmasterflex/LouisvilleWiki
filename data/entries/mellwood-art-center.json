@@ -1,0 +1,10 @@
+{
+  "name": "Mellwood Art Center",
+  "tags": ["museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "Independent Galleries & Niche Museums"
+  },
+  "note": "A massive former slaughterhouse turned into a maze of artist studios.",
+  "coords": [38.26279, -85.71321],
+  "coordsSource": "OSM: Mellwood Art Center, 1860, Mellwood Avenue, Clifton, Metro Council District 9, Louisville, K"
+}

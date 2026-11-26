@@ -1,0 +1,10 @@
+{
+  "name": "University of Louisville",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Universities & Colleges"
+  },
+  "url": "https://louisville.edu/",
+  "coords": [38.21332, -85.75771],
+  "coordsSource": "OSM: University of Louisville, 2301, South 3rd Street, Louisville, Kentucky, 40292"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Shops & Digging",
+  "emoji": "🛍️",
+  "colors": [
+    "#ff6c2f",
+    "#9d7ad2"
+  ],
+  "description": "Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Curated Vintage & Boutiques",
+    "Malls, Fleas & Digging",
+    "Records & Music",
+    "Made Here",
+    "Odds & Ends"
+  ]
+}

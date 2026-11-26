@@ -1,0 +1,9 @@
+{
+  "name": "Atrium Brewing",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "coords": [38.23334, -85.74018],
+  "coordsSource": "OSM: Atrium Brewing, 1154, Logan Street, Germantown, Louisville, Kentucky, 40204"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Born 2 Bagel",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "NY Style Bagels",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://born2bagel.com",
+  "coords": [38.24168, -85.54618],
+  "coordsSource": "addr: 231 Blankenbaker Pkwy, Louisville, KY 40243"
+}

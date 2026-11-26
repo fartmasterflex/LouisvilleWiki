@@ -1,0 +1,9 @@
+{
+  "name": "Leatherhead",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Made Here"
+  },
+  "coords": [38.23068, -85.70414],
+  "coordsSource": "OSM: LeatherHead, 1601, Bardstown Road, Bonnycastle Neighborhood, Highlands, Louisville, Kentucky"
+}

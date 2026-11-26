@@ -1,0 +1,13 @@
+{
+  "name": "Rubbies",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Barbecue",
+  "dish": "Smoked Wings & BBQ",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$",
+  "url": "",
+  "coords": [38.15725, -85.76458],
+  "coordsSource": "addr: 6905 Southside Dr, Louisville, KY 40214"
+}

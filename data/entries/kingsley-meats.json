@@ -1,0 +1,18 @@
+{
+  "name": "Kingsley Meats",
+  "tags": ["dining-directory", "groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "area": "Taylorsville Rd",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Crab Cakes & Deli Sandwiches",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "",
+  "aka": {
+    "groceries-and-markets": "Kingsley Meats & Catering"
+  },
+  "coords": [38.22324, -85.66929],
+  "coordsSource": "OSM: Kingsley Meats & Catering, 2701, Taylorsville Road, Highlands Douglass Neighborh"
+}

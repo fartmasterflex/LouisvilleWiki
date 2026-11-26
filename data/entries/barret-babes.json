@@ -1,0 +1,10 @@
+{
+  "name": "Barret Babes",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Curated Vintage & Boutiques"
+  },
+  "note": "Inclusive, heavily curated vintage with a highly localized aesthetic.",
+  "coords": [38.23729, -85.72896],
+  "coordsSource": "addr: 970 BARRET AVE, LOUISVILLE, KY, 40204"
+}

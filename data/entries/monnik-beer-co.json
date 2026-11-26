@@ -1,0 +1,13 @@
+{
+  "name": "Monnik Beer Co.",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Pub & Bar",
+  "dish": "Craft Beer & Fries",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$$",
+  "url": "https://www.monnikbeer.com",
+  "coords": [38.22256, -85.73938],
+  "coordsSource": "OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville"
+}

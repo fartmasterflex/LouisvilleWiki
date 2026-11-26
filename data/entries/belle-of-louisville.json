@@ -1,0 +1,17 @@
+{
+  "name": "Belle of Louisville",
+  "tags": ["oldest-landmarks", "attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Icons & Green Spaces"
+  },
+  "year": "1914",
+  "note": "Oldest operating Mississippi-style steamboat",
+  "notes": {
+    "attractions-and-outings": "The oldest operating Mississippi-style steamboat in the world."
+  },
+  "aka": {
+    "attractions-and-outings": "The Belle of Louisville"
+  },
+  "coords": [38.25915, -85.7557],
+  "coordsSource": "OSM: Belle of Louisville, Louisville Loop, Louisville, Kentucky, 40202"
+}

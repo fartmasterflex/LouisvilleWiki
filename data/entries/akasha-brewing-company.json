@@ -1,0 +1,9 @@
+{
+  "name": "Akasha Brewing Company",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "coords": [38.25347, -85.73573],
+  "coordsSource": "OSM: Akasha Brewing Company, 909, East Market Street, Louisville, Kentucky, 40202"
+}

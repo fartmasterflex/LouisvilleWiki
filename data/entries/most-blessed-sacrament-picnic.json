@@ -1,0 +1,11 @@
+{
+  "name": "Most Blessed Sacrament Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Taylor Blvd",
+  "note": "Early June.",
+  "coords": [38.1959, -85.78292],
+  "coordsSource": "addr: 3509 TAYLOR BLVD, LOUISVILLE, KY, 40215"
+}

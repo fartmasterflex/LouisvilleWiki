@@ -1,0 +1,15 @@
+{
+  "name": "Frank's Meat & Produce",
+  "tags": ["dining-directory", "groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "area": "Preston Hwy",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Ribeye Sandwich",
+  "dishCategory": "Steaks & Chops",
+  "price": "$",
+  "url": "https://www.franksmeatandproduce.com/deli-menu",
+  "coords": [38.19878, -85.73241],
+  "coordsSource": "addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Waterfront Park",
+  "tags": ["attractions-and-outings", "free", "parks"],
+  "sections": {
+    "attractions-and-outings": "Icons & Green Spaces",
+    "parks": "Other Notable Parks"
+  },
+  "note": "85 riverfront acres downtown. The West End expansion's first piece, PlayPort, opened in 2025.",
+  "notes": {
+    "parks": "The riverfront front lawn, growing west into Portland. PlayPort opened in 2025."
+  },
+  "coords": [38.26, -85.743],
+  "coordsSource": "manual: the Great Lawn, Waterfront Park"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Shippingport Brewing",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "closed": "2026",
+  "note": "Portland (1221 W Main). Home of the Sally Forth Taproom.",
+  "coords": [38.25817, -85.77013],
+  "coordsSource": "addr: 1221 W MAIN ST, LOUISVILLE, KY, 40203"
+}

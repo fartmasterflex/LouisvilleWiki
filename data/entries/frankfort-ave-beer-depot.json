@@ -1,0 +1,9 @@
+{
+  "name": "Frankfort Ave Beer Depot",
+  "tags": ["bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "coords": [38.25428, -85.67549],
+  "coordsSource": "addr: 3204 FRANKFORT AVE, LOUISVILLE, KY, 40206"
+}

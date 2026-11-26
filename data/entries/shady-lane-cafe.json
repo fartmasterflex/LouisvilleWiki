@@ -1,0 +1,13 @@
+{
+  "name": "Shady Lane Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Chicken Salad",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "",
+  "coords": [38.27783, -85.63662],
+  "coordsSource": "OSM: Shady Lane Cafe, Rudy Lane, Windy Hills"
+}

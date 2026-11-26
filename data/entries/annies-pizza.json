@@ -1,0 +1,14 @@
+{
+  "name": "Annie's Pizza",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Portland",
+  "cuisine": "Pizza",
+  "dish": "The 28-inch pizza",
+  "dishCategory": "Pizza",
+  "price": "$",
+  "url": "",
+  "note": "2520 Portland Ave, since 1990.",
+  "coords": [38.27071, -85.78914],
+  "coordsSource": "addr: 2520 Portland Ave, Louisville, KY 40212"
+}

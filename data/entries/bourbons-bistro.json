@@ -1,0 +1,13 @@
+{
+  "name": "Bourbons Bistro",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Bourbon Selection & Pork Chop",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "https://bourbonsbistro.com",
+  "coords": [38.2535, -85.70403],
+  "coordsSource": "OSM: Bourbons Bistro, 2255, Frankfort Avenue, Clifton"
+}

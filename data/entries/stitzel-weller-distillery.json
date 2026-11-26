@@ -1,0 +1,10 @@
+{
+  "name": "Stitzel-Weller Distillery",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Distilleries"
+  },
+  "note": "Shively. Home of Blade and Bow and the Bulleit Frontier Whiskey Experience. Gorgeous historic 1935 campus worth the drive.",
+  "coords": [38.2096, -85.80871],
+  "coordsSource": "OSM: Stitzel-Weller, 3860, Fitzgerald Road, Louisville, Kentucky, 40216"
+}

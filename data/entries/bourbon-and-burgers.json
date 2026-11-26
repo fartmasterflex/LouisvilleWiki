@@ -1,0 +1,13 @@
+{
+  "name": "Bourbon and Burgers",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Truffle Burger & Boozy Shakes",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "https://bourbon-burgers.com",
+  "coords": [38.25357, -85.65237],
+  "coordsSource": "addr: 117 St Matthews Ave, Louisville, KY 40207"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Lanceta Trading",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Filipino",
+  "coords": [38.1986, -85.62277],
+  "coordsSource": "OSM: 'Lanceda', Six Mile Lane (Lanceta Trading Co.)"
+}

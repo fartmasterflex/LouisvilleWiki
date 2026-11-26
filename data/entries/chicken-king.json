@@ -1,0 +1,13 @@
+{
+  "name": "Chicken King",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Chicken",
+  "dish": "Spicy Chicken (Gold Sauce)",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$",
+  "url": "https://www.facebook.com/ChickenKingLouisville",
+  "coords": [38.24522, -85.74183],
+  "coordsSource": "OSM: Chicken King, 639, East Broadway, Louisville"
+}

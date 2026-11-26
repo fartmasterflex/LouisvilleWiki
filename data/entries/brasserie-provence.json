@@ -1,0 +1,13 @@
+{
+  "name": "Brasserie Provence",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "International & Mediterranean",
+  "dish": "French Onion Soup & Steak Frites",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "https://brasserieprovence.com/dinner-menu/",
+  "coords": [38.24935, -85.57828],
+  "coordsSource": "addr: 150 N Hurstbourne Pkwy, Louisville, KY 40222"
+}

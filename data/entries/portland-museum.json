@@ -1,0 +1,10 @@
+{
+  "name": "Portland Museum",
+  "tags": ["museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "Independent Galleries & Niche Museums"
+  },
+  "note": "A deep dive into the river heritage and history of the Portland neighborhood.",
+  "coords": [38.26934, -85.78647],
+  "coordsSource": "OSM: Portland Museum, 2308, Portland Avenue, Louisville, Kentucky, 40212"
+}

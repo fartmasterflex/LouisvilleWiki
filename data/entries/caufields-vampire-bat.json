@@ -1,0 +1,11 @@
+{
+  "name": "Caufield's Vampire Bat",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Giant Things"
+  },
+  "location": "Downtown",
+  "note": "A 36-foot bat (the flying kind) clinging to Caufield's Novelty at 10th & Main. Built in 2000 as a prank on the baseball bat down the street.",
+  "coords": [38.25768, -85.76679],
+  "coordsSource": "addr: 1006 W MAIN ST, LOUISVILLE, KY, 40202"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "1861",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "Louisville serves as a major Union supply depot and hospital base during the Civil War, deeply divided politically.",
+  "order": {
+    "louisville-history-timeline": 389
+  }
+}

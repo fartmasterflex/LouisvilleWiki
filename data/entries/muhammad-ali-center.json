@@ -1,0 +1,10 @@
+{
+  "name": "Muhammad Ali Center",
+  "tags": ["museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "note": "A spectacular, multi-story interactive museum dedicated to the Greatest.",
+  "coords": [38.2583, -85.75999],
+  "coordsSource": "OSM: Muhammad Ali Center, 144, North 6th Street, Louisville, Kentucky, 40202"
+}

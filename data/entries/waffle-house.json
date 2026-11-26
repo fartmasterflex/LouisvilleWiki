@@ -1,0 +1,11 @@
+{
+  "name": "Waffle House",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "The 24/7 Legends"
+  },
+  "hours": "24/7",
+  "note": "Bardstown Rd & Crittenden Drive are late-night cultural experiences.",
+  "coords": [38.24018, -85.72428],
+  "coordsSource": "addr: 972 BAXTER AVE, LOUISVILLE, KY, 40204"
+}

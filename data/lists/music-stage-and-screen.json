@@ -1,0 +1,17 @@
+{
+  "title": "Music, Stage & Screen",
+  "emoji": "🎸",
+  "colors": [
+    "#ff48b0",
+    "#765ba7"
+  ],
+  "description": "Live music, theatre, dance and comedy, plus the movie houses and drive-ins.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Music Venues",
+    "The Stage: Theatre, Dance, Opera & Comedy",
+    "Movie Theaters & Drive-Ins"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Havana Rumba",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Masas de Puerco & Mojitos",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$",
+  "url": "https://www.havanarumbaonline.com",
+  "coords": [38.2243, -85.69339],
+  "coordsSource": "addr: 2210 Bardstown Rd, Louisville, KY 40205"
+}

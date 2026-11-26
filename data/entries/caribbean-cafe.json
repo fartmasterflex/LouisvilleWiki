@@ -1,0 +1,13 @@
+{
+  "name": "Caribbean Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Oxtails & Jerk Chicken",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$",
+  "url": "",
+  "coords": [38.18188, -85.76739],
+  "coordsSource": "OSM: Caribbean Cafe, 317, West Woodlawn Avenue, Beechmont, Louisville"
+}

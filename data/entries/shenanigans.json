@@ -1,0 +1,15 @@
+{
+  "name": "Shenanigans",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Highlands",
+  "cuisine": "Pub & Bar",
+  "dish": "Pub Burger & Guinness",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "",
+  "coords": [38.22719, -85.7083],
+  "coordsSource": "OSM: Shenanigans Bar & Grill, 1611, Norris Place, Highlands, Louisville, Kentucky, 40205, United"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Kentucky Shakespeare",
+  "tags": ["music-stage-and-screen", "free"],
+  "sections": {
+    "music-stage-and-screen": "The Stage: Theatre, Dance, Opera & Comedy"
+  },
+  "note": "Free Shakespeare in Central Park every summer",
+  "coords": [38.23045, -85.76284],
+  "coordsSource": "same spot as Central Park"
+}

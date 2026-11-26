@@ -1,0 +1,10 @@
+{
+  "name": "Cherokee Park Loop",
+  "tags": ["active-louisville", "free"],
+  "sections": {
+    "active-louisville": "Parks & Trails"
+  },
+  "note": "The 2.4-mile scenic loop designed by Frederick Law Olmsted.",
+  "coords": [38.24142, -85.69531],
+  "coordsSource": "OSM: Cherokee Park Road, Louisville, Kentucky, 40206"
+}

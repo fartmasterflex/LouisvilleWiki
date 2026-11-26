@@ -1,0 +1,13 @@
+{
+  "name": "DaLat's Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Asian",
+  "dish": "Banh Mi & Gelato",
+  "dishCategory": "Noodles, Pho & Ramen",
+  "price": "$",
+  "url": "https://www.facebook.com/DalatsCafe",
+  "coords": [38.15712, -85.76459],
+  "coordsSource": "addr: 6915 Southside Dr, Louisville, KY 40214"
+}

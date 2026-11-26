@@ -1,0 +1,11 @@
+{
+  "name": "1928",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "The Louisville Palace (originally the Loew's and United Artists State Theatre) opens, designed by John Eberson.",
+  "order": {
+    "louisville-history-timeline": 405
+  }
+}

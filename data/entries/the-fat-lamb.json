@@ -1,0 +1,13 @@
+{
+  "name": "The Fat Lamb",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Lamb Ribs",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$$$",
+  "url": "https://fatlamblouisville.com",
+  "coords": [38.239, -85.72088],
+  "coordsSource": "OSM: The Fat Lamb, 2011, Grinstead Drive, Louisville"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Wagner's Pharmacy",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Diner Breakfast & Derby Pie",
+  "dishCategory": "Hot Browns & Kentucky Classics",
+  "price": "$",
+  "url": "https://wagnerspharmacy.com",
+  "year": "1922",
+  "coords": [38.20451, -85.76531],
+  "coordsSource": "OSM: Wagner's Pharmacy, 3113, South 4th Street, Louisville, Kentucky, 40214"
+}

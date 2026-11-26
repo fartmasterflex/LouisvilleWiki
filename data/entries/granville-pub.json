@@ -1,0 +1,16 @@
+{
+  "name": "Granville Pub",
+  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Old Louisville",
+  "cuisine": "Pub & Bar",
+  "dish": "Chili Cheese Fries & Pitchers",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$",
+  "url": "https://www.facebook.com/GranvillePub",
+  "year": "1939",
+  "coords": [38.22445, -85.76042],
+  "coordsSource": "addr: 1601 S 3RD ST, LOUISVILLE, KY, 40208"
+}

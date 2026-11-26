@@ -1,0 +1,10 @@
+{
+  "name": "Chicken Cock Tasting Room",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Distilleries"
+  },
+  "note": "NuLu (821 E Market). Tasting room and speakeasy for the revived 1856 whiskey brand.",
+  "coords": [38.25319, -85.73757],
+  "coordsSource": "addr: 821 E MARKET ST, LOUISVILLE, KY, 40206"
+}

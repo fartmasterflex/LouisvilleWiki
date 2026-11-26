@@ -1,0 +1,13 @@
+{
+  "name": "Caffe Classico",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "International & Mediterranean",
+  "dish": "Gelato & Paninis",
+  "dishCategory": "Pasta & Italian",
+  "price": "$",
+  "url": "",
+  "coords": [38.25352, -85.70625],
+  "coordsSource": "OSM: Caffe Classico, 2144, Frankfort Avenue, Clifton"
+}

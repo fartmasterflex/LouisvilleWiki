@@ -1,0 +1,10 @@
+{
+  "name": "Against The Grain Brewery",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "No taproom since leaving Slugger Field at the end of 2025, but the beers still pour around town.",
+  "coords": [38.26597, -85.77661],
+  "coordsSource": "addr: 1800 NORTHWESTERN PKWY, LOUISVILLE, KY, 40203"
+}

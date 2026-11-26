@@ -1,0 +1,13 @@
+{
+  "name": "Vietnam Kitchen",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Asian",
+  "dish": "K8 (Hu Tieu Satay Soup)",
+  "dishCategory": "Noodles, Pho & Ramen",
+  "price": "$",
+  "url": "https://www.facebook.com/VietnamKitchenLouisville",
+  "coords": [38.1711, -85.77057],
+  "coordsSource": "addr: 5339 Mitscher Ave, Louisville, KY 40214"
+}

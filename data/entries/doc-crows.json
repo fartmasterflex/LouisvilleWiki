@@ -1,0 +1,13 @@
+{
+  "name": "Doc Crow's",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Barbecue",
+  "dish": "Smokehouse BBQ & Oysters",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$$",
+  "url": "https://doccrows.com",
+  "coords": [38.25635, -85.75276],
+  "coordsSource": "OSM: Doc Crow's, West Main Street, Louisville"
+}

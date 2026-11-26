@@ -1,0 +1,10 @@
+{
+  "name": "Racing Louisville FC",
+  "tags": ["sports-clubs-and-activities"],
+  "sections": {
+    "sports-clubs-and-activities": "Teams to Watch"
+  },
+  "note": "Lynn Family Stadium",
+  "coords": [38.25933, -85.73255],
+  "coordsSource": "OSM: Lynn Family Stadium, 350, Adams Street, Clifton, Louisville, Kentucky, 40206"
+}

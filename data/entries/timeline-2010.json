@@ -1,0 +1,11 @@
+{
+  "name": "2010",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "21st Century: Modern Louisville"
+  },
+  "note": "The KFC Yum! Center opens on the riverfront, becoming the new home for UofL basketball.",
+  "order": {
+    "louisville-history-timeline": 425
+  }
+}

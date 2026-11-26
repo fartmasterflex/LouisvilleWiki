@@ -1,0 +1,9 @@
+{
+  "name": "Quail Chase",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Ball Golf Courses"
+  },
+  "coords": [38.10395, -85.62797],
+  "coordsSource": "OSM: Quail Chase Golf Course, Cooper Chapel Road, Louisville, Kentucky, 40229"
+}

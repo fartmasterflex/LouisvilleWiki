@@ -1,0 +1,18 @@
+{
+  "name": "The Irish Rover",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Clifton",
+  "cuisine": "Pub & Bar",
+  "dish": "Scotch Eggs & Fish and Chips",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$",
+  "url": "https://www.theirishroverky.com",
+  "aka": {
+    "bars-and-late-night": "Irish Rover"
+  },
+  "coords": [38.25371, -85.70247],
+  "coordsSource": "OSM: The Irish Rover, 2319, Frankfort Avenue"
+}

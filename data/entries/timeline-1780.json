@@ -1,0 +1,11 @@
+{
+  "name": "1780",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "18th Century: The Frontier"
+  },
+  "note": "The Virginia General Assembly formally grants the town charter, naming it Louisville in honor of King Louis XVI of France.",
+  "order": {
+    "louisville-history-timeline": 375
+  }
+}

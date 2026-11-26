@@ -1,0 +1,10 @@
+{
+  "name": "Please & Thank You",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "NuLu (Market & Shelby) and Frankfort Ave. Coffee with the famous chocolate chip cookie.",
+  "coords": [38.25298, -85.73792],
+  "coordsSource": "OSM: Please & Thank You, South Shelby Street, Louisville, Kentucky, 40202"
+}

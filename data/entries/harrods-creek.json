@@ -1,0 +1,10 @@
+{
+  "name": "Harrods Creek",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Waterways"
+  },
+  "note": "A slow, beautiful creek feeding into the Ohio River. Rent a kayak from Nachand.",
+  "coords": [38.34229, -85.49386],
+  "coordsSource": "OSM: South Fork Harrods Creek, Park Lake, Crestwood, Oldham County, Kentucky, 40056"
+}

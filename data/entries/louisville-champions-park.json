@@ -1,0 +1,14 @@
+{
+  "name": "Louisville Champions Park",
+  "tags": ["active-louisville", "free", "parks"],
+  "sections": {
+    "active-louisville": "Parks & Trails",
+    "parks": "Other Notable Parks"
+  },
+  "note": "River Road. Open fields, a disc golf course, and the Louisville Loop running by.",
+  "notes": {
+    "parks": "Wide-open River Road fields with a disc golf course."
+  },
+  "coords": [38.26953, -85.70934],
+  "coordsSource": "OSM: Louisville Champions Park, 2050, Clifton, Metro Council District 9, Louisville, Kentucky, 40"
+}

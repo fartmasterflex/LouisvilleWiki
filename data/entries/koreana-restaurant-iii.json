@@ -1,0 +1,13 @@
+{
+  "name": "Koreana Restaurant III",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Preston Hwy",
+  "cuisine": "Asian",
+  "dish": "Galbi (Charcoal BBQ)",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "https://koreana3bbq.com",
+  "coords": [38.17523, -85.71326],
+  "coordsSource": "addr: 5009 Preston Hwy, Louisville, KY 40213"
+}

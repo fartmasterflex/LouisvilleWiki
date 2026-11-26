@@ -1,0 +1,9 @@
+{
+  "name": "Parkside Bikes",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "coords": [38.23362, -85.71214],
+  "coordsSource": "addr: 1377 BARDSTOWN RD, LOUISVILLE, KY, 40204"
+}

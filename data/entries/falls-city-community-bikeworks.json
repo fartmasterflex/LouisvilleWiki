@@ -1,0 +1,17 @@
+{
+  "name": "Falls City Community BikeWorks!",
+  "tags": ["active-louisville", "sports-clubs-and-activities"],
+  "sections": {
+    "active-louisville": "Bike Shops",
+    "sports-clubs-and-activities": "The DIY & Maker Scene"
+  },
+  "note": "Volunteer Based Community Shop",
+  "notes": {
+    "sports-clubs-and-activities": "A DIY shop where you learn to fix your own bike using their tools and knowledge."
+  },
+  "aka": {
+    "sports-clubs-and-activities": "Falls City Community Bikeworks"
+  },
+  "coords": [38.24392, -85.73849],
+  "coordsSource": "OSM: Falls City Community BikeWorks, 716, Logan Street, Louisville, Kentucky, 40204, United State"
+}

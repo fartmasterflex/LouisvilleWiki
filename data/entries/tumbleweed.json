@@ -1,0 +1,13 @@
+{
+  "name": "Tumbleweed",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Chili Con Queso & Tex-Mex",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://tumbleweedrestaurants.com",
+  "coords": [38.11516, -85.86012],
+  "coordsSource": "OSM: Tumbleweed, 9701, Dixie Highway, Johnsontown, Louisville"
+}

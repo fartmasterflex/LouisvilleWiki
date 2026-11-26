@@ -1,0 +1,10 @@
+{
+  "name": "Bayt Al Mocha",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Yemeni coffee from a Detroit-born chain with three Louisville shops. Get the Adeni chai or a pistachio latte.",
+  "coords": [38.23957, -85.72581],
+  "coordsSource": "addr: 1541 HIGHLAND AVE, LOUISVILLE, KY, 40204"
+}

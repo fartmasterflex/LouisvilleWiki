@@ -1,0 +1,11 @@
+{
+  "name": "Shawnee Park Riverbank",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Golden Hour & Night Sky"
+  },
+  "location": "West End",
+  "note": "The sun sets right over the Ohio from Olmsted's riverside park.",
+  "coords": [38.26533, -85.82866],
+  "coordsSource": "OSM: Shawnee Park, 4501"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Garage Bar",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "NuLu",
+  "cuisine": "Pizza",
+  "dish": "Wood-fired Pizza & Country Ham",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://garageonmarket.com",
+  "coords": [38.25334, -85.73999],
+  "coordsSource": "addr: 700 E MARKET ST, LOUISVILLE, KY, 40202"
+}

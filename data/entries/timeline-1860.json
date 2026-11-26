@@ -1,0 +1,11 @@
+{
+  "name": "1860",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "The Louisville Water Tower, the oldest ornamental water tower in the world, begins operation.",
+  "order": {
+    "louisville-history-timeline": 388
+  }
+}

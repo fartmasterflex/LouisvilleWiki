@@ -1,0 +1,9 @@
+{
+  "name": "AMC Stonybrook",
+  "tags": ["music-stage-and-screen"],
+  "sections": {
+    "music-stage-and-screen": "Movie Theaters & Drive-Ins"
+  },
+  "coords": [38.21042, -85.59635],
+  "coordsSource": "OSM: AMC Stonybrook 20 + IMAX, 2745, South Hurstbourne Parkway, Louisville, Kentucky, 40220, Unit"
+}

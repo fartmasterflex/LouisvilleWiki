@@ -1,0 +1,13 @@
+{
+  "name": "Vincenzo's",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Italian",
+  "dish": "Fine Italian Dining",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$$",
+  "url": "https://www.vincenzositalianrestaurant.com",
+  "coords": [38.25562, -85.75869],
+  "coordsSource": "OSM: Vincenzo's Italian Restaurant, 150, South 5th Street, Louisville"
+}

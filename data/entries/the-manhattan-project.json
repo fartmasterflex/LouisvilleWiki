@@ -1,0 +1,13 @@
+{
+  "name": "The Manhattan Project",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Pub & Bar",
+  "dish": "Clifton Burger & Mac & Cheese",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "https://themanhattanprojectky.com",
+  "coords": [38.25443, -85.70817],
+  "coordsSource": "OSM: TMP The Manhattan Project, Vernon Avenue, Clifton"
+}

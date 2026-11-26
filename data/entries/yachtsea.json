@@ -1,0 +1,13 @@
+{
+  "name": "Yachtsea",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Butchertown",
+  "cuisine": "Seafood",
+  "dish": "Hot Dogs & Oysters",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$",
+  "url": "https://www.instagram.com/yachtsea_ky",
+  "coords": [38.25427, -85.73366],
+  "coordsSource": "addr: 111 N Wenzel St, Louisville, KY 40206"
+}

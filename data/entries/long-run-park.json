@@ -1,0 +1,9 @@
+{
+  "name": "Long Run Park",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Ball Golf Courses"
+  },
+  "coords": [38.26672, -85.41848],
+  "coordsSource": "OSM: Long Run Park, Louisville, Kentucky"
+}

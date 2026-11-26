@@ -1,0 +1,10 @@
+{
+  "name": "Topgolf",
+  "tags": ["attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Entertainment & Oddities"
+  },
+  "note": "Oxmoor. Climate-controlled driving range bays with food and drinks.",
+  "coords": [38.24523, -85.61072],
+  "coordsSource": "OSM: Topgolf, 301, Oxmoor Lane, Louisville, Jefferson County, Kentucky, 40222, United States"
+}

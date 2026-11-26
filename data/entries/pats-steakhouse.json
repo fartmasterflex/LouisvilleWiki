@@ -1,0 +1,14 @@
+{
+  "name": "Pat's Steakhouse",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Steakhouse",
+  "dish": "Old School Steaks & Lima Beans",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "https://patssteakhouselouisville.com",
+  "year": "1958",
+  "coords": [38.25869, -85.69992],
+  "coordsSource": "OSM: Pat's Steak House, 2437 Brownsboro Road"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Vietnam Oriental Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "coords": [38.17436, -85.76742],
+  "coordsSource": "addr: 5019 S 3RD ST, LOUISVILLE, KY, 40214"
+}

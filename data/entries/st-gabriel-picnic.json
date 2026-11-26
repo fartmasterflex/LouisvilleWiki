@@ -1,0 +1,11 @@
+{
+  "name": "St. Gabriel Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Bardstown Rd",
+  "note": "Mid July.",
+  "coords": [38.16566, -85.60001],
+  "coordsSource": "addr: 5505 BARDSTOWN RD, LOUISVILLE, KY, 40291"
+}

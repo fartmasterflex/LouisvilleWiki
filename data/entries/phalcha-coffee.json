@@ -1,0 +1,10 @@
+{
+  "name": "Phalcha Coffee",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Roasters and Cafe"
+  },
+  "note": "Germantown (Mary St). Colorful drinks and iced coffee flights.",
+  "coords": [38.23403, -85.73696],
+  "coordsSource": "OSM: Phalcha, Mary Street, Louisville, Kentucky, 40204"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Parkway Diner",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Pancakes & Potato Melt",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$",
+  "url": "",
+  "coords": [38.21192, -85.74767],
+  "coordsSource": "addr: 570 Eastern Pkwy, Louisville, KY 40217"
+}

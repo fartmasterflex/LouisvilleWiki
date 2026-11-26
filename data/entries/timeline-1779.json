@@ -1,0 +1,11 @@
+{
+  "name": "1779",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "18th Century: The Frontier"
+  },
+  "note": "Settlers move from Corn Island to the mainland, establishing the layout of early Louisville.",
+  "order": {
+    "louisville-history-timeline": 374
+  }
+}

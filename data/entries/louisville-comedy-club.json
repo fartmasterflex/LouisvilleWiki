@@ -1,0 +1,9 @@
+{
+  "name": "Louisville Comedy Club",
+  "tags": ["music-stage-and-screen"],
+  "sections": {
+    "music-stage-and-screen": "The Stage: Theatre, Dance, Opera & Comedy"
+  },
+  "coords": [38.25282, -85.75712],
+  "coordsSource": "addr: 411 S 4TH ST, LOUISVILLE, KY, 40202"
+}

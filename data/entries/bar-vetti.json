@@ -1,0 +1,15 @@
+{
+  "name": "Bar Vetti",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "NuLu",
+  "cuisine": "Italian",
+  "dish": "Pizza & Pasta",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "https://barvetti.com",
+  "coords": [38.2534, -85.73947],
+  "coordsSource": "addr: 727 E MARKET ST, LOUISVILLE, KY, 40202"
+}

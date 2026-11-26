@@ -1,0 +1,9 @@
+{
+  "name": "High Horse",
+  "tags": ["bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "coords": [38.2531, -85.73778],
+  "coordsSource": "addr: 810 E MARKET ST, LOUISVILLE, KY, 40206"
+}

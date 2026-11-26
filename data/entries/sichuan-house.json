@@ -1,0 +1,13 @@
+{
+  "name": "Sichuan House",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Okolona",
+  "cuisine": "Asian",
+  "dish": "Spicy Fish & Mapo Tofu",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "",
+  "coords": [38.14627, -85.69097],
+  "coordsSource": "addr: 7309 Preston Hwy, Louisville, KY 40219"
+}

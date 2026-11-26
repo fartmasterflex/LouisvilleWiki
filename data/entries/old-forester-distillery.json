@@ -1,0 +1,10 @@
+{
+  "name": "Old Forester Distillery",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Distilleries"
+  },
+  "note": "Whiskey Row. America's first bottled bourbon (1870). Beautiful multi-floor tour experience.",
+  "coords": [38.25658, -85.75245],
+  "coordsSource": "OSM: Old Forester Distillery, 119, West Main Street, Louisville, Kentucky, 40202"
+}

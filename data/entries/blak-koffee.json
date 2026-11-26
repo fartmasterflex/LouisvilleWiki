@@ -1,0 +1,10 @@
+{
+  "name": "Blak Koffee",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Russell (MOLO Village, 1219 W Jefferson) and Parkland (Goodwill Opportunity Campus). Black-owned, built around an Ethiopian house blend.",
+  "coords": [38.25543, -85.77103],
+  "coordsSource": "addr: 1219 W JEFFERSON ST, LOUISVILLE, KY, 40203"
+}

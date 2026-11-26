@@ -1,0 +1,10 @@
+{
+  "name": "St. Matthews Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Saturday Staples"
+  },
+  "note": "Beargrass Christian Church (4100 Shelbyville Rd). Saturday mornings, May through September.",
+  "coords": [38.25212, -85.64645],
+  "coordsSource": "addr: 4100 SHELBYVILLE RD, LOUISVILLE, KY, 40207"
+}

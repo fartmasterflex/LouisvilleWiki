@@ -1,0 +1,14 @@
+{
+  "name": "Dairy Del",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Shelby Park",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Soft Serve & Coneys",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://dairydel.com",
+  "year": "1951",
+  "coords": [38.22421, -85.74273],
+  "coordsSource": "OSM: Dairy Del, 1516, South Shelby Street, Germantown, Louisville, Kentucky, 40217"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Passtime Fish House",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Jeffersontown",
+  "cuisine": "Seafood",
+  "dish": "Fried Fish & Frog Legs",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$",
+  "url": "https://www.facebook.com/PasstimeFishHouse",
+  "coords": [38.20431, -85.55706],
+  "coordsSource": "OSM: Passtime Fish House, 10801, Locust Road, Jeffersontown"
+}

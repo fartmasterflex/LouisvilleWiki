@@ -1,0 +1,17 @@
+{
+  "name": "Impellizzeri's Pizza",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Pizza",
+  "dish": "Louisville-Style Pizza (Thick Crust)",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://impellizzeris.com",
+  "year": "1979",
+  "aka": {
+    "oldest-restaurants": "Impellizzeri's"
+  },
+  "coords": [38.2336, -85.71211],
+  "coordsSource": "addr: 1381 Bardstown Rd, Louisville, KY 40204"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Red Yeti",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Southern Indiana",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Appalachian-inspired: prime rib, shrimp & grits, fried chicken",
+  "dishCategory": "Soul & Southern",
+  "price": "$$$",
+  "url": "",
+  "note": "Jeffersonville, a block from the Big Four Bridge. Chef Michael Bowe was a 2026 James Beard semifinalist.",
+  "coords": [38.27182, -85.74016],
+  "coordsSource": "OSM: Red Yeti, 256, Spring Street, Jeffersonville, Clark County, Indiana, 47130"
+}

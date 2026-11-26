@@ -1,0 +1,13 @@
+{
+  "name": "Proof on Main",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Bison Burger & Charred Octopus",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$$",
+  "url": "https://proofonmain.com",
+  "coords": [38.25699, -85.76182],
+  "coordsSource": "OSM: Proof on Main, South 7th Street, Louisville"
+}

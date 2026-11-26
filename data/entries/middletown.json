@@ -1,0 +1,9 @@
+{
+  "name": "Middletown",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "coords": [38.24634, -85.52624],
+  "coordsSource": "addr: 200 JUNEAU DR, LOUISVILLE, KY, 40243"
+}

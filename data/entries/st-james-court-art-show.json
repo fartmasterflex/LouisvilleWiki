@@ -1,0 +1,9 @@
+{
+  "name": "St. James Court Art Show",
+  "tags": ["notable-annual-events", "free"],
+  "sections": {},
+  "month": "October",
+  "monthIndex": 10,
+  "when": "The first full weekend of October, in Old Louisville.",
+  "rule": "first-fri:10"
+}

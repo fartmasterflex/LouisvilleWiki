@@ -1,0 +1,13 @@
+{
+  "name": "Osteria Italian Seafood",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Italian",
+  "dish": "Seafood Pasta",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$$",
+  "url": "https://osterialouisville.com",
+  "coords": [38.26848, -85.61258],
+  "coordsSource": "OSM: Osteria Italian Seafood, 1215, Herr Lane, Graymoor-Devondale"
+}

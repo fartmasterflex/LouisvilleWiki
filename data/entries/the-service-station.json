@@ -1,0 +1,10 @@
+{
+  "name": "The Service Station",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "Late-Night Food (Open Past 1 AM)"
+  },
+  "note": "Old Louisville (E Burnett). Southern comfort food in an old gas station, until 4 AM Fri & Sat.",
+  "coords": [38.22649, -85.75464],
+  "coordsSource": "addr: 208 E BURNETT AVE, LOUISVILLE, KY, 40208"
+}

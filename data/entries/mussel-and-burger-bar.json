@@ -1,0 +1,13 @@
+{
+  "name": "Mussel & Burger Bar",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Jeffersontown",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "CEO Burger & Mussels",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "https://mussel-burger-bar.com",
+  "coords": [38.21226, -85.58746],
+  "coordsSource": "addr: 9200 Taylorsville Rd, Louisville, KY 40299"
+}

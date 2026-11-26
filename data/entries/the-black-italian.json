@@ -1,0 +1,13 @@
+{
+  "name": "The Black Italian",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Italian",
+  "dish": "Creamy Garlic Formaggio Pasta",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "https://theblackitalian.com",
+  "coords": [38.2404, -85.72415],
+  "coordsSource": "addr: 2009 Highland Ave, Louisville, KY 40204"
+}

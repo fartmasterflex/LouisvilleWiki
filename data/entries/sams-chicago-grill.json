@@ -1,0 +1,13 @@
+{
+  "name": "Sam's Chicago Grill",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Chicago Italian Beef & Gyros",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://samschicagogrill.com",
+  "coords": [38.19514, -85.84278],
+  "coordsSource": "addr: 4501 Cane Run Rd, Louisville, KY 40216"
+}

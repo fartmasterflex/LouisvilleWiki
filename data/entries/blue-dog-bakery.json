@@ -1,0 +1,13 @@
+{
+  "name": "Blue Dog Bakery",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Crescent Hill",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Artisan Bread & Pastries",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://bluedogbakeryandcafe.com",
+  "coords": [38.25462, -85.6876],
+  "coordsSource": "addr: 2868 Frankfort Ave, Louisville, KY 40206"
+}

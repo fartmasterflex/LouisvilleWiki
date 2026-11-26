@@ -1,0 +1,13 @@
+{
+  "name": "Tuscany Italian",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Italian",
+  "dish": "Baked Pasta Trio & Meatball Sub",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "",
+  "coords": [38.12665, -85.78258],
+  "coordsSource": "addr: 165 Outer Loop, Louisville, KY 40214"
+}

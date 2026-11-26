@@ -1,0 +1,10 @@
+{
+  "name": "Kentucky Science Center",
+  "tags": ["museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "note": "Great for kids, but the 4-story theater is great for everyone.",
+  "coords": [38.25765, -85.76256],
+  "coordsSource": "OSM: Kentucky Science Center, 727, West Main Street, Louisville, Kentucky, 40202"
+}

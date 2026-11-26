@@ -1,0 +1,13 @@
+{
+  "name": "Ramen House",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Irish Hill",
+  "cuisine": "Asian",
+  "dish": "Tonkotsu Ramen",
+  "dishCategory": "Noodles, Pho & Ramen",
+  "price": "$$",
+  "url": "",
+  "coords": [38.25239, -85.71966],
+  "coordsSource": "addr: 204 S SPRING ST, LOUISVILLE, KY, 40206"
+}

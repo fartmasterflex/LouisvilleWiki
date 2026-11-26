@@ -1,0 +1,10 @@
+{
+  "name": "East End Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Saturday Staples"
+  },
+  "note": "Factory Lane. Tuesdays and Saturdays, plus a winter Saturday market.",
+  "coords": [38.28782, -85.50867],
+  "coordsSource": "addr: 13060 FACTORY LN, LOUISVILLE, KY, 40245"
+}

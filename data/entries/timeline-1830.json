@@ -1,0 +1,11 @@
+{
+  "name": "1830",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "The Louisville and Portland Canal is completed, allowing boats to bypass the treacherous Falls of the Ohio.",
+  "order": {
+    "louisville-history-timeline": 381
+  }
+}

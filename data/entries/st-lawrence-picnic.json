@@ -1,0 +1,11 @@
+{
+  "name": "St. Lawrence Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Lewiston Dr",
+  "note": "Mid June.",
+  "coords": [38.17297, -85.83198],
+  "coordsSource": "addr: 1925 LEWISTON DR, LOUISVILLE, KY, 40216"
+}

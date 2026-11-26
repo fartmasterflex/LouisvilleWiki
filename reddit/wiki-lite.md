@@ -29,7 +29,7 @@
 
 ## 🍽️ Dining Directory
 
-*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (286) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
+*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (285) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
 
 | Neighborhood | Spots |
 |:--|:--|
@@ -40,13 +40,13 @@
 | **Shelby Park** | Dairy Del · Foko · OMA · Perso · Sweet Colada · Toastys Tavern |
 | **Paristown** | Bunz Burgerz · The Cafe |
 | **Irish Hill** | Game · Le Moo · Payne Street Bakehouse · Ramen House · Spring Street Bar and Grill |
-| **Germantown / Schnitzelburg** | Check's Cafe · Come Back Inn · Dairy Kastle · Four Pegs · Franny's Seafood · Hammerheads · Hauck's Corner · Jaymar Japanese Grill · Jays Burgers · Monnik Beer Co. · Nord's Bakery · North of Bourbon · Parkway Diner · Sarino · The Post |
+| **Germantown / Schnitzelburg** | Check's Cafe · Dairy Kastle · Four Pegs · Franny's Seafood · Hammerheads · Hauck's Corner · Jaymar Japanese Grill · Jays Burgers · Monnik Beer Co. · Nord's Bakery · North of Bourbon · Parkway Diner · Sarino · TANA · The Post |
 | **Highlands** | 80/20 at Kaelin's · Agave & Rye · Bambi Bar · Banh Mi & Pho Lounge · Barret Bar · Cafe Lou Lou · Cipollini · Ditto's · Dragon King's Daughter · El Mundo · Flanagan's Ale House · Gralehaus · Havana Rumba · Heart & Soy / Roots · Highland Morning · Holy Grale · Hurry for Curry · Impellizzeri's Pizza · Jack Fry's · Kashmir Indian Restaurant · Kebab House · Kern's Korner · koko + rae · La Suerte · Lucia's Cafecito y Mas · M. Peppers · Mimi's Ethiopian · Mixmix Cafe · Molly Malone's · Morris' Deli · Murray's Creole Pub · Noche Mexican BBQ · O'Shea's Irish Pub · Palermo's · Prado 264 · Queen of Sheba · Ramsi's Cafe on the World · ROC · Sapporo Japanese Grill · Seviche A Latin Restaurant · Shenanigans · Stevens & Stevens Deli · The Black Italian · The Eagle · The Fat Lamb · Twig and Leaf · Uptown Cafe · Wheated Pizza · Wick's Pizza Parlor · Wiltshire Bakery · Yi Sushi Omakase |
 | **Clifton** | Bourbons Bistro · Caffe Classico · Ciao Ristorante · Clifton Tavern · CM Chicken of Louisville · Crave Cafe · Danny Mac's Pizza · Mellwood Tavern · Mill Iron 4 · Morning Fork · Pat's Steakhouse · Serai · SmashD · The Irish Rover · The Manhattan Project · Time 4 Thai · Volare Italian Ristorante |
 | **Crescent Hill** | Blue Dog Bakery · Con Huevos · Frankfort Avenue Beer Depot · Osaka Japanese Restaurant · Porcini · Red Hog |
 | **Old Louisville** | 610 Magnolia · Buck's Restaurant · Burger Boy · Dizzy Whizz · Granville Pub · Lucretia's Kitchen · Old Louisville Tavern · Ollie's Trolley · Pizza Donisi |
 | **Portland** | Annie's Pizza |
-| **West End** | Acai-Ville Cafe · Gigi's Kitchen · Sweet Peaches · Tha Drippin Crab |
+| **West End** | Acai-Ville Cafe · Gigi's Kitchen · Sweet Peaches |
 | **South End** | A Chau Restaurant · Anko Sushi · Beechmont Bakeshop · Caribbean Cafe · Christi's Cafe · DaLat's Cafe · El Molcajete · El Rey Market · Indi's Chicken · La Chiquita Bakery · La Torta Loca · Mike Linnig's · Ott's Tavern · Rubbies · Sam's Chicago Grill · Sam's Gyros · Suburban Social Club Fish Fry · Tumbleweed · Tuscany Italian · Vietnam Kitchen · Wagner's Pharmacy · Weekend Burger |
 | **Okolona** | Eden & Kissi · Panchitos · Sichuan House · Trujillo |
 | **Preston Hwy** | Frank's Meat & Produce · Koreana Restaurant III · La Rosita · La Tropicana · Mirage Mediterranean · Tacolandia |
@@ -71,33 +71,33 @@
 
 **Only-in-Louisville Eats**
 
-* **Hot Brown** – Open-faced turkey and bacon drowned in Mornay sauce and broiled.
 * **Benedictine** – A pale-green cucumber and cream cheese spread created by Louisville caterer Jennie Benedict around…
-* **Modjeska** – A marshmallow dipped in caramel, named in 1883 for the Polish actress Helena Modjeska.
-* **Rolled Oysters** – Three oysters battered, rolled in cracker meal and fried into one fist-sized ball.
-* **Henry Bain Sauce** – A sweet-and-tangy steak sauce dreamed up by Henry Bain, the Pendennis Club's maître d'.
-* **The Old Fashioned** – The Pendennis Club claims the cocktail was born there in the 1880s.
-* **Mint Julep** – Bourbon, mint, sugar and crushed ice.
-* **That Chocolate-Walnut Pie** – Derby-Pie® is a registered trademark of Kern's Kitchen, a Louisville family business that has…
 * **Bourbon Balls** – Bourbon-spiked candy invented in 1938 by Rebecca Ruth Candy in Frankfort.
 * **Burgoo** – A slow-cooked stew of whatever meat and vegetables are around, made by the vat.
 * **The Cheeseburger (Allegedly)** – Kaelin's on Newburg Road claimed to have invented it in 1934.
 * **Church Fish Sandwich** – A slab of fried cod three times the size of its bun, eaten at a Lenten fish fry with a side of…
+* **Henry Bain Sauce** – A sweet-and-tangy steak sauce dreamed up by Henry Bain, the Pendennis Club's maître d'.
+* **Hot Brown** – Open-faced turkey and bacon drowned in Mornay sauce and broiled.
+* **Mint Julep** – Bourbon, mint, sugar and crushed ice.
+* **Modjeska** – A marshmallow dipped in caramel, named in 1883 for the Polish actress Helena Modjeska.
+* **The Old Fashioned** – The Pendennis Club claims the cocktail was born there in the 1880s.
+* **Rolled Oysters** – Three oysters battered, rolled in cracker meal and fried into one fist-sized ball.
 * **Spaghetti With Chili On It** – That's Cincinnati.
+* **That Chocolate-Walnut Pie** – Derby-Pie® is a registered trademark of Kern's Kitchen, a Louisville family business that has…
 
 **The Lingo**
 
-* **"What high school did you go to?"** – The first question anyone asks you here.
-* **The Watterson** – I-264, the inner loop.
+* **The 502** – The area code, worn on T-shirts, tattoos and bumper stickers as a personality.
+* **Across the River** – Southern Indiana: Jeffersonville, New Albany, Clarksville.
+* **Cards or Cats** – UofL Cardinals or UK Wildcats.
+* **The Dainty** – The World Championship Dainty Contest, a street game in Schnitzelburg where you whack a small…
+* **Keep Louisville Weird** – The rallying cry for independent local businesses, seen on bumper stickers all over the Highlands.
+* **Oaks Day** – The Friday before the Derby.
 * **The Snyder** – I-265, the outer loop (the Gene Snyder Freeway).
 * **Spaghetti Junction** – The Kennedy Interchange downtown, where I-64, I-65 and I-71 tangle together by the river.
 * **Thunder** – As in 'You going to Thunder?' Thunder Over Louisville, the giant riverfront fireworks show that…
-* **Oaks Day** – The Friday before the Derby.
-* **Cards or Cats** – UofL Cardinals or UK Wildcats.
-* **The Dainty** – The World Championship Dainty Contest, a street game in Schnitzelburg where you whack a small…
-* **The 502** – The area code, worn on T-shirts, tattoos and bumper stickers as a personality.
-* **Across the River** – Southern Indiana: Jeffersonville, New Albany, Clarksville.
-* **Keep Louisville Weird** – The rallying cry for independent local businesses, seen on bumper stickers all over the Highlands.
+* **The Watterson** – I-264, the inner loop.
+* **"What high school did you go to?"** – The first question anyone asks you here.
 
 ---
 
@@ -105,7 +105,7 @@
 
 *The survivors.* **[Full list (27) →](https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/)**
 
-1922 **Wagner's Pharmacy** · 1923 **English Grill at the Brown Hotel** · 1925 **Mike Linnig's** · 1933 **Jack Fry's** · 1937 **Joe's Older Than Dirt** · 1939 **Granville Pub** · 1944 **Check's Cafe** · 1947 **Dizzy Whizz** · 1948 **KingFish** · 1951 **Dairy Del** · 1958 **Pat's Steakhouse** · 1962 **Twig and Leaf** · 1963 **Ott's Tavern** · 1964 **Oriental House** · 1967 **Moby Dick** · 1973 **Ollie's Trolley** · 1976 **Dairy Kastle** · 1977 **The Bristol Bar & Grille** · 1977 **Bearno's Pizza** · 1978 **Kern's Korner** · 1978 **Hungry Pelican** · 1979 **Frank's Meat and Produce** · 1979 **Impellizzeri's** · 1980 **Burger Boy Diner** · 1980 **The Fishery** · 1980 **Lee's Korean** · 1985 **The Old Spaghetti Factory**
+1922 **Wagner's Pharmacy** · 1923 **English Grill at the Brown Hotel** · 1925 **Mike Linnig's** · 1933 **Jack Fry's** · 1937 **Joe's Older Than Dirt** · 1939 **Granville Pub** · 1944 **Check's Cafe** · 1947 **Dizzy Whizz** · 1948 **KingFish** · 1951 **Dairy Del** · 1958 **Pat's Steakhouse** · 1962 **Twig and Leaf** · 1963 **Ott's Tavern** · 1964 **Oriental House** · 1967 **Moby Dick** · 1973 **Ollie's Trolley** · 1976 **Dairy Kastle** · 1977 **Bearno's Pizza** · 1977 **The Bristol Bar & Grille** · 1978 **Hungry Pelican** · 1978 **Kern's Korner** · 1979 **Frank's Meat and Produce** · 1979 **Impellizzeri's** · 1980 **Burger Boy Diner** · 1980 **The Fishery** · 1980 **Lee's Korean** · 1985 **The Old Spaghetti Factory**
 
 ---
 
@@ -113,7 +113,7 @@
 
 *History in stone and brick.* **[Full list (45) →](https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-landmarks/)**
 
-1786 **First Public Cemetery** · 1790 **Springfield (Zachary Taylor House)** · 1791 **Oxmoor Farm** · 1792 **Locust Grove** · 1812 **Squire Earick House** · 1816 **Farmington** · 1824 **Christ Church Cathedral** · 1830 **Louisville and Portland Canal** · 1837 **Riverside, the Farnsley-Moremen Landing** · 1837 **Bank of Louisville** · 1838 **Louisville Metro Hall** · 1843 **Eastern Cemetery** 🆓 · 1848 **Cave Hill Cemetery** 🆓 · 1852 **U.S. Marine Hospital** · 1852 **Cathedral of the Assumption** · 1850s **Whiskey Row** 🆓 · 1857 **Heigold House Facade** · 1858 **American Printing House for the Blind** · 1850s **Thomas Edison House** · 1860 **Louisville Water Tower** · 1868 **Brennan House** · 1873 **Louisville City Hall** · 1875 **Churchill Downs** · 1879 **Crescent Hill Reservoir** · 1879 **Simmons College of Kentucky** · 1880 **Old Louisville Historic District** 🆓 · 1884 **Louisville Slugger Museum & Factory** · 1891 **Olmsted Parks Founded** 🆓 · 1891 **Union Station** · 1895 **Conrad-Caldwell House** · 1895 **Big Four Bridge** 🆓 · 1890s **St. James Court** 🆓 · 1905 **Filson Historical Society** · 1905 **The Seelbach** · 1908 **Louisville Free Public Library** · 1908 **Western Branch Library** · 1914 **Belle of Louisville** · 1918 **Vernon Lanes** · 1923 **The Brown Hotel** · 1926 **Waverly Hills Sanatorium** · 1927 **Speed Art Museum** · 1928 **The Pendennis Clubhouse** · 1928 **The Palace Theatre** · 1928 **Zachary Taylor National Cemetery** 🆓 · 1929 **Louisville Memorial Auditorium**
+1786 **First Public Cemetery** · 1790 **Springfield (Zachary Taylor House)** · 1791 **Oxmoor Farm** · 1792 **Locust Grove** · 1812 **Squire Earick House** · 1816 **Farmington** · 1824 **Christ Church Cathedral** · 1830 **Louisville and Portland Canal** · 1837 **Bank of Louisville** · 1837 **Riverside, the Farnsley-Moremen Landing** · 1838 **Louisville Metro Hall** · 1843 **Eastern Cemetery** 🆓 · 1848 **Cave Hill Cemetery** 🆓 · 1850s **Thomas Edison House** · 1850s **Whiskey Row** 🆓 · 1852 **Cathedral of the Assumption** · 1852 **U.S. Marine Hospital** · 1857 **Heigold House Facade** · 1858 **American Printing House for the Blind** · 1860 **Louisville Water Tower** · 1868 **Brennan House** · 1873 **Louisville City Hall** · 1875 **Churchill Downs** · 1879 **Crescent Hill Reservoir** · 1879 **Simmons College of Kentucky** · 1880 **Old Louisville Historic District** 🆓 · 1884 **Louisville Slugger Museum & Factory** · 1890s **St. James Court** 🆓 · 1891 **Olmsted Parks Founded** 🆓 · 1891 **Union Station** · 1895 **Big Four Bridge** 🆓 · 1895 **Conrad-Caldwell House** · 1905 **Filson Historical Society** · 1905 **The Seelbach** · 1908 **Louisville Free Public Library** · 1908 **Western Branch Library** · 1914 **Belle of Louisville** · 1918 **Vernon Lanes** · 1923 **The Brown Hotel** · 1926 **Waverly Hills Sanatorium** · 1927 **Speed Art Museum** · 1928 **The Palace Theatre** · 1928 **The Pendennis Clubhouse** · 1928 **Zachary Taylor National Cemetery** 🆓 · 1929 **Louisville Memorial Auditorium**
 
 ---
 
@@ -195,7 +195,7 @@
 * **2025**: UPS Flight 2976, an MD-11 cargo jet, crashes on takeoff on Nov.
 * **2026**: Golden Tempo wins the 152nd Derby, and Cherie DeVaux becomes the first woman to train a Derby winner (May 2).
 * **2026**: The Louisville Kings win the UFL title in their first season (June 13).
-* **2026**: The American Printing House for the Blind opens the Dot Experience museum (Oct 30).
+* **2026**: The American Printing House for the Blind opened the Dot Experience museum (Oct 30).
 
 ---
 
@@ -203,58 +203,61 @@
 
 *A historical guide to the distinct pockets that make up the city.* **[Full list (26) →](https://fartmasterflex.github.io/LouisvilleWiki/list/neighborhoods/)**
 
-* **Downtown / Central Business District** – The original 1778 settlement at the Falls of the Ohio.
-* **Old Louisville** – Originally a suburb called the 'Southern Extension'.
-* **The Highlands** – Stretching along the Bardstown Road corridor.
-* **Germantown / Schnitzelburg** – Settled in the mid-19th century by German butchers, tradesmen, and brewers who formed tight-knit…
-* **Portland** – Established in 1811 as a separate, rival river port town below the falls.
-* **Butchertown** – Founded in the 1830s as the epicenter of Louisville's meatpacking industry due to its location…
-* **NuLu (East Market District)** – Historically a commercial and industrial corridor serving the meatpacking plants of Butchertown,…
-* **Clifton / Crescent Hill** – Grew in the late 19th century along the Frankfort Turnpike.
-* **Smoketown** – Established in the 1860s, it is the only Louisville neighborhood with a continuous history of…
-* **West End (Russell, Shawnee, Chickasaw)** – Initially developed as affluent streetcar suburbs in the late 19th century.
-* **St. Matthews** – Originally a farming community known as Gilman's Point in the late 1700s.
-* **Jeffersontown (J-Town)** – Founded in 1797, making it one of the oldest settlements in Jefferson County.
+* **Audubon Park** – A separate small city founded in the 1910s as a planned garden suburb.
 * **Beechmont / South End** – Founded in 1892 as a summer neighborhood for wealthy Louisvillians escaping the crowded city,…
-* **Shelby Park** – A late-1800s streetcar neighborhood south of downtown, built around its early-1900s Olmsted-firm…
+* **Butchertown** – Founded in the 1830s as the epicenter of Louisville's meatpacking industry due to its location…
+* **Cherokee Triangle** – A Victorian and early-1900s streetcar suburb between Bardstown Rd and Cherokee Park, laid out in…
+* **Clifton / Crescent Hill** – Grew in the late 19th century along the Frankfort Turnpike.
+* **Deer Park / Belknap / Douglass Loop** – Early-1900s streetcar suburbs south of the Highlands.
+* **Downtown / Central Business District** – The original 1778 settlement at the Falls of the Ohio.
+* **Fern Creek / Okolona / Valley Station** – Former farm crossroads and railroad stops that boomed into suburbs after WWII.
+* **Germantown / Schnitzelburg** – Settled in the mid-19th century by German butchers, tradesmen, and brewers who formed tight-knit…
+* **Highland Park** – A working-class neighborhood next to the airport, largely bought out and demolished in the 1990s…
+* **The Highlands** – Stretching along the Bardstown Road corridor.
+* **Irish Hill** – Settled by Irish immigrants in the mid-1800s along Beargrass Creek and Lexington Rd, with homes…
+* **Jeffersontown (J-Town)** – Founded in 1797, making it one of the oldest settlements in Jefferson County.
+* **Limerick** – A small Old Louisville-adjacent neighborhood settled by Irish railroad workers in the 1860s-80s,…
+* **Newburg** – One of the oldest Black communities in the county, settled by freed families in the 1800s…
+* **NuLu (East Market District)** – Historically a commercial and industrial corridor serving the meatpacking plants of Butchertown,…
+* **Old Louisville** – Originally a suburb called the 'Southern Extension'.
 * **Paristown Pointe** – A tiny pocket between Germantown and Phoenix Hill, long home to the Louisville Stoneware works.
 * **Phoenix Hill** – Rising just east of downtown, it was a German brewing district; the Phoenix Brewery and its…
-* **Irish Hill** – Settled by Irish immigrants in the mid-1800s along Beargrass Creek and Lexington Rd, with homes…
-* **Limerick** – A small Old Louisville-adjacent neighborhood settled by Irish railroad workers in the 1860s-80s,…
-* **Cherokee Triangle** – A Victorian and early-1900s streetcar suburb between Bardstown Rd and Cherokee Park, laid out in…
-* **Deer Park / Belknap / Douglass Loop** – Early-1900s streetcar suburbs south of the Highlands.
-* **Audubon Park** – A separate small city founded in the 1910s as a planned garden suburb.
-* **Shively** – Its own city since 1938, on the southwest edge.
-* **Newburg** – One of the oldest Black communities in the county, settled by freed families in the 1800s…
-* **Highland Park** – A working-class neighborhood next to the airport, largely bought out and demolished in the 1990s…
-* **Fern Creek / Okolona / Valley Station** – Former farm crossroads and railroad stops that boomed into suburbs after WWII.
+* **Portland** – Established in 1811 as a separate, rival river port town below the falls.
 * **Prospect / Anchorage / Norton Commons** – Old East End estates and railroad-suburb towns (Anchorage's tree-lined lanes date to the 1870s),…
+* **Shelby Park** – A late-1800s streetcar neighborhood south of downtown, built around its early-1900s Olmsted-firm…
+* **Shively** – Its own city since 1938, on the southwest edge.
+* **Smoketown** – Established in the 1860s, it is the only Louisville neighborhood with a continuous history of…
+* **St. Matthews** – Originally a farming community known as Gilman's Point in the late 1700s.
+* **West End (Russell, Shawnee, Chickasaw)** – Initially developed as affluent streetcar suburbs in the late 19th century.
 
 ---
 
 ## 🕯️ Lost Louisville
 
-*Gone but not forgotten. A memorial wall for the places we still give directions by.* **[Full list (16) →](https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/)**
+*Gone but not forgotten. A memorial wall for the places we still give directions by.* **[Full list (19) →](https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/)**
 
-* **Mazzoni's** (1884–c.2010) – Started at Third and Market, handing out a free rolled oyster with every beer.
-* **Fontaine Ferry Park** (1905–1969) – A riverside amusement park in the West End with 50+ rides, a pool and a skating rink.
-* **Kentucky Colonels** (1967–1976) – Louisville's ABA basketball team.
-* **Casa Grisanti** (until 1991) – The Grisanti family's white-tablecloth Italian room.
-* **The Toy Tiger** (1973–1999) – Rock club at Bardstown Rd and Goldsmith Ln, with touring acts like GWAR and Queens of the Stone…
-* **Deitrich's** (1988–2003) – Brasserie Deitrich's filled the old Crescent Theatre on Frankfort Ave (locals joked about dinner…
-* **Kaelin's** (1934–2009) – The Newburg Road restaurant that claimed the first cheeseburger.
-* **ear X-tacy** (1985–2011) – The Bardstown Road record store that defined Louisville music for 25 years.
-* **Lynn's Paradise Cafe** (1991–2013) – The kitschy Barret Ave brunch spot with the giant coffee pot out front and the Ugly Lamp Contest…
-* **Phoenix Hill Tavern** (1976–2015) – The sprawling Baxter Ave music club.
 * **Baxter Avenue Theatres** (1996–2025) – The Highlands' indie and midnight-movie house.
+* **Casa Grisanti** (until 1991) – The Grisanti family's white-tablecloth Italian room.
+* **Deitrich's** (1988–2003) – Brasserie Deitrich's filled the old Crescent Theatre on Frankfort Ave (locals joked about dinner…
+* **ear X-tacy** (1985–2011) – The Bardstown Road record store that defined Louisville music for 25 years.
+* **Fontaine Ferry Park** (1905–1969) – A riverside amusement park in the West End with 50+ rides, a pool and a skating rink.
+* **Kaelin's** (1934–2009) – The Newburg Road restaurant that claimed the first cheeseburger.
+* **Kentucky Colonels** (1967–1976) – Louisville's ABA basketball team.
+* **Lynn's Paradise Cafe** (1991–2013) – The kitschy Barret Ave brunch spot with the giant coffee pot out front and the Ugly Lamp Contest…
+* **Mazzoni's** (1884–c.2010) – Started at Third and Market, handing out a free rolled oyster with every beer.
+* **Phoenix Hill Tavern** (1976–2015) – The sprawling Baxter Ave music club.
 * **Rauch Planetarium** (2001–2026) – UofL's dome went dark in 2020 and never reopened.
+* **The Toy Tiger** (1973–1999) – Rock club at Bardstown Rd and Goldsmith Ln, with touring acts like GWAR and Queens of the Stone…
 
 **Recently Closed**
 
 * **Anoosh Bistro** (closed 2026) – Known for salmon & vegetarian options.
+* **Come Back Inn** (closed 2023) – Known for italian-american classics.
+* **Tha Drippin Crab** (closed 2023) – Russell (1219 W Jefferson).
 * **Toast on Market** (closed 2026) – Known for lemon souffle pancakes.
-* **Derby City Antique Mall** (closed 2026) – 30,000 sq ft of booths.
 * **The Back Door** (closed 2026) – Mid City Mall.
+* **Shippingport Brewing** (closed 2026) – Portland (1221 W Main).
+* **Derby City Antique Mall** (closed 2026) – 30,000 sq ft of booths.
 
 ---
 
@@ -264,56 +267,56 @@
 
 **Parks & Trails**
 
+* **Beckley Creek Park** 🆓 – The first park of the Parklands, with the Egg Lawn, trails, and the Strand.
+* **Cherokee Park Loop** 🆓 – The 2.4-mile scenic loop designed by Frederick Law Olmsted.
+* **Jefferson Memorial Forest** 🆓 – The largest municipal urban forest in the US.
+* **Louisville Champions Park** 🆓 – River Road.
 * **The Louisville Loop** 🆓 – A paved trail system planned to wrap \~100 miles around the city.
 * **The Parklands of Floyds Fork** 🆓 – 4,000 acres of meticulously designed new parks in the East End.
-* **Jefferson Memorial Forest** 🆓 – The largest municipal urban forest in the US.
-* **Cherokee Park Loop** 🆓 – The 2.4-mile scenic loop designed by Frederick Law Olmsted.
-* **Beckley Creek Park** 🆓 – The first park of the Parklands, with the Egg Lawn, trails, and the Strand.
-* **Louisville Champions Park** 🆓 – River Road.
 
 **Adrenaline & Movement**
 
-* **David Armstrong Extreme Park** 🆓 – 40,000 sq ft concrete skate park, open 6 AM to 11 PM daily.
 * **Climb NuLu** – Bouldering gym right in the middle of the NuLu neighborhood.
-* **Rocksport** – Jeffersontown.
-* **Louisville Hardcourt Bike Polo** – Polo on fixed-gear bikes in Shelby Park.
-* **Turners Circus** – Learn aerial silks, trapeze, and gymnastics at the historic Turners club.
+* **David Armstrong Extreme Park** 🆓 – 40,000 sq ft concrete skate park, open 6 AM to 11 PM daily.
 * **GoodBounce Pickleball Yard** – Open-play and league pickleball with a bar attached.
+* **Louisville Hardcourt Bike Polo** – Polo on fixed-gear bikes in Shelby Park.
+* **Rocksport** – Jeffersontown.
+* **Turners Circus** – Learn aerial silks, trapeze, and gymnastics at the historic Turners club.
 
 **Waterways**
 
-* **Paddling Floyds Fork** – Rent a kayak from Blue Moon Canoe & Kayak and float down the scenic creek.
 * **Harrods Creek** – A slow, beautiful creek feeding into the Ohio River.
+* **Paddling Floyds Fork** – Rent a kayak from Blue Moon Canoe & Kayak and float down the scenic creek.
 
 **Ball Golf Courses**
 
 * **Bobby Nichols (Waverly Park)**
-* **Charlie Vettiner Park**
-* **Cherokee Park**
+* **Charlie Vettiner Park** 🆓 – Near the Easum Rd entrance.
+* **Cherokee Park** 🆓 – Olmsted's masterpiece.
 * **Crescent Hill Park**
-* **Iroquois Park**
+* **Iroquois Park** 🆓 – Olmsted's southern giant.
 * **Long Run Park**
 * **Quail Chase**
-* **Seneca Park**
-* **Shawnee Park**
+* **Seneca Park** 🆓
+* **Shawnee Park** 🆓 – One of the oldest parks, on the West End riverfront.
 * **Sun Valley Park**
 
 **Disc Golf Courses**
 
-* **Bullitt County Disc Golf Course**
 * **Arrowhead Disc Golf Course** – Valley Station.
-* **Charlie Vettiner Park**
+* **Bullitt County Disc Golf Course**
+* **Charlie Vettiner Park** 🆓 – Near the Easum Rd entrance.
 * **Highview Park Disc Golf Course** – Opened 2025.
-* **Iroquois Park**
+* **Iroquois Park** 🆓 – Olmsted's southern giant.
 * **Lapping Park** – Clarksville
 * **Ryan's Course at Red Orchard Park** – Shelbyville
 * **Wendell Moore Disc Golf Course**
 
 **Bike Shops**
 
-* **Falls City Community BikeWorks!** – Volunteer Based Community Shop
 * **Bardstown Road Bicycle Co.** – Highlands shop at 1051 Bardstown Rd for about 30 years.
 * **CycleSmiths**
+* **Falls City Community BikeWorks!** – Volunteer Based Community Shop
 * **Grit Cycling**
 * **Middletown Cycling**
 * **N+1 Bikes**
@@ -333,25 +336,25 @@
 **Icons & Green Spaces**
 
 * **The Belle of Louisville** – The oldest operating Mississippi-style steamboat in the world.
+* **The Big Four Bridge** 🆓 – The pedestrian bridge connecting Louisville to Indiana.
+* **Cave Hill Cemetery** 🆓 – An incredibly beautiful Victorian garden cemetery.
+* **Churchill Downs** – Live racing in the spring and fall meets, not just Derby Day.
+* **Louisville Slugger Field** – Home of the Bats.
 * **Louisville Zoo** – 134 acres.
 * **Waterfront Botanical Gardens** – Built on top of a former landfill, now a stunning oasis overlooking the river.
-* **Cave Hill Cemetery** 🆓 – An incredibly beautiful Victorian garden cemetery.
-* **The Big Four Bridge** 🆓 – The pedestrian bridge connecting Louisville to Indiana.
-* **Churchill Downs** – Live racing in the spring and fall meets, not just Derby Day.
 * **Waterfront Park** 🆓 – 85 riverfront acres downtown.
 * **Whiskey Row** 🆓 – The W Main St blocks of 1800s cast-iron and bourbon distilleries.
-* **Louisville Slugger Field** – Home of the Bats.
 
 **Entertainment & Oddities**
 
-* **Louisville Mega Cavern** – A massive former limestone quarry.
-* **Idlewild Butterfly Farm**
-* **Vernon Lanes** – Oldest bowling alley in KY (bowling here since about 1918).
-* **Recbar** – Jeffersontown.
-* **Kentucky Kingdom** – The amusement and water park at the fairgrounds.
-* **Topgolf** – Oxmoor.
 * **GoodBounce Pickleball Yard** – Outdoor and covered pickleball with a bar and food.
+* **Idlewild Butterfly Farm**
 * **Iroquois Amphitheater** – Outdoor concerts in a hollow of Iroquois Park.
+* **Kentucky Kingdom** – The amusement and water park at the fairgrounds.
+* **Louisville Mega Cavern** – A massive former limestone quarry.
+* **Recbar** – Jeffersontown.
+* **Topgolf** – Oxmoor.
+* **Vernon Lanes** – Oldest bowling alley in KY (bowling here since about 1918).
 
 ---
 
@@ -362,7 +365,7 @@
 **Bars**
 
 * **21st in Germantown**
-* **Air Devils Inn**
+* **Air Devils Inn** – Roadhouse by Bowman Field
 * **Bambi Bar**
 * **Bar Vetti**
 * **Barret Bar**
@@ -376,15 +379,15 @@
 * **Frankfort Ave Beer Depot**
 * **Galaxie**
 * **Garage Bar**
-* **Granville Pub**
+* **Granville Pub** – 1939
 * **High Horse**
 * **Holy Grale**
 * **Irish Rover**
 * **Jimmy Can't Dance**
 * **Kaiju**
-* **Kern's Korner**
+* **Kern's Korner** – 1978
 * **Left Field Lounge**
-* **Mellwood Tavern**
+* **Mellwood Tavern** – Claims to be the longest continually running tavern in town
 * **Merle's Whiskey Kitchen**
 * **The Merryweather**
 * **Molly Malone's**
@@ -392,32 +395,32 @@
 * **Shenanigans**
 * **Sidebar at Whiskey Row**
 * **Stooges**
-* **Whirling Tiger**
+* **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
 
 **4 AM Bars (Some or All Nights)**
 
-* **Mag Bar** – Old Louisville.
-* **Nachbar** – Germantown.
-* **The Pearl** – Germantown.
-* **Third Street Dive** – Downtown.
-* **Hideaway Saloon** – Highlands.
-* **Joe's Older Than Dirt** – Lyndon.
-* **The Outlook Inn** – Highlands.
-* **Seidenfaden's** – Germantown.
-* **Zanzabar** – Schnitzelburg.
-* **The Deuce** – Preston Hwy.
 * **Big Bar** – Highlands.
 * **Chill Bar Highlands** – Bardstown Rd.
+* **The Deuce** – Preston Hwy.
+* **Hideaway Saloon** – Highlands.
+* **Joe's Older Than Dirt** – Lyndon.
+* **Mag Bar** – Old Louisville.
+* **Nachbar** – Germantown.
+* **The Outlook Inn** – Highlands.
+* **The Pearl** – Germantown.
+* **Seidenfaden's** – Germantown.
 * **Spring Street Bar** – Irish Hill.
+* **Third Street Dive** – Downtown.
+* **Zanzabar** – Schnitzelburg.
 
 **Late-Night Food (Open Past 1 AM)**
 
-* **Spinelli's Pizzeria** – Baxter Ave & S 4th St.
-* **The Service Station** – Old Louisville (E Burnett).
 * **Highlands Tap Room** – Bardstown Rd.
-* **Wavy Kitchen** – S 3rd St by UofL.
-* **Pizza Donisi** – Old Louisville.
 * **Insomnia Cookies** – Baxter Ave & Cardinal Blvd.
+* **Pizza Donisi** – Old Louisville.
+* **The Service Station** – Old Louisville (E Burnett).
+* **Spinelli's Pizzeria** – Baxter Ave & S 4th St.
+* **Wavy Kitchen** – S 3rd St by UofL.
 
 **The 24/7 Legends**
 
@@ -440,21 +443,21 @@
 * **Carmichael's Kids** – The children's branch: picture books, YA, toys and story times
 * **Foxing Bookstore**
 * **Paul Wheeldon's Second Hand Books** – Shares a Frankfort Ave shop with Matt Anthony's records
-* **Set & Setting**
 * **The Rosewater** – Beechmont.
+* **Set & Setting**
 * **Yer Mom's Book & Wine Cafe** – Coming to NuLu Marketplace
 
 **Libraries**
 
-* **Louisville Tool Library** – Borrow a power drill or a ladder like you borrow a book.
-* **LFPL Main Branch** 🆓
 * **Bon Air** 🆓
 * **Crescent Hill** 🆓
-* **Fern Creek** 🆓 – New $19M branch, set to open in early 2027
 * **Fairdale** 🆓
+* **Fern Creek** 🆓 – New $19M branch, set to open in early 2027
 * **Highlands-Shelby Park** 🆓 – Closed Aug 2026 for the Mid City Mall redevelopment; a new branch is planned on the site.
 * **Iroquois** 🆓
 * **Jeffersontown** 🆓
+* **LFPL Main Branch** 🆓
+* **Louisville Tool Library** – Borrow a power drill or a ladder like you borrow a book.
 * **Middletown** 🆓
 * **Newburg** 🆓
 * **Northeast Regional** 🆓
@@ -471,11 +474,11 @@
 * **Bellarmine University**
 * **Galen College of Nursing**
 * **Indiana University Southeast**
+* **Ivy Tech Sellersburg** – Community college just across the river
 * **Jefferson Community & Technical College**
+* **Kentucky School for the Blind** – Founded 1842; Frankfort Ave campus
 * **Purdue Polytechnic** – New Albany
 * **Simmons College of Kentucky** – Historically Black college, founded 1879
-* **Kentucky School for the Blind** – Founded 1842; Frankfort Ave campus
-* **Ivy Tech Sellersburg** – Community college just across the river
 * **Spalding University**
 * **Sullivan University**
 * **University of Louisville**
@@ -490,21 +493,21 @@
 
 ## 🥃 Breweries & Distilleries
 
-*Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.* **[Full list (32) →](https://fartmasterflex.github.io/LouisvilleWiki/list/breweries-and-distilleries/)**
+*Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.* **[Full list (31) →](https://fartmasterflex.github.io/LouisvilleWiki/list/breweries-and-distilleries/)**
 
 **Craft Distilleries**
 
-* **Rabbit Hole Distillery** – NuLu.
-* **Evan Williams Bourbon Experience** – Whiskey Row.
-* **Old Forester Distillery** – Whiskey Row.
 * **Angel's Envy Distillery** – East Main, by Slugger Field.
-* **Michter's Fort Nelson Distillery** – Whiskey Row.
-* **Copper & Kings American Brandy** – Butchertown.
-* **Stitzel-Weller Distillery** – Shively.
-* **Kentucky Peerless Distilling** – Downtown (120 N 10th St).
 * **Brough Brothers Distillery** – Kentucky's first Black-owned distillery, founded by three brothers.
-* **Prova Spirits** – Phoenix Hill nano-distillery (opened 2025).
 * **Chicken Cock Tasting Room** – NuLu (821 E Market).
+* **Copper & Kings American Brandy** – Butchertown.
+* **Evan Williams Bourbon Experience** – Whiskey Row.
+* **Kentucky Peerless Distilling** – Downtown (120 N 10th St).
+* **Michter's Fort Nelson Distillery** – Whiskey Row.
+* **Old Forester Distillery** – Whiskey Row.
+* **Prova Spirits** – Phoenix Hill nano-distillery (opened 2025).
+* **Rabbit Hole Distillery** – NuLu.
+* **Stitzel-Weller Distillery** – Shively.
 
 **Craft Breweries**
 
@@ -521,11 +524,10 @@
 * **Greenside Pizzeria by Gravely** – E Main at Campbell.
 * **Holsopple Brewing**
 * **Hop Atomica**
-* **Mile Wide Beer Co**
+* **Mile Wide Beer Co** – Barret Ave.
 * **Monnik Beer Company** – Germantown.
 * **Noble Funk**
 * **Old Louisville Brewery**
-* **Shippingport Brewing** – Portland (1221 W Main).
 * **TEN20**
 * **Trellis Brewing**
 * **West Sixth Nulu**
@@ -538,14 +540,14 @@
 
 **Roasters and Cafe**
 
+* **Bean Roastery and Cafe** – Germantown (Goss Ave).
+* **Fante's Coffee** – Grinstead Dr, near Irish Hill.
+* **Good Folks Coffee** – A wholesale roaster with no cafe of its own.
+* **Hinterhof**
+* **Phalcha Coffee** – Germantown (Mary St).
 * **Red Hot Roasters** – Irish Hill (Lexington Rd & Payne St).
 * **Safai Coffee** – Highlands (1707 Bardstown Rd) and Logan Street Market.
 * **Sunergos Coffee** – Schnitzelburg (S Preston St, next door to Nord's donuts) and Old Louisville (Woodlawn Ave).
-* **Good Folks Coffee** – A wholesale roaster with no cafe of its own.
-* **Fante's Coffee** – Grinstead Dr, near Irish Hill.
-* **Phalcha Coffee** – Germantown (Mary St).
-* **Bean Roastery and Cafe** – Germantown (Goss Ave).
-* **Hinterhof**
 
 **Cafe**
 
@@ -577,39 +579,39 @@
 
 **Under 1 Hour**
 
-* **Falls of the Ohio State Park** – Clarksville, IN — 10 min.
-* **Bernheim Arboretum & Research Forest** – Clermont, KY — 30 min.
 * **Bardstown** – 45 min.
-* **Jim Beam American Stillhouse** – Clermont, KY — 30 min.
-* **Taylorsville Lake** – 45 min.
+* **Bernheim Arboretum & Research Forest** – Clermont, KY — 30 min.
 * **Corydon, IN** – 45 min.
+* **Falls of the Ohio State Park** – Clarksville, IN — 10 min.
 * **Huber's Orchard & Winery** – Starlight, IN — 30 min.
+* **Jim Beam American Stillhouse** – Clermont, KY — 30 min.
 * **Kentucky Highland Renaissance Festival** – Eminence, KY — 45 min.
+* **Taylorsville Lake** – 45 min.
 
 **1–2 Hours**
 
-* **Mammoth Cave National Park** – 1.5 hrs south.
-* **Maker's Mark Distillery** – Loretto, KY — 1.25 hrs.
-* **Four Roses Distillery** – Lawrenceburg, KY — 1 hr.
-* **Wild Turkey Distillery** – Lawrenceburg, KY — 1 hr.
 * **Abbey of Gethsemani** – Trappist, KY — 1 hr.
 * **Abraham Lincoln Birthplace** – Hodgenville, KY — 1 hr.
-* **Shaker Village of Pleasant Hill** – Harrodsburg, KY — 1.25 hrs.
-* **Keeneland** – Lexington — 1.25 hrs.
-* **Madison, IN & Clifty Falls** – 1 hr.
-* **Marengo Cave** – Marengo, IN — 45 min.
-* **Red River Gorge & Natural Bridge** – 2 hrs southeast.
-* **Lexington, KY** – 1.25 hrs east.
 * **Buffalo Trace & Woodford Reserve** – 1–1.5 hrs east.
 * **Cincinnati, OH** – 1.5 hrs northeast.
+* **Four Roses Distillery** – Lawrenceburg, KY — 1 hr.
 * **French Lick & West Baden Springs** – 1.25 hrs.
 * **Holiday World & Splashin' Safari** – Santa Claus, IN — 1.25 hrs.
+* **Keeneland** – Lexington — 1.25 hrs.
+* **Lexington, KY** – 1.25 hrs east.
+* **Madison, IN & Clifty Falls** – 1 hr.
+* **Maker's Mark Distillery** – Loretto, KY — 1.25 hrs.
+* **Mammoth Cave National Park** – 1.5 hrs south.
+* **Marengo Cave** – Marengo, IN — 45 min.
 * **National Corvette Museum** – Bowling Green, KY — 1.75 hrs.
+* **Red River Gorge & Natural Bridge** – 2 hrs southeast.
+* **Shaker Village of Pleasant Hill** – Harrodsburg, KY — 1.25 hrs.
+* **Wild Turkey Distillery** – Lawrenceburg, KY — 1 hr.
 
 **2–3 Hours**
 
-* **Nashville, TN** – 3 hrs south.
 * **Land Between the Lakes** – 3 hrs southwest.
+* **Nashville, TN** – 3 hrs south.
 
 ---
 
@@ -619,47 +621,47 @@
 
 **Grocers & Specialty Markets**
 
+* **Anar Food Mart** – Middle Eastern grocery with halal meat
+* **Choi's Asian Food Market**
+* **Dong Phuong Oriental Market**
+* **Five Star Halal Grocery**
+* **Frank's Meat & Produce**
+* **Golden Key Market** – European
+* **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
+* **Highland Fish Market**
+* **Kingsley Meats & Catering**
+* **Lanceta Trading** – Filipino
+* **Lori's Fish Market**
 * **Lotsa Pasta** – Lexington Rd.
+* **My Tindahan** – Filipino
+* **Patel Brothers**
 * **Paul's Fruit Market**
 * **Rainbow Blossom**
-* **Frank's Meat & Produce**
-* **Supermercado Guanajuato**
-* **Five Star Halal Grocery**
-* **Kingsley Meats & Catering**
 * **Red Hog** – Frankfort Ave.
-* **Lori's Fish Market**
-* **Highland Fish Market**
-* **Viet Hoa Food Market**
-* **Patel Brothers**
-* **Vietnam Oriental Market**
-* **Dong Phuong Oriental Market**
-* **Choi's Asian Food Market**
-* **Anar Food Mart** – Middle Eastern grocery with halal meat
-* **Golden Key Market** – European
-* **Lanceta Trading** – Filipino
-* **My Tindahan** – Filipino
-* **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
 * **Saraga International Grocery** – Opened Sept 2026 in the old Lucky's at the Forum Center (Hurstbourne).
+* **Supermercado Guanajuato**
+* **Viet Hoa Food Market**
+* **Vietnam Oriental Market**
 
 **Farmers Markets: Saturday Staples**
 
 * **Bardstown Road Farmers Market** 🆓 – Highlands (1722 Bardstown Rd).
 * **Douglass Loop Farmers Market** 🆓 – Belknap (2005 Douglass Blvd).
-* **St. Matthews Farmers Market** 🆓 – Beargrass Christian Church (4100 Shelbyville Rd).
+* **East End Farmers Market** 🆓 – Factory Lane.
 * **Jeffersontown Farmers Market** 🆓 – J-Town Pavilion on Watterson Trail.
 * **Old Louisville Farmers Market** 🆓 – Central Park (6th & Park).
 * **South End Community & Artisan Market** 🆓 – Iroquois Park.
-* **East End Farmers Market** 🆓 – Factory Lane.
+* **St. Matthews Farmers Market** 🆓 – Beargrass Christian Church (4100 Shelbyville Rd).
 
 **Farmers Markets: Weeknights & Sundays**
 
-* **Phoenix Hill/NuLu Farmers Market** 🆓 – 1007 E.
+* **Beulah Church Farmers Market** 🆓 – Fern Creek.
 * **Crescent Hill Community Market** 🆓 – Crescent Hill United Methodist (201 S.
 * **Gray Street Farmers Market** 🆓 – Downtown medical campus.
-* **West End Farmers Market** 🆓 – California Park (1600 St.
-* **Riverside Farmers Market** 🆓 – Riverside, the Farnsley-Moremen Landing.
-* **Beulah Church Farmers Market** 🆓 – Fern Creek.
 * **Logan Street Market** 🆓 – Shelby Park.
+* **Phoenix Hill/NuLu Farmers Market** 🆓 – 1007 E.
+* **Riverside Farmers Market** 🆓 – Riverside, the Farnsley-Moremen Landing.
+* **West End Farmers Market** 🆓 – California Park (1600 St.
 
 ---
 
@@ -669,32 +671,32 @@
 
 **Print & Digital**
 
-* **Courier Journal** – The paper of record.
-* **LEO Weekly** – Louisville Eccentric Observer.
-* **Louisville Magazine** – Monthly city magazine covering culture, dining, and long-form journalism.
-* **Business First** – Local business, real estate, and economic news.
-* **Kentucky Lantern** – Nonprofit newsroom covering state government and politics.
-* **Louisville Defender** – Historic Black weekly, founded in 1933.
-* **The Louisville Cardinal** – UofL's independent student newspaper.
-* **LOUtoday** – Free daily email newsletter on local news and events (6AM City).
 * **Broken Sidewalk** – Urbanism, development, and transportation news.
+* **Business First** – Local business, real estate, and economic news.
+* **Courier Journal** – The paper of record.
 * **Food & Dining Magazine** – Quarterly local food magazine and website.
+* **Kentucky Lantern** – Nonprofit newsroom covering state government and politics.
+* **LEO Weekly** – Louisville Eccentric Observer.
+* **The Louisville Cardinal** – UofL's independent student newspaper.
+* **Louisville Defender** – Historic Black weekly, founded in 1933.
 * **Louisville Hot Bytes** – Long-running local restaurant blog.
+* **Louisville Magazine** – Monthly city magazine covering culture, dining, and long-form journalism.
+* **LOUtoday** – Free daily email newsletter on local news and events (6AM City).
 
 **Television & Broadcast**
 
+* **KET** – Kentucky Educational Television.
 * **WAVE (NBC)** – Shares a newsroom and website with WDRB since 2026.
 * **WDRB (Fox)** – Owned by Gray alongside WAVE since 2026.
 * **WHAS11 (ABC)**
 * **WLKY (CBS)**
-* **KET** – Kentucky Educational Television.
 
 **Radio**
 
 * **WFPK 91.9** – Independent, listener-supported radio.
 * **WFPL 89.3** – Louisville Public Media's NPR affiliate.
-* **WUOL 90.5** – Classical music station, also part of Louisville Public Media.
 * **WLOU 1350 AM / 104.7 FM** – Historic R&B and Soul station, serving the Black community since 1951.
+* **WUOL 90.5** – Classical music station, also part of Louisville Public Media.
 * **WXOX 97.1 / ARTxFM** – Incredible experimental, volunteer-run freeform community radio.
 
 ---
@@ -705,34 +707,34 @@
 
 **The Heavy Hitters**
 
-* **Speed Art Museum** – The oldest and largest art museum in Kentucky.
-* **Frazier History Museum** – The official starting point of the Bourbon Trail.
-* **Muhammad Ali Center** – A spectacular, multi-story interactive museum dedicated to the Greatest.
-* **Kentucky Derby Museum** – Everything Churchill Downs, right next to the track.
-* **Louisville Slugger Museum & Factory** – Look for the 120-foot baseball bat leaning against the building.
-* **Roots 101 African American Museum** – Dedicated to telling the story of the African American journey from Africa to Kentucky.
-* **KMAC Museum** – Contemporary art focusing on craft and material.
-* **Kentucky Science Center** – Great for kids, but the 4-story theater is great for everyone.
-* **Louisville Water Tower** – WaterWorks Museum inside the 1860 pumping station, the world's oldest ornamental water tower.
-* **Conrad-Caldwell House** – Old Louisville's Richardsonian Romanesque 'castle' on St.
-* **Filson Historical Society** – Kentucky's oldest historical society (1884).
-* **Locust Grove** – 18th-century farm and final home of George Rogers Clark.
-* **Farmington** – 1816 hemp plantation house built from a Thomas Jefferson design, with honest tours of the enslaved…
-* **Riverside, the Farnsley-Moremen Landing** – 1837 farmhouse on a working river landing in the southwest.
-* **SAR Education Center & Museum** – Museum Row (809 W Main).
 * **AHOY Children's Museum** – Portland.
+* **Conrad-Caldwell House** – Old Louisville's Richardsonian Romanesque 'castle' on St.
+* **Farmington** – 1816 hemp plantation house built from a Thomas Jefferson design, with honest tours of the enslaved…
+* **Filson Historical Society** – Kentucky's oldest historical society (1884).
+* **Frazier History Museum** – The official starting point of the Bourbon Trail.
+* **Kentucky Derby Museum** – Everything Churchill Downs, right next to the track.
+* **Kentucky Science Center** – Great for kids, but the 4-story theater is great for everyone.
+* **KMAC Museum** – Contemporary art focusing on craft and material.
+* **Locust Grove** – 18th-century farm and final home of George Rogers Clark.
+* **Louisville Slugger Museum & Factory** – Look for the 120-foot baseball bat leaning against the building.
+* **Louisville Water Tower** – WaterWorks Museum inside the 1860 pumping station, the world's oldest ornamental water tower.
+* **Muhammad Ali Center** – A spectacular, multi-story interactive museum dedicated to the Greatest.
+* **Riverside, the Farnsley-Moremen Landing** – 1837 farmhouse on a working river landing in the southwest.
+* **Roots 101 African American Museum** – Dedicated to telling the story of the African American journey from Africa to Kentucky.
+* **SAR Education Center & Museum** – Museum Row (809 W Main).
+* **Speed Art Museum** – The oldest and largest art museum in Kentucky.
 
 **Independent Galleries & Niche Museums**
 
 * **21c Museum Hotel** – A free, 24/7 contemporary art museum disguised as a boutique hotel.
-* **American Printing House for the Blind** – Braille-book factory tours, plus the new Dot Experience museum opening Oct 30, 2026.
-* **Portland Museum** – A deep dive into the river heritage and history of the Portland neighborhood.
-* **Thomas Edison House** – He lived in Louisville briefly; this shotgun house explores his time here.
-* **Mellwood Art Center** – A massive former slaughterhouse turned into a maze of artist studios.
-* **Louisville Stoneware** – Paristown.
-* **Revelry Boutique Gallery** – NuLu spot championing hyper-local artists.
+* **American Printing House for the Blind** – Braille-book factory tours, plus the new Dot Experience museum, opened Oct 30, 2026.
 * **Garner Narrative** – Intimate gallery in NuLu with a focus on contemporary, provocative pieces.
 * **Howard Steamboat Museum** – Gorgeous Victorian mansion detailing riverboat history (Jeffersonville).
+* **Louisville Stoneware** – Paristown.
+* **Mellwood Art Center** – A massive former slaughterhouse turned into a maze of artist studios.
+* **Portland Museum** – A deep dive into the river heritage and history of the Portland neighborhood.
+* **Revelry Boutique Gallery** – NuLu spot championing hyper-local artists.
+* **Thomas Edison House** – He lived in Louisville briefly; this shotgun house explores his time here.
 
 ---
 
@@ -742,57 +744,57 @@
 
 **Music Venues**
 
-* **Mag Bar**
 * **Camp Spaceman**
-* **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
-* **Zanzabar**
-* **Portal**
 * **Headliners**
+* **Iroquois Amphitheater** – Outdoor concerts in a hollow of Iroquois Park.
+* **Kaiju**
+* **KFC Yum! Center**
+* **Louisville Palace Theatre**
+* **Mag Bar** – Old Louisville.
 * **Mercury Ballroom**
 * **Paristown Hall**
-* **Louisville Palace Theatre**
-* **Iroquois Amphitheater**
-* **KFC Yum! Center**
-* **Kaiju**
-* **Third Street Dive**
-* **Surface Noise** – Intimate experimental shows at the record shop
+* **Portal**
 * **Stevie Ray's Blues Bar**
+* **Surface Noise** – Intimate experimental shows at the record shop
+* **Third Street Dive** – Downtown.
+* **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
+* **Zanzabar** – Schnitzelburg.
 
 **The Stage: Theatre, Dance, Opera & Comedy**
 
 * **Actors Theatre of Louisville**
-* **The Louisville Ballet**
-* **KY Opera**
-* **The Brown Theatre**
-* **KY Center for the Performing Arts**
-* **Bunbury Theatre**
-* **Stage One**
-* **Dinner Detective Murder Mystery**
-* **Derby Dinner Playhouse**
+* **The Bard's Town**
 * **Belknap Playhouse**
+* **The Brown Theatre**
+* **Bunbury Theatre**
+* **CenterStage** – Musicals at the JCC
+* **Commonwealth Theatre Center**
+* **Derby Dinner Playhouse**
+* **Dinner Detective Murder Mystery**
+* **Kentucky Shakespeare** 🆓 – Free Shakespeare in Central Park every summer
+* **KY Center for the Performing Arts**
+* **KY Opera**
+* **The Louisville Ballet**
+* **Louisville Comedy Club**
+* **Louisville Improvisors** – The city's long-running improv troupe, with shows and classes.
+* **Louisville Orchestra** – At the Kentucky Center's Whitney Hall
+* **Pandora Productions** – LGBTQ+ theatre at the Henry Clay
+* **Planet of the Tapes**
+* **Stage One**
 * **Thrust Theatre**
 * **UofL Theatre Arts**
-* **Louisville Comedy Club**
-* **Planet of the Tapes**
-* **Louisville Orchestra** – At the Kentucky Center's Whitney Hall
-* **Kentucky Shakespeare** 🆓 – Free Shakespeare in Central Park every summer
-* **Pandora Productions** – LGBTQ+ theatre at the Henry Clay
-* **Commonwealth Theatre Center**
-* **The Bard's Town**
-* **Louisville Improvisors**
-* **CenterStage** – Musicals at the JCC
 
 **Movie Theaters & Drive-Ins**
 
-* **Sauerbeck Family Drive-In** – La Grange
-* **Georgetown Drive-In** – Georgetown, IN
-* **Speed Cinema** – Indie/Art films at Speed Museum
-* **Floyd Theater** – UofL's student-run cinema in the Student Activities Center.
-* **Xscape Blankenbaker 14**
-* **Cinemark Tinseltown**
+* **AMC Stonybrook**
 * **Cinemark Mall St. Matthews**
 * **Cinemark Preston Crossings**
-* **AMC Stonybrook**
+* **Cinemark Tinseltown**
+* **Floyd Theater** – UofL's student-run cinema in the Student Activities Center.
+* **Georgetown Drive-In** – Georgetown, IN
+* **Sauerbeck Family Drive-In** – La Grange
+* **Speed Cinema** – Indie/Art films at Speed Museum
+* **Xscape Blankenbaker 14**
 
 ---
 
@@ -822,30 +824,30 @@
 
 **Other Notable Parks**
 
+* **Beckley Creek Park** 🆓 – The Parklands' first park: the Egg Lawn, the Strand, and creek trails.
+* **Blackacre State Nature Preserve** 🆓 – Historic farm and nature preserve near Jeffersontown, with hiking trails.
 * **Jefferson Memorial Forest** 🆓 – Largest urban municipal forest in the US.
+* **Louisville Champions Park** 🆓 – Wide-open River Road fields with a disc golf course.
+* **McNeely Lake Park** 🆓 – South End lake for fishing and paddling, with trails and a dog park.
 * **Parklands of Floyds Fork** 🆓 – 4,000 acres of new parks in the East End, meticulously designed over 20 years.
 * **Tom Sawyer State Park** 🆓 – Sports fields, a BMX track, a dog park, trails, and the Louisville Astronomical Society's urban…
 * **Waterfront Botanical Gardens** – Built on a former landfill overlooking the Ohio River.
 * **Waterfront Park** 🆓 – The riverfront front lawn, growing west into Portland.
-* **Beckley Creek Park** 🆓 – The Parklands' first park: the Egg Lawn, the Strand, and creek trails.
-* **Louisville Champions Park** 🆓 – Wide-open River Road fields with a disc golf course.
-* **McNeely Lake Park** 🆓 – South End lake for fishing and paddling, with trails and a dog park.
-* **Blackacre State Nature Preserve** 🆓 – Historic farm and nature preserve near Jeffersontown, with hiking trails.
 * **Waverly Park** 🆓
 
 **Hidden Gems**
 
-* **Caperton Swamp** 🆓 – River Road.
-* **Thurman-Hutchins Park** 🆓 – River Road riverfront trails.
 * **Beargrass Creek State Nature Preserve** 🆓 – Woods and creek trails tucked behind Joe Creason Park, next to the Louisville Nature Center.
-* **Louisville Nature Center**
-* **Big Rock** 🆓 – Cherokee Park.
-* **Hogan's Fountain** 🆓 – Cherokee Park.
-* **Fairmount Falls** 🆓 – Jefferson Memorial Forest.
 * **Bernheim Arboretum & Research Forest** – 30 min south.
-* **Falls of the Ohio State Park** – Just across the bridge in Clarksville.
+* **Big Rock** 🆓 – Cherokee Park.
+* **Caperton Swamp** 🆓 – River Road.
 * **Creasey Mahan Nature Preserve** 🆓 – Goshen, just past the East End.
+* **Fairmount Falls** 🆓 – Jefferson Memorial Forest.
+* **Falls of the Ohio State Park** – Just across the bridge in Clarksville.
+* **Hogan's Fountain** 🆓 – Cherokee Park.
+* **Louisville Nature Center**
 * **Otter Creek Outdoor Recreation Area** – Meade County, about 45 min.
+* **Thurman-Hutchins Park** 🆓 – River Road riverfront trails.
 
 ---
 
@@ -855,48 +857,48 @@
 
 **Curated Vintage & Boutiques**
 
-* **The Nitty Gritty** – The absolute godfather of Louisville vintage clothing.
-* **Fat Rabbit Thrift & Vintage** – Cheap, chaotic, punk-rock thrift.
 * **Acorn Apparel** – Very trendy, curated 90s/Y2K and vintage streetwear.
-* **Hey Tiger** – Eclectic mix of vintage and modern quirky clothes.
 * **Barret Babes** – Inclusive, heavily curated vintage with a highly localized aesthetic.
+* **Fat Rabbit Thrift & Vintage** – Cheap, chaotic, punk-rock thrift.
+* **Hey Tiger** – Eclectic mix of vintage and modern quirky clothes.
+* **The Nitty Gritty** – The absolute godfather of Louisville vintage clothing.
 
 **Malls, Fleas & Digging**
 
 * **Fleur de Flea Vintage Urban Market** – A massive, beautifully organized warehouse of vintage furniture and oddities.
-* **Mellwood Antiques & Interiors** – Huge antique mall perfect for mid-century modern hunting.
-* **Tickled Pink Memorabilia Mall** – Classic, dusty, packed-to-the-brim antique mall.
 * **Louisville Antique Market** – 845 E Jefferson.
+* **Mellwood Antiques & Interiors** – Huge antique mall perfect for mid-century modern hunting.
 * **Peddler's Malls** – Basically indoor yard sales.
+* **Tickled Pink Memorabilia Mall** – Classic, dusty, packed-to-the-brim antique mall.
 
 **Records & Music**
 
 * **Better Days Records**
 * **Guestroom Records**
 * **Matt Anthony's Record Shop**
-* **Surface Noise**
 * **Mom's Music**
 * **Planet of the Tapes**
+* **Surface Noise** – Intimate experimental shows at the record shop
 
 **Made Here**
 
 * **Bourbon Barrel Foods**
 * **Cellar Door Chocolates**
 * **Hadley Pottery**
-* **Louisville Stoneware**
-* **Work the Metal**
 * **Leatherhead**
+* **Louisville Stoneware** – Paristown.
+* **Work the Metal**
 
 **Odds & Ends**
 
 * **Caufield's Novelty**
 * **The Great Escape**
 * **Home Skateshop**
-* **Swag's Sport Shoes**
-* **Natural Mystic**
 * **Keith's Hardware**
+* **Natural Mystic**
 * **Oscars Hardware**
 * **Preston Arts Center**
+* **Swag's Sport Shoes**
 
 ---
 
@@ -907,35 +909,35 @@
 **Teams to Watch**
 
 * **Bellarmine Knights** – Knights Hall
+* **Churchill Downs** – Spring and fall racing meets, plus Derby Day
 * **Louisville Bats** – Louisville Slugger Field
-* **Louisville Cardinals Basketball** – KFC Yum!
 * **Louisville Cardinals Baseball** – Jim Patterson Stadium
-* **Louisville Cardinals Volleyball** – L&N Federal Credit Union Arena.
-* **Louisville Cardinals Women's Basketball** – KFC Yum!
+* **Louisville Cardinals Basketball** – KFC Yum!
 * **Louisville Cardinals Football** – L&N Stadium
 * **Louisville Cardinals Hockey** – Iceland Sports Complex
+* **Louisville Cardinals Volleyball** – L&N Federal Credit Union Arena.
+* **Louisville Cardinals Women's Basketball** – KFC Yum!
 * **Louisville City FC** – Lynn Family Stadium
-* **Racing Louisville FC** – Lynn Family Stadium
 * **Louisville Kings (UFL)** – Lynn Family Stadium.
-* **Churchill Downs** – Spring and fall racing meets, plus Derby Day
+* **Racing Louisville FC** – Lynn Family Stadium
 
 **Active & Sports Leagues**
 
-* **LXC Sports** – The massive mainstream option.
-* **Louisville Hardcourt Bike Polo** – Shelby Park.
 * **Derby City Run Club** – Meets at local breweries for runs.
-* **Louisville Race Club** – Free, no-pressure social 5K on the first and third Saturdays of the month.
 * **Iroquois Hill Runners** – Long-running club behind many local races.
-* **Louisville Darts** – Competitive and casual dart leagues around town.
 * **Louisville APA Poolplayers Association** – The local chapter for amateur pool leagues, playing out of various dive bars and halls.
+* **Louisville Darts** – Competitive and casual dart leagues around town.
+* **Louisville Hardcourt Bike Polo** – Shelby Park.
+* **Louisville Race Club** – Free, no-pressure social 5K on the first and third Saturdays of the month.
 * **Louisville Roller Derby** – Flat-track roller derby (formerly Derby City Roller Girls), 20 seasons strong.
 * **Louisville Rowing Club** – Learn-to-row classes and crews on the Ohio.
+* **LXC Sports** – The massive mainstream option.
 
 **The DIY & Maker Scene**
 
-* **LVL1 Hackerspace** – A 24/7 community lab for geeks, engineers, and artists.
 * **Falls City Community Bikeworks** – A DIY shop where you learn to fix your own bike using their tools and knowledge.
 * **Louisville Tool Library** – Borrow a power drill or a ladder like you borrow a book.
+* **LVL1 Hackerspace** – A 24/7 community lab for geeks, engineers, and artists.
 * **Payne Street Pottery** – Classes and open studio time.
 
 **Games & Nerd Culture**
@@ -945,10 +947,10 @@
 
 **Nature & Outdoors**
 
-* **Louisville Hiking Club** – A very active group that organizes group hikes in Jefferson Memorial Forest and the Gorge.
-* **Louisville Grotto** – The local chapter of the National Speleological Society.
 * **Beckham Bird Club** – For birdwatchers.
+* **Louisville Grotto** – The local chapter of the National Speleological Society.
 * **Louisville Grows** – Community gardening and tree planting.
+* **Louisville Hiking Club** – A very active group that organizes group hikes in Jefferson Memorial Forest and the Gorge.
 
 **Movement & Arts**
 
@@ -959,21 +961,21 @@
 
 **Combat & Competition**
 
-* **Louisville Fencing Center** – One of the strongest fencing programs in the region.
-* **Louisville TKO Boxing** – Youth boxing nonprofit on E Breckinridge St.
 * **Columbia Gym** – Where 12-year-old Cassius Clay first learned to box.
 * **Louisville Chess Club** – Regular events, tournaments, and casual games.
+* **Louisville Fencing Center** – One of the strongest fencing programs in the region.
+* **Louisville TKO Boxing** – Youth boxing nonprofit on E Breckinridge St.
 
 **The Strange & Obscure**
 
-* **Waverly Hills Sanatorium** – The massive, decaying epicenter of Louisville ghost lore.
 * **American Printing House for the Blind** – Factory tours of a world-class braille publisher in Clifton, plus the new Dot Experience museum…
+* **Waverly Hills Sanatorium** – The massive, decaying epicenter of Louisville ghost lore.
 
 **Civic & Professional**
 
-* **YPAL (Young Professionals Association)** – The standard for networking if you are 20-40 and looking for social crossovers.
-* **Neighborhood Associations** – Search for your specific 'hood (Clifton, Germantown, etc).
 * **Metro Health Harm Reduction** – Community health, overdose prevention, and harm reduction resources.
+* **Neighborhood Associations** – Search for your specific 'hood (Clifton, Germantown, etc).
+* **YPAL (Young Professionals Association)** – The standard for networking if you are 20-40 and looking for social crossovers.
 
 ---
 
@@ -983,38 +985,38 @@
 
 **Legends & Curiosities**
 
-* **The Witches' Tree** 🆓 – The gnarled tree at the northwest corner of 6th & Park.
-* **Pope Lick Trestle** 🆓 – Home of the Pope Lick Monster, Louisville's half-man, half-goat.
-* **Hunter S. Thompson's Boyhood Home** 🆓 – 2437 Ransdell Ave, where the inventor of gonzo journalism grew up.
 * **Gallopalooza Horses** 🆓 – Life-size painted horse statues that pop up on sidewalks and lawns around town.
+* **Hunter S. Thompson's Boyhood Home** 🆓 – 2437 Ransdell Ave, where the inventor of gonzo journalism grew up.
+* **Pope Lick Trestle** 🆓 – Home of the Pope Lick Monster, Louisville's half-man, half-goat.
+* **The Witches' Tree** 🆓 – The gnarled tree at the northwest corner of 6th & Park.
 
 **Giant Things**
 
-* **The World's Largest Bat** 🆓 – The 120-foot steel Slugger leaning on the Louisville Slugger Museum on Main St.
 * **Caufield's Vampire Bat** 🆓 – A 36-foot bat (the flying kind) clinging to Caufield's Novelty at 10th & Main.
+* **The World's Largest Bat** 🆓 – The 120-foot steel Slugger leaning on the Louisville Slugger Museum on Main St.
 
 **Statues & Graves**
 
-* **The Thinker** 🆓 – In front of Grawemeyer Hall since 1949.
+* **Cave Hill's Famous Graves** 🆓 – Colonel Sanders, Muhammad Ali, George Rogers Clark, Pappy Van Winkle and Patty and Mildred Hill,…
 * **Daniel Boone Statue** 🆓 – Enid Yandell's bronze frontiersman at the Eastern Parkway end of the park, cast in 1906.
 * **Lincoln Memorial at Waterfront Park** 🆓 – A larger-than-life Lincoln on a rock, looking out at the river, by Louisville sculptor Ed Hamilton…
-* **Cave Hill's Famous Graves** 🆓 – Colonel Sanders, Muhammad Ali, George Rogers Clark, Pappy Van Winkle and Patty and Mildred Hill,…
+* **The Thinker** 🆓 – In front of Grawemeyer Hall since 1949.
 
 **Golden Hour & Night Sky**
 
-* **Iroquois Park North Overlook** 🆓 – What some call the best view of downtown.
 * **Big Four Bridge at Sunset** 🆓 – Walk out over the Ohio for golden hour, then stay for the LED light show on the bridge after dark.
 * **Big Four Station Park** 🆓 – The best skyline view of Louisville is from Indiana.
-* **Shawnee Park Riverbank** 🆓 – The sun sets right over the Ohio from Olmsted's riverside park.
+* **Iroquois Park North Overlook** 🆓 – What some call the best view of downtown.
 * **Louisville Astronomical Society Star Parties** 🆓 – Free public star parties one Saturday a month, March to November, at the Urban Astronomy Center in…
+* **Shawnee Park Riverbank** 🆓 – The sun sets right over the Ohio from Olmsted's riverside park.
 
 **Snow Day Sledding Hills**
 
-* **Dog Hill (Cherokee Park)** 🆓 – Baringer Hill, better known as Dog Hill, at Alexander Rd and Scenic Loop.
-* **Joe Creason Park** 🆓 – Across from the Zoo.
-* **George Rogers Clark Park** 🆓 – 1024 Thruston Ave, behind the playground near McKinley Ave.
-* **McNeely Lake Park** 🆓 – Near the Korean War Memorial.
 * **Charlie Vettiner Park** 🆓 – Near the Easum Rd entrance.
+* **Dog Hill (Cherokee Park)** 🆓 – Baringer Hill, better known as Dog Hill, at Alexander Rd and Scenic Loop.
+* **George Rogers Clark Park** 🆓 – 1024 Thruston Ave, behind the playground near McKinley Ave.
+* **Joe Creason Park** 🆓 – Across from the Zoo.
+* **McNeely Lake Park** 🆓 – Near the Korean War Memorial.
 
 ---
 
@@ -1025,15 +1027,15 @@
 | Month | What's on |
 |:--|:--|
 | **February** | Lenten Fish Fry Fridays (Feb 12, 2027) |
-| **March** | St. Patrick's Day Parade 🆓 · Nulu Bock Beer Fest · Frankfort Ave Easter Parade 🆓 (Mar 27, 2027) |
-| **April** | Thunder Over Louisville 🆓 (Apr 17, 2027) · Cherokee Triangle Art Fair 🆓 (Apr 24, 2027) · Great Balloon Race (Apr 24, 2027) · Pegasus Parade (Apr 25, 2027) · Steamboat Race 🆓 (Apr 28, 2027) · Kentucky Derby Festival Marathon & miniMarathon (Apr 24, 2027) · Waterfront Wednesday 🆓 |
+| **March** | Frankfort Ave Easter Parade 🆓 (Mar 27, 2027) · Nulu Bock Beer Fest · St. Patrick's Day Parade 🆓 |
+| **April** | Cherokee Triangle Art Fair 🆓 (Apr 24, 2027) · Great Balloon Race (Apr 24, 2027) · Kentucky Derby Festival Marathon & miniMarathon (Apr 24, 2027) · Pegasus Parade (Apr 25, 2027) · Steamboat Race 🆓 (Apr 28, 2027) · Thunder Over Louisville 🆓 (Apr 17, 2027) · Waterfront Wednesday 🆓 |
 | **May** | Kentucky Derby & Kentucky Oaks (May 1, 2027) · KY Shakespeare Festival 🆓 |
-| **June** | Kentuckiana Pride Festival (Jun 19, 2027) · Butchertown Art Fair · Church Picnic Season 🆓 · Kentucky Highland Renaissance Festival · WHAS Crusade for Children (Jun 5, 2027) · Juneteenth Jubilee (Jun 19, 2027) |
-| **July** | Waterfront Independence Festival (Jul 4, 2027) · World Championship Dainty Contest 🆓 (Jul 26, 2027) · Flyover Film Festival |
+| **June** | Butchertown Art Fair · Church Picnic Season 🆓 · Juneteenth Jubilee (Jun 19, 2027) · Kentuckiana Pride Festival (Jun 19, 2027) · Kentucky Highland Renaissance Festival · WHAS Crusade for Children (Jun 5, 2027) |
+| **July** | Flyover Film Festival · Waterfront Independence Festival (Jul 4, 2027) · World Championship Dainty Contest 🆓 (Jul 26, 2027) |
 | **August** | KY State Fair · St. Joes Picnic 🆓 (Aug 14, 2027) |
-| **September** | World Fest · Louisville Pride Festival · Butchertown Oktoberfest · Bourbon & Beyond · Louder Than Life · NULU Fest · Kentucky Bourbon Festival |
-| **October** | St. James Court Art Show 🆓 (Oct 1, 2027) · Jack O'Lantern Spectacular · Garvin Gate Blues Festival |
-| **November** | Light Up Louisville 🆓 (Nov 27, 2026) · Fete de Noel (Nov 27, 2026) · Lights Under Louisville |
+| **September** | Bourbon & Beyond · Butchertown Oktoberfest · Kentucky Bourbon Festival · Louder Than Life · Louisville Pride Festival · NULU Fest · World Fest |
+| **October** | Garvin Gate Blues Festival · Jack O'Lantern Spectacular · St. James Court Art Show 🆓 (Oct 1, 2027) |
+| **November** | Fete de Noel (Nov 27, 2026) · Light Up Louisville 🆓 (Nov 27, 2026) · Lights Under Louisville |
 | **December** | Old Louisville Holiday Home Tour (Dec 5, 2026) |
 | **Year-Round** | Actors Theatre of Louisville · F.A.T. Friday Trolley Hop |
 
@@ -1048,40 +1050,40 @@
 **Summer Picnics**
 
 * **Ascension Picnic** 🆓 – Late May.
-* **St. Edward Picnic** 🆓 – Early June.
-* **St. Peter the Apostle Picnic** 🆓 – Early June.
-* **St. Bernard Picnic** 🆓 – Early June.
+* **Good Shepherd Picnic** 🆓 – Mid September.
+* **Holy Family Picnic** 🆓 – Late June.
+* **Holy Trinity Picnic** 🆓 – Late July into August.
 * **Most Blessed Sacrament Picnic** 🆓 – Early June.
 * **Our Lady of Mount Carmel Picnic** 🆓 – Mid June.
-* **St. Lawrence Picnic** 🆓 – Mid June.
-* **St. Paul Picnic** 🆓 – Mid to late June.
-* **St. Raphael Picnic** 🆓 – Mid to late June.
-* **St. Albert the Great Picnic** 🆓 – Mid to late June.
-* **Holy Family Picnic** 🆓 – Late June.
-* **St. Martha Picnic** 🆓 – Late June.
-* **St. Gabriel Picnic** 🆓 – Mid July.
 * **St. Agnes Picnic** 🆓 – Mid July.
-* **St. Rita Picnic** 🆓 – The third Thursday through Saturday of July.
-* **Holy Trinity Picnic** 🆓 – Late July into August.
+* **St. Albert the Great Picnic** 🆓 – Mid to late June.
+* **St. Bernard Picnic** 🆓 – Early June.
+* **St. Edward Picnic** 🆓 – Early June.
+* **St. Gabriel Picnic** 🆓 – Mid July.
 * **St. Joe's Picnic** 🆓 – Early August.
-* **Good Shepherd Picnic** 🆓 – Mid September.
+* **St. Lawrence Picnic** 🆓 – Mid June.
+* **St. Martha Picnic** 🆓 – Late June.
+* **St. Paul Picnic** 🆓 – Mid to late June.
+* **St. Peter the Apostle Picnic** 🆓 – Early June.
+* **St. Raphael Picnic** 🆓 – Mid to late June.
+* **St. Rita Picnic** 🆓 – The third Thursday through Saturday of July.
 
 **Lenten Fish Fries (Fridays, Late Feb to Easter)**
 
-* **Suburban Social Club Fish Fry** – Runs well beyond Lent.
-* **St. Agnes Fish Fry**
-* **St. Albert the Great Fish Fry**
 * **Ascension Fish Fry**
-* **St. Athanasius Fish Fry**
-* **St. Augustine Fish Fry**
 * **Holy Family Fish Fry**
 * **LPM's Fish Frynder** – Louisville Public Media's searchable map of 50+ fish fries, rebuilt every Lent.
+* **St. Agnes Fish Fry**
+* **St. Albert the Great Fish Fry**
+* **St. Athanasius Fish Fry**
+* **St. Augustine Fish Fry**
+* **Suburban Social Club Fish Fry** – Runs well beyond Lent.
 
 ---
 
 ## 📍 Everything in one neighborhood
 
-[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (57) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (28) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (23) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (22) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (22) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (22) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (18) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (16) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (15) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (8) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (8)
+[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (57) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (28) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (23) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (22) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (22) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (22) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (18) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (16) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (15) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (8) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (8)
 
 ## 🎲 On the site, not on this page
 

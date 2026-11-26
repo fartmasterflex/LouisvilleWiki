@@ -1,0 +1,13 @@
+{
+  "name": "Jade Palace",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Asian",
+  "dish": "Authentic Dim Sum & Peking Duck",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "https://jadepalacetogo.com",
+  "coords": [38.26728, -85.61243],
+  "coordsSource": "OSM: Jade Palace, Herr Lane, St. Matthews"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mirage Mediterranean",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Preston Hwy",
+  "cuisine": "International & Mediterranean",
+  "dish": "Shawarma & Hummus",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$$",
+  "url": "https://miragemediterranean.com",
+  "coords": [38.19274, -85.72847],
+  "coordsSource": "addr: 4100 Preston Hwy, Louisville, KY 40213"
+}

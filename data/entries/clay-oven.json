@@ -1,0 +1,13 @@
+{
+  "name": "Clay Oven",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Middletown",
+  "cuisine": "Asian",
+  "dish": "Butter Chicken & Naan",
+  "dishCategory": "Indian & Nepali",
+  "price": "$$",
+  "url": "https://clayovenlouisville.com",
+  "coords": [38.24566, -85.5221],
+  "coordsSource": "OSM: Clay Oven Indian Restaurant, 12567, Shelbyville Road, Middletown"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Al Watan",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "International & Mediterranean",
+  "dish": "Bakery & Middle Eastern",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://alwatanbakery.com",
+  "coords": [38.20962, -85.63919],
+  "coordsSource": "addr: 3711 Klondike Ln, Louisville, KY 40218"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "The Rosewater",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Bookstores"
+  },
+  "note": "Beechmont. Volunteer-run used bookstore with pay-what-you-can prices and open mics",
+  "coords": [38.18309, -85.76602],
+  "coordsSource": "addr: 4634 S 3RD ST, LOUISVILLE, KY, 40214"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Spalding University",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Universities & Colleges"
+  },
+  "url": "https://spalding.edu/",
+  "coords": [38.24219, -85.75785],
+  "coordsSource": "OSM: Spalding University, Library Lane, Louisville, Kentucky, 40203"
+}

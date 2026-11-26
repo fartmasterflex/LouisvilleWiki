@@ -1,0 +1,10 @@
+{
+  "name": "Frazier History Museum",
+  "tags": ["museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "note": "The official starting point of the Bourbon Trail.",
+  "coords": [38.25785, -85.76447],
+  "coordsSource": "OSM: Frazier History Museum, 827-833, West Main Street, Louisville, Kentucky, 40202, United State"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Red Hog",
+  "tags": ["dining-directory", "groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "area": "Crescent Hill",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Butcher Cuts & Charcuterie",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$",
+  "url": "https://redhogartisanmeat.com",
+  "note": "Frankfort Ave. Butcher counter and specialty mini-grocery, plus a food menu",
+  "coords": [38.25423, -85.69498],
+  "coordsSource": "OSM: Red Hog, Frankfort Avenue, Metro Council District 9, Louisville, Kentucky, 40207, United Sta"
+}

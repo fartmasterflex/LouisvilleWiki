@@ -1,0 +1,10 @@
+{
+  "name": "Hogan's Fountain",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Hidden Gems"
+  },
+  "note": "Cherokee Park. Art deco fountain and pavilion at the top of the hill.",
+  "coords": [38.23943, -85.69645],
+  "coordsSource": "OSM: Hogan's Fountain, Scenic Loop, Louisville, Jefferson County, Kentucky, 40206, United States"
+}

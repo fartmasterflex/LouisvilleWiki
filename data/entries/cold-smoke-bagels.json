@@ -1,0 +1,14 @@
+{
+  "name": "Cold Smoke Bagels",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Lox Bagel & Egg Sandwich",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$$",
+  "url": "https://coldsmokebagels.com",
+  "note": "Stall inside Mashup Food Hall",
+  "coords": [38.25185, -85.73928],
+  "coordsSource": "addr: 750 E Jefferson St, Louisville, KY 40202"
+}

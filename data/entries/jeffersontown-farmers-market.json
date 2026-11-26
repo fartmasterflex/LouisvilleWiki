@@ -1,0 +1,10 @@
+{
+  "name": "Jeffersontown Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Saturday Staples"
+  },
+  "note": "J-Town Pavilion on Watterson Trail. Saturday mornings through October.",
+  "coords": [38.19341, -85.56669],
+  "coordsSource": "addr: 10434 WATTERSON TRL, JEFFERSONTOWN, KY, 40299"
+}

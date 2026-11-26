@@ -1,0 +1,11 @@
+{
+  "name": "1968",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "In late May, unrest erupts in the West End after a confrontation between police and Black residents, accelerating white flight and economic disinvestment.",
+  "order": {
+    "louisville-history-timeline": 413
+  }
+}

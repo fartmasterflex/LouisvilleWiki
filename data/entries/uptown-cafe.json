@@ -1,0 +1,13 @@
+{
+  "name": "Uptown Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Caesar Salad & Cakes",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$",
+  "url": "https://www.uptownlouisville.com",
+  "coords": [38.23017, -85.70398],
+  "coordsSource": "OSM: Uptown Cafe, 1624, Bardstown Road, Bonnycastle Neighborhood, Highlands, Louisvil"
+}

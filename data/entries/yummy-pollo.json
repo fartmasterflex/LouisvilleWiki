@@ -1,0 +1,13 @@
+{
+  "name": "Yummy Pollo",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "Chicken",
+  "dish": "Charcoal Rotisserie Chicken",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$",
+  "url": "https://yummypollo.com",
+  "coords": [38.20002, -85.6861],
+  "coordsSource": "addr: 4222 Bishop Ln, Louisville, KY 40218"
+}

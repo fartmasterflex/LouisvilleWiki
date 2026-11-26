@@ -1,0 +1,10 @@
+{
+  "name": "Louisville TKO Boxing",
+  "tags": ["sports-clubs-and-activities"],
+  "sections": {
+    "sports-clubs-and-activities": "Combat & Competition"
+  },
+  "note": "Youth boxing nonprofit on E Breckinridge St.",
+  "coords": [38.24128, -85.75404],
+  "coordsSource": "addr: 104 E BRECKINRIDGE ST, LOUISVILLE, KY, 40203"
+}

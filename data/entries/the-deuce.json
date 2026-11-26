@@ -1,0 +1,10 @@
+{
+  "name": "The Deuce",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Preston Hwy. No-frills dive, open until 4 AM Tue to Sat.",
+  "coords": [38.19301, -85.72848],
+  "coordsSource": "addr: 4101 PRESTON HWY, LOUISVILLE, KY, 40213"
+}

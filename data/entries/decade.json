@@ -1,0 +1,13 @@
+{
+  "name": "Decade",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Butchertown",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "New American & Cocktails",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$",
+  "url": "https://decaderestaurant.com",
+  "coords": [38.25579, -85.73078],
+  "coordsSource": "OSM: Decade, 1076, East Washington Street, Louisville"
+}

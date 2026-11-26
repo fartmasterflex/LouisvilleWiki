@@ -1,0 +1,18 @@
+{
+  "title": "Books, Libraries & Schools",
+  "emoji": "📚",
+  "colors": [
+    "#3d5588",
+    "#ffb511"
+  ],
+  "description": "Read local, learn local. Indie bookstores, every LFPL branch, a library that lends power drills, and the colleges in town.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Bookstores",
+    "Libraries",
+    "Universities & Colleges",
+    "Seminaries & Religious Colleges"
+  ]
+}

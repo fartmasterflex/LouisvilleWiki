@@ -1,0 +1,11 @@
+{
+  "name": "St. Paul Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Dixie Hwy",
+  "note": "Mid to late June. Thursday is ride night.",
+  "coords": [38.14969, -85.83632],
+  "coordsSource": "OSM: Saint Paul Catholic Church, 6901, Dixie Highway, Louisville"
+}

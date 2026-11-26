@@ -1,0 +1,13 @@
+{
+  "title": "Dining Directory",
+  "emoji": "🍽️",
+  "colors": [
+    "#e5484d",
+    "#ffb511"
+  ],
+  "description": "The big list. Sort it, filter it, map it. Click a name to Google it (photos, hours, reviews). The small button next to it goes to the restaurant's own site, menu, Facebook or Instagram when it has one.",
+  "type": "table",
+  "sort": "name",
+  "updated": "2026-11-16",
+  "sections": []
+}

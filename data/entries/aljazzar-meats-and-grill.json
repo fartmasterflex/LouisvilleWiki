@@ -1,0 +1,13 @@
+{
+  "name": "Aljazzar Meats & Grill",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "International & Mediterranean",
+  "dish": "Shawarma & Mixed Grill",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://aljazzarmeatsandgrill.com",
+  "coords": [38.18839, -85.64],
+  "coordsSource": "addr: 4213 Bardstown Rd, Louisville, KY 40218"
+}

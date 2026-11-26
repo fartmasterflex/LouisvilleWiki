@@ -1,0 +1,13 @@
+{
+  "name": "Gralehaus",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Biscuits & Gravy / Coffee",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$$",
+  "url": "",
+  "coords": [38.23914, -85.72314],
+  "coordsSource": "OSM: Gralehaus, 1001, Baxter Avenue, Louisville"
+}

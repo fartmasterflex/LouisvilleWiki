@@ -1,0 +1,11 @@
+{
+  "name": "Daniel Boone Statue",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Statues & Graves"
+  },
+  "location": "Cherokee Park",
+  "note": "Enid Yandell's bronze frontiersman at the Eastern Parkway end of the park, cast in 1906. It survived the 1974 tornado.",
+  "coords": [38.23554, -85.70365],
+  "coordsSource": "OSM: Daniel Boone statue (artwork), Cherokee Park"
+}

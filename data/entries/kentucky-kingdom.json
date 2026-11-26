@@ -1,0 +1,10 @@
+{
+  "name": "Kentucky Kingdom",
+  "tags": ["attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Entertainment & Oddities"
+  },
+  "note": "The amusement and water park at the fairgrounds. Ride the Flying Fox, the new suspended coaster.",
+  "coords": [38.19408, -85.73887],
+  "coordsSource": "addr: 937 PHILLIPS LN, LOUISVILLE, KY, 40209"
+}

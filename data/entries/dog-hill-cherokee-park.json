@@ -1,0 +1,11 @@
+{
+  "name": "Dog Hill (Cherokee Park)",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Snow Day Sledding Hills"
+  },
+  "location": "Cherokee Park",
+  "note": "Baringer Hill, better known as Dog Hill, at Alexander Rd and Scenic Loop. The classic.",
+  "coords": [38.23939, -85.70391],
+  "coordsSource": "OSM: where Alexander Rd meets Scenic Loop"
+}

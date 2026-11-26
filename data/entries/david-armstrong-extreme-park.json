@@ -1,0 +1,10 @@
+{
+  "name": "David Armstrong Extreme Park",
+  "tags": ["active-louisville", "free"],
+  "sections": {
+    "active-louisville": "Adrenaline & Movement"
+  },
+  "note": "40,000 sq ft concrete skate park, open 6 AM to 11 PM daily. Famous for its massive 24-foot full pipe.",
+  "coords": [38.25713, -85.74],
+  "coordsSource": "OSM: David Armstrong Extreme Park, 531, Louisville, Kentucky, 40202"
+}

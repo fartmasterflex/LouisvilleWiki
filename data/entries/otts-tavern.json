@@ -1,0 +1,14 @@
+{
+  "name": "Ott's Tavern",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Pub & Bar",
+  "dish": "Fish Sandwich & Bratwurst",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "https://www.facebook.com/OttsTavern",
+  "year": "1963",
+  "coords": [38.18898, -85.81188],
+  "coordsSource": "addr: 4229 HILLVIEW AVE, LOUISVILLE, KY, 40216"
+}

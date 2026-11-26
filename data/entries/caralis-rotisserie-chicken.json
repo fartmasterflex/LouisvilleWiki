@@ -1,0 +1,13 @@
+{
+  "name": "Carali's Rotisserie Chicken",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "Chicken",
+  "dish": "Rotisserie Chicken",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$",
+  "url": "https://caralischicken.com",
+  "coords": [38.24454, -85.52258],
+  "coordsSource": "addr: 12531 Shelbyville Rd, Louisville, KY 40243"
+}

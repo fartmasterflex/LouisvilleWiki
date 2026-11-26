@@ -1,0 +1,14 @@
+{
+  "name": "Louisville Slugger Museum & Factory",
+  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "year": "1884",
+  "note": "First bat in 1884; the museum opened in 1996",
+  "notes": {
+    "museums-and-galleries": "Look for the 120-foot baseball bat leaning against the building."
+  },
+  "coords": [38.25686, -85.76371],
+  "coordsSource": "OSM: Louisville Slugger Museum & Factory, 800, West Main Street, Louisville, Kentucky, 40202, Uni"
+}

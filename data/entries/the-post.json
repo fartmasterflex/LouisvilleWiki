@@ -1,0 +1,13 @@
+{
+  "name": "The Post",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Pizza",
+  "dish": "NY Style Pizza by the slice",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://thepostlouisville.com",
+  "coords": [38.22768, -85.73539],
+  "coordsSource": "OSM: The Post, 1045, Goss Avenue, Germantown, Louisville"
+}

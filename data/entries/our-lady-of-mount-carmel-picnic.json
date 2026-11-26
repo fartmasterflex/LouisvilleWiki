@@ -1,0 +1,11 @@
+{
+  "name": "Our Lady of Mount Carmel Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "New Cut Rd",
+  "note": "Mid June.",
+  "coords": [38.14565, -85.77515],
+  "coordsSource": "addr: 5505 NEW CUT RD, LOUISVILLE, KY, 40214"
+}

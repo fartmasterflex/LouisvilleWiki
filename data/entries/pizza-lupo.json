@@ -1,0 +1,13 @@
+{
+  "name": "Pizza Lupo",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Butchertown",
+  "cuisine": "Pizza",
+  "dish": "Neapolitan Pizza & Sting Like a Bee",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "https://pizzalupo.com",
+  "coords": [38.25947, -85.72223],
+  "coordsSource": "OSM: Pizza Lupo, 1540, Frankfort Avenue, Clifton, Louisville"
+}

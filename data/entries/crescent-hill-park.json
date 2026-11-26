@@ -1,0 +1,9 @@
+{
+  "name": "Crescent Hill Park",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Ball Golf Courses"
+  },
+  "coords": [38.26132, -85.67947],
+  "coordsSource": "OSM: Crescent Hill Golf Course, 3110, Brownsboro Road, Metro Council District 9, Louisville, Kent"
+}

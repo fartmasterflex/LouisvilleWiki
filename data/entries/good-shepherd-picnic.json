@@ -1,0 +1,11 @@
+{
+  "name": "Good Shepherd Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Portland",
+  "note": "Mid September. The season's last call.",
+  "coords": [38.27617, -85.80516],
+  "coordsSource": "addr: 3511 RUDD AVE, LOUISVILLE, KY, 40212"
+}

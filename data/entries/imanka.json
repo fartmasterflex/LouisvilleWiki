@@ -1,0 +1,14 @@
+{
+  "name": "Imanka",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "address": "737 S 8th St",
+  "cuisine": "International & Mediterranean",
+  "dish": "Somali chicken suqaar & goat with rice, inside the International Mall",
+  "dishCategory": "African",
+  "price": "$",
+  "url": "",
+  "coords": [38.24552, -85.76515],
+  "coordsSource": "addr: 737 S 8th St, Louisville, KY 40203"
+}

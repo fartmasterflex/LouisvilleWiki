@@ -1,0 +1,13 @@
+{
+  "name": "Louie's Hot Chicken",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Poplar Level",
+  "cuisine": "Chicken",
+  "dish": "Nashville Hot Chicken & Brisket",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$$",
+  "url": "https://louieshotchickenandbbq.com",
+  "coords": [38.19885, -85.70804],
+  "coordsSource": "addr: 4222 Poplar Level Rd, Louisville, KY 40213"
+}

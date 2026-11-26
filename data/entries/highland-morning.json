@@ -1,0 +1,13 @@
+{
+  "name": "Highland Morning",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Pancakes & Waffles",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$$",
+  "url": "https://highlandmorning.com",
+  "coords": [38.23284, -85.71117],
+  "coordsSource": "OSM: Highland Morning, 1416, Bardstown Road, Highlands, Louisville"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "McNeely Lake Park",
+  "tags": ["parks", "free", "weird-and-wonderful"],
+  "sections": {
+    "parks": "Other Notable Parks",
+    "weird-and-wonderful": "Snow Day Sledding Hills"
+  },
+  "location": "Cooper Chapel Rd",
+  "note": "South End lake for fishing and paddling, with trails and a dog park.",
+  "notes": {
+    "weird-and-wonderful": "Near the Korean War Memorial."
+  },
+  "coords": [38.0976, -85.63159],
+  "coordsSource": "OSM: McNeely Lake Park, Louisville, Jefferson County, Kentucky, United States"
+}

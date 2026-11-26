@@ -1,0 +1,9 @@
+{
+  "name": "Dong Phuong Oriental Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "coords": [38.15942, -85.76276],
+  "coordsSource": "addr: 6705 STRAWBERRY LN, LOUISVILLE, KY, 40214"
+}

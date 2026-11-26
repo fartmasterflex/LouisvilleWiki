@@ -1,0 +1,11 @@
+{
+  "name": "1890",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "A devastating tornado (an estimated F4) strikes Louisville, killing at least 76 people and destroying numerous buildings downtown.",
+  "order": {
+    "louisville-history-timeline": 394
+  }
+}

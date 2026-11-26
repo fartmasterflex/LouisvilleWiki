@@ -1,0 +1,13 @@
+{
+  "name": "Kentucky Highland Renaissance Festival",
+  "tags": ["notable-annual-events", "day-trips"],
+  "sections": {
+    "day-trips": "Under 1 Hour"
+  },
+  "month": "June-July",
+  "monthIndex": 6,
+  "when": "Weekends from the end of May through mid-July, in Eminence, about 40 minutes east.",
+  "note": "Eminence, KY — 45 min. Late May through July weekends.",
+  "coords": [38.37007, -85.18051],
+  "coordsSource": "OSM: Eminence, KY (approx.)"
+}

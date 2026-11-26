@@ -1,0 +1,15 @@
+{
+  "name": "Flanagan's Ale House",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Highlands",
+  "cuisine": "Pub & Bar",
+  "dish": "Pub Grub & Beer",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$$",
+  "url": "https://flanagansalehouse.com",
+  "coords": [38.24145, -85.72533],
+  "coordsSource": "addr: 934 BAXTER AVE, LOUISVILLE, KY, 40204"
+}

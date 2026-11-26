@@ -1,0 +1,10 @@
+{
+  "name": "Boyce College",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Seminaries & Religious Colleges"
+  },
+  "url": "https://boycecollege.com/",
+  "coords": [38.24632, -85.68598],
+  "coordsSource": "addr: 2825 LEXINGTON RD, LOUISVILLE, KY, 40206"
+}

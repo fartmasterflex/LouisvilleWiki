@@ -1,0 +1,9 @@
+{
+  "name": "Boone Square",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.26138, -85.78185],
+  "coordsSource": "OSM: Boone Square, Louisville, Kentucky"
+}

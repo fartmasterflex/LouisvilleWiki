@@ -1,0 +1,13 @@
+{
+  "name": "Brown Hotel Lobby Bar & Grill",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "The 'Original' Hot Brown",
+  "dishCategory": "Hot Browns & Kentucky Classics",
+  "price": "$$$",
+  "url": "https://www.brownhotel.com/dining/lobby-bar",
+  "coords": [38.24606, -85.75731],
+  "coordsSource": "addr: 335 W Broadway, Louisville, KY 40202"
+}

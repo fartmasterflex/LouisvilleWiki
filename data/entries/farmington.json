@@ -1,0 +1,14 @@
+{
+  "name": "Farmington",
+  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "year": "1816",
+  "note": "Design by Thomas Jefferson",
+  "notes": {
+    "museums-and-galleries": "1816 hemp plantation house built from a Thomas Jefferson design, with honest tours of the enslaved community."
+  },
+  "coords": [38.21306, -85.67264],
+  "coordsSource": "addr: 3033 BARDSTOWN RD, LOUISVILLE, KY, 40205"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "MeeshMeesh",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "International & Mediterranean",
+  "dish": "Levantine Cuisine",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$$$",
+  "url": "https://meeshmeesh.com",
+  "coords": [38.25348, -85.74131],
+  "coordsSource": "addr: 636 E Market St, Louisville, KY 40202"
+}

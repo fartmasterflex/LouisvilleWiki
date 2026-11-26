@@ -1,0 +1,10 @@
+{
+  "name": "Bardstown",
+  "tags": ["day-trips"],
+  "sections": {
+    "day-trips": "Under 1 Hour"
+  },
+  "note": "45 min. 'Bourbon Capital of the World.' Heaven Hill, Willett, Barton distilleries. The Old Talbott Tavern (est. 1779).",
+  "coords": [37.80925, -85.4669],
+  "coordsSource": "OSM: Bardstown, Nelson County, Kentucky, 40004"
+}

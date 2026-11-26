@@ -1,0 +1,13 @@
+{
+  "name": "The Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Paristown",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "The Hot Brown",
+  "dishCategory": "Hot Browns & Kentucky Classics",
+  "price": "$$",
+  "url": "https://thecafetogo.com",
+  "coords": [38.24305, -85.73467],
+  "coordsSource": "addr: 731 Brent St, Louisville, KY 40204"
+}

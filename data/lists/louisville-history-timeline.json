@@ -1,0 +1,18 @@
+{
+  "title": "Louisville History Timeline",
+  "emoji": "⏳",
+  "colors": [
+    "#925f52",
+    "#00838a"
+  ],
+  "description": "A deep dive into the events that shaped the Derby City.",
+  "type": "custom",
+  "sort": "order",
+  "updated": "2026-11-16",
+  "sections": [
+    "18th Century: The Frontier",
+    "19th Century: The River City Era",
+    "20th Century: Floods, Flights, and Fights",
+    "21st Century: Modern Louisville"
+  ]
+}

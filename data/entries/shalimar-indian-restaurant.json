@@ -1,0 +1,13 @@
+{
+  "name": "Shalimar Indian Restaurant",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Asian",
+  "dish": "Chicken Tikka Masala",
+  "dishCategory": "Indian & Nepali",
+  "price": "$$",
+  "url": "https://shalimarlouisville.com",
+  "coords": [38.22021, -85.5818],
+  "coordsSource": "addr: 1820 S Hurstbourne Pkwy, Louisville, KY 40220"
+}

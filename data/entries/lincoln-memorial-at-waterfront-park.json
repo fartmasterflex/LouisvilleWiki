@@ -1,0 +1,11 @@
+{
+  "name": "Lincoln Memorial at Waterfront Park",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Statues & Graves"
+  },
+  "location": "Waterfront",
+  "note": "A larger-than-life Lincoln on a rock, looking out at the river, by Louisville sculptor Ed Hamilton (2009).",
+  "coords": [38.26206, -85.73967],
+  "coordsSource": "OSM: Lincoln Memorial, Louisville Loop"
+}

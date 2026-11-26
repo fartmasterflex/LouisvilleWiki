@@ -1,0 +1,12 @@
+{
+  "name": "Actors Theatre of Louisville",
+  "tags": ["music-stage-and-screen", "notable-annual-events"],
+  "sections": {
+    "music-stage-and-screen": "The Stage: Theatre, Dance, Opera & Comedy"
+  },
+  "month": "Season",
+  "monthIndex": 13,
+  "when": "The season runs from September into spring, on Main St downtown. A Christmas Carol is the holiday tradition.",
+  "coords": [38.25606, -85.75552],
+  "coordsSource": "OSM: Actors Theatre of Louisville, 316, West Main Street, Louisville, Kentucky, 40202, United Sta"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Veronica's Mexican",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Poplar Level",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Birria Platter & Quesabirria",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://veronicasmexrest.com",
+  "coords": [38.16443, -85.67973],
+  "coordsSource": "addr: 5044 Poplar Level Rd, Louisville, KY 40219"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Air Devils Inn",
+  "tags": ["oldest-restaurants", "bars-and-late-night"],
+  "sections": {
+    "oldest-restaurants": "Honorable Mentions",
+    "bars-and-late-night": "Bars"
+  },
+  "year": "1934",
+  "note": "Roadhouse by Bowman Field",
+  "coords": [38.22278, -85.66814],
+  "coordsSource": "addr: 2802 TAYLORSVILLE RD, LOUISVILLE, KY, 40205"
+}

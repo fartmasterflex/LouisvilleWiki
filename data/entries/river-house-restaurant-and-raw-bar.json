@@ -1,0 +1,13 @@
+{
+  "name": "River House Restaurant and Raw Bar",
+  "tags": ["dining-directory", "patio"],
+  "sections": {},
+  "area": "River Road",
+  "cuisine": "Seafood",
+  "dish": "Seafood Tower & Patio Views",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$$",
+  "url": "https://riverhouselouisville.com",
+  "coords": [38.27847, -85.69778],
+  "coordsSource": "addr: 3015 River Rd, Louisville, KY 40207"
+}

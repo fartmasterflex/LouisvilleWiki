@@ -1,0 +1,11 @@
+{
+  "name": "George Rogers Clark Park",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Snow Day Sledding Hills"
+  },
+  "location": "Thruston Ave",
+  "note": "1024 Thruston Ave, behind the playground near McKinley Ave.",
+  "coords": [38.2157, -85.73],
+  "coordsSource": "addr: 1024 THRUSTON AVE, LOUISVILLE, KY, 40217"
+}

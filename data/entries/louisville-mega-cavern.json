@@ -1,0 +1,10 @@
+{
+  "name": "Louisville Mega Cavern",
+  "tags": ["attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Entertainment & Oddities"
+  },
+  "note": "A massive former limestone quarry. Ziplines, a ropes course, and holiday lights, all underground.",
+  "coords": [38.20138, -85.7041],
+  "coordsSource": "OSM: Louisville Mega Cavern, 1841, Taylor Avenue, Louisville-Jefferson County, Louisville, Kentuc"
+}

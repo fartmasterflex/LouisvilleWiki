@@ -1,0 +1,16 @@
+{
+  "name": "Kern's Korner",
+  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Highlands",
+  "cuisine": "Pub & Bar",
+  "dish": "The Burger (Wait List)",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://www.facebook.com/Kernskorner",
+  "year": "1978",
+  "coords": [38.22221, -85.68357],
+  "coordsSource": "OSM: Kern's Korner, 2600, Bardstown Road, Highlands Douglass Neighborhood, Strathmoor Gardens, Louisville, Jef"
+}

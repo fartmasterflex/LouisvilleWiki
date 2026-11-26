@@ -1,0 +1,13 @@
+{
+  "name": "Le Relais",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Taylorsville Rd",
+  "cuisine": "International & Mediterranean",
+  "dish": "French Classics & Airport View",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$$",
+  "url": "https://lerelaisrestaurant.com/dinner/",
+  "coords": [38.22352, -85.66623],
+  "coordsSource": "OSM: Bistro Le Relais, 2817, Taylorsville Road, Highlands Douglass Neighborhood, Stra"
+}

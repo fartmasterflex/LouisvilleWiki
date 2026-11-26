@@ -1,0 +1,13 @@
+{
+  "name": "Abyssinia",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "International & Mediterranean",
+  "dish": "Doro Wot & Veggie Combo (Injera)",
+  "dishCategory": "African",
+  "price": "$",
+  "url": "https://abyssinialouisville.com",
+  "coords": [38.24953, -85.75965],
+  "coordsSource": "OSM: Abyssinia, 554, South 5th Street, Louisville"
+}

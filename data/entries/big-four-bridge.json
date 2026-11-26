@@ -1,0 +1,14 @@
+{
+  "name": "Big Four Bridge",
+  "tags": ["oldest-landmarks", "free", "attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Icons & Green Spaces"
+  },
+  "year": "1895",
+  "note": "The pedestrian bridge connecting Louisville to Indiana. Best walked at sunset.",
+  "aka": {
+    "attractions-and-outings": "The Big Four Bridge"
+  },
+  "coords": [38.26526, -85.73889],
+  "coordsSource": "OSM: Big Four Bridge, Louisville, Kentucky, 40202"
+}

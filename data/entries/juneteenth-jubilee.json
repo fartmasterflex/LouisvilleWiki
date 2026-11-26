@@ -1,0 +1,9 @@
+{
+  "name": "Juneteenth Jubilee",
+  "tags": ["notable-annual-events"],
+  "sections": {},
+  "month": "June",
+  "monthIndex": 6,
+  "when": "Centered on June 19. The city's Juneteenth Jubilee Commission puts on events around Louisville, some years over more than a week.",
+  "rule": "date:6:19"
+}

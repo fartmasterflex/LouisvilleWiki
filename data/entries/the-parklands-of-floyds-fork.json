@@ -1,0 +1,17 @@
+{
+  "name": "The Parklands of Floyds Fork",
+  "tags": ["active-louisville", "free", "parks"],
+  "sections": {
+    "active-louisville": "Parks & Trails",
+    "parks": "Other Notable Parks"
+  },
+  "note": "4,000 acres of meticulously designed new parks in the East End.",
+  "notes": {
+    "parks": "4,000 acres of new parks in the East End, meticulously designed over 20 years."
+  },
+  "aka": {
+    "parks": "Parklands of Floyds Fork"
+  },
+  "coords": [38.21794, -85.47543],
+  "coordsSource": "OSM: Beckley Creek Park, 1411, Louisville, Kentucky, 40245"
+}

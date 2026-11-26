@@ -1,0 +1,14 @@
+{
+  "name": "Jefferson Memorial Forest",
+  "tags": ["active-louisville", "free", "parks"],
+  "sections": {
+    "active-louisville": "Parks & Trails",
+    "parks": "Other Notable Parks"
+  },
+  "note": "The largest municipal urban forest in the US. Real, elevation-heavy hiking.",
+  "notes": {
+    "parks": "Largest urban municipal forest in the US. Real trails with real elevation. Bring water."
+  },
+  "coords": [38.07717, -85.78052],
+  "coordsSource": "OSM: Jefferson Memorial Forest, Louisville, Kentucky"
+}

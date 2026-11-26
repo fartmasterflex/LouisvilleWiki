@@ -1,0 +1,13 @@
+{
+  "name": "Soupys",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Homemade Soups & Club Sandwich",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "https://soupys.net",
+  "coords": [38.21888, -85.62539],
+  "coordsSource": "addr: 3027 Hunsinger Ln, Louisville, KY 40220"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Syrian Grill",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "International & Mediterranean",
+  "dish": "Chicken Shawarma",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://www.facebook.com/SyrianGrillAbuAbdu",
+  "coords": [38.20694, -85.66764],
+  "coordsSource": "addr: 3325 Bardstown Rd, Louisville, KY 40218"
+}

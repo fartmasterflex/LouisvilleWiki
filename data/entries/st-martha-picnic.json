@@ -1,0 +1,11 @@
+{
+  "name": "St. Martha Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Klondike Ln",
+  "note": "Late June.",
+  "coords": [38.20184, -85.64142],
+  "coordsSource": "addr: 2825 KLONDIKE LN, LOUISVILLE, KY, 40218"
+}

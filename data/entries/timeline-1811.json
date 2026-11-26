@@ -1,0 +1,11 @@
+{
+  "name": "1811",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "The town of Portland is established below the Falls of the Ohio, serving as a rival river port. The first steamboat on the Ohio River, the New Orleans, also arrives.",
+  "order": {
+    "louisville-history-timeline": 379
+  }
+}

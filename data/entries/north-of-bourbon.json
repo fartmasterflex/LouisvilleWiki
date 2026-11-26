@@ -1,0 +1,13 @@
+{
+  "name": "North of Bourbon",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Bourbon & Cajun/Creole",
+  "dishCategory": "Soul & Southern",
+  "price": "$$",
+  "url": "https://northofbourbon.com",
+  "coords": [38.22945, -85.73885],
+  "coordsSource": "addr: 935 Goss Ave, Louisville, KY 40217"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Hauck's Corner",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Smashburgers",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://hauckscorner.com",
+  "coords": [38.22764, -85.73642],
+  "coordsSource": "OSM: Hauck's Corner, 1000, Goss Avenue, Germantown, Louisville"
+}

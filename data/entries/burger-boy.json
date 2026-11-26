@@ -1,0 +1,25 @@
+{
+  "name": "Burger Boy",
+  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "The 24/7 Legends"
+  },
+  "area": "Old Louisville",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "24/7 Diner Food",
+  "dishCategory": "Diners & 24/7",
+  "price": "$",
+  "url": "https://burgerboydiner.com",
+  "year": "1980",
+  "hours": "24/7",
+  "note": "Juanita's era began in 1980; a diner on this corner since the 1960s",
+  "notes": {
+    "bars-and-late-night": "Old Louisville. The undisputed king of 24/7 diner food."
+  },
+  "aka": {
+    "oldest-restaurants": "Burger Boy Diner",
+    "bars-and-late-night": "Burger Boy Diner"
+  },
+  "coords": [38.22654, -85.75514],
+  "coordsSource": "addr: 1450 S Brook St, Louisville, KY 40208"
+}

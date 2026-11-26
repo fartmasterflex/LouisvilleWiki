@@ -1,0 +1,13 @@
+{
+  "name": "Ricky B's Club Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Club Sandwich & Wings",
+  "dishCategory": "Wings",
+  "price": "$",
+  "url": "https://www.facebook.com/RBClubCafe",
+  "coords": [38.2601, -85.68806],
+  "coordsSource": "addr: 2901 Brownsboro Rd, Louisville, KY 40206"
+}

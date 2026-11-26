@@ -1,0 +1,16 @@
+{
+  "name": "Heitzman Bakery",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {
+    "oldest-restaurants": "Honorable Mentions"
+  },
+  "area": "East End",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Donuts & Kuchens",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://heitzmanbakery.com",
+  "year": "1891",
+  "coords": [38.24585, -85.57511],
+  "coordsSource": "OSM: Heitzman Traditional Bakery and Deli, 9426, Shelbyville Road, Louisville, Kentucky, 40222, U"
+}

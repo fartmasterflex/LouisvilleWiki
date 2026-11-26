@@ -1,0 +1,14 @@
+{
+  "name": "Beechmont Bakeshop",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "address": "1314 Bluegrass Ave",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Rotating breads & pastries inside Foxing Books",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "",
+  "coords": [38.1795, -85.78375],
+  "coordsSource": "addr: 1314 Bluegrass Ave, Louisville, KY 40215"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Skyline",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Cincinnati Chili & Coneys",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "https://skylinechili.com",
+  "coords": [38.24226, -85.57853],
+  "coordsSource": "addr: 340 Whittington Pkwy, Louisville, KY 40222"
+}

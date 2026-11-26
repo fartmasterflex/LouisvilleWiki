@@ -1,0 +1,13 @@
+{
+  "name": "Shiraz Grill",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "International & Mediterranean",
+  "dish": "Kabobs & Basmati Rice",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$$",
+  "url": "",
+  "coords": [38.23124, -85.7057],
+  "coordsSource": "OSM: Shiraz Mediterranead Grill, 1565, Bardstown Road, Bonnycastle Neighborhood, High"
+}

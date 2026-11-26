@@ -1,0 +1,13 @@
+{
+  "name": "Wild Swann",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Steak Frites & Burger",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "https://wildswann.com",
+  "coords": [38.25704, -85.7599],
+  "coordsSource": "addr: 601 W Main St, Louisville, KY 40202"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Louisville Stoneware",
+  "tags": ["museums-and-galleries", "shops-and-digging"],
+  "sections": {
+    "museums-and-galleries": "Independent Galleries & Niche Museums",
+    "shops-and-digging": "Made Here"
+  },
+  "note": "Paristown. Watch the pottery get made and paint your own piece.",
+  "coords": [38.24305, -85.73467],
+  "coordsSource": "addr: 731 BRENT ST, LOUISVILLE, KY, 40204"
+}

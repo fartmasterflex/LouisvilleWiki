@@ -1,0 +1,11 @@
+{
+  "name": "Ascension Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Lynnbrook Dr",
+  "note": "Late May. One of the first of the season.",
+  "coords": [38.23322, -85.61764],
+  "coordsSource": "addr: 4600 LYNNBROOK DR, LOUISVILLE, KY, 40220"
+}

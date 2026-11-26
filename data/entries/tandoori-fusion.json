@@ -1,0 +1,13 @@
+{
+  "name": "Tandoori Fusion",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Asian",
+  "dish": "Indian Buffet",
+  "dishCategory": "Indian & Nepali",
+  "price": "$$",
+  "url": "",
+  "coords": [38.30931, -85.56614],
+  "coordsSource": "addr: 4600 Chamberlain Ln, Louisville, KY 40241"
+}

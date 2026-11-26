@@ -1,0 +1,9 @@
+{
+  "name": "Algonquin Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.22792, -85.80187],
+  "coordsSource": "OSM: Algonquin Park, 1614, South Parkland, Louisville, Kentucky, 40210"
+}

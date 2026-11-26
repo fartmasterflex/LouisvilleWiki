@@ -1,0 +1,11 @@
+{
+  "name": "1905",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "The Louisville Free Public Library effectively opens its doors to the public.",
+  "order": {
+    "louisville-history-timeline": 399
+  }
+}

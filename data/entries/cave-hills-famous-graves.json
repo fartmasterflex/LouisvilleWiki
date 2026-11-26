@@ -1,0 +1,11 @@
+{
+  "name": "Cave Hill's Famous Graves",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Statues & Graves"
+  },
+  "location": "Cave Hill",
+  "note": "Colonel Sanders, Muhammad Ali, George Rogers Clark, Pappy Van Winkle and Patty and Mildred Hill, who wrote the 'Happy Birthday' tune. Grab a free map at the office.",
+  "coords": [38.24368, -85.72626],
+  "coordsSource": "same spot as Cave Hill Cemetery"
+}

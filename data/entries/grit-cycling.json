@@ -1,0 +1,9 @@
+{
+  "name": "Grit Cycling",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "coords": [38.21894, -85.74726],
+  "coordsSource": "addr: 2020 S PRESTON ST, LOUISVILLE, KY, 40217"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Grassa Gramma",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "Italian",
+  "dish": "Fresh Pasta & Elaborate Decor",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$$",
+  "url": "https://grassagramma.com",
+  "coords": [38.28321, -85.63195],
+  "coordsSource": "OSM: Grassa Gramma, Holiday Manor Center, Northfield"
+}

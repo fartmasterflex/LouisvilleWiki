@@ -1,0 +1,11 @@
+{
+  "name": "1910",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "Waverly Hills Sanatorium opens to treat a severe local tuberculosis epidemic, eventually growing into a massive facility.",
+  "order": {
+    "louisville-history-timeline": 400
+  }
+}

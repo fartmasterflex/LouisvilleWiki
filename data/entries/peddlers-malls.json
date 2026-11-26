@@ -1,0 +1,10 @@
+{
+  "name": "Peddler's Malls",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Malls, Fleas & Digging"
+  },
+  "note": "Basically indoor yard sales. High trash-to-treasure ratio.",
+  "coords": [38.13694, -85.65438],
+  "coordsSource": "OSM: Peddler's Mall Outer Loop, 5718, Outer Loop, Smyrna, Louisville, Kentucky, 40219, United Sta"
+}

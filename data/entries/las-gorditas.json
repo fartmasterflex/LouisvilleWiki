@@ -1,0 +1,13 @@
+{
+  "name": "Las Gorditas",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Authentic Gorditas & Tacos",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "https://www.facebook.com/LasGorditasLouisville",
+  "coords": [38.17951, -85.62394],
+  "coordsSource": "addr: 4756 Bardstown Rd, Louisville, KY 40218"
+}

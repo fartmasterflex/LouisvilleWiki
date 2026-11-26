@@ -1,0 +1,13 @@
+{
+  "name": "Seviche A Latin Restaurant",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Churrascos de Argentina & Ceviche",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$$",
+  "url": "https://sevicherestaurant.com",
+  "coords": [38.23133, -85.7071],
+  "coordsSource": "addr: 1538 Bardstown Rd, Louisville, KY 40205"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Angel's Envy Distillery",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Distilleries"
+  },
+  "note": "East Main, by Slugger Field. Finished in port wine casks. One of the most popular distilleries in the city.",
+  "coords": [38.25481, -85.74373],
+  "coordsSource": "OSM: Angel's Envy Distillery, South Jackson Street, Louisville, Kentucky, 40203"
+}

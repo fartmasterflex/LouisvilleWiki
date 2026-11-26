@@ -1,0 +1,14 @@
+{
+  "name": "Bar Genevieve",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Smashburger & Rooftop Cocktails",
+  "dishCategory": "Burgers",
+  "price": "$$$",
+  "url": "https://bargenevieve.com",
+  "note": "Rooftop bar at Hotel Genevieve",
+  "coords": [38.25298, -85.7391],
+  "coordsSource": "OSM: Bar Genevieve, 730, East Market Street, Louisville"
+}

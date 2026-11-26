@@ -1,0 +1,14 @@
+{
+  "name": "Aladdin's",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Southern Indiana",
+  "cuisine": "International & Mediterranean",
+  "dish": "Mediterranean & Middle Eastern plates",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$$",
+  "url": "",
+  "note": "New Albany (37 Bank St). Family-owned since 2013.",
+  "coords": [38.28355, -85.82065],
+  "coordsSource": "addr: 37 Bank St, New Albany, IN 47150"
+}

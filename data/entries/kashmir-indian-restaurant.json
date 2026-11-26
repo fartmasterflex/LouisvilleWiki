@@ -1,0 +1,13 @@
+{
+  "name": "Kashmir Indian Restaurant",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Asian",
+  "dish": "Butter Chicken",
+  "dishCategory": "Indian & Nepali",
+  "price": "$$",
+  "url": "",
+  "coords": [38.2359, -85.71629],
+  "coordsSource": "addr: 1277 Bardstown Rd, Louisville, KY 40204"
+}

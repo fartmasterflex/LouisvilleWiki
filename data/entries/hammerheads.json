@@ -1,0 +1,13 @@
+{
+  "name": "Hammerheads",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Pub & Bar",
+  "dish": "Duck Fat Fries & PBLT",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$$",
+  "url": "https://louisvillehammerheads.com",
+  "coords": [38.23855, -85.73655],
+  "coordsSource": "OSM: Hammerheads, East Caldwell Street, Louisville"
+}

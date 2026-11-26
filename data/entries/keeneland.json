@@ -1,0 +1,10 @@
+{
+  "name": "Keeneland",
+  "tags": ["day-trips"],
+  "sections": {
+    "day-trips": "1–2 Hours"
+  },
+  "note": "Lexington — 1.25 hrs. April and October race meets; free morning workouts. Pair it with the Kentucky Horse Park.",
+  "coords": [38.0475, -84.608],
+  "coordsSource": "manual: Keeneland Race Course, Lexington"
+}

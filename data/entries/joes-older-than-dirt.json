@@ -1,0 +1,14 @@
+{
+  "name": "Joe's Older Than Dirt",
+  "tags": ["oldest-restaurants", "bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+  },
+  "year": "1937",
+  "note": "Lyndon roadhouse; closed in 2015, back with its original owner since",
+  "notes": {
+    "bars-and-late-night": "Lyndon. Since 1937, open until 4 AM every day; kitchen until midnight."
+  },
+  "coords": [38.26005, -85.60141],
+  "coordsSource": "addr: 8131 NEW LA GRANGE RD, LOUISVILLE, KY, 40222"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Anar Food Mart",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Middle Eastern grocery with halal meat",
+  "coords": [38.2806, -85.59162],
+  "coordsSource": "addr: 8730 WESTPORT RD, LOUISVILLE, KY, 40242"
+}

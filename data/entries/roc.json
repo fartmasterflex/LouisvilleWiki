@@ -1,0 +1,13 @@
+{
+  "name": "ROC",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Italian",
+  "dish": "Fine Italian Dining",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$$",
+  "url": "https://rocrestaurant.com",
+  "coords": [38.23498, -85.71424],
+  "coordsSource": "OSM: ROC, 1327, Bardstown Road, Highlands, Louisville"
+}

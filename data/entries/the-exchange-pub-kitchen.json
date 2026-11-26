@@ -1,0 +1,14 @@
+{
+  "name": "The Exchange Pub + Kitchen",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Southern Indiana",
+  "cuisine": "Pub & Bar",
+  "dish": "Fish & chips, shrimp & grits",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$$",
+  "url": "",
+  "note": "New Albany (118 W Main), in an 1875 livery stable.",
+  "coords": [38.28349, -85.82382],
+  "coordsSource": "OSM: The Exchange Pub + Kitchen, 118, West Main Street, New Albany Downtown Historic"
+}

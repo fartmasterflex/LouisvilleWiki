@@ -1,0 +1,9 @@
+{
+  "name": "Northeast Regional",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "coords": [38.26843, -85.5764],
+  "coordsSource": "OSM: Louisville Free Public Library - Northeast, 15, Bellevoir Circle, Hurstbourne Green, Keeneland, Louisvill"
+}

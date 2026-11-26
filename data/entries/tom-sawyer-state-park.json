@@ -1,0 +1,10 @@
+{
+  "name": "Tom Sawyer State Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Other Notable Parks"
+  },
+  "note": "Sports fields, a BMX track, a dog park, trails, and the Louisville Astronomical Society's urban observatory.",
+  "coords": [38.28007, -85.55713],
+  "coordsSource": "OSM: E.P. \"Tom\" Sawyer State Park, Lakeland, Louisville, Kentucky"
+}

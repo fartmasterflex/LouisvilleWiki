@@ -1,0 +1,13 @@
+{
+  "name": "El Molcajete",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Molcajete Dish",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://elmolcajetelouisville.com",
+  "coords": [38.20656, -85.76561],
+  "coordsSource": "OSM: El Molcajete, 2932, South 4th Street, Louisville"
+}

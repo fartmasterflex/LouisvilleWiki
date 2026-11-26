@@ -1,0 +1,13 @@
+{
+  "name": "Foko",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Shelby Park",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Breakfast Burritos",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "",
+  "coords": [38.23617, -85.73938],
+  "coordsSource": "addr: 1001 Logan St, Louisville, KY 40204"
+}

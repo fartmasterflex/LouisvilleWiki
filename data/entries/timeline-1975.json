@@ -1,0 +1,11 @@
+{
+  "name": "1975",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "Controversial court-ordered school busing begins in Jefferson County to achieve desegregation, sparking weeks of violent protests.",
+  "order": {
+    "louisville-history-timeline": 415
+  }
+}

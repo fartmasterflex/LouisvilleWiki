@@ -1,0 +1,13 @@
+{
+  "name": "Maya Bagel Express",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Poplar Level",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Bagel Sandwiches",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://mayabagelexpress.com",
+  "coords": [38.21343, -85.7224],
+  "coordsSource": "addr: 3029 Poplar Level Rd, Louisville, KY 40213"
+}

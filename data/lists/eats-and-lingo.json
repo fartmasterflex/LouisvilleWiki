@@ -1,0 +1,16 @@
+{
+  "title": "Eats & Lingo",
+  "emoji": "🗣️",
+  "colors": [
+    "#ff6c2f",
+    "#0078bf"
+  ],
+  "description": "The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Only-in-Louisville Eats",
+    "The Lingo"
+  ]
+}

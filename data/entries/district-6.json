@@ -1,0 +1,13 @@
+{
+  "name": "District 6",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Asian",
+  "dish": "Vietnamese Gastropub",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "",
+  "coords": [38.25264, -85.65445],
+  "coordsSource": "addr: 3930 Shelbyville Rd, Louisville, KY 40207"
+}

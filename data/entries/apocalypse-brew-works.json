@@ -1,0 +1,10 @@
+{
+  "name": "Apocalypse Brew Works",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "Mellwood Ave. Small-batch brewery with a taproom.",
+  "coords": [38.25678, -85.72053],
+  "coordsSource": "addr: 1612 MELLWOOD AVE, LOUISVILLE, KY, 40206"
+}

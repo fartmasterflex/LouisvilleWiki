@@ -1,0 +1,9 @@
+{
+  "name": "Middletown Cycling",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "coords": [38.24525, -85.54362],
+  "coordsSource": "addr: 11519 SHELBYVILLE RD, LOUISVILLE, KY, 40243"
+}

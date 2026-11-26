@@ -1,0 +1,9 @@
+{
+  "name": "Willow Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.23633, -85.70957],
+  "coordsSource": "OSM: Willow Park, Highlands, Louisville, Kentucky"
+}

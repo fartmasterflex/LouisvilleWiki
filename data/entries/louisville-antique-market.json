@@ -1,0 +1,10 @@
+{
+  "name": "Louisville Antique Market",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Malls, Fleas & Digging"
+  },
+  "note": "845 E Jefferson. Three floors of dealers in an old NuLu building.",
+  "coords": [38.25175, -85.73736],
+  "coordsSource": "addr: 845 E JEFFERSON ST, LOUISVILLE, KY, 40206"
+}

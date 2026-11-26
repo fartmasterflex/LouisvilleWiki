@@ -1,0 +1,13 @@
+{
+  "name": "Biscuit Belly",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "The Rockwell (Fried Chicken Biscuit)",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$$",
+  "url": "https://biscuitbelly.com",
+  "coords": [38.25429, -85.7357],
+  "coordsSource": "addr: 900 E Main St, Louisville, KY 40206"
+}

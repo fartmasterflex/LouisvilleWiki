@@ -1,0 +1,10 @@
+{
+  "name": "Sullivan University",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Universities & Colleges"
+  },
+  "url": "https://www.sullivan.edu/",
+  "coords": [38.21103, -85.67397],
+  "coordsSource": "OSM: Sullivan University, Eleanor Avenue, Sherbrooke, Strathmoor Gardens, Louisville, Kentucky, 4"
+}

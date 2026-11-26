@@ -1,0 +1,11 @@
+{
+  "name": "Iroquois Amphitheater",
+  "tags": ["attractions-and-outings", "music-stage-and-screen"],
+  "sections": {
+    "attractions-and-outings": "Entertainment & Oddities",
+    "music-stage-and-screen": "Music Venues"
+  },
+  "note": "Outdoor concerts in a hollow of Iroquois Park.",
+  "coords": [38.15952, -85.78007],
+  "coordsSource": "addr: 1080 AMPHLITHEATER RD, LOUISVILLE, KY, 40214"
+}

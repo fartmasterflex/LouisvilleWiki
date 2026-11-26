@@ -1,0 +1,10 @@
+{
+  "name": "Bardstown Road Bicycle Co.",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "note": "Highlands shop at 1051 Bardstown Rd for about 30 years. Sales, repairs, rentals",
+  "coords": [38.23931, -85.7225],
+  "coordsSource": "addr: 1051 BARDSTOWN RD, LOUISVILLE, KY, 40204"
+}

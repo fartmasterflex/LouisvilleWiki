@@ -1,0 +1,10 @@
+{
+  "name": "Tickled Pink Memorabilia Mall",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Malls, Fleas & Digging"
+  },
+  "note": "Classic, dusty, packed-to-the-brim antique mall.",
+  "coords": [38.20295, -85.78035],
+  "coordsSource": "addr: 3269 TAYLOR BLVD, LOUISVILLE, KY, 40215"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Oriental House",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "St. Matthews",
+  "cuisine": "Asian",
+  "dish": "Authentic Dim Sum",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "https://orientalhouselouisville.com",
+  "year": "1964",
+  "coords": [38.25078, -85.63567],
+  "coordsSource": "OSM: Oriental House, 4302, Shelbyville Road, St. Matthews, Kentucky, 40207"
+}

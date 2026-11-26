@@ -1,0 +1,10 @@
+{
+  "name": "Columbia Gym",
+  "tags": ["sports-clubs-and-activities"],
+  "sections": {
+    "sports-clubs-and-activities": "Combat & Competition"
+  },
+  "note": "Where 12-year-old Cassius Clay first learned to box. Now Spalding University's gym.",
+  "coords": [38.24364, -85.75888],
+  "coordsSource": "addr: 824 S 4TH ST, LOUISVILLE, KY, 40203"
+}

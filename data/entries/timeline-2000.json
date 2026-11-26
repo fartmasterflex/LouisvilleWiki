@@ -1,0 +1,11 @@
+{
+  "name": "2000",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "21st Century: Modern Louisville"
+  },
+  "note": "Louisville and Jefferson County voters approve a historic city-county merger, creating Louisville Metro.",
+  "order": {
+    "louisville-history-timeline": 420
+  }
+}

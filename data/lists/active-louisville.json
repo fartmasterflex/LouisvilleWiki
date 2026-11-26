@@ -1,0 +1,20 @@
+{
+  "title": "Active Louisville",
+  "emoji": "🚴",
+  "colors": [
+    "#67b346",
+    "#0078bf"
+  ],
+  "description": "How to burn off the bourbon and Hot Browns: trails, climbing, paddling, golf, and the bike shops that keep you rolling.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Parks & Trails",
+    "Adrenaline & Movement",
+    "Waterways",
+    "Ball Golf Courses",
+    "Disc Golf Courses",
+    "Bike Shops"
+  ]
+}

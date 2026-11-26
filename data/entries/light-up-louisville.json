@@ -1,0 +1,9 @@
+{
+  "name": "Light Up Louisville",
+  "tags": ["notable-annual-events", "free"],
+  "sections": {},
+  "month": "Nov/Dec",
+  "monthIndex": 11,
+  "when": "The Friday after Thanksgiving, downtown.",
+  "rule": "thanksgiving+1"
+}

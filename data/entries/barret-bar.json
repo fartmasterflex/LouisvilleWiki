@@ -1,0 +1,15 @@
+{
+  "name": "Barret Bar",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Highlands",
+  "cuisine": "Pub & Bar",
+  "dish": "Brisket Quesadilla & Dry Rub Wings",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$",
+  "url": "https://www.facebook.com/barretbar/",
+  "coords": [38.23612, -85.72804],
+  "coordsSource": "addr: 1012 BARRET AVE, LOUISVILLE, KY, 40204"
+}

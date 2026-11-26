@@ -1,0 +1,13 @@
+{
+  "name": "Franny's Seafood",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Seafood",
+  "dish": "Lobster Roll & Fish & Chips",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$$",
+  "url": "https://frannysseafood.com",
+  "coords": [38.22783, -85.73649],
+  "coordsSource": "addr: 998 Goss Ave, Louisville, KY 40217"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "1870",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "George Garvin Brown introduces Old Forester, the first bottled bourbon.",
+  "order": {
+    "louisville-history-timeline": 390
+  }
+}

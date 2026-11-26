@@ -1,0 +1,10 @@
+{
+  "name": "Day's Coffee",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Highlands (1420 Bardstown Rd). An independent espresso bar since 1994, with couches, booths, local art and plenty of outlets.",
+  "coords": [38.23295, -85.71119],
+  "coordsSource": "addr: 1420 BARDSTOWN RD, LOUISVILLE, KY, 40204"
+}

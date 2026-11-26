@@ -1,0 +1,13 @@
+{
+  "name": "Repeal Oak-Fired Steakhouse",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Steakhouse",
+  "dish": "Oak-Fired Steaks",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "https://repeallouisville.com",
+  "coords": [38.2563, -85.7519],
+  "coordsSource": "OSM: Repeal Oak-Fired Steakhouse, 101, West Main Street, Louisville"
+}

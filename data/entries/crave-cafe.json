@@ -1,0 +1,13 @@
+{
+  "name": "Crave Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Granny Ruth's Chicken Salad",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "",
+  "coords": [38.25334, -85.7043],
+  "coordsSource": "addr: 2250 Frankfort Ave, Louisville, KY 40206"
+}

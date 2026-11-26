@@ -1,0 +1,11 @@
+{
+  "name": "Hunter S. Thompson's Boyhood Home",
+  "tags": ["weird-and-wonderful", "free"],
+  "sections": {
+    "weird-and-wonderful": "Legends & Curiosities"
+  },
+  "location": "Cherokee Triangle",
+  "note": "2437 Ransdell Ave, where the inventor of gonzo journalism grew up. It's a private home, so wave from the sidewalk.",
+  "coords": [38.23976, -85.71073],
+  "coordsSource": "addr: 2437 RANSDELL AVE, LOUISVILLE, KY, 40204"
+}

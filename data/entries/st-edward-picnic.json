@@ -1,0 +1,11 @@
+{
+  "name": "St. Edward Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Jeffersontown",
+  "note": "Early June. Thursday is ride night.",
+  "coords": [38.19481, -85.58112],
+  "coordsSource": "addr: 9608 SUE HELEN DR, JEFFERSONTOWN, KY, 40299"
+}

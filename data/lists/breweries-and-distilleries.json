@@ -1,0 +1,16 @@
+{
+  "title": "Breweries & Distilleries",
+  "emoji": "🥃",
+  "colors": [
+    "#925f52",
+    "#ff6c2f"
+  ],
+  "description": "Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-11-16",
+  "sections": [
+    "Craft Distilleries",
+    "Craft Breweries"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Ntaba",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Brownsboro Rd (2407), near Clifton. A small coffee haus with a loyal following.",
+  "coords": [38.25854, -85.70189],
+  "coordsSource": "OSM: Ntaba Coffee Haus, 2407, Brownsboro Road, Metro Council District 9, Louisville, Kentucky, 40"
+}

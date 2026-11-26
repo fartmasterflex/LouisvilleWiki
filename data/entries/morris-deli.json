@@ -1,0 +1,13 @@
+{
+  "name": "Morris' Deli",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Country Ham Sandwich",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "",
+  "coords": [38.22315, -85.68351],
+  "coordsSource": "OSM: Morris' Liquors and Deli, Taylorsville Road, Highlands Douglass Neighborhood, St"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Caperton Swamp",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Hidden Gems"
+  },
+  "note": "River Road. A rare urban wetland with a one-mile loop through woods and ponds. Feels impossibly wild for the city.",
+  "coords": [38.28863, -85.67935],
+  "coordsSource": "OSM: Caperton Swamp, Indian Hills, Kentucky"
+}

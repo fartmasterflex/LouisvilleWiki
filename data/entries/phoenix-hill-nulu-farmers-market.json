@@ -1,0 +1,10 @@
+{
+  "name": "Phoenix Hill/NuLu Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "note": "1007 E. Jefferson St. Tuesday afternoons, May through October.",
+  "coords": [38.2514, -85.73409],
+  "coordsSource": "addr: 1007 E JEFFERSON ST, LOUISVILLE, KY, 40206"
+}

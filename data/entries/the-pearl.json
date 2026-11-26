@@ -1,0 +1,10 @@
+{
+  "name": "The Pearl",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Germantown. Drink wheel, jukebox, weekend DJs. 4 PM to 4 AM daily.",
+  "coords": [38.22649, -85.73411],
+  "coordsSource": "addr: 1151 GOSS AVE, LOUISVILLE, KY, 40217"
+}

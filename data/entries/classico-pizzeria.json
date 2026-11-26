@@ -1,0 +1,13 @@
+{
+  "name": "Classico Pizzeria",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "cuisine": "Pizza",
+  "dish": "Argentine-style fugazzeta & slices across from Slugger Field (400 E Main)",
+  "dishCategory": "Pizza",
+  "price": "$",
+  "url": "",
+  "coords": [38.25538, -85.74579],
+  "coordsSource": "addr: 400 E Main St, Louisville, KY 40202"
+}

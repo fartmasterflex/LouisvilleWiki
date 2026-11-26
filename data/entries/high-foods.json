@@ -1,0 +1,11 @@
+{
+  "name": "High Foods",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "The 24/7 Legends"
+  },
+  "hours": "24/7",
+  "note": "Fegenbush Ln. Smash burgers, wings and breakfast, 24 hours a day.",
+  "coords": [38.14299, -85.62357],
+  "coordsSource": "addr: 7407 FEGENBUSH LN, LOUISVILLE, KY, 40228"
+}

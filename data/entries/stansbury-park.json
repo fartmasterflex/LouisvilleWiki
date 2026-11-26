@@ -1,0 +1,9 @@
+{
+  "name": "Stansbury Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.21516, -85.76296],
+  "coordsSource": "OSM: Stansbury Park, Louisville, Kentucky"
+}

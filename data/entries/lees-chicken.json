@@ -1,0 +1,13 @@
+{
+  "name": "Lee's Chicken",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "Chicken",
+  "dish": "Spicy Fried Chicken",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$",
+  "url": "https://leesfamousrecipe.com",
+  "coords": null,
+  "coordsSource": "chain with several stores; no single pin"
+}

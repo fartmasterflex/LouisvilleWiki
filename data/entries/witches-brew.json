@@ -1,0 +1,10 @@
+{
+  "name": "Witches Brew",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Clifton (1813 Frankfort Ave). Witch-themed coffee with tarot readings, open since 2024. Halloween all year.",
+  "coords": [38.25666, -85.71606],
+  "coordsSource": "addr: 1813 FRANKFORT AVE, LOUISVILLE, KY, 40206"
+}

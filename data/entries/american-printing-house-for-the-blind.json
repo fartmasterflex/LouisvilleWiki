@@ -1,0 +1,15 @@
+{
+  "name": "American Printing House for the Blind",
+  "tags": ["oldest-landmarks", "museums-and-galleries", "sports-clubs-and-activities"],
+  "sections": {
+    "museums-and-galleries": "Independent Galleries & Niche Museums",
+    "sports-clubs-and-activities": "The Strange & Obscure"
+  },
+  "year": "1858",
+  "note": "Braille-book factory tours, plus the new Dot Experience museum, opened Oct 30, 2026.",
+  "notes": {
+    "sports-clubs-and-activities": "Factory tours of a world-class braille publisher in Clifton, plus the new Dot Experience museum (Oct 2026)."
+  },
+  "coords": [38.25762, -85.71417],
+  "coordsSource": "OSM: American Printing House for the Blind, APH Wellness Team Walking Path, Clifton, Metro Council District 9,"
+}

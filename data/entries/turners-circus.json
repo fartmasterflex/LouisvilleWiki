@@ -1,0 +1,14 @@
+{
+  "name": "Turners Circus",
+  "tags": ["active-louisville", "sports-clubs-and-activities"],
+  "sections": {
+    "active-louisville": "Adrenaline & Movement",
+    "sports-clubs-and-activities": "Movement & Arts"
+  },
+  "note": "Learn aerial silks, trapeze, and gymnastics at the historic Turners club.",
+  "notes": {
+    "sports-clubs-and-activities": "Aerial silks, trapeze, and gymnastics. A very tight-knit 'circus family' vibe."
+  },
+  "coords": [38.28232, -85.69759],
+  "coordsSource": "OSM: American Turners of Louisville, 3125, River Road, Metro Council District 9, Louisville, Kent"
+}

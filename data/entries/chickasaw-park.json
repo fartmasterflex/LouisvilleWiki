@@ -1,0 +1,9 @@
+{
+  "name": "Chickasaw Park",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Olmsted Parks"
+  },
+  "coords": [38.24265, -85.8323],
+  "coordsSource": "OSM: Chickasaw Park, Shawnee, Louisville, Kentucky"
+}

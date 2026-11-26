@@ -1,0 +1,14 @@
+{
+  "name": "Locust Grove",
+  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "year": "1792",
+  "note": "Final home of George Rogers Clark",
+  "notes": {
+    "museums-and-galleries": "18th-century farm and final home of George Rogers Clark. Great living-history days."
+  },
+  "coords": [38.28707, -85.66192],
+  "coordsSource": "OSM: Locust Grove Historical Home, Blankenbaker Lane, Louisville, Kentucky, 40207"
+}

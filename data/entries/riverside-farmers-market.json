@@ -1,0 +1,10 @@
+{
+  "name": "Riverside Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "note": "Riverside, the Farnsley-Moremen Landing. Sunday mornings in summer.",
+  "coords": [38.09666, -85.89492],
+  "coordsSource": "addr: 7410 MOORMAN RD, LOUISVILLE, KY, 40272"
+}

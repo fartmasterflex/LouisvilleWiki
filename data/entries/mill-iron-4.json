@@ -1,0 +1,13 @@
+{
+  "name": "Mill Iron 4",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Steakhouse",
+  "dish": "Live-fire steakhouse with whole-animal butchery (old Enso space, 1758 Frankfort Ave)",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "",
+  "coords": [38.25699, -85.71744],
+  "coordsSource": "addr: 1758 Frankfort Ave, Louisville, KY 40206"
+}

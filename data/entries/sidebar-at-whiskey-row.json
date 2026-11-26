@@ -1,0 +1,15 @@
+{
+  "name": "Sidebar at Whiskey Row",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Downtown",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Gourmet Burgers & Bourbon",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "",
+  "coords": [38.25711, -85.75295],
+  "coordsSource": "addr: 129 N 2ND ST, LOUISVILLE, KY, 40202"
+}

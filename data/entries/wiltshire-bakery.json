@@ -1,0 +1,13 @@
+{
+  "name": "Wiltshire Bakery",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Pastries & Sourdough",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://wiltshirepantry.com/bakery/",
+  "coords": [38.24026, -85.73103],
+  "coordsSource": "OSM: Wiltshire Pantry Bakery and Cafe, 901, Barret Avenue, Louisville"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Logan Street Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "note": "Shelby Park. Not a farmers market: a year-round indoor market hall with local makers and food stalls.",
+  "coords": [38.23566, -85.73926],
+  "coordsSource": "OSM: Logan Street Market, Logan Street, Germantown, Louisville, Kentucky, 40217"
+}

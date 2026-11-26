@@ -1,0 +1,10 @@
+{
+  "name": "Lexington, KY",
+  "tags": ["day-trips"],
+  "sections": {
+    "day-trips": "1–2 Hours"
+  },
+  "note": "1.25 hrs east. Horse country, Keeneland Racecourse, and Woodford Reserve just down the road.",
+  "coords": [38.04641, -84.49704],
+  "coordsSource": "OSM: Lexington, Fayette County, Kentucky"
+}

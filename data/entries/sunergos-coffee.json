@@ -1,0 +1,10 @@
+{
+  "name": "Sunergos Coffee",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Roasters and Cafe"
+  },
+  "note": "Schnitzelburg (S Preston St, next door to Nord's donuts) and Old Louisville (Woodlawn Ave). The city's first third-wave roaster, since 2004.",
+  "coords": [38.22501, -85.70642],
+  "coordsSource": "OSM: Sunergos Coffee, 1647, Norris Place, Highlands, Louisville, Kentucky, 40205"
+}

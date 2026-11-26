@@ -1,0 +1,13 @@
+{
+  "name": "Game",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Irish Hill",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Exotic Meat Burgers (Elk/Kangaroo)",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "https://wildgameburgers.com",
+  "coords": [38.2458, -85.70471],
+  "coordsSource": "OSM: Game, 2295, Lexington Avenue"
+}

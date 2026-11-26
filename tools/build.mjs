@@ -1,5 +1,7 @@
 // Generates the files the site serves but nobody should hand-edit:
 //
+//   library_data.js          the whole wiki as one file for the browser, compiled from
+//   js/coordinates.js        data/lists/*.json and data/entries/*.json
 //   list/<slug>/index.html   one plain, crawlable page per list (search engines,
 //                            link previews in texts/Discord/Reddit), each linking
 //                            to the interactive version
@@ -15,6 +17,9 @@ import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
 const ROOT = new URL('..', import.meta.url);
+// First: compile data/ into library_data.js and js/coordinates.js, so everything below sees the latest
+const { writeGenerated } = await import(new URL('tools/lib/wiki.mjs', ROOT));
+writeGenerated();
 const SITE = 'https://fartmasterflex.github.io/LouisvilleWiki/';
 const D = await import(new URL('js/data.js', ROOT));
 const { wikiData, orderedKeys, slugOf, emojiOf, countOf, realItems, PRESETS, presetSections, presetCount, prettyDate, areaOf, alsoIn, practical, featuresOf, nextRuleDate, shortDate, COMPANIONS, linkKind, LINK_LABEL } = D;

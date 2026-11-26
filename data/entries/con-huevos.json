@@ -1,0 +1,13 @@
+{
+  "name": "Con Huevos",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Crescent Hill",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Huevos Rancheros & Tres Leches",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://conhuevos.com",
+  "coords": [38.25364, -85.70149],
+  "coordsSource": "OSM: Con Huevos, 2339, Frankfort Avenue"
+}

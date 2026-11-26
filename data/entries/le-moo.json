@@ -1,0 +1,13 @@
+{
+  "name": "Le Moo",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Irish Hill",
+  "cuisine": "Steakhouse",
+  "dish": "Steak & Drunk Cut Fries",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "https://lemoorestaurant.com/dinner-menu/",
+  "coords": [38.24517, -85.70331],
+  "coordsSource": "OSM: Le Moo, 2300, Lexington Road"
+}

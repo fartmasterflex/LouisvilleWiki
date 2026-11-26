@@ -1,0 +1,13 @@
+{
+  "name": "Morning Fork",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Short Rib Benedict",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$$",
+  "url": "https://morningforklouisville.com",
+  "coords": [38.25735, -85.71853],
+  "coordsSource": "addr: 1722 Frankfort Ave, Louisville, KY 40206"
+}

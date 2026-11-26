@@ -1,0 +1,13 @@
+{
+  "name": "Momo House",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "Asian",
+  "dish": "Momos & Nepali Thali",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "",
+  "coords": [38.19417, -85.65109],
+  "coordsSource": "addr: 3952 Bardstown Rd, Louisville, KY 40218"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Thomas Edison House",
+  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "Independent Galleries & Niche Museums"
+  },
+  "year": "1850s",
+  "note": "Butchertown shotgun where Edison boarded in 1866",
+  "notes": {
+    "museums-and-galleries": "He lived in Louisville briefly; this shotgun house explores his time here."
+  },
+  "coords": [38.25554, -85.73905],
+  "coordsSource": "addr: 729 E WASHINGTON ST, LOUISVILLE, KY, 40202"
+}

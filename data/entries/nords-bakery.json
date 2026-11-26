@@ -1,0 +1,13 @@
+{
+  "name": "Nord's Bakery",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Maple Bacon Donut",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://www.facebook.com/NordsBakery/",
+  "coords": [38.21678, -85.74544],
+  "coordsSource": "OSM: Nord's Bakery, 2118, South Preston Street, Germantown, Louisville"
+}

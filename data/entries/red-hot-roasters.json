@@ -1,0 +1,10 @@
+{
+  "name": "Red Hot Roasters",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Roasters and Cafe"
+  },
+  "note": "Irish Hill (Lexington Rd & Payne St). Organic small-batch roaster with a retro drive-thru window and retro-inspired bakery items.",
+  "coords": [38.25066, -85.72075],
+  "coordsSource": "addr: 1399 LEXINGTON RD, LOUISVILLE, KY, 40206"
+}

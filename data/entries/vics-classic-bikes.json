@@ -1,0 +1,9 @@
+{
+  "name": "Vic's Classic Bikes",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "coords": [38.20333, -85.73518],
+  "coordsSource": "addr: 3141 PRESTON HWY, LOUISVILLE, KY, 40213"
+}

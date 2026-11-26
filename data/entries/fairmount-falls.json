@@ -1,0 +1,10 @@
+{
+  "name": "Fairmount Falls",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Hidden Gems"
+  },
+  "note": "Jefferson Memorial Forest. A seasonal waterfall at the end of a short hike, best after rain.",
+  "coords": [38.09118, -85.57701],
+  "coordsSource": "OSM: Fairmount Falls Park, Thixton, Louisville, Jefferson County, Kentucky, United States"
+}

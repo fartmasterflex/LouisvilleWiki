@@ -1,0 +1,11 @@
+{
+  "name": "1803",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "Lewis and Clark meet in Louisville/Clarksville to form the Corps of Discovery before their western expedition.",
+  "order": {
+    "louisville-history-timeline": 378
+  }
+}

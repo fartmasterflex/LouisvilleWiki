@@ -1,0 +1,10 @@
+{
+  "name": "Big Rock",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Hidden Gems"
+  },
+  "note": "Cherokee Park. A giant boulder in Beargrass Creek; the city's favorite creek-wading spot.",
+  "coords": [38.23361, -85.68465],
+  "coordsSource": "OSM: Big Rock, Park Boundary Road, Highlands Douglass Neighborhood, Louisville, Jefferson County, Kentuck"
+}

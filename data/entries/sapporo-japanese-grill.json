@@ -1,0 +1,13 @@
+{
+  "name": "Sapporo Japanese Grill",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Asian",
+  "dish": "Sushi & Teppanyaki",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$$",
+  "url": "https://sapporolouisville.com",
+  "coords": [38.22985, -85.70335],
+  "coordsSource": "addr: 1706 Bardstown Rd, Louisville, KY 40205"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "The Eagle",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Southern & Soul Food",
+  "dish": "Fried Chicken & Spoonbread",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$$",
+  "url": "https://eaglerestaurant.com",
+  "coords": [38.23476, -85.71473],
+  "coordsSource": "OSM: The Eagle, 1314, Bardstown Road, Highlands, Louisville"
+}

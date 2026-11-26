@@ -1,0 +1,13 @@
+{
+  "name": "Pide Point",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Fern Creek",
+  "cuisine": "International & Mediterranean",
+  "dish": "Turkish stone-oven pide & kebabs (all halal)",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://pidepoint.com",
+  "coords": [38.16994, -85.60733],
+  "coordsSource": "addr: 5412 DELMARIA WAY, LOUISVILLE, KY, 40291"
+}

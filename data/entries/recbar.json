@@ -1,0 +1,16 @@
+{
+  "name": "Recbar",
+  "tags": ["dining-directory", "attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Entertainment & Oddities"
+  },
+  "area": "Jeffersontown",
+  "cuisine": "Pub & Bar",
+  "dish": "Cereal Milkshakes & Tater Tots",
+  "dishCategory": "Pub Grub & Bar Bites",
+  "price": "$$",
+  "url": "https://recbarlouisville.com",
+  "note": "Jeffersontown. Massive arcade bar with 130+ vintage cabinets and pinball machines.",
+  "coords": [38.19584, -85.56605],
+  "coordsSource": "OSM: RecBar, Jefferson Street, Jeffersontown, Kentucky, 40299"
+}

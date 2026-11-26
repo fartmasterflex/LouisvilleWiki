@@ -1,0 +1,13 @@
+{
+  "name": "Jamaican Jerk Center",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Jerk Chicken & Oxtails",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$",
+  "url": "https://www.facebook.com/JamaicanJerkCenter",
+  "coords": [38.19922, -85.65961],
+  "coordsSource": "addr: 2220 Hikes Ln, Louisville, KY 40218"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "I love Tacos",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Birria Tacos",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "https://ilovetacoslouisville.com",
+  "coords": [38.25265, -85.75393],
+  "coordsSource": "addr: 400 S 2nd St, Louisville, KY 40202"
+}

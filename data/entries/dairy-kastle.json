@@ -1,0 +1,14 @@
+{
+  "name": "Dairy Kastle",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Chili Dogs & Soft Serve",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://www.facebook.com/DairyKastle",
+  "year": "1976",
+  "coords": [38.21265, -85.74737],
+  "coordsSource": "OSM: Dairy Kastle, 575, Eastern Parkway, Louisville, Kentucky, 40217"
+}

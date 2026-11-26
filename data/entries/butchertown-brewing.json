@@ -1,0 +1,9 @@
+{
+  "name": "Butchertown Brewing",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "coords": [38.2635, -85.71314],
+  "coordsSource": "addr: 1860 MELLWOOD AVE, LOUISVILLE, KY, 40206"
+}

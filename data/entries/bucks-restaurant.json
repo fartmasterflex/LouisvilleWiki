@@ -1,0 +1,13 @@
+{
+  "name": "Buck's Restaurant",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Old Louisville",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "White Flower Cake & Ambience",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$$",
+  "url": "https://www.bucksLou.com",
+  "coords": [38.23323, -85.76209],
+  "coordsSource": "OSM: Buck's, 425, West Ormsby Avenue, Louisville"
+}

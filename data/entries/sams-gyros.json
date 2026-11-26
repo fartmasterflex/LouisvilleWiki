@@ -1,0 +1,13 @@
+{
+  "name": "Sam's Gyros",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "South End",
+  "cuisine": "International & Mediterranean",
+  "dish": "Lamb Gyro Platter",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "",
+  "coords": [38.20384, -85.76203],
+  "coordsSource": "OSM: Sam's Gyros, 3123, South 2nd Street, Wilder Park, Louisville"
+}

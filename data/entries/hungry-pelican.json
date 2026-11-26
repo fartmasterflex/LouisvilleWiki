@@ -1,0 +1,15 @@
+{
+  "name": "Hungry Pelican",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Fern Creek",
+  "cuisine": "Seafood",
+  "dish": "Fried Fish Platter",
+  "dishCategory": "Seafood & Fish",
+  "price": "$",
+  "url": "https://hungrypelican.com",
+  "year": "1978",
+  "note": "Opened as the Cape Codder in 1974",
+  "coords": [38.16629, -85.60199],
+  "coordsSource": "OSM: The Hungry Pelican, 5412, Bardstown Road, Louisville, Kentucky, 40291"
+}

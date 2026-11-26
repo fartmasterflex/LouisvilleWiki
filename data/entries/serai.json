@@ -1,0 +1,14 @@
+{
+  "name": "Serai",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "address": "2311 Frankfort Ave",
+  "cuisine": "Asian",
+  "dish": "Malaysian & Thai curries and wok dishes",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "",
+  "coords": [38.25344, -85.70279],
+  "coordsSource": "addr: 2311 FRANKFORT AVE, LOUISVILLE, KY, 40206"
+}

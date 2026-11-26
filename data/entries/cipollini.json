@@ -1,0 +1,14 @@
+{
+  "name": "Cipollini",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "address": "1606 Bardstown Rd",
+  "cuisine": "Italian",
+  "dish": "Neighborhood Italian in the old LouVino space",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "",
+  "coords": [38.23062, -85.70462],
+  "coordsSource": "addr: 1606 Bardstown Rd, Louisville, KY 40205"
+}

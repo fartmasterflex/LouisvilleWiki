@@ -1,0 +1,10 @@
+{
+  "name": "Zanzabar Pinball League",
+  "tags": ["sports-clubs-and-activities"],
+  "sections": {
+    "sports-clubs-and-activities": "Games & Nerd Culture"
+  },
+  "note": "Competitive flipping at one of the best arcades in the region.",
+  "coords": [38.21737, -85.74613],
+  "coordsSource": "OSM: Zanzabar, 2100, South Preston Street, Germantown, Louisville, Kentucky, 40217"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "KMAC Museum",
+  "tags": ["museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "note": "Contemporary art focusing on craft and material.",
+  "coords": [38.25736, -85.7622],
+  "coordsSource": "OSM: KMAC Museum, 715, West Main Street, Louisville, Kentucky, 40202"
+}

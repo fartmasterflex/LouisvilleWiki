@@ -1,0 +1,10 @@
+{
+  "name": "Rocksport",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Adrenaline & Movement"
+  },
+  "note": "Jeffersontown. The city's only rope-climbing gym (top-rope and lead). Reopened in 2026 under new climber-owners.",
+  "coords": [38.20918, -85.55436],
+  "coordsSource": "OSM: Rocksport, Plantside Drive, Jeffersontown, Kentucky, 40299"
+}

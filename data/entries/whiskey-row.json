@@ -1,0 +1,14 @@
+{
+  "name": "Whiskey Row",
+  "tags": ["oldest-landmarks", "free", "attractions-and-outings"],
+  "sections": {
+    "attractions-and-outings": "Icons & Green Spaces"
+  },
+  "year": "1850s",
+  "note": "The cast-iron storefronts of West Main, built 1850s-1900s for the bourbon trade",
+  "notes": {
+    "attractions-and-outings": "The W Main St blocks of 1800s cast-iron and bourbon distilleries. Walk it end to end."
+  },
+  "coords": [38.2566, -85.753],
+  "coordsSource": "manual: W Main St 100 block (Whiskey Row)"
+}

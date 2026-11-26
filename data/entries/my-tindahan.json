@@ -1,0 +1,10 @@
+{
+  "name": "My Tindahan",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Filipino",
+  "coords": [38.22343, -85.68275],
+  "coordsSource": "addr: 2240 TAYLORSVILLE RD (shares space with Mixmix Cafe)"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Prova Spirits",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Distilleries"
+  },
+  "note": "Phoenix Hill nano-distillery (opened 2025).",
+  "coords": [38.25039, -85.7357],
+  "coordsSource": "OSM: Prova Spirits, 917, East Liberty Street, Louisville, Jefferson County, Kentucky, 40204, United State"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ditto's",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Thai Wings & The Grill",
+  "dishCategory": "Wings",
+  "price": "$$",
+  "url": "https://dittosgrill.com",
+  "coords": [38.23791, -85.72055],
+  "coordsSource": "OSM: Ditto's Grill, 1114, Bardstown Road, Louisville"
+}

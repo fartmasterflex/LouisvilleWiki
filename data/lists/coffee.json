@@ -1,0 +1,16 @@
+{
+  "title": "Coffee",
+  "emoji": "☕",
+  "colors": [
+    "#00838a",
+    "#ff48b0"
+  ],
+  "description": "Roasters, neighborhood cafes and Yemeni coffeehouses. Where Louisville gets its caffeine.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Roasters and Cafe",
+    "Cafe"
+  ]
+}

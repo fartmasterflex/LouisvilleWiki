@@ -1,0 +1,13 @@
+{
+  "title": "Neighborhoods",
+  "emoji": "🏘️",
+  "colors": [
+    "#00a95c",
+    "#ff48b0"
+  ],
+  "description": "A historical guide to the distinct pockets that make up the city.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": []
+}

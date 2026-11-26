@@ -1,0 +1,10 @@
+{
+  "name": "Arrowhead Disc Golf Course",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Disc Golf Courses"
+  },
+  "note": "Valley Station. 27 wooded holes on private land; request one of the free daily parking passes from the owners first",
+  "coords": [38.07716, -85.90027],
+  "coordsSource": "addr: 7300 SCENIC TRL, LOUISVILLE, KY, 40272"
+}

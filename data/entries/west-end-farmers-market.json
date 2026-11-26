@@ -1,0 +1,10 @@
+{
+  "name": "West End Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "note": "California Park (1600 St. Catherine St). Every other Sunday afternoon, bringing fresh food to the West End. Support this one.",
+  "coords": [38.24027, -85.7819],
+  "coordsSource": "OSM: California Park, 1104, Louisville, Kentucky, 40210"
+}

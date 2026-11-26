@@ -1,0 +1,13 @@
+{
+  "name": "Osaka Japanese Restaurant",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Crescent Hill",
+  "cuisine": "Asian",
+  "dish": "Sushi Rolls",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$$",
+  "url": "",
+  "coords": [38.25457, -85.70955],
+  "coordsSource": "addr: 2039 Frankfort Ave, Louisville, KY 40206"
+}

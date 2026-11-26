@@ -1,0 +1,10 @@
+{
+  "name": "SAR Education Center & Museum",
+  "tags": ["museums-and-galleries"],
+  "sections": {
+    "museums-and-galleries": "The Heavy Hitters"
+  },
+  "note": "Museum Row (809 W Main). American Revolution museum; partial opening July 2026, full opening 2027.",
+  "coords": [38.25742, -85.76334],
+  "coordsSource": "addr: 809 W MAIN ST, LOUISVILLE, KY, 40202"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Come Back Inn",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Italian",
+  "dish": "Italian-American Classics",
+  "dishCategory": "Pasta & Italian",
+  "price": "$$",
+  "url": "",
+  "closed": "2023",
+  "coords": [38.23913, -85.73657],
+  "coordsSource": "addr: 909 Swan St, Louisville, KY 40204"
+}

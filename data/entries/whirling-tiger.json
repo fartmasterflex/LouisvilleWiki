@@ -1,0 +1,11 @@
+{
+  "name": "Whirling Tiger",
+  "tags": ["music-stage-and-screen", "bars-and-late-night"],
+  "sections": {
+    "music-stage-and-screen": "Music Venues",
+    "bars-and-late-night": "Bars"
+  },
+  "note": "Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.",
+  "coords": [38.25681, -85.72685],
+  "coordsSource": "OSM: The Whirling Tiger, 1335, Story Avenue, Clifton, Louisville, Kentucky, 40206"
+}

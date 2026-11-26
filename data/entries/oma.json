@@ -1,0 +1,14 @@
+{
+  "name": "OMA",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Shelby Park",
+  "address": "1116 Logan St",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "14-seat chef's counter tasting menu",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$$",
+  "url": "",
+  "coords": [38.23465, -85.73978],
+  "coordsSource": "addr: 1116 Logan St, Louisville, KY 40204"
+}

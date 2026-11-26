@@ -1,0 +1,9 @@
+{
+  "name": "Fete de Noel",
+  "tags": ["notable-annual-events"],
+  "sections": {},
+  "month": "December",
+  "monthIndex": 12,
+  "when": "Opens the day after Thanksgiving and runs into the first days of January. An outdoor ice rink and holiday market in Paristown.",
+  "rule": "thanksgiving+1"
+}

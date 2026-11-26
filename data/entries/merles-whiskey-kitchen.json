@@ -1,0 +1,15 @@
+{
+  "name": "Merle's Whiskey Kitchen",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Downtown",
+  "cuisine": "Pub & Bar",
+  "dish": "Whiskey Selection & Tacos",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "https://merleswhiskeykitchen.com",
+  "coords": [38.25607, -85.75202],
+  "coordsSource": "addr: 122 W MAIN ST, LOUISVILLE, KY, 40202"
+}

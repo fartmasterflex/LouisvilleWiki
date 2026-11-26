@@ -1,0 +1,11 @@
+{
+  "name": "Shawnee Park",
+  "tags": ["active-louisville", "parks", "free"],
+  "sections": {
+    "active-louisville": "Ball Golf Courses",
+    "parks": "Olmsted Parks"
+  },
+  "note": "One of the oldest parks, on the West End riverfront. Home of the Dirt Bowl summer basketball league.",
+  "coords": [38.26533, -85.82866],
+  "coordsSource": "OSM: Shawnee Park, 4501, Portland, Louisville, Kentucky, 40211"
+}

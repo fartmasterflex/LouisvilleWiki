@@ -1,0 +1,14 @@
+{
+  "name": "Prado 264",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "address": "1514 Bardstown Rd",
+  "cuisine": "International & Mediterranean",
+  "dish": "Italian-Cuban: ropa vieja ravioli & picadillo lasagna",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$$",
+  "url": "",
+  "coords": [38.23165, -85.7085],
+  "coordsSource": "addr: 1514 Bardstown Rd, Louisville, KY 40205"
+}

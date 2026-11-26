@@ -1,0 +1,9 @@
+{
+  "name": "Noble Funk",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "coords": [38.24033, -85.75609],
+  "coordsSource": "addr: 922 S 2ND ST, LOUISVILLE, KY, 40203"
+}

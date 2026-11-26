@@ -1,0 +1,13 @@
+{
+  "name": "Selena's at Willow Lake Tavern",
+  "tags": ["dining-directory", "patio"],
+  "sections": {},
+  "area": "East End",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Creole Cuisine & Outdoor Patio",
+  "dishCategory": "Soul & Southern",
+  "price": "$$",
+  "url": "https://selenasrestaurant.com",
+  "coords": [38.26992, -85.55249],
+  "coordsSource": "OSM: Selena's at Willow Lake Tavern, 10609, La Grange Road, Lakeland, Louisville"
+}

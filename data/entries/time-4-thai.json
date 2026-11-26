@@ -1,0 +1,13 @@
+{
+  "name": "Time 4 Thai",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "cuisine": "Asian",
+  "dish": "Pad Thai & Crispy Garlic Shrimp",
+  "dishCategory": "Noodles, Pho & Ramen",
+  "price": "$$",
+  "url": "https://time4thaiky.com",
+  "coords": [38.25347, -85.70571],
+  "coordsSource": "OSM: Time 4 Thai, Frankfort Avenue, Clifton"
+}

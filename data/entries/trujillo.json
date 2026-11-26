@@ -1,0 +1,14 @@
+{
+  "name": "Trujillo",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Okolona",
+  "address": "4413 St Rita Dr",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Honduran baleadas",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "",
+  "coords": [38.12857, -85.68092],
+  "coordsSource": "addr: 4413 St Rita Dr, Louisville, KY 40219"
+}

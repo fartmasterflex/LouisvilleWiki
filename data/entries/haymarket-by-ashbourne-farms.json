@@ -1,0 +1,10 @@
+{
+  "name": "Haymarket by Ashbourne Farms",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Farm market & cafe on River Rd",
+  "coords": [38.27772, -85.69859],
+  "coordsSource": "addr: 3020 RIVER RD, LOUISVILLE, KY, 40207"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "St. Peter the Apostle Picnic",
+  "tags": ["church-picnics-and-fish-fries", "free"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Johnsontown Rd",
+  "note": "Early June.",
+  "coords": [38.12158, -85.86805],
+  "coordsSource": "addr: 5431 JOHNSONTOWN RD, LOUISVILLE, KY, 40272"
+}

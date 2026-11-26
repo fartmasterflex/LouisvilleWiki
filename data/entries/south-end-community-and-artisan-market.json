@@ -1,0 +1,10 @@
+{
+  "name": "South End Community & Artisan Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Saturday Staples"
+  },
+  "note": "Iroquois Park. Saturday mornings, mid-May through October.",
+  "coords": [38.15996, -85.78098],
+  "coordsSource": "addr: 2120 RUNDILL RD, LOUISVILLE, KY, 40214"
+}

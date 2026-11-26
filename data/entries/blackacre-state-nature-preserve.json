@@ -1,0 +1,10 @@
+{
+  "name": "Blackacre State Nature Preserve",
+  "tags": ["parks", "free"],
+  "sections": {
+    "parks": "Other Notable Parks"
+  },
+  "note": "Historic farm and nature preserve near Jeffersontown, with hiking trails.",
+  "coords": [38.19343, -85.52433],
+  "coordsSource": "addr: 3200 TUCKER STATION RD, LOUISVILLE, KY, 40299"
+}

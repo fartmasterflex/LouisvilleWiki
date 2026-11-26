@@ -1,0 +1,10 @@
+{
+  "name": "Highview Park Disc Golf Course",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Disc Golf Courses"
+  },
+  "note": "Opened 2025. Two wooded loops",
+  "coords": [38.1393, -85.62907],
+  "coordsSource": "OSM: Highview Park, Highview, Louisville, Kentucky, 40228"
+}

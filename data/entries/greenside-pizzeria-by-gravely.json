@@ -1,0 +1,10 @@
+{
+  "name": "Greenside Pizzeria by Gravely",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "E Main at Campbell. Gravely's pizza-and-beer spinoff (Feb 2026).",
+  "coords": [38.25441, -85.73569],
+  "coordsSource": "addr: 901 E MAIN ST, LOUISVILLE, KY, 40206"
+}

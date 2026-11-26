@@ -1,0 +1,10 @@
+{
+  "name": "Lapping Park",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Disc Golf Courses"
+  },
+  "note": "Clarksville",
+  "coords": [38.33882, -85.77219],
+  "coordsSource": "OSM: Lapping Park, Blackiston Village, Clarksville, Clark County, Indiana"
+}

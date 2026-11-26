@@ -1,0 +1,10 @@
+{
+  "name": "Haraz",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Downtown (4th St, by the Brown Hotel) and Highlands (Baxter & Highland). Yemeni coffee, saffron and cardamom drinks, pistachio milk cake.",
+  "coords": [38.24736, -85.75808],
+  "coordsSource": "addr: 655 S 4TH ST, LOUISVILLE, KY, 40202"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lori's Fish Market",
+  "tags": ["dining-directory", "groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "area": "St. Matthews",
+  "cuisine": "Seafood",
+  "dish": "Smoked Salmon & Fish Fry",
+  "dishCategory": "Seafood & Fish",
+  "price": "$$",
+  "url": "https://lorisfish.com/",
+  "coords": [38.25541, -85.6538],
+  "coordsSource": "addr: 3941 CHENOWETH SQ, LOUISVILLE, KY, 40207"
+}

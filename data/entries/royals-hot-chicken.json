@@ -1,0 +1,13 @@
+{
+  "name": "Royals Hot Chicken",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "Chicken",
+  "dish": "Nashville Hot Chicken",
+  "dishCategory": "Hot Chicken & Fried Chicken",
+  "price": "$$",
+  "url": "https://royalshotchicken.com",
+  "coords": [38.25293, -85.73862],
+  "coordsSource": "OSM: Royals Hot Chicken, 736, East Market Street, Louisville"
+}

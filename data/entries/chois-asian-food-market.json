@@ -1,0 +1,9 @@
+{
+  "name": "Choi's Asian Food Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "coords": [38.25881, -85.60385],
+  "coordsSource": "addr: 607 LYNDON LN, LOUISVILLE, KY, 40222"
+}

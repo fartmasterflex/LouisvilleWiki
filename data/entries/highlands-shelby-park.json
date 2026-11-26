@@ -1,0 +1,10 @@
+{
+  "name": "Highlands-Shelby Park",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "note": "Closed Aug 2026 for the Mid City Mall redevelopment; a new branch is planned on the site.",
+  "coords": [38.23479, -85.71771],
+  "coordsSource": "OSM: Mid City Mall, 1250, Bardstown Road, Highlands, Louisville, Kentucky, 40204"
+}

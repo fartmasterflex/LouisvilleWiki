@@ -1,0 +1,17 @@
+{
+  "name": "Lee's Korean Restaurant",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Poplar Level",
+  "cuisine": "Asian",
+  "dish": "Bulgogi & Galbi",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$$",
+  "url": "https://www.facebook.com/LeesKorean/",
+  "year": "1980",
+  "aka": {
+    "oldest-restaurants": "Lee's Korean"
+  },
+  "coords": [38.20276, -85.68302],
+  "coordsSource": "addr: 1941 Bishop Ln, Louisville, KY 40218"
+}

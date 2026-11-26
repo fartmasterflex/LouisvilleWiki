@@ -1,0 +1,17 @@
+{
+  "title": "Groceries & Markets",
+  "emoji": "🧺",
+  "colors": [
+    "#00a95c",
+    "#ff6c2f"
+  ],
+  "description": "Local provisions, international grocers and farmers markets. Shop local whenever you can.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-10-31",
+  "sections": [
+    "Grocers & Specialty Markets",
+    "Farmers Markets: Saturday Staples",
+    "Farmers Markets: Weeknights & Sundays"
+  ]
+}

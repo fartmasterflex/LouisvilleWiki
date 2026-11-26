@@ -1,0 +1,15 @@
+{
+  "name": "Seidenfaden's",
+  "tags": ["oldest-restaurants", "bars-and-late-night", "late"],
+  "sections": {
+    "oldest-restaurants": "Honorable Mentions",
+    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+  },
+  "year": "1921",
+  "note": "Germantown corner bar",
+  "notes": {
+    "bars-and-late-night": "Germantown. Classic neighborhood dive. 4 AM on Fri & Sat."
+  },
+  "coords": [38.23917, -85.73396],
+  "coordsSource": "addr: 1134 E BRECKINRIDGE ST, LOUISVILLE, KY, 40204"
+}

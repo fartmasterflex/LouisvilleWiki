@@ -1,0 +1,15 @@
+{
+  "name": "Four Pegs",
+  "tags": ["dining-directory", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Pub & Bar",
+  "dish": "Smoked Wings & Craft Beer",
+  "dishCategory": "Wings",
+  "price": "$$",
+  "url": "https://fourpegs.com",
+  "coords": [38.22761, -85.73592],
+  "coordsSource": "addr: 1053 GOSS AVE, LOUISVILLE, KY, 40217"
+}

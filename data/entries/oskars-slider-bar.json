@@ -1,0 +1,13 @@
+{
+  "name": "Oskar's Slider Bar",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Poplar Level",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Nordic Sliders",
+  "dishCategory": "Burgers",
+  "price": "$$",
+  "url": "https://oskarssliderbar.com",
+  "coords": [38.20575, -85.7128],
+  "coordsSource": "OSM: Oskar's Slider Bar, 3799, Poplar Level Road, Germantown, Louisville"
+}

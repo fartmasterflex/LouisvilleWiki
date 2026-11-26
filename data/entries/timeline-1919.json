@@ -1,0 +1,11 @@
+{
+  "name": "1919",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "Bowman Field, now Kentucky's oldest civil airport, begins operating.",
+  "order": {
+    "louisville-history-timeline": 402
+  }
+}

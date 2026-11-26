@@ -1,0 +1,14 @@
+{
+  "name": "Dizzy Whizz",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Old Louisville",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "The Whizzburger",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://dizzywhizz.com",
+  "year": "1947",
+  "coords": [38.23721, -85.75756],
+  "coordsSource": "addr: 217 W SAINT CATHERINE ST, LOUISVILLE, KY, 40203"
+}

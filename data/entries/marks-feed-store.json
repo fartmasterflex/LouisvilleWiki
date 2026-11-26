@@ -1,0 +1,13 @@
+{
+  "name": "Mark's Feed Store",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "Barbecue",
+  "dish": "Burgoo & Honey Wings",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$$",
+  "url": "https://marksfeedstore.com",
+  "coords": [38.23149, -85.70854],
+  "coordsSource": "OSM: Mark's Feed Store, 1514, Bardstown Road, Bonnycastle Neighborhood, Highlands, Lo"
+}

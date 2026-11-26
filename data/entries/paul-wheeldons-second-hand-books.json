@@ -1,0 +1,10 @@
+{
+  "name": "Paul Wheeldon's Second Hand Books",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Bookstores"
+  },
+  "note": "Shares a Frankfort Ave shop with Matt Anthony's records",
+  "coords": [38.25352, -85.70114],
+  "coordsSource": "addr: 2354 FRANKFORT AVE, LOUISVILLE, KY, 40206"
+}

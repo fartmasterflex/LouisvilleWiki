@@ -1,0 +1,10 @@
+{
+  "name": "Beulah Church Farmers Market",
+  "tags": ["groceries-and-markets", "free"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "note": "Fern Creek. Year-round: Mondays in season, indoor Saturdays in winter.",
+  "coords": [38.14985, -85.58729],
+  "coordsSource": "addr: 6704 BARDSTOWN RD, LOUISVILLE, KY, 40291"
+}

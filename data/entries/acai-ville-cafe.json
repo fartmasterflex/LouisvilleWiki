@@ -1,0 +1,13 @@
+{
+  "name": "Acai-Ville Cafe",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "West End",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Acai bowls & smoothies at the Norton Sports & Learning Center",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "",
+  "coords": [38.25604, -85.80128],
+  "coordsSource": "addr: 3029 W Muhammad Ali Blvd, Louisville, KY 40212"
+}

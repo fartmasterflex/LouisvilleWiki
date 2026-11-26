@@ -1,0 +1,13 @@
+{
+  "name": "Malone's",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Multiple Locations",
+  "cuisine": "Steakhouse",
+  "dish": "Prime Beef & Lexington Salad",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$",
+  "url": "https://bluegrasshospitality.com/malones",
+  "coords": [38.30812, -85.57595],
+  "coordsSource": "addr: 4370 Summit Plaza Dr, Louisville, KY 40241"
+}

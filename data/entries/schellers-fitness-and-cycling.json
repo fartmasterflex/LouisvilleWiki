@@ -1,0 +1,10 @@
+{
+  "name": "Scheller's Fitness & Cycling",
+  "tags": ["active-louisville"],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "note": "Local bike and fitness chain: Preston Hwy flagship plus a St. Matthews store",
+  "coords": [38.13151, -85.68284],
+  "coordsSource": "addr: 8323 PRESTON HWY, LOUISVILLE, KY, 40219"
+}

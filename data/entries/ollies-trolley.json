@@ -1,0 +1,14 @@
+{
+  "name": "Ollie's Trolley",
+  "tags": ["dining-directory", "oldest-restaurants"],
+  "sections": {},
+  "area": "Old Louisville",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "The Ollie Burger & Fries",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://www.facebook.com/OlliesTrolleyLouisville",
+  "year": "1973",
+  "coords": [38.23887, -85.75811],
+  "coordsSource": "OSM: Ollie's Trolley, 978, South 3rd Street, Louisville, Kentucky, 40203"
+}

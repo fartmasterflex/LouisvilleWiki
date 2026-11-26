@@ -1,0 +1,10 @@
+{
+  "name": "Nachbar",
+  "tags": ["bars-and-late-night", "late"],
+  "sections": {
+    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Germantown. Dark, friendly, great jukebox. 3 PM to 4 AM daily.",
+  "coords": [38.23057, -85.73627],
+  "coordsSource": "addr: 969 CHARLES ST, LOUISVILLE, KY, 40204"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "St. Joes Picnic",
+  "tags": ["notable-annual-events", "free", "church-picnics-and-fish-fries"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Summer Picnics"
+  },
+  "location": "Frankfort Ave",
+  "month": "August",
+  "monthIndex": 8,
+  "when": "Friday evening and Saturday of the second weekend in August, on the lawn at St. Joseph Children's Home in Crescent Hill.",
+  "rule": "nth-sat:8:2",
+  "note": "Early August. The big one. It benefits the St. Joseph Children's Home.",
+  "aka": {
+    "church-picnics-and-fish-fries": "St. Joe's Picnic"
+  },
+  "coords": [38.25481, -85.6903],
+  "coordsSource": "addr: 2823 FRANKFORT AVE, LOUISVILLE, KY, 40206"
+}

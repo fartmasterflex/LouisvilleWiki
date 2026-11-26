@@ -1,0 +1,10 @@
+{
+  "name": "The Well",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Iroquois (5225 New Cut Rd), across from Iroquois Park. Comfy seats and seasonal drinks.",
+  "coords": [38.15977, -85.77834],
+  "coordsSource": "OSM: The Well Coffee Co., 5225, New Cut Road, Kenwood, Louisville, Kentucky, 40214"
+}
