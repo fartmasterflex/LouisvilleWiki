@@ -1,9 +1,10 @@
 {
   "name": "Cherokee Park",
-  "tags": ["active-louisville", "parks", "free", "kids", "cheap-date", "open-mondays"],
+  "tags": ["active-louisville", "parks", "free", "kids", "cheap-date", "open-mondays", "moving-to-louisville"],
   "sections": {
     "active-louisville": "Ball Golf Courses",
-    "parks": "Olmsted Parks"
+    "parks": "Olmsted Parks",
+    "moving-to-louisville": "Your First Weekend"
   },
   "note": "Olmsted's masterpiece. The 2.4-mile scenic loop is mandatory.",
   "coords": [38.23746, -85.69698],

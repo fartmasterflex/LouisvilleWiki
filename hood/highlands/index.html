@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="../../">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Where to eat, drink and go in Highlands, Louisville: 107 spots, with a map and a short walk.">
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#141414">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/hood/highlands/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Louisville Wiki">
+    <meta property="og:title" content="Highlands · The Louisville Wiki">
+    <meta property="og:description" content="Where to eat, drink and go in Highlands, Louisville: 107 spots, with a map and a short walk.">
+    <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/hood/highlands/">
+    <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
+    <title>Highlands · The Louisville Wiki</title>
+
+    <!-- Theme before paint (avoids a light flash for dark-mode folks) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('wikiTheme');
+                if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- Fonts: self-hosted (vendor/fonts) -->
+    <link rel="preload" href="vendor/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+
+    <!-- three.js, self-hosted. Loaded lazily after the page is up (js/three/core.js); the site works without it -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "./vendor/three/three.module.min.js",
+            "three/addons/": "./vendor/three/addons/"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css?v=2026-11-26a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Highlands · The Louisville Wiki","description":"Where to eat, drink and go in Highlands, Louisville: 107 spots, with a map and a short walk.","url":"https://fartmasterflex.github.io/LouisvilleWiki/hood/highlands/","numberOfItems":107,"itemListElement":[{"@type":"ListItem","position":1,"name":"80/20 at Kaelin's"},{"@type":"ListItem","position":2,"name":"Agave & Rye"},{"@type":"ListItem","position":3,"name":"Bambi Bar"},{"@type":"ListItem","position":4,"name":"Banh Mi & Pho Lounge"},{"@type":"ListItem","position":5,"name":"Barret Bar"},{"@type":"ListItem","position":6,"name":"The Black Italian"},{"@type":"ListItem","position":7,"name":"Cafe Lou Lou"},{"@type":"ListItem","position":8,"name":"Cipollini"},{"@type":"ListItem","position":9,"name":"Ditto's"},{"@type":"ListItem","position":10,"name":"Dragon King's Daughter"},{"@type":"ListItem","position":11,"name":"The Eagle"},{"@type":"ListItem","position":12,"name":"El Mundo"},{"@type":"ListItem","position":13,"name":"The Fat Lamb"},{"@type":"ListItem","position":14,"name":"Flanagan's Ale House"},{"@type":"ListItem","position":15,"name":"Gralehaus"},{"@type":"ListItem","position":16,"name":"Havana Rumba"},{"@type":"ListItem","position":17,"name":"Heart & Soy / Roots"},{"@type":"ListItem","position":18,"name":"Highland Morning"},{"@type":"ListItem","position":19,"name":"Holy Grale"},{"@type":"ListItem","position":20,"name":"Hurry for Curry"},{"@type":"ListItem","position":21,"name":"Impellizzeri's Pizza"},{"@type":"ListItem","position":22,"name":"Jack Fry's"},{"@type":"ListItem","position":23,"name":"Kashmir Indian Restaurant"},{"@type":"ListItem","position":24,"name":"Kebab House"},{"@type":"ListItem","position":25,"name":"Kern's Korner"},{"@type":"ListItem","position":26,"name":"koko + rae"},{"@type":"ListItem","position":27,"name":"La Suerte"},{"@type":"ListItem","position":28,"name":"Lucia's Cafecito y Mas"},{"@type":"ListItem","position":29,"name":"M. Peppers"},{"@type":"ListItem","position":30,"name":"Mimi's Ethiopian"},{"@type":"ListItem","position":31,"name":"Mixmix Cafe"},{"@type":"ListItem","position":32,"name":"Molly Malone's"},{"@type":"ListItem","position":33,"name":"Morris' Deli"},{"@type":"ListItem","position":34,"name":"Murray's Creole Pub"},{"@type":"ListItem","position":35,"name":"Noche Mexican BBQ"},{"@type":"ListItem","position":36,"name":"O'Shea's Irish Pub"},{"@type":"ListItem","position":37,"name":"Palermo's"},{"@type":"ListItem","position":38,"name":"Prado 264"},{"@type":"ListItem","position":39,"name":"Queen of Sheba"},{"@type":"ListItem","position":40,"name":"Ramsi's Cafe on the World"},{"@type":"ListItem","position":41,"name":"ROC"},{"@type":"ListItem","position":42,"name":"Sapporo Japanese Grill"},{"@type":"ListItem","position":43,"name":"Seviche A Latin Restaurant"},{"@type":"ListItem","position":44,"name":"Shenanigans"},{"@type":"ListItem","position":45,"name":"Stevens & Stevens Deli"},{"@type":"ListItem","position":46,"name":"Twig and Leaf"},{"@type":"ListItem","position":47,"name":"Uptown Cafe"},{"@type":"ListItem","position":48,"name":"Wheated Pizza"},{"@type":"ListItem","position":49,"name":"Wick's Pizza Parlor"},{"@type":"ListItem","position":50,"name":"Wiltshire Bakery"},{"@type":"ListItem","position":51,"name":"Yi Sushi Omakase"},{"@type":"ListItem","position":52,"name":"Eastern Cemetery"},{"@type":"ListItem","position":53,"name":"Cave Hill Cemetery"},{"@type":"ListItem","position":54,"name":"Cherokee Park"},{"@type":"ListItem","position":55,"name":"Bardstown Road Bicycle Co."},{"@type":"ListItem","position":56,"name":"On Your Left Cycles"},{"@type":"ListItem","position":57,"name":"Parkside Bikes"},{"@type":"ListItem","position":58,"name":"Big Rock Bar & Brew"},{"@type":"ListItem","position":59,"name":"Left Field Lounge"},{"@type":"ListItem","position":60,"name":"Big Bar"},{"@type":"ListItem","position":61,"name":"Chill Bar Highlands"},{"@type":"ListItem","position":62,"name":"Hideaway Saloon"},{"@type":"ListItem","position":63,"name":"The Outlook Inn"},{"@type":"ListItem","position":64,"name":"Highlands Tap Room"},{"@type":"ListItem","position":65,"name":"Insomnia Cookies"},{"@type":"ListItem","position":66,"name":"Waffle House"},{"@type":"ListItem","position":67,"name":"Butcher Cabin Books"},{"@type":"ListItem","position":68,"name":"Carmichael's Bookstore"},{"@type":"ListItem","position":69,"name":"Highlands-Shelby Park"},{"@type":"ListItem","position":70,"name":"Bellarmine University"},{"@type":"ListItem","position":71,"name":"Sullivan University"},{"@type":"ListItem","position":72,"name":"Louisville Presbyterian Theological Seminary"},{"@type":"ListItem","position":73,"name":"Awry"},{"@type":"ListItem","position":74,"name":"St. Agnes Picnic"},{"@type":"ListItem","position":75,"name":"St. Raphael Picnic"},{"@type":"ListItem","position":76,"name":"St. Agnes Fish Fry"},{"@type":"ListItem","position":77,"name":"Safai Coffee"},{"@type":"ListItem","position":78,"name":"Bayt Al Mocha"},{"@type":"ListItem","position":79,"name":"Day's Coffee"},{"@type":"ListItem","position":80,"name":"My Tindahan"},{"@type":"ListItem","position":81,"name":"Bardstown Road Farmers Market"},{"@type":"ListItem","position":82,"name":"Douglass Loop Farmers Market"},{"@type":"ListItem","position":83,"name":"Surface Noise"},{"@type":"ListItem","position":84,"name":"The Bard's Town"},{"@type":"ListItem","position":85,"name":"Commonwealth Theatre Center"},{"@type":"ListItem","position":86,"name":"Tyler Park"},{"@type":"ListItem","position":87,"name":"Willow Park"},{"@type":"ListItem","position":88,"name":"Beargrass Creek State Nature Preserve"},{"@type":"ListItem","position":89,"name":"Big Rock"},{"@type":"ListItem","position":90,"name":"Hogan's Fountain"},{"@type":"ListItem","position":91,"name":"Acorn Apparel"},{"@type":"ListItem","position":92,"name":"Barret Babes"},{"@type":"ListItem","position":93,"name":"Fat Rabbit Thrift & Vintage"},{"@type":"ListItem","position":94,"name":"Hey Tiger"},{"@type":"ListItem","position":95,"name":"The Nitty Gritty"},{"@type":"ListItem","position":96,"name":"Better Days Records"},{"@type":"ListItem","position":97,"name":"Leatherhead"},{"@type":"ListItem","position":98,"name":"The Great Escape"},{"@type":"ListItem","position":99,"name":"Home Skateshop"},{"@type":"ListItem","position":100,"name":"Keith's Hardware"},{"@type":"ListItem","position":101,"name":"Natural Mystic"},{"@type":"ListItem","position":102,"name":"Bellarmine Knights"},{"@type":"ListItem","position":103,"name":"Hunter S. Thompson's Boyhood Home"},{"@type":"ListItem","position":104,"name":"Cave Hill's Famous Graves"},{"@type":"ListItem","position":105,"name":"Daniel Boone Statue"},{"@type":"ListItem","position":106,"name":"Dog Hill (Cherokee Park)"},{"@type":"ListItem","position":107,"name":"Joe Creason Park"}]}</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#content-area">Skip to the wiki</a>
+
+    <!-- HERO: live 3D city + title -->
+    <header id="hero" class="hero">
+        <canvas id="heroCanvas" aria-label="An interactive 3D Louisville skyline"></canvas>
+        <div class="hero-fallback" aria-hidden="true"></div>
+
+        <div class="hero-overlay">
+            <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
+                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                    <span class="t-lou">Louisville</span>
+                    <span class="t-wiki">Wiki</span>
+                </a>
+            </h1>
+        </div>
+
+        <div class="hero-controls">
+            <button type="button" id="neon-switch" title="flip it" aria-label="Neon sign switch" aria-pressed="false">
+                <span id="neon-switch-lever"></span>
+                <span id="neon-switch-dot"></span>
+            </button>
+            <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+        </div>
+
+        <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
+        <div class="hero-keys" role="group" aria-label="Things to click in the skyline">
+            <span class="hk-label">The skyline is clickable. Keyboard shortcuts:</span>
+            <button type="button" data-hero="bridge">Bridge lights</button>
+            <button type="button" data-hero="belle">Toot the Belle</button>
+            <button type="button" data-hero="billboard">Next billboard</button>
+            <button type="button" data-hero="bat">Swing the bat</button>
+            <button type="button" data-hero="horse">The horse</button>
+            <button type="button" data-hero="fleur">Spin the fleur-de-lis</button>
+            <button type="button" data-hero="island">The island</button>
+            <button type="button" data-hero="night">Sun / moon</button>
+        </div>
+    </header>
+
+    <nav class="topnav" aria-label="Main">
+        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
+        <a href="list/dining-directory/" data-tab="dining">Dining</a>
+        <a href="lists/" data-tab="lists">Lists</a>
+        <a href="near/" data-tab="near">Near me</a>
+        <a href="decide/" data-tab="decide">Decide for me</a>
+        <a href="play/" data-tab="play">Play</a>
+        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
+    </nav>
+
+    <div id="app">
+        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li><a href="list/neighborhoods/">Neighborhoods</a></li><li aria-current="page">Highlands</li></ol></nav>
+<header class="riso"><div class="riso-text"><p class="kicker">📍 107 spots</p><h1 class="riso-title">Highlands</h1></div></header><h2 class="group-title">🍽️ Dining Directory</h2><ul class="rows"><li><a href="hood/highlands/#80-20-at-kaelins"><b>80/20 at Kaelin&#39;s</b></a> · Get the Burgers &amp; Milkshakes <small>Highlands</small></li><li><a href="hood/highlands/#agave-and-rye"><b>Agave &amp; Rye</b></a> · Get the The &#39;Swipe Right&#39; Taco <small>Highlands</small></li><li><a href="hood/highlands/#bambi-bar"><b>Bambi Bar</b></a> · Get the The Bambi Burger <small>Highlands</small></li><li><a href="hood/highlands/#banh-mi-and-pho-lounge"><b>Banh Mi &amp; Pho Lounge</b></a> · Get the Banh Mi &amp; Pho <small>Highlands</small></li><li><a href="hood/highlands/#barret-bar"><b>Barret Bar</b></a> · Get the Brisket Quesadilla &amp; Dry Rub Wings <small>Highlands</small></li><li><a href="hood/highlands/#the-black-italian"><b>The Black Italian</b></a> · Get the Creamy Garlic Formaggio Pasta <small>Highlands</small></li><li><a href="hood/highlands/#cafe-lou-lou"><b>Cafe Lou Lou</b></a> · Get the Calzones &amp; Cajun Pizza <small>Highlands</small></li><li><a href="hood/highlands/#cipollini"><b>Cipollini</b></a> · Get the Neighborhood Italian in the old LouVino space <small>Highlands</small></li><li><a href="hood/highlands/#dittos"><b>Ditto&#39;s</b></a> · Get the Thai Wings &amp; The Grill <small>Highlands</small></li><li><a href="hood/highlands/#dragon-kings-daughter"><b>Dragon King&#39;s Daughter</b></a> · Get the Sushi Tacos <small>Highlands</small></li><li><a href="hood/highlands/#the-eagle"><b>The Eagle</b></a> · Get the Fried Chicken &amp; Spoonbread <small>Highlands</small></li><li><a href="hood/highlands/#el-mundo"><b>El Mundo</b></a> · Get the Fish Tacos &amp; Margaritas <small>Highlands</small></li><li><a href="hood/highlands/#the-fat-lamb"><b>The Fat Lamb</b></a> · Get the Lamb Ribs <small>Highlands</small></li><li><a href="hood/highlands/#flanagans-ale-house"><b>Flanagan&#39;s Ale House</b></a> · Get the Pub Grub &amp; Beer <small>Highlands</small></li><li><a href="hood/highlands/#gralehaus"><b>Gralehaus</b></a> · Get the Biscuits &amp; Gravy / Coffee <small>Highlands</small></li><li><a href="hood/highlands/#havana-rumba"><b>Havana Rumba</b></a> · Get the Masas de Puerco &amp; Mojitos <small>Highlands</small></li><li><a href="hood/highlands/#heart-and-soy-roots"><b>Heart &amp; Soy / Roots</b></a> · Get the Vegetarian Street Food &amp; Tofu <small>Highlands</small></li><li><a href="hood/highlands/#highland-morning"><b>Highland Morning</b></a> · Get the Pancakes &amp; Waffles <small>Highlands</small></li><li><a href="hood/highlands/#holy-grale"><b>Holy Grale</b></a> · Get the Rare Beers &amp; The Burger <small>Highlands</small></li><li><a href="hood/highlands/#hurry-for-curry"><b>Hurry for Curry</b></a> · Get the Indian, Nepali &amp; Tibetan: biryani &amp; butter chicken <small>Highlands</small></li><li><a href="hood/highlands/#impellizzeris-pizza"><b>Impellizzeri&#39;s Pizza</b></a> · Get the Louisville-Style Pizza (Thick Crust) <small>Highlands</small></li><li><a href="hood/highlands/#jack-frys"><b>Jack Fry&#39;s</b></a> · Get the Shrimp &amp; Grits &amp; Lamb Chops <small>Highlands</small></li><li><a href="hood/highlands/#kashmir-indian-restaurant"><b>Kashmir Indian Restaurant</b></a> · Get the Butter Chicken <small>Highlands</small></li><li><a href="hood/highlands/#kebab-house"><b>Kebab House</b></a> · Get the Gyros <small>Highlands</small></li><li><a href="hood/highlands/#kerns-korner"><b>Kern&#39;s Korner</b></a> · Get the The Burger (Wait List) <small>Highlands</small></li><li><a href="hood/highlands/#koko-rae"><b>koko + rae</b></a> · Get the Jerk Chicken Bowl &amp; Oxtail <small>Highlands</small></li><li><a href="hood/highlands/#la-suerte"><b>La Suerte</b></a> · Get the Latin Classics <small>Highlands</small></li><li><a href="hood/highlands/#lucias-cafecito-y-mas"><b>Lucia&#39;s Cafecito y Mas</b></a> · Get the Latin coffee &amp; bites <small>Highlands</small></li><li><a href="hood/highlands/#m-peppers"><b>M. Peppers</b></a> · Get the Au Poivre Burger <small>Highlands</small></li><li><a href="hood/highlands/#mimis-ethiopian"><b>Mimi&#39;s Ethiopian</b></a> · Get the Doro wat, kitfo &amp; a traditional coffee ceremony <small>Highlands</small></li><li><a href="hood/highlands/#mixmix-cafe"><b>Mixmix Cafe</b></a> · Get the Filipino cafe: croffles &amp; halo-halo <small>Highlands</small></li><li><a href="hood/highlands/#molly-malones"><b>Molly Malone&#39;s</b></a> · Get the Fish and Chips <small>Highlands</small></li><li><a href="hood/highlands/#morris-deli"><b>Morris&#39; Deli</b></a> · Get the Country Ham Sandwich <small>Highlands</small></li><li><a href="hood/highlands/#murrays-creole-pub"><b>Murray&#39;s Creole Pub</b></a> · Get the British-style pub with Creole cooking from chef Lawrence Weeks <small>Highlands</small></li><li><a href="hood/highlands/#noche-mexican-bbq"><b>Noche Mexican BBQ</b></a> · Get the Mexican BBQ &amp; The Decor <small>Highlands</small></li><li><a href="hood/highlands/#osheas-irish-pub"><b>O&#39;Shea&#39;s Irish Pub</b></a> · Get the Pub Food &amp; Patio <small>Highlands</small></li><li><a href="hood/highlands/#palermos"><b>Palermo&#39;s</b></a> · Get the Red-sauce Italian &amp; giant calzones <small>Highlands</small></li><li><a href="hood/highlands/#prado-264"><b>Prado 264</b></a> · Get the Italian-Cuban: ropa vieja ravioli &amp; picadillo lasagna <small>Highlands</small></li><li><a href="hood/highlands/#queen-of-sheba"><b>Queen of Sheba</b></a> · Get the Ethiopian Platter (Injera) <small>Highlands</small></li><li><a href="hood/highlands/#ramsis-cafe-on-the-world"><b>Ramsi&#39;s Cafe on the World</b></a> · Get the Global Comfort Food (The World) <small>Highlands</small></li><li><a href="hood/highlands/#roc"><b>ROC</b></a> · Get the Fine Italian Dining <small>Highlands</small></li><li><a href="hood/highlands/#sapporo-japanese-grill"><b>Sapporo Japanese Grill</b></a> · Get the Sushi &amp; Teppanyaki <small>Highlands</small></li><li><a href="hood/highlands/#seviche-a-latin-restaurant"><b>Seviche A Latin Restaurant</b></a> · Get the Churrascos de Argentina &amp; Ceviche <small>Highlands</small></li><li><a href="hood/highlands/#shenanigans"><b>Shenanigans</b></a> · Get the Pub Burger &amp; Guinness <small>Highlands</small></li><li><a href="hood/highlands/#stevens-and-stevens-deli"><b>Stevens &amp; Stevens Deli</b></a> · Get the The Woody Allen (Pastrami) <small>Highlands</small></li><li><a href="hood/highlands/#twig-and-leaf"><b>Twig and Leaf</b></a> · Get the Diner Breakfast <small>Highlands</small></li><li><a href="hood/highlands/#uptown-cafe"><b>Uptown Cafe</b></a> · Get the Caesar Salad &amp; Cakes <small>Highlands</small></li><li><a href="hood/highlands/#wheated-pizza"><b>Wheated Pizza</b></a> · Get the Sourdough Pizza (Ditmas Park) <small>Highlands</small></li><li><a href="hood/highlands/#wicks-pizza-parlor"><b>Wick&#39;s Pizza Parlor</b></a> · Get the The Big Wick (Thick Crust) <small>Highlands</small></li><li><a href="hood/highlands/#wiltshire-bakery"><b>Wiltshire Bakery</b></a> · Get the Pastries &amp; Sourdough <small>Highlands</small></li><li><a href="hood/highlands/#yi-sushi-omakase"><b>Yi Sushi Omakase</b></a> · Get the Omakase &amp; Wagyu Roll <small>Highlands</small></li></ul><h2 class="group-title">🏛️ Oldest Landmarks</h2><ul class="rows"><li><a href="hood/highlands/#eastern-cemetery"><b>Eastern Cemetery</b></a> · Notoriously over-buried; abandoned by its owners in 1989 and now kept up by volunteers <small>Highlands</small></li><li><a href="hood/highlands/#cave-hill-cemetery"><b>Cave Hill Cemetery</b></a> · An incredibly beautiful Victorian garden cemetery. <small>Highlands</small></li></ul><h2 class="group-title">🚴 Active Louisville</h2><ul class="rows"><li><a href="hood/highlands/#cherokee-park"><b>Cherokee Park</b></a> · Olmsted&#39;s masterpiece. <small>Highlands</small></li><li><a href="hood/highlands/#bardstown-road-bicycle-co"><b>Bardstown Road Bicycle Co.</b></a> · Highlands shop at 1051 Bardstown Rd for about 30 years. <small>Highlands</small></li><li><a href="hood/highlands/#on-your-left-cycles"><b>On Your Left Cycles</b></a> · Neighborhood bike shop in the Highlands for repairs, parts and new rides. <small>Highlands</small></li><li><a href="hood/highlands/#parkside-bikes"><b>Parkside Bikes</b></a> · Bike shop in the Highlands. <small>Highlands</small></li></ul><h2 class="group-title">🍺 Bars &amp; Late Night</h2><ul class="rows"><li><a href="hood/highlands/#big-rock-bar-and-brew"><b>Big Rock Bar &amp; Brew</b></a> · Highlands bar. <small>Highlands</small></li><li><a href="hood/highlands/#left-field-lounge"><b>Left Field Lounge</b></a> · Highlands bar. <small>Highlands</small></li><li><a href="hood/highlands/#big-bar"><b>Big Bar</b></a> · Highlands. <small>Highlands</small></li><li><a href="hood/highlands/#chill-bar-highlands"><b>Chill Bar Highlands</b></a> · Bardstown Rd. <small>Highlands</small></li><li><a href="hood/highlands/#hideaway-saloon"><b>Hideaway Saloon</b></a> · Highlands. <small>Highlands</small></li><li><a href="hood/highlands/#the-outlook-inn"><b>The Outlook Inn</b></a> · Highlands. <small>Highlands</small></li><li><a href="hood/highlands/#highlands-tap-room"><b>Highlands Tap Room</b></a> · Bardstown Rd. <small>Highlands</small></li><li><a href="hood/highlands/#insomnia-cookies"><b>Insomnia Cookies</b></a> · Baxter Ave &amp; Cardinal Blvd. <small>Highlands</small></li><li><a href="hood/highlands/#waffle-house"><b>Waffle House</b></a> · Bardstown Rd &amp; Crittenden Drive are late-night cultural experiences. <small>Highlands</small></li></ul><h2 class="group-title">📚 Books, Libraries &amp; Schools</h2><ul class="rows"><li><a href="hood/highlands/#butcher-cabin-books"><b>Butcher Cabin Books</b></a> · Small independent bookstore in the Highlands. <small>Highlands</small></li><li><a href="hood/highlands/#carmichaels-bookstore"><b>Carmichael&#39;s Bookstore</b></a> · Louisville’s beloved independent bookstore, on Bardstown Road and Frankfort Ave. <small>Highlands</small></li><li><a href="hood/highlands/#highlands-shelby-park"><b>Highlands-Shelby Park</b></a> · Closed Aug 2026 for the Mid City Mall redevelopment; a new branch is planned on the site. <small>Highlands</small></li><li><a href="hood/highlands/#bellarmine-university"><b>Bellarmine University</b></a> · Catholic university on a hill off Newburg Road. <small>Highlands</small></li><li><a href="hood/highlands/#sullivan-university"><b>Sullivan University</b></a> · Private university known for its culinary and business programs. <small>Highlands</small></li><li><a href="hood/highlands/#louisville-presbyterian-theological-seminary"><b>Louisville Presbyterian Theological Seminary</b></a> · Presbyterian seminary on a wooded campus by Cherokee Park. <small>Highlands</small></li></ul><h2 class="group-title">🥃 Breweries &amp; Distilleries</h2><ul class="rows"><li><a href="hood/highlands/#awry"><b>Awry</b></a> · Craft brewery and taproom. <small>Highlands</small></li></ul><h2 class="group-title">🐟 Church Picnics &amp; Fish Fries</h2><ul class="rows"><li><a href="hood/highlands/#st-agnes-picnic"><b>St. Agnes Picnic</b></a> · Mid July. <small>Newburg Rd</small></li><li><a href="hood/highlands/#st-raphael-picnic"><b>St. Raphael Picnic</b></a> · Mid to late June. <small>Lancashire Ave</small></li><li><a href="hood/highlands/#st-agnes-fish-fry"><b>St. Agnes Fish Fry</b></a> · Lenten Friday fish fry at St. <small>Newburg Rd</small></li></ul><h2 class="group-title">☕ Coffee</h2><ul class="rows"><li><a href="hood/highlands/#safai-coffee"><b>Safai Coffee</b></a> · Highlands (1707 Bardstown Rd) and Logan Street Market. <small>Highlands</small></li><li><a href="hood/highlands/#bayt-al-mocha"><b>Bayt Al Mocha</b></a> · Yemeni coffee from a Detroit-born chain with three Louisville shops. <small>Highlands</small></li><li><a href="hood/highlands/#days-coffee"><b>Day&#39;s Coffee</b></a> · Highlands (1420 Bardstown Rd). <small>Highlands</small></li></ul><h2 class="group-title">🧺 Groceries &amp; Markets</h2><ul class="rows"><li><a href="hood/highlands/#my-tindahan"><b>My Tindahan</b></a> · Filipino <small>Highlands</small></li><li><a href="hood/highlands/#bardstown-road-farmers-market"><b>Bardstown Road Farmers Market</b></a> · Highlands (1722 Bardstown Rd). <small>Highlands</small></li><li><a href="hood/highlands/#douglass-loop-farmers-market"><b>Douglass Loop Farmers Market</b></a> · Belknap (2005 Douglass Blvd). <small>Highlands</small></li></ul><h2 class="group-title">🎸 Music, Stage &amp; Screen</h2><ul class="rows"><li><a href="hood/highlands/#surface-noise"><b>Surface Noise</b></a> · Intimate experimental shows at the record shop <small>Highlands</small></li><li><a href="hood/highlands/#the-bards-town"><b>The Bard&#39;s Town</b></a> · Bardstown Road bar with a small theater upstairs: plays, comedy and cabaret. <small>Highlands</small></li><li><a href="hood/highlands/#commonwealth-theatre-center"><b>Commonwealth Theatre Center</b></a> · Youth theater and school in the Highlands. <small>Highlands</small></li></ul><h2 class="group-title">🌳 Parks</h2><ul class="rows"><li><a href="hood/highlands/#tyler-park"><b>Tyler Park</b></a> · Highlands park with the stone Tyler Park Bridge, an Olmsted-firm landmark. <small>Highlands</small></li><li><a href="hood/highlands/#willow-park"><b>Willow Park</b></a> · A small Olmsted-firm park at the edge of Cherokee Park. <small>Highlands</small></li><li><a href="hood/highlands/#beargrass-creek-state-nature-preserve"><b>Beargrass Creek State Nature Preserve</b></a> · Woods and creek trails tucked behind Joe Creason Park, next to the Louisville Nature Center. <small>Highlands</small></li><li><a href="hood/highlands/#big-rock"><b>Big Rock</b></a> · Cherokee Park. <small>Highlands</small></li><li><a href="hood/highlands/#hogans-fountain"><b>Hogan&#39;s Fountain</b></a> · Cherokee Park. <small>Highlands</small></li></ul><h2 class="group-title">🛍️ Shops &amp; Digging</h2><ul class="rows"><li><a href="hood/highlands/#acorn-apparel"><b>Acorn Apparel</b></a> · Very trendy, curated 90s/Y2K and vintage streetwear. <small>Highlands</small></li><li><a href="hood/highlands/#barret-babes"><b>Barret Babes</b></a> · Inclusive, heavily curated vintage with a highly localized aesthetic. <small>Highlands</small></li><li><a href="hood/highlands/#fat-rabbit-thrift-and-vintage"><b>Fat Rabbit Thrift &amp; Vintage</b></a> · Cheap, chaotic, punk-rock thrift. <small>Highlands</small></li><li><a href="hood/highlands/#hey-tiger"><b>Hey Tiger</b></a> · Eclectic mix of vintage and modern quirky clothes. <small>Highlands</small></li><li><a href="hood/highlands/#the-nitty-gritty"><b>The Nitty Gritty</b></a> · The absolute godfather of Louisville vintage clothing. <small>Highlands</small></li><li><a href="hood/highlands/#better-days-records"><b>Better Days Records</b></a> · Long-running record store on Bardstown Road. <small>Highlands</small></li><li><a href="hood/highlands/#leatherhead"><b>Leatherhead</b></a> · Handmade leather bags and goods. <small>Highlands</small></li><li><a href="hood/highlands/#the-great-escape"><b>The Great Escape</b></a> · Comic books, games and collectibles. <small>Highlands</small></li><li><a href="hood/highlands/#home-skateshop"><b>Home Skateshop</b></a> · Local skate shop on Bardstown Road. <small>Highlands</small></li><li><a href="hood/highlands/#keiths-hardware"><b>Keith&#39;s Hardware</b></a> · Old-school neighborhood hardware store in the Highlands. <small>Highlands</small></li><li><a href="hood/highlands/#natural-mystic"><b>Natural Mystic</b></a> <small>Highlands</small></li></ul><h2 class="group-title">🎳 Sports, Clubs &amp; Activities</h2><ul class="rows"><li><a href="hood/highlands/#bellarmine-knights"><b>Bellarmine Knights</b></a> · Knights Hall <small>Highlands</small></li></ul><h2 class="group-title">🦇 Weird &amp; Wonderful</h2><ul class="rows"><li><a href="hood/highlands/#hunter-s-thompsons-boyhood-home"><b>Hunter S. Thompson&#39;s Boyhood Home</b></a> · 2437 Ransdell Ave, where the inventor of gonzo journalism grew up. <small>Cherokee Triangle</small></li><li><a href="hood/highlands/#cave-hills-famous-graves"><b>Cave Hill&#39;s Famous Graves</b></a> · Colonel Sanders, Muhammad Ali, George Rogers Clark, Pappy Van Winkle and Patty and Mildred Hill, who wrote the &#39;Happy Birthday&#39; tune. <small>Cave Hill</small></li><li><a href="hood/highlands/#daniel-boone-statue"><b>Daniel Boone Statue</b></a> · Enid Yandell&#39;s bronze frontiersman at the Eastern Parkway end of the park, cast in 1906. <small>Cherokee Park</small></li><li><a href="hood/highlands/#dog-hill-cherokee-park"><b>Dog Hill (Cherokee Park)</b></a> · Baringer Hill, better known as Dog Hill, at Alexander Rd and Scenic Loop. <small>Cherokee Park</small></li><li><a href="hood/highlands/#joe-creason-park"><b>Joe Creason Park</b></a> · Across from the Zoo. <small>Trevilian Way</small></li></ul></div></main>
+    </div>
+
+    <footer class="site-footer">
+        <svg class="river" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+            <path class="river-1" d="M0 30 Q 75 10 150 30 T 300 30 T 450 30 T 600 30 T 750 30 T 900 30 T 1050 30 T 1200 30 T 1350 30 V60 H0Z" />
+            <path class="river-2" d="M0 38 Q 75 22 150 38 T 300 38 T 450 38 T 600 38 T 750 38 T 900 38 T 1050 38 T 1200 38 T 1350 38 V60 H0Z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-row">
+                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
+            </div>
+            <div class="footer-row small">
+                <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
+                <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
+                <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
+                <a class="chip-btn" href="lists/">⌂ every list</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ MODALS ============ -->
+
+
+    <!-- Bracket Selector -->
+    <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="selector-header">
+                <h2 id="selectorTitle" class="modal-title">🏆 Bracket Maker</h2>
+                <p class="modal-sub">Pick a category, choose your Sweet 16, battle it out.</p>
+                <select id="bracketCategoryDropdown" class="dropdown-tool"></select>
+                <div class="selector-tools">
+                    <input type="search" id="selectorFilter" class="text-input" placeholder="filter…" autocomplete="off">
+                    <button type="button" class="btn-map" id="randomSixteenBtn">🎲 random 16</button>
+                    <button type="button" class="btn-map" id="clearSixteenBtn">clear</button>
+                </div>
+                <div id="selectorCounter" class="selector-counter">0/16</div>
+            </div>
+            <div id="selectorList" class="selector-list"></div>
+            <div id="makeBracketArea" class="make-bracket" hidden>
+                <button type="button" class="btn-tool" id="generateBracketBtn">Generate Bracket! →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket View -->
+    <div id="bracketModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bracketTitleDisplay" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large bracket-box">
+            <button type="button" class="modal-close light" data-close aria-label="Close">×</button>
+            <div id="bracketCaptureArea" class="bracket-capture-area">
+                <h2 id="bracketTitleDisplay" class="bracket-title">SWEET 16</h2>
+                <div id="bracketView" class="bracket-container"></div>
+                <div class="bracket-foot">generated by The Louisville Wiki ⚜</div>
+            </div>
+            <div id="shareControls" class="share-controls" hidden>
+                <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket of the Month (community vote) -->
+    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box monthly-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
+            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
+            <div id="monthlyMeta" class="mb-meta"></div>
+            <div id="monthlyRounds" class="mb-rounds"></div>
+            <div id="monthlyVote" class="modal-actions" hidden>
+                <label for="monthlyCode" class="field-label">Your vote code:</label>
+                <input id="monthlyCode" class="mb-code" readonly>
+                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- What high school did you go to? (egg) -->
+    <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box hs-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="hsTitle" class="modal-title">What high school did you go to?</h2>
+            <select id="hsSelect" class="dropdown-tool" aria-labelledby="hsTitle"></select>
+        </div>
+    </div>
+    <div id="dorkModal" class="modal" role="dialog" aria-modal="true" aria-label="dork" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box dork-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <p class="dork-word">dork.</p>
+        </div>
+    </div>
+
+
+    <!-- Bingo -->
+    <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box bingo-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="bingoTitle" class="modal-title">🃏 Weird Louisville Bingo</h2>
+            <div class="bingo-letters" aria-hidden="true"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+            <div id="bingoBoard" class="bingo-grid"></div>
+            <div class="bingo-custom">
+                <label for="customBingoInput" class="field-label">Add a custom square:</label>
+                <div class="bingo-input-area">
+                    <input type="text" id="customBingoInput" class="text-input" placeholder="e.g. See the Pope Lick Monster" maxlength="40">
+                    <button type="button" class="btn-tool slim" id="addBingoBtn">Add</button>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="reshuffleBingoBtn">Reshuffle Board</button>
+                <button type="button" class="btn-map" id="clearBingoBtn">Clear Custom</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Board (giscus is injected on first open) -->
+    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
+            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
+            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
+        </div>
+    </div>
+
+    <!-- Hidden Gems -->
+    <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU BEAT CINCINNATI · HERE'S YOUR PRIZE</div>
+            <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
+            <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
+            <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- The Vault (secrets) -->
+    <div id="stickerBookModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="stickerTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="stickerTitle" class="modal-title">🗝️ The Vault</h2>
+            <p class="modal-sub" id="stickerSub">There's more on this site than meets the eye.</p>
+            <div class="sticker-meter"><div class="sticker-meter-fill" id="stickerMeter"></div></div>
+            <div id="stickerGrid" class="sticker-grid"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-map" id="resetSecretsBtn">reset my secrets</button>
+            </div>
+            <p id="vaultWhisper" class="vault-whisper"></p>
+        </div>
+    </div>
+
+
+    <!-- Boat race (3D, with a DOM fallback) -->
+    <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide race-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="raceTitle" class="modal-title">The Great Steamboat Race</h2>
+            <p class="modal-sub" id="raceInstructions">MASH SPACE TO BEAT CINCINNATI!</p>
+            <div id="raceStage" class="race-stage"></div>
+            <div id="raceStatus" class="race-status">READY… SET…</div>
+            <button type="button" id="rowButton" class="btn-tool row-btn">🚢 ROW! ROW! ROW! 🚢</button>
+        </div>
+    </div>
+
+    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
+
+    <nav class="tabbar" aria-label="Main">
+        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
+        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
+        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
+        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
+        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
+    </nav>
+
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+</body>
+
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="../../">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Where to eat, drink and go in Downtown, Louisville: 86 spots, with a map and a short walk.">
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#141414">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/hood/downtown/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Louisville Wiki">
+    <meta property="og:title" content="Downtown · The Louisville Wiki">
+    <meta property="og:description" content="Where to eat, drink and go in Downtown, Louisville: 86 spots, with a map and a short walk.">
+    <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/hood/downtown/">
+    <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
+    <title>Downtown · The Louisville Wiki</title>
+
+    <!-- Theme before paint (avoids a light flash for dark-mode folks) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('wikiTheme');
+                if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- Fonts: self-hosted (vendor/fonts) -->
+    <link rel="preload" href="vendor/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+
+    <!-- three.js, self-hosted. Loaded lazily after the page is up (js/three/core.js); the site works without it -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "./vendor/three/three.module.min.js",
+            "three/addons/": "./vendor/three/addons/"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css?v=2026-11-26a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Downtown · The Louisville Wiki","description":"Where to eat, drink and go in Downtown, Louisville: 86 spots, with a map and a short walk.","url":"https://fartmasterflex.github.io/LouisvilleWiki/hood/downtown/","numberOfItems":86,"itemListElement":[{"@type":"ListItem","position":1,"name":"Abyssinia"},{"@type":"ListItem","position":2,"name":"Brendon's Catch 23"},{"@type":"ListItem","position":3,"name":"Brown Hotel Lobby Bar & Grill"},{"@type":"ListItem","position":4,"name":"Chicken King"},{"@type":"ListItem","position":5,"name":"Classico Pizzeria"},{"@type":"ListItem","position":6,"name":"Doc Crow's"},{"@type":"ListItem","position":7,"name":"Imanka"},{"@type":"ListItem","position":8,"name":"Jeff Ruby's Steakhouse"},{"@type":"ListItem","position":9,"name":"Merle's Whiskey Kitchen"},{"@type":"ListItem","position":10,"name":"Old Spaghetti Factory"},{"@type":"ListItem","position":11,"name":"Porch Kitchen & Bar"},{"@type":"ListItem","position":12,"name":"Proof on Main"},{"@type":"ListItem","position":13,"name":"Repeal Oak-Fired Steakhouse"},{"@type":"ListItem","position":14,"name":"Safier Mediterranean Deli"},{"@type":"ListItem","position":15,"name":"Secret Recipe"},{"@type":"ListItem","position":16,"name":"Sidebar at Whiskey Row"},{"@type":"ListItem","position":17,"name":"Swizzle Dinner & Drinks"},{"@type":"ListItem","position":18,"name":"Troll Pub Under the Bridge"},{"@type":"ListItem","position":19,"name":"Vincenzo's"},{"@type":"ListItem","position":20,"name":"Wild Swann"},{"@type":"ListItem","position":21,"name":"English Grill at the Brown Hotel"},{"@type":"ListItem","position":22,"name":"First Public Cemetery"},{"@type":"ListItem","position":23,"name":"Christ Church Cathedral"},{"@type":"ListItem","position":24,"name":"Bank of Louisville"},{"@type":"ListItem","position":25,"name":"Louisville Metro Hall"},{"@type":"ListItem","position":26,"name":"Whiskey Row"},{"@type":"ListItem","position":27,"name":"Cathedral of the Assumption"},{"@type":"ListItem","position":28,"name":"Brennan House"},{"@type":"ListItem","position":29,"name":"Louisville City Hall"},{"@type":"ListItem","position":30,"name":"Louisville Slugger Museum & Factory"},{"@type":"ListItem","position":31,"name":"Union Station"},{"@type":"ListItem","position":32,"name":"The Seelbach"},{"@type":"ListItem","position":33,"name":"Louisville Free Public Library"},{"@type":"ListItem","position":34,"name":"Western Branch Library"},{"@type":"ListItem","position":35,"name":"Belle of Louisville"},{"@type":"ListItem","position":36,"name":"The Brown Hotel"},{"@type":"ListItem","position":37,"name":"The Palace Theatre"},{"@type":"ListItem","position":38,"name":"The Pendennis Clubhouse"},{"@type":"ListItem","position":39,"name":"Louisville Slugger Field"},{"@type":"ListItem","position":40,"name":"Third Street Dive"},{"@type":"ListItem","position":41,"name":"LFPL Main Branch"},{"@type":"ListItem","position":42,"name":"Western"},{"@type":"ListItem","position":43,"name":"Jefferson Community & Technical College"},{"@type":"ListItem","position":44,"name":"Spalding University"},{"@type":"ListItem","position":45,"name":"Evan Williams Bourbon Experience"},{"@type":"ListItem","position":46,"name":"Kentucky Peerless Distilling"},{"@type":"ListItem","position":47,"name":"Michter's Fort Nelson Distillery"},{"@type":"ListItem","position":48,"name":"Old Forester Distillery"},{"@type":"ListItem","position":49,"name":"Country Boy Brewing Taproom"},{"@type":"ListItem","position":50,"name":"St. Augustine Fish Fry"},{"@type":"ListItem","position":51,"name":"Blackbeard"},{"@type":"ListItem","position":52,"name":"Haraz"},{"@type":"ListItem","position":53,"name":"Falls of the Ohio State Park"},{"@type":"ListItem","position":54,"name":"Gray Street Farmers Market"},{"@type":"ListItem","position":55,"name":"Frazier History Museum"},{"@type":"ListItem","position":56,"name":"Kentucky Science Center"},{"@type":"ListItem","position":57,"name":"KMAC Museum"},{"@type":"ListItem","position":58,"name":"Muhammad Ali Center"},{"@type":"ListItem","position":59,"name":"Roots 101 African American Museum"},{"@type":"ListItem","position":60,"name":"SAR Education Center & Museum"},{"@type":"ListItem","position":61,"name":"21c Museum Hotel"},{"@type":"ListItem","position":62,"name":"KFC Yum! Center"},{"@type":"ListItem","position":63,"name":"Louisville Palace Theatre"},{"@type":"ListItem","position":64,"name":"Mercury Ballroom"},{"@type":"ListItem","position":65,"name":"Stevie Ray's Blues Bar"},{"@type":"ListItem","position":66,"name":"Actors Theatre of Louisville"},{"@type":"ListItem","position":67,"name":"The Brown Theatre"},{"@type":"ListItem","position":68,"name":"Bunbury Theatre"},{"@type":"ListItem","position":69,"name":"KY Center for the Performing Arts"},{"@type":"ListItem","position":70,"name":"KY Opera"},{"@type":"ListItem","position":71,"name":"The Louisville Ballet"},{"@type":"ListItem","position":72,"name":"Louisville Comedy Club"},{"@type":"ListItem","position":73,"name":"Louisville Orchestra"},{"@type":"ListItem","position":74,"name":"Pandora Productions"},{"@type":"ListItem","position":75,"name":"Stage One"},{"@type":"ListItem","position":76,"name":"Baxter Square"},{"@type":"ListItem","position":77,"name":"Caufield's Novelty"},{"@type":"ListItem","position":78,"name":"Louisville Cardinals Basketball"},{"@type":"ListItem","position":79,"name":"Louisville Cardinals Women's Basketball"},{"@type":"ListItem","position":80,"name":"Columbia Gym"},{"@type":"ListItem","position":81,"name":"Louisville TKO Boxing"},{"@type":"ListItem","position":82,"name":"Metro Health Harm Reduction"},{"@type":"ListItem","position":83,"name":"Caufield's Vampire Bat"},{"@type":"ListItem","position":84,"name":"The World's Largest Bat"},{"@type":"ListItem","position":85,"name":"Lincoln Memorial at Waterfront Park"},{"@type":"ListItem","position":86,"name":"Big Four Bridge at Sunset"}]}</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#content-area">Skip to the wiki</a>
+
+    <!-- HERO: live 3D city + title -->
+    <header id="hero" class="hero">
+        <canvas id="heroCanvas" aria-label="An interactive 3D Louisville skyline"></canvas>
+        <div class="hero-fallback" aria-hidden="true"></div>
+
+        <div class="hero-overlay">
+            <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
+                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                    <span class="t-lou">Louisville</span>
+                    <span class="t-wiki">Wiki</span>
+                </a>
+            </h1>
+        </div>
+
+        <div class="hero-controls">
+            <button type="button" id="neon-switch" title="flip it" aria-label="Neon sign switch" aria-pressed="false">
+                <span id="neon-switch-lever"></span>
+                <span id="neon-switch-dot"></span>
+            </button>
+            <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+        </div>
+
+        <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
+        <div class="hero-keys" role="group" aria-label="Things to click in the skyline">
+            <span class="hk-label">The skyline is clickable. Keyboard shortcuts:</span>
+            <button type="button" data-hero="bridge">Bridge lights</button>
+            <button type="button" data-hero="belle">Toot the Belle</button>
+            <button type="button" data-hero="billboard">Next billboard</button>
+            <button type="button" data-hero="bat">Swing the bat</button>
+            <button type="button" data-hero="horse">The horse</button>
+            <button type="button" data-hero="fleur">Spin the fleur-de-lis</button>
+            <button type="button" data-hero="island">The island</button>
+            <button type="button" data-hero="night">Sun / moon</button>
+        </div>
+    </header>
+
+    <nav class="topnav" aria-label="Main">
+        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
+        <a href="list/dining-directory/" data-tab="dining">Dining</a>
+        <a href="lists/" data-tab="lists">Lists</a>
+        <a href="near/" data-tab="near">Near me</a>
+        <a href="decide/" data-tab="decide">Decide for me</a>
+        <a href="play/" data-tab="play">Play</a>
+        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
+    </nav>
+
+    <div id="app">
+        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li><a href="list/neighborhoods/">Neighborhoods</a></li><li aria-current="page">Downtown</li></ol></nav>
+<header class="riso"><div class="riso-text"><p class="kicker">📍 86 spots</p><h1 class="riso-title">Downtown</h1></div></header><h2 class="group-title">🍽️ Dining Directory</h2><ul class="rows"><li><a href="hood/downtown/#abyssinia"><b>Abyssinia</b></a> · Get the Doro Wot &amp; Veggie Combo (Injera) <small>Downtown</small></li><li><a href="hood/downtown/#brendons-catch-23"><b>Brendon&#39;s Catch 23</b></a> · Get the Seafood &amp; Steaks <small>Downtown</small></li><li><a href="hood/downtown/#brown-hotel-lobby-bar-and-grill"><b>Brown Hotel Lobby Bar &amp; Grill</b></a> · Get the The &#39;Original&#39; Hot Brown <small>Downtown</small></li><li><a href="hood/downtown/#chicken-king"><b>Chicken King</b></a> · Get the Spicy Chicken (Gold Sauce) <small>Downtown</small></li><li><a href="hood/downtown/#classico-pizzeria"><b>Classico Pizzeria</b></a> · Get the Argentine-style fugazzeta &amp; slices across from Slugger Field (400 E Main) <small>Downtown</small></li><li><a href="hood/downtown/#doc-crows"><b>Doc Crow&#39;s</b></a> · Get the Smokehouse BBQ &amp; Oysters <small>Downtown</small></li><li><a href="hood/downtown/#imanka"><b>Imanka</b></a> · Get the Somali chicken suqaar &amp; goat with rice, inside the International Mall <small>Downtown</small></li><li><a href="hood/downtown/#jeff-rubys-steakhouse"><b>Jeff Ruby&#39;s Steakhouse</b></a> · Get the The Collinsworth Steak &amp; Sushi <small>Downtown</small></li><li><a href="hood/downtown/#merles-whiskey-kitchen"><b>Merle&#39;s Whiskey Kitchen</b></a> · Get the Whiskey Selection &amp; Tacos <small>Downtown</small></li><li><a href="hood/downtown/#old-spaghetti-factory"><b>Old Spaghetti Factory</b></a> · Get the Mizithra Cheese &amp; Browned Butter Pasta <small>Downtown</small></li><li><a href="hood/downtown/#porch-kitchen-and-bar"><b>Porch Kitchen &amp; Bar</b></a> · Get the Southern Comfort Food &amp; Fried Chicken <small>Downtown</small></li><li><a href="hood/downtown/#proof-on-main"><b>Proof on Main</b></a> · Get the Bison Burger &amp; Charred Octopus <small>Downtown</small></li><li><a href="hood/downtown/#repeal-oak-fired-steakhouse"><b>Repeal Oak-Fired Steakhouse</b></a> · Get the Oak-Fired Steaks <small>Downtown</small></li><li><a href="hood/downtown/#safier-mediterranean-deli"><b>Safier Mediterranean Deli</b></a> · Get the Shawarma &amp; Hummus <small>Downtown</small></li><li><a href="hood/downtown/#secret-recipe"><b>Secret Recipe</b></a> · Get the Macarons, cakes &amp; cinnamon rolls (438 W Market) <small>Downtown</small></li><li><a href="hood/downtown/#sidebar-at-whiskey-row"><b>Sidebar at Whiskey Row</b></a> · Get the Gourmet Burgers &amp; Bourbon <small>Downtown</small></li><li><a href="hood/downtown/#swizzle-dinner-and-drinks"><b>Swizzle Dinner &amp; Drinks</b></a> · Get the Revolving View &amp; Pork Chops <small>Downtown</small></li><li><a href="hood/downtown/#troll-pub-under-the-bridge"><b>Troll Pub Under the Bridge</b></a> · Get the Beer Cheese &amp; &#39;Louie the Troll&#39; statue <small>Downtown</small></li><li><a href="hood/downtown/#vincenzos"><b>Vincenzo&#39;s</b></a> · Get the Fine Italian Dining <small>Downtown</small></li><li><a href="hood/downtown/#wild-swann"><b>Wild Swann</b></a> · Get the Steak Frites &amp; Burger <small>Downtown</small></li></ul><h2 class="group-title">🥘 Oldest Restaurants</h2><ul class="rows"><li><a href="hood/downtown/#english-grill-at-the-brown-hotel"><b>English Grill at the Brown Hotel</b></a> · The Brown Hotel’s wood-paneled dining room. <small>Downtown</small></li></ul><h2 class="group-title">🏛️ Oldest Landmarks</h2><ul class="rows"><li><a href="hood/downtown/#first-public-cemetery"><b>First Public Cemetery</b></a> · Jefferson St between 11th and 12th, now Baxter Square <small>Downtown</small></li><li><a href="hood/downtown/#christ-church-cathedral"><b>Christ Church Cathedral</b></a> · Oldest church in Louisville <small>Downtown</small></li><li><a href="hood/downtown/#bank-of-louisville"><b>Bank of Louisville</b></a> · Now the Actors Theatre lobby <small>Downtown</small></li><li><a href="hood/downtown/#louisville-metro-hall"><b>Louisville Metro Hall</b></a> · The old Jefferson County Courthouse, Greek Revival, now home to the mayor’s office and Metro government. <small>Downtown</small></li><li><a href="hood/downtown/#whiskey-row"><b>Whiskey Row</b></a> · The cast-iron storefronts of West Main, built 1850s-1900s for the bourbon trade <small>Downtown</small></li><li><a href="hood/downtown/#cathedral-of-the-assumption"><b>Cathedral of the Assumption</b></a> · One of the oldest Catholic cathedrals in continuous use in the US <small>Downtown</small></li><li><a href="hood/downtown/#brennan-house"><b>Brennan House</b></a> · Downtown Italianate townhouse with its original furnishings <small>Downtown</small></li><li><a href="hood/downtown/#louisville-city-hall"><b>Louisville City Hall</b></a> · The limestone city hall with the clock tower at Sixth and Jefferson, finished in 1873. <small>Downtown</small></li><li><a href="hood/downtown/#louisville-slugger-museum-and-factory"><b>Louisville Slugger Museum &amp; Factory</b></a> · First bat in 1884; the museum opened in 1996 <small>Downtown</small></li><li><a href="hood/downtown/#union-station"><b>Union Station</b></a> · The 1891 Romanesque train station on Broadway. <small>Downtown</small></li><li><a href="hood/downtown/#the-seelbach"><b>The Seelbach</b></a> · The 1905 Beaux-Arts hotel on Fourth Street, and the hotel F. <small>Downtown</small></li><li><a href="hood/downtown/#louisville-free-public-library"><b>Louisville Free Public Library</b></a> · Main Branch <small>Downtown</small></li><li><a href="hood/downtown/#western-branch-library"><b>Western Branch Library</b></a> · First US library run by and for Black patrons <small>Downtown</small></li><li><a href="hood/downtown/#belle-of-louisville"><b>Belle of Louisville</b></a> · Oldest operating Mississippi-style steamboat <small>Downtown</small></li><li><a href="hood/downtown/#the-brown-hotel"><b>The Brown Hotel</b></a> · Birthplace of the &#39;Hot Brown&#39; (1926) <small>Downtown</small></li><li><a href="hood/downtown/#the-palace-theatre"><b>The Palace Theatre</b></a> · The 1928 Spanish Baroque movie palace on Fourth Street, with a ceiling of faces and a sky of stars. <small>Downtown</small></li><li><a href="hood/downtown/#the-pendennis-clubhouse"><b>The Pendennis Clubhouse</b></a> · Private club downtown, and the place Louisville says the Old Fashioned was first mixed. <small>Downtown</small></li></ul><h2 class="group-title">🎡 Attractions &amp; Outings</h2><ul class="rows"><li><a href="hood/downtown/#louisville-slugger-field"><b>Louisville Slugger Field</b></a> · Home of the Bats. <small>Downtown</small></li></ul><h2 class="group-title">🍺 Bars &amp; Late Night</h2><ul class="rows"><li><a href="hood/downtown/#third-street-dive"><b>Third Street Dive</b></a> · Downtown. <small>Downtown</small></li></ul><h2 class="group-title">📚 Books, Libraries &amp; Schools</h2><ul class="rows"><li><a href="hood/downtown/#lfpl-main-branch"><b>LFPL Main Branch</b></a> · The main library on York Street, a 1908 Carnegie building plus a big modern wing. <small>Downtown</small></li><li><a href="hood/downtown/#western"><b>Western</b></a> · The Western Branch, opened in 1905 as the first public library in the country run by and for Black residents. <small>Downtown</small></li><li><a href="hood/downtown/#jefferson-community-and-technical-college"><b>Jefferson Community &amp; Technical College</b></a> · Jefferson County’s community college, with its main campus downtown. <small>Downtown</small></li><li><a href="hood/downtown/#spalding-university"><b>Spalding University</b></a> · Small university downtown, around the old Tompkins-Buchanan-Rankin mansion. <small>Downtown</small></li></ul><h2 class="group-title">🥃 Breweries &amp; Distilleries</h2><ul class="rows"><li><a href="hood/downtown/#evan-williams-bourbon-experience"><b>Evan Williams Bourbon Experience</b></a> · Whiskey Row. <small>Downtown</small></li><li><a href="hood/downtown/#kentucky-peerless-distilling"><b>Kentucky Peerless Distilling</b></a> · Downtown (120 N 10th St). <small>Downtown</small></li><li><a href="hood/downtown/#michters-fort-nelson-distillery"><b>Michter&#39;s Fort Nelson Distillery</b></a> · Whiskey Row. <small>Downtown</small></li><li><a href="hood/downtown/#old-forester-distillery"><b>Old Forester Distillery</b></a> · Whiskey Row. <small>Downtown</small></li><li><a href="hood/downtown/#country-boy-brewing-taproom"><b>Country Boy Brewing Taproom</b></a> · In Falls City Market at the Omni. <small>Downtown</small></li></ul><h2 class="group-title">🐟 Church Picnics &amp; Fish Fries</h2><ul class="rows"><li><a href="hood/downtown/#st-augustine-fish-fry"><b>St. Augustine Fish Fry</b></a> · Lenten Friday fish fry at St. <small>W Broadway</small></li></ul><h2 class="group-title">☕ Coffee</h2><ul class="rows"><li><a href="hood/downtown/#blackbeard"><b>Blackbeard</b></a> · Downtown (718 W Main, Museum Row). <small>Downtown</small></li><li><a href="hood/downtown/#haraz"><b>Haraz</b></a> · Downtown (4th St, by the Brown Hotel) and Highlands (Baxter &amp; Highland). <small>Downtown</small></li></ul><h2 class="group-title">🚗 Day Trips</h2><ul class="rows"><li><a href="hood/downtown/#falls-of-the-ohio-state-park"><b>Falls of the Ohio State Park</b></a> · Clarksville, IN — 10 min. <small>Downtown</small></li></ul><h2 class="group-title">🧺 Groceries &amp; Markets</h2><ul class="rows"><li><a href="hood/downtown/#gray-street-farmers-market"><b>Gray Street Farmers Market</b></a> · Downtown medical campus. <small>Downtown</small></li></ul><h2 class="group-title">🖼️ Museums &amp; Galleries</h2><ul class="rows"><li><a href="hood/downtown/#frazier-history-museum"><b>Frazier History Museum</b></a> · The official starting point of the Bourbon Trail. <small>Downtown</small></li><li><a href="hood/downtown/#kentucky-science-center"><b>Kentucky Science Center</b></a> · Great for kids, but the 4-story theater is great for everyone. <small>Downtown</small></li><li><a href="hood/downtown/#kmac-museum"><b>KMAC Museum</b></a> · Contemporary art focusing on craft and material. <small>Downtown</small></li><li><a href="hood/downtown/#muhammad-ali-center"><b>Muhammad Ali Center</b></a> · A spectacular, multi-story interactive museum dedicated to the Greatest. <small>Downtown</small></li><li><a href="hood/downtown/#roots-101-african-american-museum"><b>Roots 101 African American Museum</b></a> · Dedicated to telling the story of the African American journey from Africa to Kentucky. <small>Downtown</small></li><li><a href="hood/downtown/#sar-education-center-and-museum"><b>SAR Education Center &amp; Museum</b></a> · Museum Row (809 W Main). <small>Downtown</small></li><li><a href="hood/downtown/#21c-museum-hotel"><b>21c Museum Hotel</b></a> · A free, 24/7 contemporary art museum disguised as a boutique hotel. <small>Downtown</small></li></ul><h2 class="group-title">🎸 Music, Stage &amp; Screen</h2><ul class="rows"><li><a href="hood/downtown/#kfc-yum-center"><b>KFC Yum! Center</b></a> · Downtown arena: UofL basketball and the big touring shows. <small>Downtown</small></li><li><a href="hood/downtown/#louisville-palace-theatre"><b>Louisville Palace Theatre</b></a> · The 1928 movie palace, now one of the best rooms in town for a concert. <small>Downtown</small></li><li><a href="hood/downtown/#mercury-ballroom"><b>Mercury Ballroom</b></a> · Concert hall on Fourth Street, a stop for touring bands. <small>Downtown</small></li><li><a href="hood/downtown/#stevie-rays-blues-bar"><b>Stevie Ray&#39;s Blues Bar</b></a> · Downtown blues bar with live music most nights. <small>Downtown</small></li><li><a href="hood/downtown/#actors-theatre-of-louisville"><b>Actors Theatre of Louisville</b></a> · The season runs from September into spring, on Main St downtown. A Christmas Carol is the holiday tradition. <small>Downtown</small></li><li><a href="hood/downtown/#the-brown-theatre"><b>The Brown Theatre</b></a> · The 1925 theater next to the Brown Hotel, now the W. <small>Downtown</small></li><li><a href="hood/downtown/#bunbury-theatre"><b>Bunbury Theatre</b></a> · Professional theater company downtown. <small>Downtown</small></li><li><a href="hood/downtown/#ky-center-for-the-performing-arts"><b>KY Center for the Performing Arts</b></a> · Main Street arts center: Broadway tours, the Louisville Orchestra, ballet and opera. <small>Downtown</small></li><li><a href="hood/downtown/#ky-opera"><b>KY Opera</b></a> · Kentucky Opera, the state’s professional opera company. <small>Downtown</small></li><li><a href="hood/downtown/#the-louisville-ballet"><b>The Louisville Ballet</b></a> · The city’s professional ballet. <small>Downtown</small></li><li><a href="hood/downtown/#louisville-comedy-club"><b>Louisville Comedy Club</b></a> · Comedy club downtown: touring headliners and open mics. <small>Downtown</small></li><li><a href="hood/downtown/#louisville-orchestra"><b>Louisville Orchestra</b></a> · At the Kentucky Center&#39;s Whitney Hall <small>Downtown</small></li><li><a href="hood/downtown/#pandora-productions"><b>Pandora Productions</b></a> · LGBTQ+ theatre at the Henry Clay <small>Downtown</small></li><li><a href="hood/downtown/#stage-one"><b>Stage One</b></a> · Professional theater for kids and families. <small>Downtown</small></li></ul><h2 class="group-title">🌳 Parks</h2><ul class="rows"><li><a href="hood/downtown/#baxter-square"><b>Baxter Square</b></a> · Small Olmsted-firm park downtown. <small>Downtown</small></li></ul><h2 class="group-title">🛍️ Shops &amp; Digging</h2><ul class="rows"><li><a href="hood/downtown/#caufields-novelty"><b>Caufield&#39;s Novelty</b></a> · The Halloween and costume shop downtown with the giant vampire bat on the building. <small>Downtown</small></li></ul><h2 class="group-title">🎳 Sports, Clubs &amp; Activities</h2><ul class="rows"><li><a href="hood/downtown/#louisville-cardinals-basketball"><b>Louisville Cardinals Basketball</b></a> · KFC Yum! <small>Downtown</small></li><li><a href="hood/downtown/#louisville-cardinals-womens-basketball"><b>Louisville Cardinals Women&#39;s Basketball</b></a> · KFC Yum! <small>Downtown</small></li><li><a href="hood/downtown/#columbia-gym"><b>Columbia Gym</b></a> · Where 12-year-old Cassius Clay first learned to box. <small>Downtown</small></li><li><a href="hood/downtown/#louisville-tko-boxing"><b>Louisville TKO Boxing</b></a> · Youth boxing nonprofit on E Breckinridge St. <small>Downtown</small></li><li><a href="hood/downtown/#metro-health-harm-reduction"><b>Metro Health Harm Reduction</b></a> · Community health, overdose prevention, and harm reduction resources. <small>Downtown</small></li></ul><h2 class="group-title">🦇 Weird &amp; Wonderful</h2><ul class="rows"><li><a href="hood/downtown/#caufields-vampire-bat"><b>Caufield&#39;s Vampire Bat</b></a> · A 36-foot bat (the flying kind) clinging to Caufield&#39;s Novelty at 10th &amp; Main. <small>Downtown</small></li><li><a href="hood/downtown/#the-worlds-largest-bat"><b>The World&#39;s Largest Bat</b></a> · The 120-foot steel Slugger leaning on the Louisville Slugger Museum on Main St. <small>Downtown</small></li><li><a href="hood/downtown/#lincoln-memorial-at-waterfront-park"><b>Lincoln Memorial at Waterfront Park</b></a> · A larger-than-life Lincoln on a rock, looking out at the river, by Louisville sculptor Ed Hamilton (2009). <small>Waterfront</small></li><li><a href="hood/downtown/#big-four-bridge-at-sunset"><b>Big Four Bridge at Sunset</b></a> · Walk out over the Ohio for golden hour, then stay for the LED light show on the bridge after dark. <small>Waterfront</small></li></ul></div></main>
+    </div>
+
+    <footer class="site-footer">
+        <svg class="river" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+            <path class="river-1" d="M0 30 Q 75 10 150 30 T 300 30 T 450 30 T 600 30 T 750 30 T 900 30 T 1050 30 T 1200 30 T 1350 30 V60 H0Z" />
+            <path class="river-2" d="M0 38 Q 75 22 150 38 T 300 38 T 450 38 T 600 38 T 750 38 T 900 38 T 1050 38 T 1200 38 T 1350 38 V60 H0Z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-row">
+                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
+            </div>
+            <div class="footer-row small">
+                <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
+                <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
+                <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
+                <a class="chip-btn" href="lists/">⌂ every list</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ MODALS ============ -->
+
+
+    <!-- Bracket Selector -->
+    <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="selector-header">
+                <h2 id="selectorTitle" class="modal-title">🏆 Bracket Maker</h2>
+                <p class="modal-sub">Pick a category, choose your Sweet 16, battle it out.</p>
+                <select id="bracketCategoryDropdown" class="dropdown-tool"></select>
+                <div class="selector-tools">
+                    <input type="search" id="selectorFilter" class="text-input" placeholder="filter…" autocomplete="off">
+                    <button type="button" class="btn-map" id="randomSixteenBtn">🎲 random 16</button>
+                    <button type="button" class="btn-map" id="clearSixteenBtn">clear</button>
+                </div>
+                <div id="selectorCounter" class="selector-counter">0/16</div>
+            </div>
+            <div id="selectorList" class="selector-list"></div>
+            <div id="makeBracketArea" class="make-bracket" hidden>
+                <button type="button" class="btn-tool" id="generateBracketBtn">Generate Bracket! →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket View -->
+    <div id="bracketModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bracketTitleDisplay" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large bracket-box">
+            <button type="button" class="modal-close light" data-close aria-label="Close">×</button>
+            <div id="bracketCaptureArea" class="bracket-capture-area">
+                <h2 id="bracketTitleDisplay" class="bracket-title">SWEET 16</h2>
+                <div id="bracketView" class="bracket-container"></div>
+                <div class="bracket-foot">generated by The Louisville Wiki ⚜</div>
+            </div>
+            <div id="shareControls" class="share-controls" hidden>
+                <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket of the Month (community vote) -->
+    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box monthly-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
+            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
+            <div id="monthlyMeta" class="mb-meta"></div>
+            <div id="monthlyRounds" class="mb-rounds"></div>
+            <div id="monthlyVote" class="modal-actions" hidden>
+                <label for="monthlyCode" class="field-label">Your vote code:</label>
+                <input id="monthlyCode" class="mb-code" readonly>
+                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- What high school did you go to? (egg) -->
+    <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box hs-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="hsTitle" class="modal-title">What high school did you go to?</h2>
+            <select id="hsSelect" class="dropdown-tool" aria-labelledby="hsTitle"></select>
+        </div>
+    </div>
+    <div id="dorkModal" class="modal" role="dialog" aria-modal="true" aria-label="dork" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box dork-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <p class="dork-word">dork.</p>
+        </div>
+    </div>
+
+
+    <!-- Bingo -->
+    <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box bingo-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="bingoTitle" class="modal-title">🃏 Weird Louisville Bingo</h2>
+            <div class="bingo-letters" aria-hidden="true"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+            <div id="bingoBoard" class="bingo-grid"></div>
+            <div class="bingo-custom">
+                <label for="customBingoInput" class="field-label">Add a custom square:</label>
+                <div class="bingo-input-area">
+                    <input type="text" id="customBingoInput" class="text-input" placeholder="e.g. See the Pope Lick Monster" maxlength="40">
+                    <button type="button" class="btn-tool slim" id="addBingoBtn">Add</button>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="reshuffleBingoBtn">Reshuffle Board</button>
+                <button type="button" class="btn-map" id="clearBingoBtn">Clear Custom</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Board (giscus is injected on first open) -->
+    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
+            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
+            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
+        </div>
+    </div>
+
+    <!-- Hidden Gems -->
+    <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU BEAT CINCINNATI · HERE'S YOUR PRIZE</div>
+            <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
+            <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
+            <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- The Vault (secrets) -->
+    <div id="stickerBookModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="stickerTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="stickerTitle" class="modal-title">🗝️ The Vault</h2>
+            <p class="modal-sub" id="stickerSub">There's more on this site than meets the eye.</p>
+            <div class="sticker-meter"><div class="sticker-meter-fill" id="stickerMeter"></div></div>
+            <div id="stickerGrid" class="sticker-grid"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-map" id="resetSecretsBtn">reset my secrets</button>
+            </div>
+            <p id="vaultWhisper" class="vault-whisper"></p>
+        </div>
+    </div>
+
+
+    <!-- Boat race (3D, with a DOM fallback) -->
+    <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide race-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="raceTitle" class="modal-title">The Great Steamboat Race</h2>
+            <p class="modal-sub" id="raceInstructions">MASH SPACE TO BEAT CINCINNATI!</p>
+            <div id="raceStage" class="race-stage"></div>
+            <div id="raceStatus" class="race-status">READY… SET…</div>
+            <button type="button" id="rowButton" class="btn-tool row-btn">🚢 ROW! ROW! ROW! 🚢</button>
+        </div>
+    </div>
+
+    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
+
+    <nav class="tabbar" aria-label="Main">
+        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
+        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
+        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
+        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
+        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
+    </nav>
+
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+</body>
+
+</html>

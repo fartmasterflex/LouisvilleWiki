@@ -1,6 +1,8 @@
 // --- js/search.js ---
 // Global search box with keyboard navigation.
-import { search, emojiOf, slugOf } from './data.js';
+import { search, emojiOf, slugOf, PRESETS } from './data.js';
+import { href, go } from './router.js';
+import { slugify } from './utils.js';
 import { escapeHtml as esc } from './utils.js';
 
 let activeIdx = -1;
@@ -29,14 +31,17 @@ export function bindSearch() {
         if (q.trim().length < 2) { close(); return; }
         const { cats, hits, total } = search(q);
         let html = '';
-        if (cats.length) {
-            html += `<div class="sr-group">Categories</div>`;
-            html += cats.map(c => `<a class="sr-item" role="option" href="#/c/${slugOf(c)}"><span>${emojiOf(c)}</span><span class="sr-name">${highlight(c, q)}</span></a>`).join('');
+        const ql = q.trim().toLowerCase();
+        const gathered = Object.entries(PRESETS).filter(([, p]) => (p.hood || p.title).toLowerCase().includes(ql)).slice(0, 4);
+        if (cats.length || gathered.length) {
+            html += `<div class="sr-group">Lists</div>`;
+            html += cats.map(c => `<a class="sr-item" role="option" href="${href.list(slugOf(c))}"><span aria-hidden="true">${emojiOf(c)}</span><span class="sr-name">${highlight(c, q)}</span></a>`).join('');
+            html += gathered.map(([id, p]) => `<a class="sr-item" role="option" href="${p.hood ? href.hood(slugify(p.hood)) : href.list(id)}"><span aria-hidden="true">${p.emoji}</span><span class="sr-name">${highlight(p.hood || p.title, q)}</span><span class="sr-sub">${p.hood ? 'neighborhood' : 'gathered list'}</span></a>`).join('');
         }
         if (hits.length) {
             html += `<div class="sr-group">Places & things · ${total}${total > hits.length ? ` (top ${hits.length})` : ''}</div>`;
             html += hits.map(h => `
-                <a class="sr-item" role="option" href="#/c/${slugOf(h.cat)}/${h.idx}">
+                <a class="sr-item" role="option" href="${href.list(slugOf(h.cat), h.item.id)}">
                     <span aria-hidden="true">${emojiOf(h.cat)}</span>
                     <span class="sr-name">${highlight(h.item.name, q)}</span>
                     <span class="sr-sub">${esc(h.cat)}${h.sub ? ' · ' + esc(String(h.sub)) : ''}</span>
@@ -73,7 +78,7 @@ export function bindSearch() {
             const egg = eggWords[input.value.trim().toLowerCase()];
             if (egg) { e.preventDefault(); input.value = ''; close(); input.blur(); egg(); return; }
             const target = items[activeIdx] || items[0];
-            if (target) { e.preventDefault(); location.hash = target.getAttribute('href'); close(); input.blur(); }
+            if (target) { e.preventDefault(); close(); input.blur(); go(target.getAttribute('href')); }
         } else if (e.key === 'Escape') {
             if (!box.hidden) { e.stopPropagation(); close(); } else input.blur();
         }

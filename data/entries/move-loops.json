@@ -1,0 +1,11 @@
+{
+  "name": "The Watterson and the Snyder",
+  "tags": ["moving-to-louisville"],
+  "sections": {
+    "moving-to-louisville": "Getting Around"
+  },
+  "order": {
+    "moving-to-louisville": 3
+  },
+  "note": "I-264 is the inner loop (the Watterson), I-265 the outer one (the Snyder). Directions here are given by which loop you live inside."
+}

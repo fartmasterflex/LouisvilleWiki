@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="../../">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Where to eat, drink and go in Fern Creek, Louisville: 6 spots, with a map and a short walk.">
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#141414">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/hood/fern-creek/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Louisville Wiki">
+    <meta property="og:title" content="Fern Creek · The Louisville Wiki">
+    <meta property="og:description" content="Where to eat, drink and go in Fern Creek, Louisville: 6 spots, with a map and a short walk.">
+    <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/hood/fern-creek/">
+    <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
+    <title>Fern Creek · The Louisville Wiki</title>
+
+    <!-- Theme before paint (avoids a light flash for dark-mode folks) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('wikiTheme');
+                if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- Fonts: self-hosted (vendor/fonts) -->
+    <link rel="preload" href="vendor/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+
+    <!-- three.js, self-hosted. Loaded lazily after the page is up (js/three/core.js); the site works without it -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "./vendor/three/three.module.min.js",
+            "three/addons/": "./vendor/three/addons/"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css?v=2026-11-26a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Fern Creek · The Louisville Wiki","description":"Where to eat, drink and go in Fern Creek, Louisville: 6 spots, with a map and a short walk.","url":"https://fartmasterflex.github.io/LouisvilleWiki/hood/fern-creek/","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"name":"Bahn Thai"},{"@type":"ListItem","position":2,"name":"Hungry Pelican"},{"@type":"ListItem","position":3,"name":"Pide Point"},{"@type":"ListItem","position":4,"name":"St. Gabriel Picnic"},{"@type":"ListItem","position":5,"name":"Suburban Social Club Fish Fry"},{"@type":"ListItem","position":6,"name":"Beulah Church Farmers Market"}]}</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#content-area">Skip to the wiki</a>
+
+    <!-- HERO: live 3D city + title -->
+    <header id="hero" class="hero">
+        <canvas id="heroCanvas" aria-label="An interactive 3D Louisville skyline"></canvas>
+        <div class="hero-fallback" aria-hidden="true"></div>
+
+        <div class="hero-overlay">
+            <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
+                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                    <span class="t-lou">Louisville</span>
+                    <span class="t-wiki">Wiki</span>
+                </a>
+            </h1>
+        </div>
+
+        <div class="hero-controls">
+            <button type="button" id="neon-switch" title="flip it" aria-label="Neon sign switch" aria-pressed="false">
+                <span id="neon-switch-lever"></span>
+                <span id="neon-switch-dot"></span>
+            </button>
+            <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+        </div>
+
+        <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
+        <div class="hero-keys" role="group" aria-label="Things to click in the skyline">
+            <span class="hk-label">The skyline is clickable. Keyboard shortcuts:</span>
+            <button type="button" data-hero="bridge">Bridge lights</button>
+            <button type="button" data-hero="belle">Toot the Belle</button>
+            <button type="button" data-hero="billboard">Next billboard</button>
+            <button type="button" data-hero="bat">Swing the bat</button>
+            <button type="button" data-hero="horse">The horse</button>
+            <button type="button" data-hero="fleur">Spin the fleur-de-lis</button>
+            <button type="button" data-hero="island">The island</button>
+            <button type="button" data-hero="night">Sun / moon</button>
+        </div>
+    </header>
+
+    <nav class="topnav" aria-label="Main">
+        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
+        <a href="list/dining-directory/" data-tab="dining">Dining</a>
+        <a href="lists/" data-tab="lists">Lists</a>
+        <a href="near/" data-tab="near">Near me</a>
+        <a href="decide/" data-tab="decide">Decide for me</a>
+        <a href="play/" data-tab="play">Play</a>
+        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
+    </nav>
+
+    <div id="app">
+        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li><a href="list/neighborhoods/">Neighborhoods</a></li><li aria-current="page">Fern Creek</li></ol></nav>
+<header class="riso"><div class="riso-text"><p class="kicker">📍 6 spots</p><h1 class="riso-title">Fern Creek</h1></div></header><h2 class="group-title">🍽️ Dining Directory</h2><ul class="rows"><li><a href="hood/fern-creek/#bahn-thai"><b>Bahn Thai</b></a> · Get the Pad Thai &amp; Curries <small>Fern Creek</small></li><li><a href="hood/fern-creek/#hungry-pelican"><b>Hungry Pelican</b></a> · Get the Fried Fish Platter <small>Fern Creek</small></li><li><a href="hood/fern-creek/#pide-point"><b>Pide Point</b></a> · Get the Turkish stone-oven pide &amp; kebabs (all halal) <small>Fern Creek</small></li></ul><h2 class="group-title">🐟 Church Picnics &amp; Fish Fries</h2><ul class="rows"><li><a href="hood/fern-creek/#st-gabriel-picnic"><b>St. Gabriel Picnic</b></a> · Mid July. <small>Bardstown Rd</small></li><li><a href="hood/fern-creek/#suburban-social-club-fish-fry"><b>Suburban Social Club Fish Fry</b></a> · Runs well beyond Lent. <small>Fern Creek</small></li></ul><h2 class="group-title">🧺 Groceries &amp; Markets</h2><ul class="rows"><li><a href="hood/fern-creek/#beulah-church-farmers-market"><b>Beulah Church Farmers Market</b></a> · Fern Creek. <small>Fern Creek</small></li></ul></div></main>
+    </div>
+
+    <footer class="site-footer">
+        <svg class="river" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+            <path class="river-1" d="M0 30 Q 75 10 150 30 T 300 30 T 450 30 T 600 30 T 750 30 T 900 30 T 1050 30 T 1200 30 T 1350 30 V60 H0Z" />
+            <path class="river-2" d="M0 38 Q 75 22 150 38 T 300 38 T 450 38 T 600 38 T 750 38 T 900 38 T 1050 38 T 1200 38 T 1350 38 V60 H0Z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-row">
+                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
+            </div>
+            <div class="footer-row small">
+                <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
+                <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
+                <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
+                <a class="chip-btn" href="lists/">⌂ every list</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ MODALS ============ -->
+
+
+    <!-- Bracket Selector -->
+    <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="selector-header">
+                <h2 id="selectorTitle" class="modal-title">🏆 Bracket Maker</h2>
+                <p class="modal-sub">Pick a category, choose your Sweet 16, battle it out.</p>
+                <select id="bracketCategoryDropdown" class="dropdown-tool"></select>
+                <div class="selector-tools">
+                    <input type="search" id="selectorFilter" class="text-input" placeholder="filter…" autocomplete="off">
+                    <button type="button" class="btn-map" id="randomSixteenBtn">🎲 random 16</button>
+                    <button type="button" class="btn-map" id="clearSixteenBtn">clear</button>
+                </div>
+                <div id="selectorCounter" class="selector-counter">0/16</div>
+            </div>
+            <div id="selectorList" class="selector-list"></div>
+            <div id="makeBracketArea" class="make-bracket" hidden>
+                <button type="button" class="btn-tool" id="generateBracketBtn">Generate Bracket! →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket View -->
+    <div id="bracketModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bracketTitleDisplay" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large bracket-box">
+            <button type="button" class="modal-close light" data-close aria-label="Close">×</button>
+            <div id="bracketCaptureArea" class="bracket-capture-area">
+                <h2 id="bracketTitleDisplay" class="bracket-title">SWEET 16</h2>
+                <div id="bracketView" class="bracket-container"></div>
+                <div class="bracket-foot">generated by The Louisville Wiki ⚜</div>
+            </div>
+            <div id="shareControls" class="share-controls" hidden>
+                <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket of the Month (community vote) -->
+    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box monthly-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
+            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
+            <div id="monthlyMeta" class="mb-meta"></div>
+            <div id="monthlyRounds" class="mb-rounds"></div>
+            <div id="monthlyVote" class="modal-actions" hidden>
+                <label for="monthlyCode" class="field-label">Your vote code:</label>
+                <input id="monthlyCode" class="mb-code" readonly>
+                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- What high school did you go to? (egg) -->
+    <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box hs-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="hsTitle" class="modal-title">What high school did you go to?</h2>
+            <select id="hsSelect" class="dropdown-tool" aria-labelledby="hsTitle"></select>
+        </div>
+    </div>
+    <div id="dorkModal" class="modal" role="dialog" aria-modal="true" aria-label="dork" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box dork-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <p class="dork-word">dork.</p>
+        </div>
+    </div>
+
+
+    <!-- Bingo -->
+    <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box bingo-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="bingoTitle" class="modal-title">🃏 Weird Louisville Bingo</h2>
+            <div class="bingo-letters" aria-hidden="true"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+            <div id="bingoBoard" class="bingo-grid"></div>
+            <div class="bingo-custom">
+                <label for="customBingoInput" class="field-label">Add a custom square:</label>
+                <div class="bingo-input-area">
+                    <input type="text" id="customBingoInput" class="text-input" placeholder="e.g. See the Pope Lick Monster" maxlength="40">
+                    <button type="button" class="btn-tool slim" id="addBingoBtn">Add</button>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="reshuffleBingoBtn">Reshuffle Board</button>
+                <button type="button" class="btn-map" id="clearBingoBtn">Clear Custom</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Board (giscus is injected on first open) -->
+    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
+            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
+            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
+        </div>
+    </div>
+
+    <!-- Hidden Gems -->
+    <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU BEAT CINCINNATI · HERE'S YOUR PRIZE</div>
+            <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
+            <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
+            <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- The Vault (secrets) -->
+    <div id="stickerBookModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="stickerTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="stickerTitle" class="modal-title">🗝️ The Vault</h2>
+            <p class="modal-sub" id="stickerSub">There's more on this site than meets the eye.</p>
+            <div class="sticker-meter"><div class="sticker-meter-fill" id="stickerMeter"></div></div>
+            <div id="stickerGrid" class="sticker-grid"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-map" id="resetSecretsBtn">reset my secrets</button>
+            </div>
+            <p id="vaultWhisper" class="vault-whisper"></p>
+        </div>
+    </div>
+
+
+    <!-- Boat race (3D, with a DOM fallback) -->
+    <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide race-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="raceTitle" class="modal-title">The Great Steamboat Race</h2>
+            <p class="modal-sub" id="raceInstructions">MASH SPACE TO BEAT CINCINNATI!</p>
+            <div id="raceStage" class="race-stage"></div>
+            <div id="raceStatus" class="race-status">READY… SET…</div>
+            <button type="button" id="rowButton" class="btn-tool row-btn">🚢 ROW! ROW! ROW! 🚢</button>
+        </div>
+    </div>
+
+    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
+
+    <nav class="tabbar" aria-label="Main">
+        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
+        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
+        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
+        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
+        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
+    </nav>
+
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+</body>
+
+</html>

@@ -5,5 +5,6 @@
     "active-louisville": "Bike Shops"
   },
   "coords": [38.23432, -85.7397],
-  "coordsSource": "addr: 1125 LOGAN ST, LOUISVILLE, KY, 40204"
+  "coordsSource": "addr: 1125 LOGAN ST, LOUISVILLE, KY, 40204",
+  "note": "Bike shop and repair in Shelby Park."
 }

@@ -1,0 +1,12 @@
+{
+  "name": "TARC (the bus)",
+  "tags": ["moving-to-louisville"],
+  "sections": {
+    "moving-to-louisville": "Getting Around"
+  },
+  "order": {
+    "moving-to-louisville": 1
+  },
+  "note": "Louisville’s bus system, run by the Transit Authority of River City. Routes and arrival times are on its website.",
+  "url": "https://www.ridetarc.org"
+}

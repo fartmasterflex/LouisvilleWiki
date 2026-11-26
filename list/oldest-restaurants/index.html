@@ -1,84 +1,307 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oldest Restaurants · The Louisville Wiki</title>
-<meta name="description" content="The survivors.">
-<link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="The Louisville Wiki">
-<meta property="og:title" content="🥘 Oldest Restaurants · The Louisville Wiki">
-<meta property="og:description" content="The survivors. 27 entries.">
-<meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/">
-<meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../../icon-192.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Oldest Restaurants · The Louisville Wiki","description":"The survivors.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/","numberOfItems":27,"itemListElement":[{"@type":"ListItem","position":1,"name":"Wagner's Pharmacy"},{"@type":"ListItem","position":2,"name":"English Grill at the Brown Hotel"},{"@type":"ListItem","position":3,"name":"Mike Linnig's"},{"@type":"ListItem","position":4,"name":"Jack Fry's"},{"@type":"ListItem","position":5,"name":"Joe's Older Than Dirt"},{"@type":"ListItem","position":6,"name":"Granville Pub"},{"@type":"ListItem","position":7,"name":"Check's Cafe"},{"@type":"ListItem","position":8,"name":"Dizzy Whizz"},{"@type":"ListItem","position":9,"name":"KingFish"},{"@type":"ListItem","position":10,"name":"Dairy Del"},{"@type":"ListItem","position":11,"name":"Pat's Steakhouse"},{"@type":"ListItem","position":12,"name":"Twig and Leaf"},{"@type":"ListItem","position":13,"name":"Ott's Tavern"},{"@type":"ListItem","position":14,"name":"Oriental House"},{"@type":"ListItem","position":15,"name":"Moby Dick"},{"@type":"ListItem","position":16,"name":"Ollie's Trolley"},{"@type":"ListItem","position":17,"name":"Dairy Kastle"},{"@type":"ListItem","position":18,"name":"Bearno's Pizza"},{"@type":"ListItem","position":19,"name":"The Bristol Bar & Grille"},{"@type":"ListItem","position":20,"name":"Hungry Pelican"},{"@type":"ListItem","position":21,"name":"Kern's Korner"},{"@type":"ListItem","position":22,"name":"Frank's Meat and Produce"},{"@type":"ListItem","position":23,"name":"Impellizzeri's"},{"@type":"ListItem","position":24,"name":"Burger Boy Diner"},{"@type":"ListItem","position":25,"name":"The Fishery"},{"@type":"ListItem","position":26,"name":"Lee's Korean"},{"@type":"ListItem","position":27,"name":"The Old Spaghetti Factory"}]}</script>
-<style>:root{--paper:#f2eee3;--paper-2:#fbf9f3;--ink:#141414;--ink-3:#635e58;--hl:#eaff00}
-@media (prefers-color-scheme:dark){:root{--paper:#080b16;--paper-2:#0f1528;--ink:#eef0f6;--ink-3:#9aa3c2;--hl:#d9ff3a}}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 'Space Mono','Courier New',monospace}
-@font-face{font-family:'Archivo Black';src:url('../../vendor/fonts/archivo-black-latin-400-normal.woff2') format('woff2');font-display:swap}
-@font-face{font-family:'Space Mono';src:url('../../vendor/fonts/space-mono-latin-400-normal.woff2') format('woff2');font-display:swap}
-a{color:inherit}main{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.85rem;margin-bottom:28px}
-.brand{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;text-decoration:none;font-size:1.1rem}
-h1{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;font-size:clamp(2rem,7vw,3.4rem);line-height:1;margin:0 0 10px}
-.desc{border-left:4px solid var(--hl);padding-left:12px;font-style:italic}
-.meta{font-size:.78rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em}
-.cta{display:inline-block;margin:14px 0 26px;background:var(--hl);color:#111;border:2px solid #111;padding:10px 16px;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 #111}
-h2{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;font-size:1.15rem;border-bottom:3px solid var(--ink);padding-bottom:4px;margin:30px 0 10px}
-ul{list-style:none;padding:0;margin:0}li{padding:10px 0;border-bottom:1px dashed var(--ink-3)}
-.n{font-weight:700;text-transform:uppercase}.s{color:var(--ink-3);font-size:.85rem}.note{margin:3px 0 0;font-size:.9rem}
-.also{font-size:.75rem;color:var(--ink-3)}footer{margin-top:40px;font-size:.8rem;color:var(--ink-3)}</style>
+    <meta charset="UTF-8">
+    <base href="../../">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="The survivors. 27 entries.">
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#141414">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Louisville Wiki">
+    <meta property="og:title" content="Oldest Restaurants · The Louisville Wiki">
+    <meta property="og:description" content="The survivors. 27 entries.">
+    <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/">
+    <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
+    <title>Oldest Restaurants · The Louisville Wiki</title>
+
+    <!-- Theme before paint (avoids a light flash for dark-mode folks) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('wikiTheme');
+                if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- Fonts: self-hosted (vendor/fonts) -->
+    <link rel="preload" href="vendor/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+
+    <!-- three.js, self-hosted. Loaded lazily after the page is up (js/three/core.js); the site works without it -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "./vendor/three/three.module.min.js",
+            "three/addons/": "./vendor/three/addons/"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css?v=2026-11-26a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Oldest Restaurants · The Louisville Wiki","description":"The survivors. 27 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/","numberOfItems":27,"itemListElement":[{"@type":"ListItem","position":1,"name":"Wagner's Pharmacy"},{"@type":"ListItem","position":2,"name":"English Grill at the Brown Hotel"},{"@type":"ListItem","position":3,"name":"Mike Linnig's"},{"@type":"ListItem","position":4,"name":"Jack Fry's"},{"@type":"ListItem","position":5,"name":"Joe's Older Than Dirt"},{"@type":"ListItem","position":6,"name":"Granville Pub"},{"@type":"ListItem","position":7,"name":"Check's Cafe"},{"@type":"ListItem","position":8,"name":"Dizzy Whizz"},{"@type":"ListItem","position":9,"name":"KingFish"},{"@type":"ListItem","position":10,"name":"Dairy Del"},{"@type":"ListItem","position":11,"name":"Pat's Steakhouse"},{"@type":"ListItem","position":12,"name":"Twig and Leaf"},{"@type":"ListItem","position":13,"name":"Ott's Tavern"},{"@type":"ListItem","position":14,"name":"Oriental House"},{"@type":"ListItem","position":15,"name":"Moby Dick"},{"@type":"ListItem","position":16,"name":"Ollie's Trolley"},{"@type":"ListItem","position":17,"name":"Dairy Kastle"},{"@type":"ListItem","position":18,"name":"Bearno's Pizza"},{"@type":"ListItem","position":19,"name":"The Bristol Bar & Grille"},{"@type":"ListItem","position":20,"name":"Hungry Pelican"},{"@type":"ListItem","position":21,"name":"Kern's Korner"},{"@type":"ListItem","position":22,"name":"Frank's Meat and Produce"},{"@type":"ListItem","position":23,"name":"Impellizzeri's"},{"@type":"ListItem","position":24,"name":"Burger Boy Diner"},{"@type":"ListItem","position":25,"name":"The Fishery"},{"@type":"ListItem","position":26,"name":"Lee's Korean"},{"@type":"ListItem","position":27,"name":"The Old Spaghetti Factory"}]}</script>
 </head>
+
 <body>
-<main>
-<nav class="top"><a class="brand" href="../../">⚜ The Louisville Wiki</a><a href="../">every list</a></nav>
-<p class="meta">🥘 27 entries · updated Oct 31, 2026</p>
-<h1>Oldest Restaurants</h1>
-<p class="desc">The survivors.</p>
-<a class="cta" href="../../#/c/oldest-restaurants">Open the interactive version →</a>
-<ul><li><span class="n">Wagner&#39;s Pharmacy</span> <span class="s">(Est. 1922 · American (Casual &amp; Burgers) · South End · $)</span> · <a href="https://wagnerspharmacy.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Wagner's%20Pharmacy%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Diner Breakfast &amp; Derby Pie</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">English Grill at the Brown Hotel</span> <span class="s">(Est. 1923)</span> · <a href="https://www.google.com/search?q=English%20Grill%20at%20the%20Brown%20Hotel%20Louisville" rel="noopener nofollow">Google ↗</a>
-</li><li><span class="n">Mike Linnig&#39;s</span> <span class="s">(Est. 1925 · Seafood · South End · $)</span> · <a href="https://mikelinnigsrestaurant.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Mike%20Linnig's%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Sandwich &amp; Onion Rings</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Jack Fry&#39;s</span> <span class="s">(Est. 1933 · American (Upscale &amp; Contemporary) · Highlands · $$$)</span> · <a href="https://jackfrys.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Jack%20Fry's%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Shrimp &amp; Grits &amp; Lamb Chops — Jack Fry closed it in 1972; revived under his name in 1987</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Joe&#39;s Older Than Dirt</span> <span class="s">(Est. 1937)</span> · <a href="https://www.google.com/search?q=Joe's%20Older%20Than%20Dirt%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Lyndon roadhouse; closed in 2015, back with its original owner since</p><p class="s">Open late</p><p class="also">Also on: <a href="../bars-and-late-night/">Bars &amp; Late Night</a></p></li><li><span class="n">Granville Pub</span> <span class="s">(Est. 1939 · Pub &amp; Bar · Old Louisville · $)</span> · <a href="https://www.facebook.com/GranvillePub" rel="noopener">Facebook ↗</a> · <a href="https://www.google.com/search?q=Granville%20Pub%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Chili Cheese Fries &amp; Pitchers</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a>, <a href="../bars-and-late-night/">Bars &amp; Late Night</a></p></li><li><span class="n">Check&#39;s Cafe</span> <span class="s">(Est. 1944 · American (Casual &amp; Burgers) · Germantown / Schnitzelburg · $)</span> · <a href="https://www.checkscafe.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Check's%20Cafe%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Chili &amp; Fish Sandwich — Schnitzelburg corner institution</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Dizzy Whizz</span> <span class="s">(Est. 1947 · American (Casual &amp; Burgers) · Old Louisville · $)</span> · <a href="https://dizzywhizz.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Dizzy%20Whizz%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">The Whizzburger</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">KingFish</span> <span class="s">(Est. 1948 · Seafood · River Road · $$)</span> · <a href="https://kingfishrestaurants.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=KingFish%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish &amp; Hushpuppies</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Dairy Del</span> <span class="s">(Est. 1951 · Dessert &amp; Sweets · Shelby Park · $)</span> · <a href="https://dairydel.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Dairy%20Del%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Soft Serve &amp; Coneys</p><p class="s">Kid friendly</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Pat&#39;s Steakhouse</span> <span class="s">(Est. 1958 · Steakhouse · Clifton · $$$)</span> · <a href="https://patssteakhouselouisville.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Pat's%20Steakhouse%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Old School Steaks &amp; Lima Beans</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Twig and Leaf</span> <span class="s">(Est. 1962 · American (Casual &amp; Burgers) · Highlands · $)</span> · <a href="https://www.google.com/search?q=Twig%20and%20Leaf%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Diner Breakfast</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Ott&#39;s Tavern</span> <span class="s">(Est. 1963 · Pub &amp; Bar · South End · $)</span> · <a href="https://www.facebook.com/OttsTavern" rel="noopener">Facebook ↗</a> · <a href="https://www.google.com/search?q=Ott's%20Tavern%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fish Sandwich &amp; Bratwurst</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Oriental House</span> <span class="s">(Est. 1964 · Asian · St. Matthews · $$)</span> · <a href="https://orientalhouselouisville.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Oriental%20House%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Authentic Dim Sum</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Moby Dick</span> <span class="s">(Est. 1967 · Seafood · Multiple Locations · $)</span> · <a href="https://www.google.com/search?q=Moby%20Dick%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Sandwich — Louisville&#39;s own fish-sandwich chain</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Ollie&#39;s Trolley</span> <span class="s">(Est. 1973 · American (Casual &amp; Burgers) · Old Louisville · $)</span> · <a href="https://www.facebook.com/OlliesTrolleyLouisville" rel="noopener">Facebook ↗</a> · <a href="https://www.google.com/search?q=Ollie's%20Trolley%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">The Ollie Burger &amp; Fries</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Dairy Kastle</span> <span class="s">(Est. 1976 · Dessert &amp; Sweets · Germantown / Schnitzelburg · $)</span> · <a href="https://www.facebook.com/DairyKastle" rel="noopener">Facebook ↗</a> · <a href="https://www.google.com/search?q=Dairy%20Kastle%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Chili Dogs &amp; Soft Serve</p><p class="s">Kid friendly</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Bearno&#39;s Pizza</span> <span class="s">(Est. 1977 · Pizza · Taylorsville Rd · $$)</span> · <a href="https://bearnos.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Bearno's%20Pizza%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Mama Bearno&#39;s Pizza</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">The Bristol Bar &amp; Grille</span> <span class="s">(Est. 1977 · American (Casual &amp; Burgers) · East End · $$)</span> · <a href="https://bristolbarandgrille.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=The%20Bristol%20Bar%20%26%20Grille%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Green Chili Wontons — The original Highlands spot closed in 2026; Hurstbourne carries on</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Hungry Pelican</span> <span class="s">(Est. 1978 · Seafood · Fern Creek · $)</span> · <a href="https://hungrypelican.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Hungry%20Pelican%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Platter — Opened as the Cape Codder in 1974</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Kern&#39;s Korner</span> <span class="s">(Est. 1978 · Pub &amp; Bar · Highlands · $)</span> · <a href="https://www.facebook.com/Kernskorner" rel="noopener">Facebook ↗</a> · <a href="https://www.google.com/search?q=Kern's%20Korner%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">The Burger (Wait List)</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a>, <a href="../bars-and-late-night/">Bars &amp; Late Night</a></p></li><li><span class="n">Frank&#39;s Meat and Produce</span> <span class="s">(Est. 1979 · American (Casual &amp; Burgers) · Preston Hwy · $)</span> · <a href="https://www.franksmeatandproduce.com/deli-menu" rel="noopener">Menu ↗</a> · <a href="https://www.google.com/search?q=Frank's%20Meat%20and%20Produce%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Ribeye Sandwich</p></li><li><span class="n">Impellizzeri&#39;s</span> <span class="s">(Est. 1979 · Pizza · Highlands · $$)</span> · <a href="https://impellizzeris.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Impellizzeri's%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Louisville-Style Pizza (Thick Crust)</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Burger Boy Diner</span> <span class="s">(Est. 1980 · American (Casual &amp; Burgers) · Old Louisville · $)</span> · <a href="https://burgerboydiner.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Burger%20Boy%20Diner%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">24/7 Diner Food — Juanita&#39;s era began in 1980; a diner on this corner since the 1960s</p><p class="s">Open late</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a>, <a href="../bars-and-late-night/">Bars &amp; Late Night</a></p></li><li><span class="n">The Fishery</span> <span class="s">(Est. 1980 · Seafood · St. Matthews · $)</span> · <a href="https://www.google.com/search?q=The%20Fishery%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Platter</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">Lee&#39;s Korean</span> <span class="s">(Est. 1980 · Asian · Poplar Level · $$)</span> · <a href="https://www.facebook.com/LeesKorean/" rel="noopener">Facebook ↗</a> · <a href="https://www.google.com/search?q=Lee's%20Korean%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Bulgogi &amp; Galbi</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li><li><span class="n">The Old Spaghetti Factory</span> <span class="s">(Est. 1985 · Italian · Downtown · $$)</span> · <a href="https://www.osf.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=The%20Old%20Spaghetti%20Factory%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Mizithra Cheese &amp; Browned Butter Pasta — In the 1893 Levy Brothers building</p><p class="also">Also on: <a href="../dining-directory/">Dining Directory</a></p></li></ul><h2>Honorable mentions</h2><ul><li><span class="n">The Old Talbott Tavern</span> <span class="s">(Est. 1779)</span> · <a href="https://www.google.com/search?q=The%20Old%20Talbott%20Tavern%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Bardstown</p></li><li><span class="n">Cunningham&#39;s Creekside</span> <span class="s">(Est. 1870 · Seafood · River Road · $$)</span> · <a href="https://cunninghamscreekside.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Cunningham's%20Creekside%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Sandwich — Heir to the 1870 Cunningham&#39;s downtown; this Harrods Creek spot opened in 2006</p></li><li><span class="n">Mellwood Tavern</span> <span class="s">(Est. 1885 · Pub &amp; Bar · Clifton · $$)</span> · <a href="https://themellwoodtavern.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Mellwood%20Tavern%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Chicken (Tue/Thu) — Claims to be the longest continually running tavern in town</p></li><li><span class="n">Heitzman Bakery</span> <span class="s">(Est. 1891 · Bakery &amp; Breakfast · East End · $)</span> · <a href="https://heitzmanbakery.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Heitzman%20Bakery%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Donuts &amp; Kuchens</p></li><li><span class="n">Schimpff Confectionery</span> <span class="s">(Est. 1891)</span> · <a href="https://www.google.com/search?q=Schimpff%20Confectionery%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Jeffersonville</p></li><li><span class="n">Suburban Social Club Fish Fry</span> <span class="s">(Est. 1919 · Seafood · Fern Creek · $)</span> · <a href="https://suburbanfishfry.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Suburban%20Social%20Club%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Green River Style Fish — Saturdays only, in season</p></li><li><span class="n">Muth&#39;s Candies</span> <span class="s">(Est. 1921)</span> · <a href="https://www.google.com/search?q=Muth's%20Candies%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Home of the Modjeska; still family-run</p></li><li><span class="n">Seidenfaden&#39;s</span> <span class="s">(Est. 1921)</span> · <a href="https://www.google.com/search?q=Seidenfaden's%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Germantown corner bar</p><p class="s">Open late</p></li><li><span class="n">Plehn&#39;s Bakery</span> <span class="s">(Est. 1922 · Bakery &amp; Breakfast · St. Matthews · $)</span> · <a href="https://plehns.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Plehn's%20Bakery%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Christmas Cookies &amp; Kuchen</p></li><li><span class="n">Air Devils Inn</span> <span class="s">(Est. 1934)</span> · <a href="https://www.google.com/search?q=Air%20Devils%20Inn%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Roadhouse by Bowman Field</p></li><li><span class="n">The Outlook Inn</span> <span class="s">(Est. 1974)</span> · <a href="https://www.google.com/search?q=The%20Outlook%20Inn%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Highlands dive</p><p class="s">Open late</p></li></ul>
-<footer>The Louisville Wiki: a wiki, directory and toybox for Louisville, KY. Spot something wrong? Use “💬 Discuss” on the <a href="../../#/c/oldest-restaurants">interactive page</a>.</footer>
-</main>
+    <a class="skip-link" href="#content-area">Skip to the wiki</a>
+
+    <!-- HERO: live 3D city + title -->
+    <header id="hero" class="hero">
+        <canvas id="heroCanvas" aria-label="An interactive 3D Louisville skyline"></canvas>
+        <div class="hero-fallback" aria-hidden="true"></div>
+
+        <div class="hero-overlay">
+            <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
+                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                    <span class="t-lou">Louisville</span>
+                    <span class="t-wiki">Wiki</span>
+                </a>
+            </h1>
+        </div>
+
+        <div class="hero-controls">
+            <button type="button" id="neon-switch" title="flip it" aria-label="Neon sign switch" aria-pressed="false">
+                <span id="neon-switch-lever"></span>
+                <span id="neon-switch-dot"></span>
+            </button>
+            <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+        </div>
+
+        <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
+        <div class="hero-keys" role="group" aria-label="Things to click in the skyline">
+            <span class="hk-label">The skyline is clickable. Keyboard shortcuts:</span>
+            <button type="button" data-hero="bridge">Bridge lights</button>
+            <button type="button" data-hero="belle">Toot the Belle</button>
+            <button type="button" data-hero="billboard">Next billboard</button>
+            <button type="button" data-hero="bat">Swing the bat</button>
+            <button type="button" data-hero="horse">The horse</button>
+            <button type="button" data-hero="fleur">Spin the fleur-de-lis</button>
+            <button type="button" data-hero="island">The island</button>
+            <button type="button" data-hero="night">Sun / moon</button>
+        </div>
+    </header>
+
+    <nav class="topnav" aria-label="Main">
+        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
+        <a href="list/dining-directory/" data-tab="dining">Dining</a>
+        <a href="lists/" data-tab="lists">Lists</a>
+        <a href="near/" data-tab="near">Near me</a>
+        <a href="decide/" data-tab="decide">Decide for me</a>
+        <a href="play/" data-tab="play">Play</a>
+        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
+    </nav>
+
+    <div id="app">
+        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li aria-current="page">Oldest Restaurants</li></ol></nav>
+<header class="riso"><div class="riso-text"><p class="kicker">🥘 27 entries · updated Oct 31, 2026</p><h1 class="riso-title">Oldest Restaurants</h1><p class="riso-desc">The survivors.</p></div></header><ul class="rows"><li><a href="list/oldest-restaurants/#wagners-pharmacy"><b>Wagner&#39;s Pharmacy</b></a> <small>South End</small></li><li><a href="list/oldest-restaurants/#english-grill-at-the-brown-hotel"><b>English Grill at the Brown Hotel</b></a> · The Brown Hotel’s wood-paneled dining room. <small>Downtown</small></li><li><a href="list/oldest-restaurants/#mike-linnigs"><b>Mike Linnig&#39;s</b></a> <small>South End</small></li><li><a href="list/oldest-restaurants/#jack-frys"><b>Jack Fry&#39;s</b></a> · Jack Fry closed it in 1972; revived under his name in 1987 <small>Highlands</small></li><li><a href="list/oldest-restaurants/#joes-older-than-dirt"><b>Joe&#39;s Older Than Dirt</b></a> · Lyndon roadhouse; closed in 2015, back with its original owner since <small>East End</small></li><li><a href="list/oldest-restaurants/#granville-pub"><b>Granville Pub</b></a> <small>Old Louisville</small></li><li><a href="list/oldest-restaurants/#checks-cafe"><b>Check&#39;s Cafe</b></a> · Schnitzelburg corner institution <small>Germantown / Schnitzelburg</small></li><li><a href="list/oldest-restaurants/#dizzy-whizz"><b>Dizzy Whizz</b></a> <small>Old Louisville</small></li><li><a href="list/oldest-restaurants/#kingfish"><b>KingFish</b></a> <small>River Road</small></li><li><a href="list/oldest-restaurants/#dairy-del"><b>Dairy Del</b></a> <small>Shelby Park</small></li><li><a href="list/oldest-restaurants/#pats-steakhouse"><b>Pat&#39;s Steakhouse</b></a> <small>Clifton</small></li><li><a href="list/oldest-restaurants/#twig-and-leaf"><b>Twig and Leaf</b></a> <small>Highlands</small></li><li><a href="list/oldest-restaurants/#otts-tavern"><b>Ott&#39;s Tavern</b></a> <small>South End</small></li><li><a href="list/oldest-restaurants/#oriental-house"><b>Oriental House</b></a> <small>St. Matthews</small></li><li><a href="list/oldest-restaurants/#moby-dick"><b>Moby Dick</b></a> · Louisville&#39;s own fish-sandwich chain <small>Multiple Locations</small></li><li><a href="list/oldest-restaurants/#ollies-trolley"><b>Ollie&#39;s Trolley</b></a> <small>Old Louisville</small></li><li><a href="list/oldest-restaurants/#dairy-kastle"><b>Dairy Kastle</b></a> <small>Germantown / Schnitzelburg</small></li><li><a href="list/oldest-restaurants/#bearnos-pizza"><b>Bearno&#39;s Pizza</b></a> <small>Taylorsville Rd</small></li><li><a href="list/oldest-restaurants/#bristol-bar-and-grille"><b>The Bristol Bar &amp; Grille</b></a> · The original Highlands spot closed in 2026; Hurstbourne carries on <small>East End</small></li><li><a href="list/oldest-restaurants/#hungry-pelican"><b>Hungry Pelican</b></a> · Opened as the Cape Codder in 1974 <small>Fern Creek</small></li><li><a href="list/oldest-restaurants/#kerns-korner"><b>Kern&#39;s Korner</b></a> <small>Highlands</small></li><li><a href="list/oldest-restaurants/#franks-meat-and-produce"><b>Frank&#39;s Meat and Produce</b></a> <small>Preston Hwy</small></li><li><a href="list/oldest-restaurants/#impellizzeris-pizza"><b>Impellizzeri&#39;s</b></a> <small>Highlands</small></li><li><a href="list/oldest-restaurants/#burger-boy"><b>Burger Boy Diner</b></a> · Juanita&#39;s era began in 1980; a diner on this corner since the 1960s <small>Old Louisville</small></li><li><a href="list/oldest-restaurants/#the-fishery"><b>The Fishery</b></a> <small>St. Matthews</small></li><li><a href="list/oldest-restaurants/#lees-korean-restaurant"><b>Lee&#39;s Korean</b></a> <small>Poplar Level</small></li><li><a href="list/oldest-restaurants/#old-spaghetti-factory"><b>The Old Spaghetti Factory</b></a> · In the 1893 Levy Brothers building <small>Downtown</small></li></ul><h2 class="group-title">Honorable Mentions</h2><ul class="rows"><li><a href="list/oldest-restaurants/#the-old-talbott-tavern"><b>The Old Talbott Tavern</b></a> · Bardstown</li><li><a href="list/oldest-restaurants/#cunninghams-creekside"><b>Cunningham&#39;s Creekside</b></a> · Heir to the 1870 Cunningham&#39;s downtown; this Harrods Creek spot opened in 2006 <small>River Road</small></li><li><a href="list/oldest-restaurants/#mellwood-tavern"><b>Mellwood Tavern</b></a> · Claims to be the longest continually running tavern in town <small>Clifton</small></li><li><a href="list/oldest-restaurants/#heitzman-bakery"><b>Heitzman Bakery</b></a> <small>East End</small></li><li><a href="list/oldest-restaurants/#schimpff-confectionery"><b>Schimpff Confectionery</b></a> · Jeffersonville <small>Southern Indiana</small></li><li><a href="list/oldest-restaurants/#suburban-social-club-fish-fry"><b>Suburban Social Club Fish Fry</b></a> · Saturdays only, in season <small>Fern Creek</small></li><li><a href="list/oldest-restaurants/#muths-candies"><b>Muth&#39;s Candies</b></a> · Home of the Modjeska; still family-run <small>NuLu</small></li><li><a href="list/oldest-restaurants/#seidenfadens"><b>Seidenfaden&#39;s</b></a> · Germantown corner bar <small>Germantown / Schnitzelburg</small></li><li><a href="list/oldest-restaurants/#plehns-bakery"><b>Plehn&#39;s Bakery</b></a> <small>St. Matthews</small></li><li><a href="list/oldest-restaurants/#air-devils-inn"><b>Air Devils Inn</b></a> · Roadhouse by Bowman Field <small>Taylorsville Rd</small></li><li><a href="list/oldest-restaurants/#the-outlook-inn"><b>The Outlook Inn</b></a> · Highlands dive <small>Highlands</small></li></ul></div></main>
+    </div>
+
+    <footer class="site-footer">
+        <svg class="river" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+            <path class="river-1" d="M0 30 Q 75 10 150 30 T 300 30 T 450 30 T 600 30 T 750 30 T 900 30 T 1050 30 T 1200 30 T 1350 30 V60 H0Z" />
+            <path class="river-2" d="M0 38 Q 75 22 150 38 T 300 38 T 450 38 T 600 38 T 750 38 T 900 38 T 1050 38 T 1200 38 T 1350 38 V60 H0Z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-row">
+                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
+            </div>
+            <div class="footer-row small">
+                <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
+                <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
+                <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
+                <a class="chip-btn" href="lists/">⌂ every list</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ MODALS ============ -->
+
+
+    <!-- Bracket Selector -->
+    <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="selector-header">
+                <h2 id="selectorTitle" class="modal-title">🏆 Bracket Maker</h2>
+                <p class="modal-sub">Pick a category, choose your Sweet 16, battle it out.</p>
+                <select id="bracketCategoryDropdown" class="dropdown-tool"></select>
+                <div class="selector-tools">
+                    <input type="search" id="selectorFilter" class="text-input" placeholder="filter…" autocomplete="off">
+                    <button type="button" class="btn-map" id="randomSixteenBtn">🎲 random 16</button>
+                    <button type="button" class="btn-map" id="clearSixteenBtn">clear</button>
+                </div>
+                <div id="selectorCounter" class="selector-counter">0/16</div>
+            </div>
+            <div id="selectorList" class="selector-list"></div>
+            <div id="makeBracketArea" class="make-bracket" hidden>
+                <button type="button" class="btn-tool" id="generateBracketBtn">Generate Bracket! →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket View -->
+    <div id="bracketModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bracketTitleDisplay" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large bracket-box">
+            <button type="button" class="modal-close light" data-close aria-label="Close">×</button>
+            <div id="bracketCaptureArea" class="bracket-capture-area">
+                <h2 id="bracketTitleDisplay" class="bracket-title">SWEET 16</h2>
+                <div id="bracketView" class="bracket-container"></div>
+                <div class="bracket-foot">generated by The Louisville Wiki ⚜</div>
+            </div>
+            <div id="shareControls" class="share-controls" hidden>
+                <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket of the Month (community vote) -->
+    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box monthly-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
+            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
+            <div id="monthlyMeta" class="mb-meta"></div>
+            <div id="monthlyRounds" class="mb-rounds"></div>
+            <div id="monthlyVote" class="modal-actions" hidden>
+                <label for="monthlyCode" class="field-label">Your vote code:</label>
+                <input id="monthlyCode" class="mb-code" readonly>
+                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- What high school did you go to? (egg) -->
+    <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box hs-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="hsTitle" class="modal-title">What high school did you go to?</h2>
+            <select id="hsSelect" class="dropdown-tool" aria-labelledby="hsTitle"></select>
+        </div>
+    </div>
+    <div id="dorkModal" class="modal" role="dialog" aria-modal="true" aria-label="dork" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box dork-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <p class="dork-word">dork.</p>
+        </div>
+    </div>
+
+
+    <!-- Bingo -->
+    <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box bingo-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="bingoTitle" class="modal-title">🃏 Weird Louisville Bingo</h2>
+            <div class="bingo-letters" aria-hidden="true"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+            <div id="bingoBoard" class="bingo-grid"></div>
+            <div class="bingo-custom">
+                <label for="customBingoInput" class="field-label">Add a custom square:</label>
+                <div class="bingo-input-area">
+                    <input type="text" id="customBingoInput" class="text-input" placeholder="e.g. See the Pope Lick Monster" maxlength="40">
+                    <button type="button" class="btn-tool slim" id="addBingoBtn">Add</button>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="reshuffleBingoBtn">Reshuffle Board</button>
+                <button type="button" class="btn-map" id="clearBingoBtn">Clear Custom</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Board (giscus is injected on first open) -->
+    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
+            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
+            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
+        </div>
+    </div>
+
+    <!-- Hidden Gems -->
+    <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU BEAT CINCINNATI · HERE'S YOUR PRIZE</div>
+            <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
+            <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
+            <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- The Vault (secrets) -->
+    <div id="stickerBookModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="stickerTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="stickerTitle" class="modal-title">🗝️ The Vault</h2>
+            <p class="modal-sub" id="stickerSub">There's more on this site than meets the eye.</p>
+            <div class="sticker-meter"><div class="sticker-meter-fill" id="stickerMeter"></div></div>
+            <div id="stickerGrid" class="sticker-grid"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-map" id="resetSecretsBtn">reset my secrets</button>
+            </div>
+            <p id="vaultWhisper" class="vault-whisper"></p>
+        </div>
+    </div>
+
+
+    <!-- Boat race (3D, with a DOM fallback) -->
+    <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide race-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="raceTitle" class="modal-title">The Great Steamboat Race</h2>
+            <p class="modal-sub" id="raceInstructions">MASH SPACE TO BEAT CINCINNATI!</p>
+            <div id="raceStage" class="race-stage"></div>
+            <div id="raceStatus" class="race-status">READY… SET…</div>
+            <button type="button" id="rowButton" class="btn-tool row-btn">🚢 ROW! ROW! ROW! 🚢</button>
+        </div>
+    </div>
+
+    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
+
+    <nav class="tabbar" aria-label="Main">
+        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
+        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
+        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
+        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
+        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
+    </nav>
+
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script type="module" src="js/main.js?v=2026-11-26a"></script>
 </body>
+
 </html>

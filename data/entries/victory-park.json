@@ -5,5 +5,6 @@
     "parks": "Olmsted Parks"
   },
   "coords": [38.24173, -85.79076],
-  "coordsSource": "OSM: Victory Park, 1051, Louisville, Kentucky, 40210"
+  "coordsSource": "OSM: Victory Park, 1051, Louisville, Kentucky, 40210",
+  "note": "Olmsted-firm park in the West End."
 }

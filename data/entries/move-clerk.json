@@ -1,0 +1,12 @@
+{
+  "name": "Jefferson County Clerk",
+  "tags": ["moving-to-louisville"],
+  "sections": {
+    "moving-to-louisville": "Paperwork"
+  },
+  "order": {
+    "moving-to-louisville": 10
+  },
+  "note": "Car titles, registration and plates when you bring a car from another state.",
+  "url": "https://jeffersoncountyclerk.org"
+}

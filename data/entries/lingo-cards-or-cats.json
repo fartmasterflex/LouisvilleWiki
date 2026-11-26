@@ -1,8 +1,9 @@
 {
   "name": "Cards or Cats",
-  "tags": ["eats-and-lingo"],
+  "tags": ["eats-and-lingo", "moving-to-louisville"],
   "sections": {
-    "eats-and-lingo": "The Lingo"
+    "eats-and-lingo": "The Lingo",
+    "moving-to-louisville": "Talk Like a Local"
   },
   "note": "UofL Cardinals or UK Wildcats. Every household picks a side. Mixed marriages exist but are discussed in hushed tones."
 }

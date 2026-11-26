@@ -18,7 +18,7 @@ let cache = null;
 export function loadNotices() {
     if (!cache) cache = fetch('data/notices.json', { cache: 'no-cache' })
         .then(r => r.ok ? r.json() : { notices: [] })
-        .then(j => (j.notices || []).filter(active))
+        .then(j => (j.notices || []).filter(n => active(n)))
         .catch(() => []);
     return cache;
 }

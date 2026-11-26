@@ -9,7 +9,7 @@ const R = new URL('../', import.meta.url);
 const D = await import(new URL('js/data.js', R));
 const { wikiData, orderedKeys, slugOf, emojiOf, countOf, totalCount, realItems, areaOf, AREAS, PRESETS, presetCount, prettyDate, nextRuleDate, MONTHS, COMPANIONS, ANNUAL_EVENTS, hoodPresets } = D;
 
-const SITE = 'https://fartmasterflex.github.io/LouisvilleWiki/';
+const { SITE } = await import(new URL('../js/config.js', import.meta.url));
 const page = (k) => `${SITE}list/${slugOf(k)}/`;
 const esc = (s) => String(s ?? '').replace(/([*_~^\[\]|\\])/g, '\\$1').trim();
 const free = (i) => (i.free ? ' 🆓' : '');
@@ -107,7 +107,7 @@ for (const k of order) {
 // ---------------------------------------------------------------
 const hoods = hoodPresets(8);
 push('## 📍 Everything in one neighborhood', '',
-    hoods.map(id => `[${esc(PRESETS[id].hood)}](${SITE}list/${id}/) (${presetCount(id)})`).join(' · '), '',
+    hoods.map(id => `[${esc(PRESETS[id].hood)}](${SITE}hood/${id.slice(5)}/) (${presetCount(id)})`).join(' · '), '',
     '## 🎲 On the site, not on this page', '',
     '* **Search & maps.** Every list is searchable and most have a map.',
     '* **Bracket of the Month.** Same 16 for everyone; a round a week, voted on the community board.',

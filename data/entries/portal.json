@@ -5,5 +5,6 @@
     "music-stage-and-screen": "Music Venues"
   },
   "coords": [38.26221, -85.77434],
-  "coordsSource": "addr: 1512 PORTLAND AVE, LOUISVILLE, KY, 40203"
+  "coordsSource": "addr: 1512 PORTLAND AVE, LOUISVILLE, KY, 40203",
+  "note": "Music venue."
 }

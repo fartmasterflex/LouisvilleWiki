@@ -1,0 +1,13 @@
+{
+  "name": "RiverLink (bridge tolls)",
+  "tags": ["moving-to-louisville"],
+  "sections": {
+    "moving-to-louisville": "Getting Around"
+  },
+  "order": {
+    "moving-to-louisville": 2
+  },
+  "note": "The Lincoln, Kennedy and East End bridges to Indiana are tolled by camera, with no booths. The Second Street (Clark Memorial) and Sherman Minton bridges are free.",
+  "url": "https://riverlink.com",
+  "tips": ["Get a transponder or an account if you’ll cross often: tolls billed by mail cost more."]
+}

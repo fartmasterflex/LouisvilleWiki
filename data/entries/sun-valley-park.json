@@ -5,5 +5,6 @@
     "active-louisville": "Ball Golf Courses"
   },
   "coords": [38.10576, -85.88849],
-  "coordsSource": "OSM: Sun Valley Park, Louisville, Kentucky"
+  "coordsSource": "OSM: Sun Valley Park, Louisville, Kentucky",
+  "note": "Public course in Valley Station, run by Louisville Parks."
 }

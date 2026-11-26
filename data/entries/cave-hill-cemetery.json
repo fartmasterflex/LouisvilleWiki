@@ -1,8 +1,17 @@
 {
   "name": "Cave Hill Cemetery",
-  "tags": ["oldest-landmarks", "free", "attractions-and-outings", "spooky", "cheap-date", "guests"],
+  "tags": [
+    "oldest-landmarks",
+    "free",
+    "attractions-and-outings",
+    "spooky",
+    "cheap-date",
+    "guests",
+    "moving-to-louisville"
+  ],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces"
+    "attractions-and-outings": "Icons & Green Spaces",
+    "moving-to-louisville": "Your First Weekend"
   },
   "year": "1848",
   "note": "An incredibly beautiful Victorian garden cemetery. Visit Ali and Colonel Sanders.",

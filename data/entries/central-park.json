@@ -5,5 +5,6 @@
     "parks": "Olmsted Parks"
   },
   "coords": [38.23045, -85.76284],
-  "coordsSource": "OSM: Central Park, 1340, Louisville, Kentucky, 40208"
+  "coordsSource": "OSM: Central Park, 1340, Louisville, Kentucky, 40208",
+  "note": "Old Louisville’s Olmsted park, home of Shakespeare in the Park every summer."
 }

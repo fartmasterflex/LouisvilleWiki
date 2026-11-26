@@ -1,0 +1,9 @@
+{
+  "name": "TARC",
+  "tags": ["eats-and-lingo"],
+  "sections": {
+    "eats-and-lingo": "The Lingo"
+  },
+  "note": "The bus. Transit Authority of River City.",
+  "say": "tark"
+}

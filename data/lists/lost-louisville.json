@@ -5,9 +5,9 @@
     "#765ba7",
     "#82d8d5"
   ],
-  "description": "Gone but not forgotten. A memorial wall for the places we still give directions by.",
+  "description": "A museum of the places we still give directions by. Opening years first; the In Memoriam wall at the end holds places that closed while they were on the wiki.",
   "type": "custom",
-  "sort": "name",
+  "sort": "year",
   "updated": "2026-10-31",
   "sections": []
 }

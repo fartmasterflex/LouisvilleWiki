@@ -1,0 +1,12 @@
+{
+  "name": "Trash and recycling",
+  "tags": ["moving-to-louisville"],
+  "sections": {
+    "moving-to-louisville": "Setting Up the House"
+  },
+  "order": {
+    "moving-to-louisville": 7
+  },
+  "note": "Inside the old city limits, Louisville Metro picks up trash, recycling and yard waste. Many suburban cities and neighborhoods hire their own haulers, so ask your neighbors or your small city hall.",
+  "url": "https://louisvilleky.gov"
+}

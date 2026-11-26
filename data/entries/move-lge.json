@@ -1,0 +1,12 @@
+{
+  "name": "LG&E (gas and electric)",
+  "tags": ["moving-to-louisville"],
+  "sections": {
+    "moving-to-louisville": "Setting Up the House"
+  },
+  "order": {
+    "moving-to-louisville": 4
+  },
+  "note": "Louisville Gas and Electric runs gas and power for most of the county. Start service online before you move in.",
+  "url": "https://lge-ku.com"
+}

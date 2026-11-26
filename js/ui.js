@@ -1,7 +1,7 @@
 // --- js/ui.js ---
 // The pages: home, a list, a gathered list, the index of every list.
 // (Dining, neighborhoods, Decide, Near me and Play have their own modules.)
-import { wikiData, orderedKeys, ANNUAL_EVENTS, NO_MAP, MONTHS, slugOf, keyOfSlug, emojiOf, colorsOf, realItems, countOf, totalCount, hoodOf, prettyDate, nextRuleDate, shortDate, activeSeasons, hoodPresets, eventMonth, PRESETS, presetSections, presetCount, AREAS, categoryKeys, FEATURES, practical } from './data.js';
+import { LOST, wikiData, orderedKeys, ANNUAL_EVENTS, NO_MAP, MONTHS, slugOf, keyOfSlug, emojiOf, colorsOf, realItems, countOf, totalCount, hoodOf, prettyDate, nextRuleDate, shortDate, activeSeasons, hoodPresets, eventMonth, PRESETS, presetSections, presetCount, AREAS, categoryKeys, FEATURES, practical } from './data.js';
 import { state, isBeen, toggleBeen, beenCount } from './state.js';
 import { escapeHtml as esc, prefersReducedMotion, slugify } from './utils.js';
 import { foundCount, SECRETS } from './secrets.js';
@@ -259,7 +259,7 @@ export function renderList(key, entryId = null) {
         body = groups.filter(g => g.items.length).map(g => `
             <section class="group" data-group>
                 ${g.title ? `<h2 class="group-title" id="s-${slugify(g.title)}">${esc(g.title)}</h2>` : ''}
-                <ul class="rows ${isTimeline ? 'timeline' : ''}">${g.items.map(item => rowHTML(key, item, { i: i++, rank: data.type === 'ranked' && !g.hm ? ++rank : null })).join('')}</ul>
+                <ul class="rows ${isTimeline ? 'timeline' : ''} ${key === LOST ? 'museum' : ''}">${g.items.map(item => rowHTML(key, item, { i: i++, rank: data.type === 'ranked' && !g.hm ? ++rank : null })).join('')}</ul>
             </section>`).join('');
     }
     const sections = data.items.filter(x => x.header).map(x => x.header);
@@ -273,8 +273,9 @@ export function renderList(key, entryId = null) {
         ${risoHead({
             emoji: emojiOf(key), title: key, colors: colorsOf(key), desc: data.description,
             kicker: `${n} ${isEvents ? 'events' : 'entries'}${data.updated ? ` · updated ${esc(prettyDate(data.updated))}` : ''}${!isEvents && !isTimeline ? ` · <span id="beenLine">been to ${been}</span>` : ''}`,
-            actions: listActions(slug, { map: mappable }),
+            actions: listActions(slug, { map: mappable }) + (key === LOST ? `<button type="button" class="chip" data-action="submit" data-kind="memory">🕰️ Share a memory</button>` : ''),
         })}
+        ${key === LOST ? `<p class="museum-sign">Admission free · Nothing here is open · Tap a placard for the story, and add yours</p>` : ''}
         ${key === 'Neighborhoods' ? hoodChips() : ''}
         <div class="list-tools" role="search">
             <input type="search" class="text-input" id="listFilter" placeholder="Filter ${esc(key)}…" aria-label="Filter this list" autocomplete="off">

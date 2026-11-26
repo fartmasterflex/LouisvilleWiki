@@ -1,106 +1,198 @@
 // --- js/main.js ---
-// Main entry: router, global event wiring, 3D hero boot.
-import { initTheme, toggleTheme, currentTheme, renderHome, renderCategory, onBeenClick, surprisePick, pickAgain, toggleFilter, clearFilters, sortTable, toggleCol, onDiningText } from './ui.js';
-import { keyOfSlug } from './data.js';
-// Namespace imports for exports newer than 2026-10-10f, so a cached ui.js/data.js can't break module linking
-import * as uiNs from './ui.js';
-import * as dataNs from './data.js';
+// Boot: routes, the page-wide click actions, and the 3D skyline header.
+import { initTheme, toggleTheme, currentTheme, renderHome, renderIndex, renderList, renderPreset, onBeenClick, reshuffle, focusEntry, content, crumbs, risoHead } from './ui.js';
+import { wikiData, keyOfSlug, slugOf, emojiOf, colorsOf, PRESETS, presetSections } from './data.js';
+import { parse, go, href, setRouteHandler, ROOT } from './router.js';
+import { toggleRow, takeOf, placeOf, findById } from './entries.js';
+import { toggleMapPanel } from './listmap.js';
 import { bindSearch } from './search.js';
 import { openBracketSetup, initBracket } from './bracket.js';
-import { openCrawlGenerator, generateCrawl } from './crawl.js';
-import { openHistoryWalk, generateWalk } from './walk.js';
 import { openMonthly } from './monthly.js';
-import { openSlotMachine, initSlot } from './slot.js';
 import { openBingo, initBingo } from './bingo.js';
-import { openCategoryMap } from './map.js';
 import { initEasterEggs, setHero, onHeroEgg } from './easter_eggs.js';
 import { updateBadge, openStickerBook, resetSecrets } from './secrets.js';
 import { setSound } from './audio.js';
 import { state } from './state.js';
-import { openModal, closeModal, topModal, prefersReducedMotion, store, toast as toastMsg } from './utils.js';
+import { SITE } from './config.js';
+import { openModal, closeModal, topModal, prefersReducedMotion, store, toast, escapeHtml as esc } from './utils.js';
 
 let hero = null;
-
-// ---------------------------------------------------------------
-// ROUTER  (#/  ·  #/c/<slug>  ·  #/c/<slug>/<itemIndex>  ·  #/p/<quick-list>)
-// ---------------------------------------------------------------
+let lastPage = null;
 let homeScroll = 0;
-let lastRoute = null;
 
-function route() {
-    const h = location.hash || '#/';
-    const m = h.match(/^#\/c\/([^/]+)(?:\/([^/]+))?/);
-    const key = m ? keyOfSlug(decodeURIComponent(m[1])) : null;
-    const pm = h.match(/^#\/p\/([^/]+)/);
-    const PRESETS = dataNs.PRESETS || {};
-    const preset = pm && PRESETS[pm[1]] && uiNs.renderPreset ? pm[1] : null;
-    const wasHome = lastRoute === 'home';
-    // first paint: jump straight to the right hero size instead of animating
-    if (lastRoute === null) {
+// ---------------------------------------------------------------
+// ROUTES
+// ---------------------------------------------------------------
+// Old links (#/c/<slug>/<index>, #/p/<id>) still work: they're turned into real addresses
+function legacy(hash) {
+    const m = hash.match(/^#\/c\/([^/]+)(?:\/([^/]+))?/);
+    if (m) {
+        const slug = decodeURIComponent(m[1]);
+        const key = keyOfSlug(slug);
+        let entry = m[2] ? decodeURIComponent(m[2]) : null;
+        if (key && entry && /^\d+$/.test(entry)) entry = wikiData[key].items[+entry]?.id || null;
+        return href.list(slug, entry);
+    }
+    const p = hash.match(/^#\/p\/([^/]+)/);
+    if (p) {
+        const id = decodeURIComponent(p[1]);
+        return PRESETS[id]?.hood ? href.hood(id.replace(/^hood-/, '')) : href.list(id);
+    }
+    return '';
+}
+
+const TITLE = 'The Louisville Wiki';
+let leaving = null;
+
+async function route({ hashOnly = false, pop = false } = {}) {
+    const r = parse();
+    if (r.name === 'home' && r.legacy) { const to = legacy(r.legacy); go(to, { replace: true }); return; }
+    // list/hood-nulu/ was a gathered list before neighborhoods got their own pages
+    if (r.name === 'list' && /^hood-/.test(r.slug) && PRESETS[r.slug]) { go(href.hood(r.slug.slice(5)) + (r.entry ? '#' + r.entry : ''), { replace: true }); return; }
+
+    const page = `${r.name}/${r.slug || ''}`;
+    if (hashOnly && page === lastPage) { if (r.entry) focusEntry(r.entry); return; }
+    if (lastPage === 'home/') homeScroll = scrollY;
+    leaving?.(); leaving = null;
+
+    const home = r.name === 'home';
+    if (lastPage === null) {
+        // first paint: no hero animation
         document.body.classList.add('no-hero-anim');
         requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove('no-hero-anim')));
     }
+    document.body.classList.toggle('is-compact', !home);
+    document.body.dataset.page = r.name;
+    hero?.setCompact(!home);
 
-    if (preset) {
-        if (wasHome) homeScroll = scrollY;
-        document.body.classList.add('is-compact');
-        hero?.setCompact(true);
-        uiNs.renderPreset(preset);
-        scrollTo({ top: 0, behavior: 'instant' });
-        document.title = `${PRESETS[preset].title} · The Louisville Wiki`;
-        lastRoute = 'p/' + preset;
-    } else if (key) {
-        if (wasHome) homeScroll = scrollY;
-        document.body.classList.add('is-compact');
-        hero?.setCompact(true);
-        const raw = m[2];
-        const idx = raw === undefined ? null : (/^\d+$/.test(raw) ? +raw : raw);
-        renderCategory(key, idx, { afterHero: wasHome });
-        if (idx === null) scrollTo({ top: 0, behavior: 'instant' });
-        document.title = `${key} · The Louisville Wiki`;
-        lastRoute = key;
-    } else {
-        if (h !== '#/' && h !== '#' && h !== '') history.replaceState(null, '', '#/');
-        document.body.classList.remove('is-compact');
-        hero?.setCompact(false);
+    let title = TITLE;
+    if (home) {
         renderHome();
         bindSearch();
-        document.title = 'The Louisville Wiki';
-        if (lastRoute && lastRoute !== 'home') requestAnimationFrame(() => scrollTo({ top: homeScroll, behavior: 'instant' }));
-        lastRoute = 'home';
+    } else if (r.name === 'list') {
+        const key = keyOfSlug(r.slug);
+        if (key === 'Dining Directory') {
+            const { renderDining } = await import('./dining.js');
+            renderDining(r.entry);
+            title = `Dining database · ${TITLE}`;
+        } else if (key) {
+            renderList(key, r.entry);
+            title = `${key} · ${TITLE}`;
+        } else if (PRESETS[r.slug]) {
+            renderPreset(r.slug, r.entry);
+            title = `${PRESETS[r.slug].title} · ${TITLE}`;
+        } else missing();
+    } else if (r.name === 'hood') {
+        const { renderHood, areaOfSlug } = await import('./hood.js');
+        if (areaOfSlug(r.slug)) { renderHood(r.slug, r.entry); title = `${areaOfSlug(r.slug)} · ${TITLE}`; } else missing();
+    } else if (r.name === 'lists') {
+        renderIndex(); title = `Every list · ${TITLE}`;
+    } else if (r.name === 'decide') {
+        const { renderDecide, leaveDecide } = await import('./decide.js');
+        renderDecide(); leaving = leaveDecide; title = `Decide for me · ${TITLE}`;
+    } else if (r.name === 'near') {
+        const { renderNear } = await import('./near.js');
+        renderNear(); title = `Near me · ${TITLE}`;
+    } else if (r.name === 'play') {
+        const { renderPlay } = await import('./play.js');
+        renderPlay(); title = `Play · ${TITLE}`;
+    } else missing();
+
+    document.title = title;
+    paintTabs(r.name === 'list' && keyOfSlug(r.slug) === 'Dining Directory' ? 'dining' : r.name);
+    if (home && pop && lastPage && lastPage !== 'home/') requestAnimationFrame(() => scrollTo({ top: homeScroll, behavior: 'instant' }));
+    else if (!r.entry && !pop) scrollTo({ top: 0, behavior: 'instant' });
+    if (lastPage !== null && !r.entry) content().focus({ preventScroll: true });
+    lastPage = page;
+    window.dispatchEvent(new Event('wiki:rendered'));
+}
+
+function missing() {
+    content().innerHTML = `<div class="view">${crumbs([['Not here']])}${risoHead({ emoji: '🕳️', title: 'Nothing here', desc: 'That page moved, closed, or never existed. Like the Louisville Zoo’s monorail.', colors: ['#141414', '#e5484d'], actions: `<a class="chip" href="${href.home()}">Go home</a><a class="chip" href="${href.page('lists')}">Every list</a>` })}</div>`;
+}
+
+function paintTabs(name) {
+    const which = { dining: 'dining', home: 'home', lists: 'lists', list: 'lists', hood: 'lists', decide: 'decide', near: 'near', play: 'play' }[name];
+    document.querySelectorAll('[data-tab]').forEach(t => {
+        const on = t.dataset.tab === which || (which === 'dining' && t.dataset.tab === 'lists' && !!t.closest('.tabbar'));
+        if (on) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
+    });
+}
+
+// ---------------------------------------------------------------
+// ACTIONS
+// ---------------------------------------------------------------
+const TOOLS = { bracket: openBracketSetup, monthly: openMonthly, bingo: openBingo, stickers: openStickerBook };
+
+async function share(url = location.href.split('#')[0]) {
+    const title = document.title;
+    try {
+        if (navigator.share) { await navigator.share({ title, url }); return; }
+        await navigator.clipboard.writeText(url);
+        toast('Link copied.', { kicker: '🔗 SHARE' });
+    } catch (e) { /* share sheet dismissed */ }
+}
+
+// The entries a poster prints, for the page you're on
+async function posterFor(kind, slug) {
+    const { downloadPoster } = await import('./poster.js');
+    const short = (cat, item) => [takeOf(cat, item), placeOf(item)].filter(Boolean)[0] || '';
+    let opts;
+    if (kind === 'list') {
+        const key = keyOfSlug(slug);
+        let items = wikiData[key].items.filter(i => i.name && !i.header && !i.closed);
+        if (key === 'Dining Directory') {
+            const { diningFiltered } = await import('./dining.js');
+            items = diningFiltered();
+        }
+        opts = { title: key === 'Dining Directory' ? 'Where to eat' : key, emoji: emojiOf(key), colors: colorsOf(key), entries: items.map(i => ({ name: i.name, sub: short(key, i) })) };
+    } else {
+        const id = kind === 'hood' ? 'hood-' + slug : slug;
+        const p = PRESETS[id];
+        opts = { title: p.hood || p.title, emoji: p.emoji, colors: p.colors, entries: presetSections(id).flatMap(s => s.entries).map(e => ({ name: e.item.name, sub: short(e.cat, e.item) })) };
     }
+    // only print what's showing when a filter is on
+    const visible = new Set([...document.querySelectorAll('.split-list .row:not([hidden])')].map(r => r.dataset.name));
+    if (kind !== 'list' || keyOfSlug(slug) !== 'Dining Directory') {
+        const all = document.querySelectorAll('.split-list .row').length;
+        if (visible.size && visible.size < all) opts.entries = opts.entries.filter(e => visible.has(e.name));
+    }
+    await downloadPoster(opts);
 }
 
-// ---------------------------------------------------------------
-// TOOLS / COMMUNITY
-// ---------------------------------------------------------------
-const TOOLS = { bracket: openBracketSetup, crawl: openCrawlGenerator, slot: openSlotMachine, bingo: openBingo, walk: openHistoryWalk, monthly: openMonthly };
-// The monthly bracket posts votes in its own thread
+document.addEventListener('click', async (e) => {
+    const a = e.target.closest('[data-action]');
+    if (!a) return;
+    const act = a.dataset.action;
+    switch (act) {
+        case 'expand': toggleRow(a.closest('.row')); break;
+        case 'been': onBeenClick(a); break;
+        case 'reshuffle': reshuffle(); break;
+        case 'toggle-map': toggleMapPanel(); break;
+        case 'tool': TOOLS[a.dataset.tool]?.(); break;
+        case 'stickers': openStickerBook(); break;
+        case 'share': share(); break;
+        case 'poster': posterFor(a.dataset.kind, a.dataset.slug); break;
+        case 'copy-link': {
+            const url = new URL(a.dataset.href, ROOT).href;
+            try { await navigator.clipboard.writeText(url); toast('Link copied.', { kicker: '🔗' }); } catch (err) { prompt('Copy this link:', url); }
+            break;
+        }
+        case 'submit': {
+            const { openSubmit } = await import('./submit.js');
+            const list = a.dataset.list ? (keyOfSlug(a.dataset.list) || PRESETS[a.dataset.list]?.title || '') : (a.closest('.row')?.dataset.cat || state.currentCategory || '');
+            openSubmit({ kind: a.dataset.kind, entry: a.dataset.entry || '', list });
+            break;
+        }
+    }
+});
+
+// Bracket of the Month posts votes in its own GitHub Discussions thread
 window.addEventListener('wiki:board', (e) => openGiscus(e.detail));
-
-// One discussion per page. The site lives on a single URL (#/ routes), so
-// giscus's "pathname" mapping put every page in the same thread. The home page
-// keeps that original thread; each list or gathered page gets its own, keyed
-// by a fixed title, e.g. "Louisville Wiki · Dining Directory".
-export const GISCUS_PREFIX = 'Louisville Wiki · ';
 let giscusTerm = null;
-function currentBoard() {
-    const h = location.hash || '#/';
-    const m = h.match(/^#\/c\/([^/]+)/);
-    const key = m ? keyOfSlug(decodeURIComponent(m[1])) : null;
-    if (key) return { term: GISCUS_PREFIX + key, title: key };
-    const pm = h.match(/^#\/p\/([^/]+)/);
-    const p = pm && (dataNs.PRESETS || {})[pm[1]];
-    if (p) return { term: GISCUS_PREFIX + p.title, title: p.title };
-    return { term: '', title: '' };
-}
-function openGiscus(override = null) {
+function openGiscus({ term, title }) {
     openModal('giscusModal');
-    const { term, title } = override || currentBoard();
-    document.getElementById('giscusTitle').textContent = title ? `💬 ${title}` : '💬 Community Board';
-    document.getElementById('giscusSub').textContent = title
-        ? `Tips, corrections and arguments about ${title}. Requires a GitHub account.`
-        : 'Discuss Louisville with fellow wiki visitors. Requires a GitHub account.';
+    document.getElementById('giscusTitle').textContent = `💬 ${title}`;
     if (giscusTerm === term) return;
     giscusTerm = term;
     const s = document.createElement('script');
@@ -110,10 +202,8 @@ function openGiscus(override = null) {
         'data-repo-id': 'R_kgDORVhqTg',
         'data-category': 'Announcements',
         'data-category-id': 'DIC_kwDORVhqTs4C4Lr2',
-        ...(term ? { 'data-mapping': 'specific', 'data-term': term } : { 'data-mapping': 'pathname' }),
-        'data-strict': '0',
-        'data-reactions-enabled': '1',
-        'data-emit-metadata': '1',
+        'data-mapping': 'specific', 'data-term': term,
+        'data-strict': '0', 'data-reactions-enabled': '1', 'data-emit-metadata': '0',
         'data-input-position': 'top',
         'data-theme': currentTheme() === 'dark' ? 'dark' : 'light',
         'data-lang': 'en',
@@ -125,50 +215,7 @@ function openGiscus(override = null) {
     mount.appendChild(s);
 }
 
-// Share the list's static page (list/<slug>/): it has real titles and previews,
-// and its big button opens this interactive version
-async function shareList(slug) {
-    const url = new URL(`list/${slug}/`, location.href.split('#')[0]).href;
-    const title = document.title;
-    try {
-        if (navigator.share) { await navigator.share({ title, url }); return; }
-        await navigator.clipboard.writeText(url);
-        toastMsg(`Link copied. It opens a page that previews nicely in texts and posts.`, { kicker: "🔗 SHARE" });
-    } catch (e) { /* share sheet dismissed */ }
-}
-
-// ---------------------------------------------------------------
-// GLOBAL EVENTS
-// ---------------------------------------------------------------
-document.addEventListener('click', (e) => {
-    const a = e.target.closest('[data-action]');
-    if (!a) return;
-    switch (a.dataset.action) {
-        case 'surprise': surprisePick(); break;
-        case 'pick-cat': surprisePick(state.currentCategory); break;
-        case 'map': openCategoryMap(state.currentCategory, state.currentCategory === 'Dining Directory' ? uiNs.diningFilteredItems?.() : null); break;
-        case 'toggle-filters': uiNs.toggleFiltersDrawer?.(); break;
-        case 'been': onBeenClick(a); break;
-        case 'filter': toggleFilter(a.dataset.type, a.dataset.value); break;
-        case 'clear-filters': clearFilters(); break;
-        case 'sort': sortTable(a.dataset.col); break;
-        case 'tool': TOOLS[a.dataset.tool]?.(); break;
-        case 'giscus': openGiscus(); break;
-        case 'share': shareList(a.dataset.slug); break;
-        case 'stickers': openStickerBook(); break;
-        case 'jump':
-            e.preventDefault();
-            document.getElementById(a.dataset.target)?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
-            break;
-    }
-});
-
-document.addEventListener('change', (e) => {
-    if (e.target.matches('input[data-action="col"]')) toggleCol(e.target.dataset.col);
-});
-
 document.addEventListener('input', (e) => {
-    if (e.target.id === 'diningText') onDiningText(e.target.value);
     // then/now photo slider
     if (e.target.classList.contains('ba-range')) e.target.closest('.ba')?.style.setProperty('--pos', e.target.value + '%');
 });
@@ -186,32 +233,43 @@ document.addEventListener('keydown', (e) => {
             s.focus({ preventScroll: true });
         };
         if (document.getElementById('globalSearch')) focus();
-        else { location.hash = '#/'; setTimeout(focus, 80); }
+        else { go(href.home()); setTimeout(focus, 80); }
     }
 });
 
+// The search tab: on home it focuses the box, elsewhere it goes home first
+document.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-tab="home"][data-search]');
+    if (!t || parse().name !== 'home') return;
+    e.preventDefault();
+    const s = document.getElementById('globalSearch');
+    s?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
+    s?.focus({ preventScroll: true });
+}, true);
+
 function bindStatic() {
-    document.getElementById('themeToggleBtn').addEventListener('click', toggleTheme);
-    document.getElementById('stickerBookBtn').addEventListener('click', openStickerBook);
-    document.getElementById('resetSecretsBtn').addEventListener('click', () => {
+    document.getElementById('themeToggleBtn')?.addEventListener('click', toggleTheme);
+    document.getElementById('stickerBookBtn')?.addEventListener('click', openStickerBook);
+    document.getElementById('resetSecretsBtn')?.addEventListener('click', () => {
         if (confirm('Forget every secret you’ve found?')) resetSecrets();
     });
-    document.getElementById('pickAgainBtn').addEventListener('click', pickAgain);
-    document.getElementById('crawlAgainBtn').addEventListener('click', generateCrawl);
-    document.getElementById('walkAgainBtn').addEventListener('click', generateWalk);
-
     const soundBtn = document.getElementById('soundBtn');
     const paintSound = () => {
         soundBtn.textContent = state.soundOn ? '🔊 sound on' : '🔇 sound off';
         soundBtn.setAttribute('aria-pressed', state.soundOn);
     };
-    soundBtn.addEventListener('click', () => { setSound(!state.soundOn); paintSound(); });
-    paintSound();
-
+    soundBtn?.addEventListener('click', () => { setSound(!state.soundOn); paintSound(); });
+    if (soundBtn) paintSound();
     // letter spans for the title wiggle
     const lou = document.querySelector('.t-lou');
     if (lou) lou.innerHTML = [...lou.textContent.trim()].map(c => `<span class="ch">${c}</span>`).join('');
 }
+
+// Nightlife mode: the dark theme also reorders home ("open late" first), so repaint it
+window.addEventListener('wiki:theme', (e) => {
+    hero?.setNight(e.detail === 'dark');
+    if (parse().name === 'home' && lastPage) { renderHome(); bindSearch(); }
+});
 
 // ---------------------------------------------------------------
 // 3D HERO
@@ -269,46 +327,39 @@ async function initHero() {
     }
 }
 
-window.addEventListener('wiki:theme', (e) => hero?.setNight(e.detail === 'dark'));
-
-// ---------------------------------------------------------------
-// BOOT
-// ---------------------------------------------------------------
-// Keyboard / screen-reader buttons for the skyline's clickable things
+// Buttons for the skyline's clickable things (keyboard, screen readers, the Play page)
 document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-hero]');
     if (!b) return;
     if (b.dataset.hero === 'night') toggleTheme();
-    else hero?.act?.(b.dataset.hero);
+    else {
+        if (!document.body.classList.contains('is-compact')) document.getElementById('hero')?.scrollIntoView({ behavior: 'smooth' });
+        hero?.act?.(b.dataset.hero);
+    }
 });
 
 document.getElementById('liteBtn')?.addEventListener('click', () => {
     liteOn = !liteOn;
     store.set('wikiLite', liteOn);
     paintLite();
-    // rebuild the scene at the new quality
     if (hero) { hero.dispose(); hero = null; initHero(); }
 });
 
-// Offline support (sw.js caches the shell; network-first so deploys show up right away)
+// Offline support (network-first, so new data shows up right away)
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => { }));
+    window.addEventListener('load', () => navigator.serviceWorker.register(new URL('sw.js', ROOT)).catch(() => { }));
 }
 
 initTheme();
 bindStatic();
 initBracket();
-initSlot();
 initBingo();
 initEasterEggs();
 updateBadge();
-window.addEventListener('hashchange', route);
+setRouteHandler(route);
 route();
-// The 3D skyline (three.js + the scene, ~700 KB) waits until the page is up and the browser is idle,
-// so the lists and search are usable first. The flat skyline shows until then.
 const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 200));
 if (document.readyState === 'complete') idle(initHero, { timeout: 2500 });
 else window.addEventListener('load', () => idle(initHero, { timeout: 2500 }), { once: true });
 
-// Legacy globals for old bookmarks/inline handlers
-Object.assign(window, { toggleTheme, openGiscus, openModal, closeModal });
+Object.assign(window, { toggleTheme, openModal, closeModal, SITE });

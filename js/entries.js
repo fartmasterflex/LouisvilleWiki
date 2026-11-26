@@ -47,13 +47,28 @@ export function nearest(ll, n = 5, skipId = null, within = 2.5) {
 export const firstSentence = (t) => (String(t || '').match(/^.*?(?<!\b(?:St|Ave|Dr|Mt|Rd|Jr|Sr|Co|vs|No|Ft|U\.S|e\.g|i\.e))[.!?](?=\s|$)/) || [t])[0].trim();
 
 export function takeOf(cat, item) {
-    if (cat === 'Dining Directory') return item.dish ? `Get the ${item.dish.replace(/^(the|a)\s+/i, '').replace(/^./, c => c.toLowerCase())}` : '';
+    if (cat === 'Dining Directory') return item.dish ? `Get the ${item.dish.replace(/^(the|a)\s+/i, '')}` : '';
     if (wikiData[cat]?.type === 'events') {
         const d = item.rule && nextRuleDate(item.rule);
         return [d && `Next: ${shortDate(d)}`, item.when].filter(Boolean).join(' · ');
     }
     if (cat === 'Louisville History Timeline') return item.note || '';
-    return firstSentence(item.note || (item.dish ? `Known for ${item.dish}` : ''));
+    return firstSentence(withoutPlace(item) || (item.dish ? `Known for ${item.dish}` : ''));
+}
+
+// Many notes open with where the place is ("Germantown. Drink wheel, jukebox…").
+// The row already says where, so the take starts after it.
+function withoutPlace(item) {
+    let t = String(item.note || '').trim();
+    const places = [hoodOf(item), item.location, areaOf(item.location)].filter(Boolean).map(p => p.toLowerCase());
+    for (let n = 0; n < 2; n++) {
+        const first = firstSentence(t);
+        const bare = first.replace(/[.!?]$/, '').trim().toLowerCase();
+        const placey = bare.length > 2 && (places.some(p => p === bare || p.includes(bare)) || AREAS.some(a => a.toLowerCase() === bare) || /^[a-z .'-]+,? (ky|in|indiana)$/.test(bare));
+        if (!placey || first.length === t.length) break;
+        t = t.slice(first.length).trim();
+    }
+    return t;
 }
 
 export function placeOf(item) {

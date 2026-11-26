@@ -1,9 +1,12 @@
 {
   "name": "LFPL Main Branch",
-  "tags": ["books-libraries-and-schools", "free", "indoor", "kids", "accessible"],
+  "tags": ["books-libraries-and-schools", "free", "indoor", "kids", "accessible", "moving-to-louisville"],
   "sections": {
-    "books-libraries-and-schools": "Libraries"
+    "books-libraries-and-schools": "Libraries",
+    "moving-to-louisville": "Library & Schools"
   },
   "coords": [38.24411, -85.75712],
-  "coordsSource": "addr: 301 YORK ST, LOUISVILLE, KY, 40203"
+  "coordsSource": "addr: 301 YORK ST, LOUISVILLE, KY, 40203",
+  "note": "The main library on York Street, a 1908 Carnegie building plus a big modern wing. Free events most days.",
+  "tips": ["A library card is free for anyone who lives in Jefferson County, and it covers every branch plus e-books."]
 }

@@ -5,5 +5,6 @@
     "parks": "Olmsted Parks"
   },
   "coords": [38.20133, -85.76489],
-  "coordsSource": "OSM: Wayside Park, 3190, Louisville, Kentucky, 40214"
+  "coordsSource": "OSM: Wayside Park, 3190, Louisville, Kentucky, 40214",
+  "note": "Small Olmsted-firm park."
 }

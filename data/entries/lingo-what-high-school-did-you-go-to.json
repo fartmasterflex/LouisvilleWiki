@@ -1,8 +1,9 @@
 {
   "name": "\"What high school did you go to?\"",
-  "tags": ["eats-and-lingo"],
+  "tags": ["eats-and-lingo", "moving-to-louisville"],
   "sections": {
-    "eats-and-lingo": "The Lingo"
+    "eats-and-lingo": "The Lingo",
+    "moving-to-louisville": "Talk Like a Local"
   },
   "note": "The first question anyone asks you here. It isn't small talk. It tells them your neighborhood, your rivals, and which of your cousins they already know."
 }

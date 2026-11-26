@@ -5,5 +5,6 @@
     "breweries-and-distilleries": "Craft Breweries"
   },
   "coords": [38.22958, -85.7658],
-  "coordsSource": "addr: 625 W MAGNOLIA AVE, LOUISVILLE, KY, 40208"
+  "coordsSource": "addr: 625 W MAGNOLIA AVE, LOUISVILLE, KY, 40208",
+  "note": "Small brewery in Old Louisville."
 }

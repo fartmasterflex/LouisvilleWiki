@@ -5,5 +5,6 @@
     "parks": "Olmsted Parks"
   },
   "coords": [38.23095, -85.71741],
-  "coordsSource": "OSM: Tyler Park, Highlands, Louisville, Kentucky"
+  "coordsSource": "OSM: Tyler Park, Highlands, Louisville, Kentucky",
+  "note": "Highlands park with the stone Tyler Park Bridge, an Olmsted-firm landmark."
 }

@@ -1,37 +1,38 @@
 # ⚜ The Louisville Wiki
 
-**1060 Louisville places, events, legends and local knowledge in 24 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1089 Louisville places, events, legends and local knowledge in 25 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
-🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 125 entries ). Linked names go to the place's own site.
+🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/list/free/), 125 entries ). Linked names go to the place's own site.
 
 ---
 
 ## Contents
 
-* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (285)
-* 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
-* 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants) (27)
-* 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (45)
-* ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (67)
-* 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods) (26)
-* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (19)
-* 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (44)
-* 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (17)
-* 🍺 [Bars & Late Night](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars-and-late-night) (55)
-* 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
-* 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
-* ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee) (27)
-* 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
-* 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (35)
-* 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (21)
-* 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (25)
-* 🎸 [Music, Stage & Screen](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen) (45)
-* 🌳 [Parks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks) (38)
-* 🛍️ [Shops & Digging](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging) (30)
-* 🎳 [Sports, Clubs & Activities](https://fartmasterflex.github.io/LouisvilleWiki/#/c/sports-clubs-and-activities) (44)
-* 🦇 [Weird & Wonderful](https://fartmasterflex.github.io/LouisvilleWiki/#/c/weird-and-wonderful) (20)
-* 📅 [Notable Annual Events](https://fartmasterflex.github.io/LouisvilleWiki/#/c/notable-annual-events) (40)
-* 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
+* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/) (285)
+* 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/list/eats-and-lingo/) (31)
+* 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/) (27)
+* 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-landmarks/) (45)
+* ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/list/louisville-history-timeline/) (67)
+* 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/list/neighborhoods/) (26)
+* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/) (19)
+* 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/active-louisville/) (44)
+* 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/list/attractions-and-outings/) (17)
+* 🍺 [Bars & Late Night](https://fartmasterflex.github.io/LouisvilleWiki/list/bars-and-late-night/) (55)
+* 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/list/books-libraries-and-schools/) (42)
+* 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/list/breweries-and-distilleries/) (31)
+* ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/list/coffee/) (27)
+* 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/list/day-trips/) (27)
+* 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/list/groceries-and-markets/) (35)
+* 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/list/louisville-media/) (21)
+* 📦 [Moving to Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/moving-to-louisville/) (22)
+* 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/list/museums-and-galleries/) (25)
+* 🎸 [Music, Stage & Screen](https://fartmasterflex.github.io/LouisvilleWiki/list/music-stage-and-screen/) (45)
+* 🌳 [Parks](https://fartmasterflex.github.io/LouisvilleWiki/list/parks/) (38)
+* 🛍️ [Shops & Digging](https://fartmasterflex.github.io/LouisvilleWiki/list/shops-and-digging/) (30)
+* 🎳 [Sports, Clubs & Activities](https://fartmasterflex.github.io/LouisvilleWiki/list/sports-clubs-and-activities/) (44)
+* 🦇 [Weird & Wonderful](https://fartmasterflex.github.io/LouisvilleWiki/list/weird-and-wonderful/) (20)
+* 📅 [Notable Annual Events](https://fartmasterflex.github.io/LouisvilleWiki/list/notable-annual-events/) (40)
+* 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/list/church-picnics-and-fish-fries/) (26)
 
 ## 🎲 Generators & Tools (on the site)
 
@@ -47,7 +48,7 @@
 
 ## 🍽️ Dining Directory
 
-*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 285 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
+*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 285 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)
 
 ### American (Casual & Burgers)
 
@@ -383,7 +384,7 @@
 
 ## 🗣️ Eats & Lingo
 
-*The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it.* · 24 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo)
+*The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it.* · 31 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/eats-and-lingo/)
 
 ### Only-in-Louisville Eats
 
@@ -405,13 +406,20 @@
 
 * **The 502** – The area code, worn on T-shirts, tattoos and bumper stickers as a personality.
 * **Across the River** – Southern Indiana: Jeffersonville, New Albany, Clarksville. Close enough to commute, far enough to joke about.
+* **The Big Four** – The old railroad bridge, now a walking and biking bridge to Jeffersonville. Lit up at night.
 * **Cards or Cats** – UofL Cardinals or UK Wildcats. Every household picks a side. Mixed marriages exist but are discussed in hushed tones.
 * **The Dainty** – The World Championship Dainty Contest, a street game in Schnitzelburg where you whack a small stick as far as it will go. Every July.
+* **Iroquois** – The park, the high school, the neighborhood. Not the way the rest of the country says it.
+* **J-town** – Jeffersontown, out east past the Watterson. Its own city, with its own Gaslight Festival.
 * **Keep Louisville Weird** – The rallying cry for independent local businesses, seen on bumper stickers all over the Highlands.
+* **Louisville** – Locals swallow the middle of it. Say “Louie-ville” and everyone knows you just got here.
+* **NuLu** – Short for New Louisville: the stretch of East Market Street east of downtown with the galleries, shops and restaurants.
 * **Oaks Day** – The Friday before the Derby. The locals' day at the track, and plenty of offices and schools treat it as a holiday.
 * **The Snyder** – I-265, the outer loop (the Gene Snyder Freeway). If someone lives 'out past the Snyder', they have a big yard.
 * **Spaghetti Junction** – The Kennedy Interchange downtown, where I-64, I-65 and I-71 tangle together by the river.
+* **TARC** – The bus. Transit Authority of River City.
 * **Thunder** – As in 'You going to Thunder?' Thunder Over Louisville, the giant riverfront fireworks show that kicks off the Derby Festival.
+* **Versailles** – The town in bourbon country near Lexington, home of Woodford Reserve. Nothing like the palace.
 * **The Watterson** – I-264, the inner loop. Named for Henry Watterson, the Courier-Journal's famous editor. Usually said with a sigh.
 * **"What high school did you go to?"** – The first question anyone asks you here. It isn't small talk. It tells them your neighborhood, your rivals, and which of your cousins they already know.
 
@@ -419,10 +427,10 @@
 
 ## 🥘 Oldest Restaurants
 
-*The survivors.* · 27 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants)
+*The survivors.* · 27 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-restaurants/)
 
 1. **1922** – **[Wagner's Pharmacy](https://wagnerspharmacy.com)**
-2. **1923** – **English Grill at the Brown Hotel**
+2. **1923** – **English Grill at the Brown Hotel** – The Brown Hotel’s wood-paneled dining room. The Hot Brown was invented in this hotel in 1926.
 3. **1925** – **[Mike Linnig's](https://mikelinnigsrestaurant.com)**
 4. **1933** – **[Jack Fry's](https://jackfrys.com)** – Jack Fry closed it in 1972; revived under his name in 1987
 5. **1937** – **Joe's Older Than Dirt** – Lyndon roadhouse; closed in 2015, back with its original owner since
@@ -467,7 +475,7 @@
 
 ## 🏛️ Oldest Landmarks
 
-*History in stone and brick.* · 45 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks)
+*History in stone and brick.* · 45 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/oldest-landmarks/)
 
 1. **1786** – **First Public Cemetery** – Jefferson St between 11th and 12th, now Baxter Square
 2. **1790** – **Springfield (Zachary Taylor House)** – Boyhood home of the 12th president
@@ -476,10 +484,10 @@
 5. **1812** – **Squire Earick House** – Oldest wood-frame house in Louisville - Portland
 6. **1816** – **Farmington** – Design by Thomas Jefferson
 7. **1824** – **Christ Church Cathedral** – Oldest church in Louisville
-8. **1830** – **Louisville and Portland Canal**
+8. **1830** – **Louisville and Portland Canal** – The canal that got boats around the Falls of the Ohio, opened in 1830 and still in use as the McAlpine Locks.
 9. **1837** – **Bank of Louisville** – Now the Actors Theatre lobby
 10. **1837** – **Riverside, the Farnsley-Moremen Landing** – 1837 farmhouse on a working river landing in the southwest. Free grounds.
-11. **1838** – **Louisville Metro Hall**
+11. **1838** – **Louisville Metro Hall** – The old Jefferson County Courthouse, Greek Revival, now home to the mayor’s office and Metro government.
 12. **1843** – **Eastern Cemetery** 🆓 – Notoriously over-buried; abandoned by its owners in 1989 and now kept up by volunteers
 13. **1848** – **Cave Hill Cemetery** 🆓 – An incredibly beautiful Victorian garden cemetery. Visit Ali and Colonel Sanders.
 14. **1850s** – **Thomas Edison House** – Butchertown shotgun where Edison boarded in 1866
@@ -490,19 +498,19 @@
 19. **1858** – **American Printing House for the Blind** – Braille-book factory tours, plus the new Dot Experience museum, opened Oct 30, 2026.
 20. **1860** – **Louisville Water Tower** – World's oldest ornamental water tower
 21. **1868** – **Brennan House** – Downtown Italianate townhouse with its original furnishings
-22. **1873** – **Louisville City Hall**
+22. **1873** – **Louisville City Hall** – The limestone city hall with the clock tower at Sixth and Jefferson, finished in 1873.
 23. **1875** – **Churchill Downs** – Twin Spires added in 1895
-24. **1879** – **Crescent Hill Reservoir**
+24. **1879** – **Crescent Hill Reservoir** – Louisville Water’s 1879 reservoir: a walking loop on top, the gatehouse, and the best free sunset in the East End.
 25. **1879** – **[Simmons College of Kentucky](https://simmonscollegeky.edu/)** – HBCU founded by former slaves
 26. **1880** – **Old Louisville Historic District** 🆓 – Built mostly 1880-1910 around the Southern Exposition. Largest collection of Victorian homes in the US
 27. **1884** – **Louisville Slugger Museum & Factory** – First bat in 1884; the museum opened in 1996
 28. **1890s** – **St. James Court** 🆓 – Laid out on the old Southern Exposition grounds
-29. **1891** – **Olmsted Parks Founded** 🆓
-30. **1891** – **Union Station**
+29. **1891** – **Olmsted Parks Founded** 🆓 – Frederick Law Olmsted’s park system, begun in 1891: Cherokee, Iroquois and Shawnee parks, tied together by tree-lined parkways.
+30. **1891** – **Union Station** – The 1891 Romanesque train station on Broadway. No trains now; it’s TARC’s headquarters, and the lobby is worth a look.
 31. **1895** – **Big Four Bridge** 🆓 – The pedestrian bridge connecting Louisville to Indiana. Best walked at sunset.
 32. **1895** – **Conrad-Caldwell House** – Old Louisville's Richardsonian Romanesque 'castle' on St. James Court. Guided tours.
 33. **1905** – **Filson Historical Society** – Society founded in 1884; this is its 1905 Ferguson Mansion home
-34. **1905** – **The Seelbach**
+34. **1905** – **The Seelbach** – The 1905 Beaux-Arts hotel on Fourth Street, and the hotel F. Scott Fitzgerald borrowed for The Great Gatsby.
 35. **1908** – **Louisville Free Public Library** – Main Branch
 36. **1908** – **Western Branch Library** – First US library run by and for Black patrons
 37. **1914** – **Belle of Louisville** – Oldest operating Mississippi-style steamboat
@@ -510,16 +518,16 @@
 39. **1923** – **The Brown Hotel** – Birthplace of the 'Hot Brown' (1926)
 40. **1926** – **Waverly Hills Sanatorium** – The massive, decaying epicenter of Louisville ghost lore. Overnight stays for the brave.
 41. **1927** – **Speed Art Museum** – Kentucky's oldest and largest art museum
-42. **1928** – **The Palace Theatre**
-43. **1928** – **The Pendennis Clubhouse**
-44. **1928** – **Zachary Taylor National Cemetery** 🆓
-45. **1929** – **Louisville Memorial Auditorium**
+42. **1928** – **The Palace Theatre** – The 1928 Spanish Baroque movie palace on Fourth Street, with a ceiling of faces and a sky of stars. Now a concert hall.
+43. **1928** – **The Pendennis Clubhouse** – Private club downtown, and the place Louisville says the Old Fashioned was first mixed.
+44. **1928** – **Zachary Taylor National Cemetery** 🆓 – National cemetery around the tomb of President Zachary Taylor, out Brownsboro Road.
+45. **1929** – **Louisville Memorial Auditorium** – The 1929 auditorium on Fourth Street, built as a WWI memorial, with a huge Pilcher pipe organ.
 
 ---
 
 ## ⏳ Louisville History Timeline
 
-*A deep dive into the events that shaped the Derby City.* · 67 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline)
+*A deep dive into the events that shaped the Derby City.* · 67 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/louisville-history-timeline/)
 
 ### 18th Century: The Frontier
 
@@ -604,7 +612,7 @@
 
 ## 🏘️ Neighborhoods
 
-*A historical guide to the distinct pockets that make up the city.* · 26 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods)
+*A historical guide to the distinct pockets that make up the city.* · 26 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/neighborhoods/)
 
 * **Audubon Park** – A separate small city founded in the 1910s as a planned garden suburb. Its streets are named for birds, and it's known for its spring dogwoods.
 * **Beechmont / South End** – Founded in 1892 as a summer neighborhood for wealthy Louisvillians escaping the crowded city, named for its beech trees and linked by streetcar in 1900. Olmsted's Iroquois Park made it a desirable suburb; Craftsman houses still line its streets.
@@ -637,27 +645,27 @@
 
 ## 🕯️ Lost Louisville
 
-*Gone but not forgotten. A memorial wall for the places we still give directions by.* · 19 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville)
+*A museum of the places we still give directions by. Opening years first; the In Memoriam wall at the end holds places that closed while they were on the wiki.* · 19 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/)
 
-* **Baxter Avenue Theatres** – 1996–2025 – The Highlands' indie and midnight-movie house. It closed Dec. 31, 2025.
-* **Casa Grisanti** – until 1991 – The Grisanti family's white-tablecloth Italian room. Its alumni went on to run Vincenzo's, Corbett's and the English Grill, and Ditto's and Stevens & Stevens grew out of the same group.
-* **Deitrich's** – 1988–2003 – Brasserie Deitrich's filled the old Crescent Theatre on Frankfort Ave (locals joked about dinner at the blue movies). It and Allo Spiedo helped turn Frankfort Ave into a restaurant row.
-* **ear X-tacy** – 1985–2011 – The Bardstown Road record store that defined Louisville music for 25 years. Its sign now hangs in the Frazier History Museum.
+* **Mazzoni's** – 1884–c.2010 – Started at Third and Market, handing out a free rolled oyster with every beer. The family's last restaurant closed around 2010.
 * **Fontaine Ferry Park** – 1905–1969 – A riverside amusement park in the West End with 50+ rides, a pool and a skating rink. It barred Black visitors until 1964, and it closed after unrest on opening day in 1969.
 * **Kaelin's** – 1934–2009 – The Newburg Road restaurant that claimed the first cheeseburger. The building now serves burgers as 80/20 at Kaelin's.
 * **Kentucky Colonels** – 1967–1976 – Louisville's ABA basketball team. They won the 1975 championship, then folded when the ABA merged with the NBA.
-* **Lynn's Paradise Cafe** – 1991–2013 – The kitschy Barret Ave brunch spot with the giant coffee pot out front and the Ugly Lamp Contest at the State Fair.
-* **Mazzoni's** – 1884–c.2010 – Started at Third and Market, handing out a free rolled oyster with every beer. The family's last restaurant closed around 2010.
-* **Phoenix Hill Tavern** – 1976–2015 – The sprawling Baxter Ave music club. Closed abruptly in 2015 and torn down in 2017. Its moose head went to the Frazier.
-* **Rauch Planetarium** – 2001–2026 – UofL's dome went dark in 2020 and never reopened. The university made the closure permanent in March 2026.
 * **The Toy Tiger** – 1973–1999 – Rock club at Bardstown Rd and Goldsmith Ln, with touring acts like GWAR and Queens of the Stone Age, wild contests and that neon sign. Torn down for a gas station.
+* **Phoenix Hill Tavern** – 1976–2015 – The sprawling Baxter Ave music club. Closed abruptly in 2015 and torn down in 2017. Its moose head went to the Frazier.
+* **ear X-tacy** – 1985–2011 – The Bardstown Road record store that defined Louisville music for 25 years. Its sign now hangs in the Frazier History Museum.
+* **Deitrich's** – 1988–2003 – Brasserie Deitrich's filled the old Crescent Theatre on Frankfort Ave (locals joked about dinner at the blue movies). It and Allo Spiedo helped turn Frankfort Ave into a restaurant row.
+* **Casa Grisanti** – until 1991 – The Grisanti family's white-tablecloth Italian room. Its alumni went on to run Vincenzo's, Corbett's and the English Grill, and Ditto's and Stevens & Stevens grew out of the same group.
+* **Lynn's Paradise Cafe** – 1991–2013 – The kitschy Barret Ave brunch spot with the giant coffee pot out front and the Ugly Lamp Contest at the State Fair.
+* **Baxter Avenue Theatres** – 1996–2025 – The Highlands' indie and midnight-movie house. It closed Dec. 31, 2025.
+* **Rauch Planetarium** – 2001–2026 – UofL's dome went dark in 2020 and never reopened. The university made the closure permanent in March 2026.
 
-### Recently Closed
+### In Memoriam
 
-* **Anoosh Bistro** – closed 2026 – Known for salmon & vegetarian options. It was on Dining Directory.
-* **Come Back Inn** – closed 2023 – Known for italian-american classics. It was on Dining Directory.
-* **Tha Drippin Crab** – closed 2023 – Russell (1219 W Jefferson). Darnell 'SuperChef' Ferguson's West End seafood house. It was on Dining Directory.
-* **Toast on Market** – closed 2026 – Known for lemon souffle pancakes. It was on Dining Directory.
+* **Anoosh Bistro** – *East End* – closed 2026 – Known for salmon & vegetarian options. It was on Dining Directory.
+* **Come Back Inn** – *Germantown / Schnitzelburg* – closed 2023 – Known for italian-american classics. It was on Dining Directory.
+* **Tha Drippin Crab** – *West End* – closed 2023 – Russell (1219 W Jefferson). Darnell 'SuperChef' Ferguson's West End seafood house. It was on Dining Directory.
+* **Toast on Market** – *NuLu* – closed 2026 – Known for lemon souffle pancakes. It was on Dining Directory.
 * **The Back Door** – closed 2026 – Mid City Mall. Famous wings and stiff pours. It was on Bars & Late Night.
 * **Shippingport Brewing** – closed 2026 – Portland (1221 W Main). Home of the Sally Forth Taproom. It was on Breweries & Distilleries.
 * **Derby City Antique Mall** – closed 2026 – 30,000 sq ft of booths. You had to dig, but the prices were great. It was on Shops & Digging.
@@ -666,7 +674,7 @@
 
 ## 🚴 Active Louisville
 
-*How to burn off the bourbon and Hot Browns: trails, climbing, paddling, golf, and the bike shops that keep you rolling.* · 44 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville)
+*How to burn off the bourbon and Hot Browns: trails, climbing, paddling, golf, and the bike shops that keep you rolling.* · 44 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/active-louisville/)
 
 ### Parks & Trails
 
@@ -693,48 +701,48 @@
 
 ### Ball Golf Courses
 
-* **Bobby Nichols (Waverly Park)**
+* **Bobby Nichols (Waverly Park)** – Public 18-hole course at Waverly Park in the southwest, run by Louisville Parks.
 * **Charlie Vettiner Park** 🆓 – *Jeffersontown* – Near the Easum Rd entrance.
 * **Cherokee Park** 🆓 – Olmsted's masterpiece. The 2.4-mile scenic loop is mandatory.
-* **Crescent Hill Park**
+* **Crescent Hill Park** – Small public golf course in Crescent Hill, run by Louisville Parks. Good for a quick nine.
 * **Iroquois Park** 🆓 – Olmsted's southern giant. The overlook at dusk is the best view of the city.
-* **Long Run Park**
-* **Quail Chase**
-* **Seneca Park** 🆓
+* **Long Run Park** – Public golf course in Long Run Park, out east.
+* **Quail Chase** – Public golf course in the far South End.
+* **Seneca Park** 🆓 – The Olmsted park with a public golf course, ball fields and a long loop for walking or biking.
 * **Shawnee Park** 🆓 – One of the oldest parks, on the West End riverfront. Home of the Dirt Bowl summer basketball league.
-* **Sun Valley Park**
+* **Sun Valley Park** – Public course in Valley Station, run by Louisville Parks.
 
 ### Disc Golf Courses
 
 * **Arrowhead Disc Golf Course** – Valley Station. 27 wooded holes on private land; request one of the free daily parking passes from the owners first
-* **Bullitt County Disc Golf Course**
+* **Bullitt County Disc Golf Course** – Disc golf just south of the county line, in Bullitt County.
 * **Charlie Vettiner Park** 🆓 – *Jeffersontown* – Near the Easum Rd entrance.
 * **Highview Park Disc Golf Course** – Opened 2025. Two wooded loops
 * **Iroquois Park** 🆓 – Olmsted's southern giant. The overlook at dusk is the best view of the city.
 * **Lapping Park** – Clarksville
 * **Ryan's Course at Red Orchard Park** – Shelbyville
-* **Wendell Moore Disc Golf Course**
+* **Wendell Moore Disc Golf Course** – Disc golf course in Wendell Moore Park.
 
 ### Bike Shops
 
 * **Bardstown Road Bicycle Co.** – Highlands shop at 1051 Bardstown Rd for about 30 years. Sales, repairs, rentals
-* **CycleSmiths**
+* **CycleSmiths** – Bike shop for road, gravel and commuting: sales, fittings and repairs.
 * **Falls City Community BikeWorks!** – Volunteer Based Community Shop
-* **Grit Cycling**
-* **Middletown Cycling**
-* **N+1 Bikes**
-* **On Your Left Cycles**
-* **Parkside Bikes**
+* **Grit Cycling** – Bike shop and repair.
+* **Middletown Cycling** – Bike shop out in Middletown: sales and service.
+* **N+1 Bikes** – Bike shop out in Middletown.
+* **On Your Left Cycles** – Neighborhood bike shop in the Highlands for repairs, parts and new rides.
+* **Parkside Bikes** – Bike shop in the Highlands.
 * **Pedal Power** – Beargrass Christian Church's bike ministry: refurbishes ~600 bikes a year for people who need them
 * **Scheller's Fitness & Cycling** – Local bike and fitness chain: Preston Hwy flagship plus a St. Matthews store
-* **Shifty Business Cycleworks**
-* **Vic's Classic Bikes**
+* **Shifty Business Cycleworks** – Bike shop and repair in Shelby Park.
+* **Vic's Classic Bikes** – Vintage and used bikes, parts, and repairs off Preston.
 
 ---
 
 ## 🎡 Attractions & Outings
 
-*Things to do when you have guests in town, or just need to get out.* · 17 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings)
+*Things to do when you have guests in town, or just need to get out.* · 17 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/attractions-and-outings/)
 
 ### Icons & Green Spaces
 
@@ -751,7 +759,7 @@
 ### Entertainment & Oddities
 
 * **GoodBounce Pickleball Yard** – Outdoor and covered pickleball with a bar and food.
-* **Idlewild Butterfly Farm**
+* **Idlewild Butterfly Farm** – A butterfly farm in the middle of the city. Walk among them in season.
 * **Iroquois Amphitheater** – Outdoor concerts in a hollow of Iroquois Park.
 * **Kentucky Kingdom** – The amusement and water park at the fairgrounds. Ride the Flying Fox, the new suspended coaster.
 * **Louisville Mega Cavern** – A massive former limestone quarry. Ziplines, a ropes course, and holiday lights, all underground.
@@ -763,41 +771,41 @@
 
 ## 🍺 Bars & Late Night
 
-*Dives, pubs and cocktail bars, plus where to go when they close. Late hours shift, so call before a 3 AM trek.* · 55 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars-and-late-night)
+*Dives, pubs and cocktail bars, plus where to go when they close. Late hours shift, so call before a 3 AM trek.* · 55 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/bars-and-late-night/)
 
 ### Bars
 
-* **21st in Germantown**
+* **21st in Germantown** – Germantown neighborhood bar.
 * **Air Devils Inn** – 1934 – Roadhouse by Bowman Field
 * **[Bambi Bar](https://www.facebook.com/TheBambiBar)** – *Highlands*
 * **[Bar Vetti](https://barvetti.com)** – *NuLu*
 * **[Barret Bar](https://www.facebook.com/barretbar/)** – *Highlands*
-* **Big Rock Bar & Brew**
+* **Big Rock Bar & Brew** – Highlands bar.
 * **[Bud's Tavern](https://budstavern.com)** – *Jeffersontown*
-* **Canary Club**
+* **Canary Club** – Shelby Park bar.
 * **Clifton Tavern** – *Clifton*
-* **Dive Bar on Frankfort**
+* **Dive Bar on Frankfort** – Exactly what it says: a dive bar on Frankfort Avenue.
 * **[Flanagan's Ale House](https://flanagansalehouse.com)** – *Highlands*
 * **[Four Pegs](https://fourpegs.com)** – *Germantown / Schnitzelburg*
-* **Frankfort Ave Beer Depot**
-* **Galaxie**
+* **Frankfort Ave Beer Depot** – Beer store and bar in one: a long cooler wall and taps to try before you buy.
+* **Galaxie** – NuLu bar.
 * **[Garage Bar](https://garageonmarket.com)** – *NuLu*
 * **[Granville Pub](https://www.facebook.com/GranvillePub)** – *Old Louisville* – 1939
-* **High Horse**
+* **High Horse** – NuLu cocktail bar.
 * **Holy Grale** – *Highlands*
 * **[Irish Rover](https://www.theirishroverky.com)** – *Clifton*
-* **Jimmy Can't Dance**
-* **Kaiju**
+* **Jimmy Can't Dance** – Underground cocktail and jazz bar on Main Street.
+* **Kaiju** – Shelby Park bar and small music venue.
 * **[Kern's Korner](https://www.facebook.com/Kernskorner)** – *Highlands* – 1978
-* **Left Field Lounge**
+* **Left Field Lounge** – Highlands bar.
 * **[Mellwood Tavern](https://themellwoodtavern.com)** – *Clifton* – 1885 – Claims to be the longest continually running tavern in town
 * **[Merle's Whiskey Kitchen](https://merleswhiskeykitchen.com)** – *Downtown*
-* **The Merryweather**
+* **The Merryweather** – Germantown corner bar.
 * **[Molly Malone's](https://mollymalonesirishpub.com)** – *Highlands*
 * **[O'Shea's Irish Pub](https://osheaslouisville.com)** – *Highlands*
 * **Shenanigans** – *Highlands*
 * **Sidebar at Whiskey Row** – *Downtown*
-* **Stooges**
+* **Stooges** – South End neighborhood bar.
 * **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
 
 ### 4 AM Bars (Some or All Nights)
@@ -836,67 +844,67 @@
 
 ## 📚 Books, Libraries & Schools
 
-*Read local, learn local. Indie bookstores, every LFPL branch, a library that lends power drills, and the colleges in town.* · 42 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools)
+*Read local, learn local. Indie bookstores, every LFPL branch, a library that lends power drills, and the colleges in town.* · 42 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/books-libraries-and-schools/)
 
 ### Bookstores
 
-* **A Novel Romance**
-* **Butcher Cabin Books**
-* **Carmichael's Bookstore**
+* **A Novel Romance** – Bookstore devoted to romance novels, in Jeffersontown.
+* **Butcher Cabin Books** – Small independent bookstore in the Highlands.
+* **Carmichael's Bookstore** – Louisville’s beloved independent bookstore, on Bardstown Road and Frankfort Ave.
 * **Carmichael's Kids** – The children's branch: picture books, YA, toys and story times
-* **Foxing Bookstore**
+* **Foxing Bookstore** – Used and rare books in the South End.
 * **Paul Wheeldon's Second Hand Books** – Shares a Frankfort Ave shop with Matt Anthony's records
 * **The Rosewater** – Beechmont. Volunteer-run used bookstore with pay-what-you-can prices and open mics
-* **Set & Setting**
+* **Set & Setting** – Independent bookstore in the West End.
 * **Yer Mom's Book & Wine Cafe** – Coming to NuLu Marketplace
 
 ### Libraries
 
-* **Bon Air** 🆓
-* **Crescent Hill** 🆓
-* **Fairdale** 🆓
+* **Bon Air** 🆓 – Louisville Free Public Library branch.
+* **Crescent Hill** 🆓 – Louisville Free Public Library branch on Frankfort Ave, in a 1908 Carnegie building.
+* **Fairdale** 🆓 – Louisville Free Public Library branch in Fairdale.
 * **Fern Creek** 🆓 – New $19M branch, set to open in early 2027
 * **Highlands-Shelby Park** 🆓 – Closed Aug 2026 for the Mid City Mall redevelopment; a new branch is planned on the site.
-* **Iroquois** 🆓
-* **Jeffersontown** 🆓
-* **LFPL Main Branch** 🆓
+* **Iroquois** 🆓 – Louisville Free Public Library branch near Iroquois Park.
+* **Jeffersontown** 🆓 – Louisville Free Public Library branch in J-town.
+* **LFPL Main Branch** 🆓 – The main library on York Street, a 1908 Carnegie building plus a big modern wing. Free events most days.
 * **Louisville Tool Library** – Borrow a power drill or a ladder like you borrow a book. Not an LFPL branch.
-* **Middletown** 🆓
-* **Newburg** 🆓
-* **Northeast Regional** 🆓
+* **Middletown** 🆓 – Louisville Free Public Library branch in Middletown.
+* **Newburg** 🆓 – Louisville Free Public Library branch in Newburg.
+* **Northeast Regional** 🆓 – One of the big regional branches of the Louisville Free Public Library.
 * **Parkland** 🆓 – Historic 1908 Carnegie branch at 28th & Virginia, being restored
-* **Shawnee** 🆓
-* **Shively** 🆓
-* **South Central Regional** 🆓
-* **Southwest Regional** 🆓
-* **St. Matthews** 🆓
-* **Western** 🆓
+* **Shawnee** 🆓 – Louisville Free Public Library branch in the West End, in a Carnegie building.
+* **Shively** 🆓 – Louisville Free Public Library branch in Shively.
+* **South Central Regional** 🆓 – One of the big regional branches of the Louisville Free Public Library.
+* **Southwest Regional** 🆓 – One of the big regional branches of the Louisville Free Public Library.
+* **St. Matthews** 🆓 – Louisville Free Public Library branch in St. Matthews.
+* **Western** 🆓 – The Western Branch, opened in 1905 as the first public library in the country run by and for Black residents.
 
 ### Universities & Colleges
 
-* **[Bellarmine University](https://www.bellarmine.edu/)**
-* **[Galen College of Nursing](https://galencollege.edu/)**
-* **[Indiana University Southeast](https://www.ius.edu/)**
+* **[Bellarmine University](https://www.bellarmine.edu/)** – Catholic university on a hill off Newburg Road.
+* **[Galen College of Nursing](https://galencollege.edu/)** – Nursing school headquartered in Louisville.
+* **[Indiana University Southeast](https://www.ius.edu/)** – IU’s campus across the river in New Albany.
 * **[Ivy Tech Sellersburg](https://www.ivytech.edu/locations/sellersburg/)** – Community college just across the river
-* **[Jefferson Community & Technical College](https://jefferson.kctcs.edu/)**
+* **[Jefferson Community & Technical College](https://jefferson.kctcs.edu/)** – Jefferson County’s community college, with its main campus downtown.
 * **[Kentucky School for the Blind](https://www.ksb.k12.ky.us/)** – Founded 1842; Frankfort Ave campus
 * **[Purdue Polytechnic](https://polytechnic.purdue.edu/locations/new-albany)** – New Albany
 * **[Simmons College of Kentucky](https://simmonscollegeky.edu/)** – 1879 – Historically Black college, founded 1879
-* **[Spalding University](https://spalding.edu/)**
-* **[Sullivan University](https://www.sullivan.edu/)**
-* **[University of Louisville](https://louisville.edu/)**
+* **[Spalding University](https://spalding.edu/)** – Small university downtown, around the old Tompkins-Buchanan-Rankin mansion.
+* **[Sullivan University](https://www.sullivan.edu/)** – Private university known for its culinary and business programs.
+* **[University of Louisville](https://louisville.edu/)** – UofL: the Belknap campus off Third Street, the Thinker statue, and the Cardinals.
 
 ### Seminaries & Religious Colleges
 
-* **[Boyce College](https://boycecollege.com/)**
-* **Louisville Presbyterian Theological Seminary**
-* **The Southern Baptist Theological Seminary**
+* **[Boyce College](https://boycecollege.com/)** – The undergraduate college of Southern Baptist Theological Seminary.
+* **Louisville Presbyterian Theological Seminary** – Presbyterian seminary on a wooded campus by Cherokee Park.
+* **The Southern Baptist Theological Seminary** – The Southern Baptist Convention’s flagship seminary, on Lexington Road.
 
 ---
 
 ## 🥃 Breweries & Distilleries
 
-*Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.* · 31 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries)
+*Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.* · 31 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/breweries-and-distilleries/)
 
 ### Craft Distilleries
 
@@ -914,39 +922,39 @@
 
 ### Craft Breweries
 
-* **3rd Turn Brewing**
+* **3rd Turn Brewing** – Jeffersontown brewery with a big outdoor beer garden.
 * **Against The Grain Brewery** – No taproom since leaving Slugger Field at the end of 2025, but the beers still pour around town.
-* **Akasha Brewing Company**
+* **Akasha Brewing Company** – Craft brewery and taproom.
 * **Apocalypse Brew Works** – Mellwood Ave. Small-batch brewery with a taproom.
-* **Atrium Brewing**
-* **Awry**
-* **Butchertown Brewing**
+* **Atrium Brewing** – Shelby Park brewery and taproom.
+* **Awry** – Craft brewery and taproom.
+* **Butchertown Brewing** – Craft brewery and taproom.
 * **Country Boy Brewing Taproom** – In Falls City Market at the Omni.
-* **Gallant Fox**
-* **Gravely Brewing**
+* **Gallant Fox** – Craft brewery and taproom.
+* **Gravely Brewing** – Brewery and taproom on Baxter Avenue.
 * **Greenside Pizzeria by Gravely** – E Main at Campbell. Gravely's pizza-and-beer spinoff (Feb 2026).
-* **Holsopple Brewing**
-* **Hop Atomica**
+* **Holsopple Brewing** – East End brewery and taproom.
+* **Hop Atomica** – Germantown brewery and taproom.
 * **Mile Wide Beer Co** – Barret Ave. Owners say they will close Dec 31, 2026 unless a buyer steps in.
 * **Monnik Beer Company** – Germantown. Excellent European-style lagers. The Keller beer is a seasonal classic.
-* **Noble Funk**
-* **Old Louisville Brewery**
-* **TEN20**
-* **Trellis Brewing**
-* **West Sixth Nulu**
+* **Noble Funk** – Sour and farmhouse ales.
+* **Old Louisville Brewery** – Small brewery in Old Louisville.
+* **TEN20** – NuLu brewery and taproom on East Main.
+* **Trellis Brewing** – Germantown brewery and taproom.
+* **West Sixth Nulu** – Lexington’s West Sixth Brewing, with a taproom in NuLu.
 
 ---
 
 ## ☕ Coffee
 
-*Roasters, neighborhood cafes and Yemeni coffeehouses. Where Louisville gets its caffeine.* · 27 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee)
+*Roasters, neighborhood cafes and Yemeni coffeehouses. Where Louisville gets its caffeine.* · 27 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/coffee/)
 
 ### Roasters and Cafe
 
 * **Bean Roastery and Cafe** – Germantown (Goss Ave). Roasts its own beans; a good laptop spot, with a community printer.
 * **Fante's Coffee** – Grinstead Dr, near Irish Hill. A cozy coffeehouse that roasts in house; owner Leo Fante has been in coffee since 1978. Drinks come with a tiny cookie.
 * **Good Folks Coffee** – A wholesale roaster with no cafe of its own. Look for the bags in grocery stores and in local bakeries' espresso machines.
-* **Hinterhof**
+* **Hinterhof** – Coffee roaster and café in Shelby Park.
 * **Phalcha Coffee** – Germantown (Mary St). Colorful drinks and iced coffee flights.
 * **Red Hot Roasters** – Irish Hill (Lexington Rd & Payne St). Organic small-batch roaster with a retro drive-thru window and retro-inspired bakery items.
 * **Safai Coffee** – Highlands (1707 Bardstown Rd) and Logan Street Market. Direct-trade roaster since 1998, with crepes and blends named for Louisville neighborhoods.
@@ -957,9 +965,9 @@
 * **Bayt Al Mocha** – Yemeni coffee from a Detroit-born chain with three Louisville shops. Get the Adeni chai or a pistachio latte.
 * **Blackbeard** – Downtown (718 W Main, Museum Row). Started in a converted bread truck in 2014 and has roasted on Main St since 2018.
 * **Blak Koffee** – Russell (MOLO Village, 1219 W Jefferson) and Parkland (Goodwill Opportunity Campus). Black-owned, built around an Ethiopian house blend.
-* **Cup of Joy**
+* **Cup of Joy** – Neighborhood café.
 * **Day's Coffee** – Highlands (1420 Bardstown Rd). An independent espresso bar since 1994, with couches, booths, local art and plenty of outlets.
-* **Elixir Cafe**
+* **Elixir Cafe** – Neighborhood café in Crescent Hill.
 * **Full Stop** – Germantown (1132 E St. Catherine). A converted gas station with coffee, vegan-friendly food, a mini market and beer after dark.
 * **Haraz** – Downtown (4th St, by the Brown Hotel) and Highlands (Baxter & Highland). Yemeni coffee, saffron and cardamom drinks, pistachio milk cake.
 * **Haymarket River Rd** – River Road (3020). Haymarket by Ashbourne Farms, a cafe and market in a restored building near the Water Tower.
@@ -978,7 +986,7 @@
 
 ## 🚗 Day Trips
 
-*Worthy escapes within 3 hours. Louisville is embarrassingly well-positioned for road trips.* · 27 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips)
+*Worthy escapes within 3 hours. Louisville is embarrassingly well-positioned for road trips.* · 27 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/day-trips/)
 
 ### Under 1 Hour
 
@@ -1020,14 +1028,14 @@
 
 ## 🧺 Groceries & Markets
 
-*Local provisions, international grocers and farmers markets. Shop local whenever you can.* · 35 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets)
+*Local provisions, international grocers and farmers markets. Shop local whenever you can.* · 35 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/groceries-and-markets/)
 
 ### Grocers & Specialty Markets
 
 * **Anar Food Mart** – Middle Eastern grocery with halal meat
-* **Choi's Asian Food Market**
-* **Dong Phuong Oriental Market**
-* **Five Star Halal Grocery**
+* **Choi's Asian Food Market** – Korean and pan-Asian grocery: kimchi, banchan, noodles, produce.
+* **Dong Phuong Oriental Market** – Vietnamese and Southeast Asian grocery in the South End.
+* **Five Star Halal Grocery** – Halal butcher and grocery.
 * **[Frank's Meat & Produce](https://www.franksmeatandproduce.com/deli-menu)** – *Preston Hwy* – 1979
 * **Golden Key Market** – European
 * **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
@@ -1037,14 +1045,14 @@
 * **[Lori's Fish Market](https://lorisfish.com/)** – *St. Matthews*
 * **[Lotsa Pasta](https://lotsapasta.com)** – *St. Matthews* – Lexington Rd. Italian specialty mini-grocery: fresh pasta, imports and a deli counter
 * **My Tindahan** – Filipino
-* **Patel Brothers**
-* **Paul's Fruit Market**
-* **Rainbow Blossom**
+* **Patel Brothers** – The big Indian grocery chain: spices, produce, snacks, frozen.
+* **Paul's Fruit Market** – Local, produce-first grocery.
+* **Rainbow Blossom** – Local natural-foods grocery.
 * **[Red Hog](https://redhogartisanmeat.com)** – *Crescent Hill* – Frankfort Ave. Butcher counter and specialty mini-grocery, plus a food menu
 * **Saraga International Grocery** – Opened Sept 2026 in the old Lucky's at the Forum Center (Hurstbourne). Groceries from 50+ countries plus a food court
-* **Supermercado Guanajuato**
-* **Viet Hoa Food Market**
-* **Vietnam Oriental Market**
+* **Supermercado Guanajuato** – Mexican grocery off Preston.
+* **Viet Hoa Food Market** – Vietnamese and Asian grocery.
+* **Vietnam Oriental Market** – Vietnamese and Asian grocery.
 
 ### Farmers Markets: Saturday Staples
 
@@ -1070,7 +1078,7 @@
 
 ## 📰 Louisville Media
 
-*Local news, indie radio, podcasts, and blogs.* · 21 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media)
+*Local news, indie radio, podcasts, and blogs.* · 21 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/louisville-media/)
 
 ### Print & Digital
 
@@ -1091,8 +1099,8 @@
 * **KET** – Kentucky Educational Television. Public broadcasting.
 * **[WAVE (NBC)](https://www.wdrbwave.com/)** – Shares a newsroom and website with WDRB since 2026.
 * **[WDRB (Fox)](https://www.wdrbwave.com/)** – Owned by Gray alongside WAVE since 2026.
-* **[WHAS11 (ABC)](https://www.whas11.com/)**
-* **[WLKY (CBS)](https://www.wlky.com/)**
+* **[WHAS11 (ABC)](https://www.whas11.com/)** – Channel 11, the ABC station. It has carried the WHAS Crusade for Children since 1954.
+* **[WLKY (CBS)](https://www.wlky.com/)** – Channel 32, the CBS station.
 
 ### Radio
 
@@ -1104,9 +1112,55 @@
 
 ---
 
+## 📦 Moving to Louisville
+
+*The practical stuff for your first month: getting around, the bridges, setting up utilities, the library card, schools, and how to talk to people.* · 22 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/moving-to-louisville/)
+
+### Getting Around
+
+* **[TARC (the bus)](https://www.ridetarc.org)** – Louisville’s bus system, run by the Transit Authority of River City. Routes and arrival times are on its website.
+* **[RiverLink (bridge tolls)](https://riverlink.com)** – The Lincoln, Kennedy and East End bridges to Indiana are tolled by camera, with no booths. The Second Street (Clark Memorial) and Sherman Minton bridges are free.
+* **The Watterson and the Snyder** – I-264 is the inner loop (the Watterson), I-265 the outer one (the Snyder). Directions here are given by which loop you live inside.
+* **Spaghetti Junction** – The Kennedy Interchange downtown, where I-64, I-65 and I-71 tangle together by the river.
+
+### Setting Up the House
+
+* **[LG&E (gas and electric)](https://lge-ku.com)** – Louisville Gas and Electric runs gas and power for most of the county. Start service online before you move in.
+* **[Louisville Water](https://louisvillewater.com)** – The water company, one of the oldest in the country. The tap water is good: they sell it bottled as Pure Tap.
+* **[MSD (sewer and drainage)](https://louisvillemsd.org)** – The Metropolitan Sewer District. Its charge rides along on your Louisville Water bill.
+* **[Trash and recycling](https://louisvilleky.gov)** – Inside the old city limits, Louisville Metro picks up trash, recycling and yard waste. Many suburban cities and neighborhoods hire their own haulers, so ask your neighbors or your small city hall.
+* **[Metro311](https://louisvilleky.gov)** – Potholes, missed pickups, a dead streetlight, a car that hasn’t moved in weeks: call 311 or report it online.
+
+### Paperwork
+
+* **[Driver’s license](https://drive.ky.gov)** – Kentucky licenses come from the state’s Driver Licensing Regional Offices now, not the county clerk. Book a visit online.
+* **[Jefferson County Clerk](https://jeffersoncountyclerk.org)** – Car titles, registration and plates when you bring a car from another state.
+* **[Register to vote](https://govoteky.com)** – Kentucky’s voter registration, polling places and sample ballots, all in one place.
+
+### Library & Schools
+
+* **[JCPS](https://www.jefferson.kyschools.us)** – Jefferson County Public Schools, one of the largest districts in the country. Your address sets your home school, and there are magnet and choice programs to apply for.
+* **LFPL Main Branch** 🆓 – The main library on York Street, a 1908 Carnegie building plus a big modern wing. Free events most days.
+
+### Talk Like a Local
+
+* **"What high school did you go to?"** – The first question anyone asks you here. It isn't small talk. It tells them your neighborhood, your rivals, and which of your cousins they already know.
+* **Across the River** – Southern Indiana: Jeffersonville, New Albany, Clarksville. Close enough to commute, far enough to joke about.
+* **Cards or Cats** – UofL Cardinals or UK Wildcats. Every household picks a side. Mixed marriages exist but are discussed in hushed tones.
+* **Louisville** – Locals swallow the middle of it. Say “Louie-ville” and everyone knows you just got here.
+
+### Your First Weekend
+
+* **Big Four Bridge** 🆓 – 1895 – The pedestrian bridge connecting Louisville to Indiana. Best walked at sunset.
+* **Cave Hill Cemetery** 🆓 – 1848 – An incredibly beautiful Victorian garden cemetery. Visit Ali and Colonel Sanders.
+* **Cherokee Park** 🆓 – Olmsted's masterpiece. The 2.4-mile scenic loop is mandatory.
+* **Hot Brown** – Open-faced turkey and bacon drowned in Mornay sauce and broiled. Invented at the Brown Hotel in 1926. Get the original at the Brown.
+
+---
+
 ## 🖼️ Museums & Galleries
 
-*The intersection of fine art, weird history, and local makers.* · 25 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries)
+*The intersection of fine art, weird history, and local makers.* · 25 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/museums-and-galleries/)
 
 ### The Heavy Hitters
 
@@ -1143,21 +1197,21 @@
 
 ## 🎸 Music, Stage & Screen
 
-*Live music, theatre, dance and comedy, plus the movie houses and drive-ins.* · 45 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen)
+*Live music, theatre, dance and comedy, plus the movie houses and drive-ins.* · 45 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/music-stage-and-screen/)
 
 ### Music Venues
 
-* **Camp Spaceman**
-* **Headliners**
+* **Camp Spaceman** – Small music venue in Paristown.
+* **Headliners** – Long-running rock club in Irish Hill: local and touring bands, close to the stage.
 * **Iroquois Amphitheater** – Outdoor concerts in a hollow of Iroquois Park.
-* **Kaiju**
-* **KFC Yum! Center**
-* **Louisville Palace Theatre**
+* **Kaiju** – Shelby Park bar and small music venue.
+* **KFC Yum! Center** – Downtown arena: UofL basketball and the big touring shows.
+* **Louisville Palace Theatre** – The 1928 movie palace, now one of the best rooms in town for a concert.
 * **Mag Bar** – Old Louisville. Cheap beer, punk rock, malört, and a 4 AM last call every night.
-* **Mercury Ballroom**
-* **Paristown Hall**
-* **Portal**
-* **Stevie Ray's Blues Bar**
+* **Mercury Ballroom** – Concert hall on Fourth Street, a stop for touring bands.
+* **Paristown Hall** – Concert hall in Paristown.
+* **Portal** – Music venue.
+* **Stevie Ray's Blues Bar** – Downtown blues bar with live music most nights.
 * **Surface Noise** – Intimate experimental shows at the record shop
 * **Third Street Dive** – Downtown. Punk-rock dive with shows most nights.
 * **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
@@ -1165,65 +1219,65 @@
 
 ### The Stage: Theatre, Dance, Opera & Comedy
 
-* **Actors Theatre of Louisville**
-* **The Bard's Town**
-* **Belknap Playhouse**
-* **The Brown Theatre**
-* **Bunbury Theatre**
+* **Actors Theatre of Louisville** – The city’s big professional theater, home of a nationally known festival of new plays and A Christmas Carol every December.
+* **The Bard's Town** – Bardstown Road bar with a small theater upstairs: plays, comedy and cabaret.
+* **Belknap Playhouse** – Small community theater in Old Louisville.
+* **The Brown Theatre** – The 1925 theater next to the Brown Hotel, now the W. L. Lyons Brown Theatre.
+* **Bunbury Theatre** – Professional theater company downtown.
 * **CenterStage** – Musicals at the JCC
-* **Commonwealth Theatre Center**
-* **Derby Dinner Playhouse**
-* **Dinner Detective Murder Mystery**
+* **Commonwealth Theatre Center** – Youth theater and school in the Highlands.
+* **Derby Dinner Playhouse** – Dinner theater in Clarksville: a buffet and a Broadway musical.
+* **Dinner Detective Murder Mystery** – Interactive murder-mystery dinner show.
 * **Kentucky Shakespeare** 🆓 – Free Shakespeare in Central Park every summer
-* **KY Center for the Performing Arts**
-* **KY Opera**
-* **The Louisville Ballet**
-* **Louisville Comedy Club**
+* **KY Center for the Performing Arts** – Main Street arts center: Broadway tours, the Louisville Orchestra, ballet and opera.
+* **KY Opera** – Kentucky Opera, the state’s professional opera company.
+* **The Louisville Ballet** – The city’s professional ballet. The Nutcracker every December.
+* **Louisville Comedy Club** – Comedy club downtown: touring headliners and open mics.
 * **Louisville Improvisors** – The city's long-running improv troupe, with shows and classes.
 * **Louisville Orchestra** – At the Kentucky Center's Whitney Hall
 * **Pandora Productions** – LGBTQ+ theatre at the Henry Clay
-* **Planet of the Tapes**
-* **Stage One**
-* **Thrust Theatre**
-* **UofL Theatre Arts**
+* **Planet of the Tapes** – Record and tape store in Paristown that also puts on comedy and small shows.
+* **Stage One** – Professional theater for kids and families.
+* **Thrust Theatre** – Small theater company in Germantown.
+* **UofL Theatre Arts** – UofL’s theater department, with plays open to the public.
 
 ### Movie Theaters & Drive-Ins
 
-* **AMC Stonybrook**
-* **Cinemark Mall St. Matthews**
-* **Cinemark Preston Crossings**
-* **Cinemark Tinseltown**
+* **AMC Stonybrook** – Big multiplex on Hurstbourne Parkway.
+* **Cinemark Mall St. Matthews** – Multiplex at the Mall St. Matthews.
+* **Cinemark Preston Crossings** – Multiplex at Preston Crossings in Okolona.
+* **Cinemark Tinseltown** – Multiplex in the East End.
 * **Floyd Theater** – UofL's student-run cinema in the Student Activities Center. Cheap tickets
 * **Georgetown Drive-In** – Georgetown, IN
 * **Sauerbeck Family Drive-In** – La Grange
 * **Speed Cinema** – Indie/Art films at Speed Museum
-* **Xscape Blankenbaker 14**
+* **Xscape Blankenbaker 14** – Multiplex in Middletown.
 
 ---
 
 ## 🌳 Parks
 
-*Green Spaces.* · 38 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks)
+*Green Spaces.* · 38 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/parks/)
 
 ### Olmsted Parks
 
-* **Algonquin Park** 🆓
-* **Baxter Square** 🆓
-* **Bingham Park** 🆓
-* **Boone Square** 🆓
-* **Central Park** 🆓
+* **Algonquin Park** 🆓 – Olmsted-firm park in the southwest, with a pool and ball fields.
+* **Baxter Square** 🆓 – Small Olmsted-firm park downtown.
+* **Bingham Park** 🆓 – Small Olmsted-firm park in Clifton.
+* **Boone Square** 🆓 – Olmsted-firm neighborhood square.
+* **Central Park** 🆓 – Old Louisville’s Olmsted park, home of Shakespeare in the Park every summer.
 * **Cherokee Park** 🆓 – Olmsted's masterpiece. The 2.4-mile scenic loop is mandatory.
-* **Chickasaw Park** 🆓
-* **Elliott Park** 🆓
+* **Chickasaw Park** 🆓 – Olmsted-firm park on the river in the West End, with a lake and a lodge. Once the only city park open to Black residents.
+* **Elliott Park** 🆓 – Small Olmsted-firm park in the West End.
 * **Iroquois Park** 🆓 – Olmsted's southern giant. The overlook at dusk is the best view of the city.
-* **Seneca Park** 🆓
+* **Seneca Park** 🆓 – The Olmsted park with a public golf course, ball fields and a long loop for walking or biking.
 * **Shawnee Park** 🆓 – One of the oldest parks, on the West End riverfront. Home of the Dirt Bowl summer basketball league.
-* **Shelby Park** 🆓
-* **Stansbury Park** 🆓
-* **Tyler Park** 🆓
-* **Victory Park** 🆓
-* **Wayside Park** 🆓
-* **Willow Park** 🆓
+* **Shelby Park** 🆓 – Olmsted-firm park at the heart of Shelby Park, with a library branch in the middle.
+* **Stansbury Park** 🆓 – Small Olmsted-firm park near UofL.
+* **Tyler Park** 🆓 – Highlands park with the stone Tyler Park Bridge, an Olmsted-firm landmark.
+* **Victory Park** 🆓 – Olmsted-firm park in the West End.
+* **Wayside Park** 🆓 – Small Olmsted-firm park.
+* **Willow Park** 🆓 – A small Olmsted-firm park at the edge of Cherokee Park.
 
 ### Other Notable Parks
 
@@ -1236,7 +1290,7 @@
 * **Tom Sawyer State Park** 🆓 – Sports fields, a BMX track, a dog park, trails, and the Louisville Astronomical Society's urban observatory.
 * **Waterfront Botanical Gardens** – Built on a former landfill overlooking the Ohio River. Stunning.
 * **Waterfront Park** 🆓 – The riverfront front lawn, growing west into Portland. PlayPort opened in 2025.
-* **Waverly Park** 🆓
+* **Waverly Park** 🆓 – Southwest park with a lake, trails and a public golf course.
 
 ### Hidden Gems
 
@@ -1248,7 +1302,7 @@
 * **Fairmount Falls** 🆓 – Jefferson Memorial Forest. A seasonal waterfall at the end of a short hike, best after rain.
 * **Falls of the Ohio State Park** – Just across the bridge in Clarksville. Ancient fossilized coral reef — the largest exposed Devonian reef in the world.
 * **Hogan's Fountain** 🆓 – Cherokee Park. Art deco fountain and pavilion at the top of the hill.
-* **Louisville Nature Center**
+* **Louisville Nature Center** – Nature center next to Beargrass Creek State Nature Preserve: trails, a bird blind, programs for kids.
 * **Otter Creek Outdoor Recreation Area** – Meade County, about 45 min. Mountain biking and bluffs over the Ohio.
 * **Thurman-Hutchins Park** 🆓 – River Road riverfront trails. Excellent birdwatching and quiet riverside hiking.
 
@@ -1256,7 +1310,7 @@
 
 ## 🛍️ Shops & Digging
 
-*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* · 30 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging)
+*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* · 30 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/shops-and-digging/)
 
 ### Curated Vintage & Boutiques
 
@@ -1276,38 +1330,38 @@
 
 ### Records & Music
 
-* **Better Days Records**
-* **Guestroom Records**
-* **Matt Anthony's Record Shop**
-* **Mom's Music**
-* **Planet of the Tapes**
+* **Better Days Records** – Long-running record store on Bardstown Road.
+* **Guestroom Records** – Record store on Frankfort Ave: new vinyl, used crates, in-store shows.
+* **Matt Anthony's Record Shop** – Used-record store in Clifton.
+* **Mom's Music** – Guitar and instrument shop.
+* **Planet of the Tapes** – Record and tape store in Paristown that also puts on comedy and small shows.
 * **Surface Noise** – Intimate experimental shows at the record shop
 
 ### Made Here
 
-* **Bourbon Barrel Foods**
-* **Cellar Door Chocolates**
-* **Hadley Pottery**
-* **Leatherhead**
+* **Bourbon Barrel Foods** – Soy sauce brewed in bourbon barrels, smoked salts and sorghum, made in Butchertown.
+* **Cellar Door Chocolates** – Local chocolatier.
+* **Hadley Pottery** – Hadley’s hand-painted blue-and-white pottery, made in Louisville since 1940.
+* **Leatherhead** – Handmade leather bags and goods.
 * **Louisville Stoneware** – Paristown. Watch the pottery get made and paint your own piece.
 * **Work the Metal**
 
 ### Odds & Ends
 
-* **Caufield's Novelty**
-* **The Great Escape**
-* **Home Skateshop**
-* **Keith's Hardware**
+* **Caufield's Novelty** – The Halloween and costume shop downtown with the giant vampire bat on the building.
+* **The Great Escape** – Comic books, games and collectibles.
+* **Home Skateshop** – Local skate shop on Bardstown Road.
+* **Keith's Hardware** – Old-school neighborhood hardware store in the Highlands.
 * **Natural Mystic**
-* **Oscars Hardware**
-* **Preston Arts Center**
-* **Swag's Sport Shoes**
+* **Oscars Hardware** – Old-school neighborhood hardware store on Frankfort Ave.
+* **Preston Arts Center** – Art supplies and framing.
+* **Swag's Sport Shoes** – Local running and athletic shoe store.
 
 ---
 
 ## 🎳 Sports, Clubs & Activities
 
-*Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games.* · 44 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/sports-clubs-and-activities)
+*Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games.* · 44 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/sports-clubs-and-activities/)
 
 ### Teams to Watch
 
@@ -1384,7 +1438,7 @@
 
 ## 🦇 Weird & Wonderful
 
-*Free oddities, giant bats, cursed trees and famous graves, plus the best sunsets, star parties and sledding hills. The sledding hills open once 2 to 3 inches stick: no sledding on golf courses, no bonfires.* · 20 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/weird-and-wonderful)
+*Free oddities, giant bats, cursed trees and famous graves, plus the best sunsets, star parties and sledding hills. The sledding hills open once 2 to 3 inches stick: no sledding on golf courses, no bonfires.* · 20 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/weird-and-wonderful/)
 
 ### Legends & Curiosities
 
@@ -1425,7 +1479,7 @@
 
 ## 📅 Notable Annual Events
 
-*Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year's day; for the rest, check the organizer.* · 40 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/notable-annual-events)
+*Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year's day; for the rest, check the organizer.* · 40 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/notable-annual-events/)
 
 ### March
 
@@ -1472,7 +1526,7 @@
 ### September
 
 * **Bourbon & Beyond** – Sept
-* **Butchertown Oktoberfest** – Sept
+* **Butchertown Oktoberfest** – Sept – Butchertown’s fall street party: beer, brats and bands.
 * **Kentucky Bourbon Festival** – Sept
 * **Louder Than Life** – Sept
 * **Louisville Pride Festival** – Sept
@@ -1497,14 +1551,14 @@
 
 ### Year-Round
 
-* **Actors Theatre of Louisville** – Season
+* **Actors Theatre of Louisville** – Season – The city’s big professional theater, home of a nationally known festival of new plays and A Christmas Carol every December.
 * **F.A.T. Friday Trolley Hop** – Monthly
 
 ---
 
 ## 🐟 Church Picnics & Fish Fries
 
-*Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.* · 26 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries)
+*Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.* · 26 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/list/church-picnics-and-fish-fries/)
 
 ### Summer Picnics
 
@@ -1529,15 +1583,15 @@
 
 ### Lenten Fish Fries (Fridays, Late Feb to Easter)
 
-* **Ascension Fish Fry** – *Lynnbrook Dr*
-* **Holy Family Fish Fry** – *Poplar Level Rd*
+* **Ascension Fish Fry** – *Lynnbrook Dr* – Lenten Friday fish fry at Ascension parish.
+* **Holy Family Fish Fry** – *Poplar Level Rd* – Lenten Friday fish fry at Holy Family parish.
 * **[LPM's Fish Frynder](https://www.lpm.org/news/2026-02-20/order-up-here-is-the-2026-fish-frynder)** – Louisville Public Media's searchable map of 50+ fish fries, rebuilt every Lent. The easiest way to find this year's.
-* **St. Agnes Fish Fry** – *Newburg Rd*
-* **St. Albert the Great Fish Fry** – *Girard Dr*
-* **St. Athanasius Fish Fry** – *Outer Loop*
-* **St. Augustine Fish Fry** – *W Broadway*
+* **St. Agnes Fish Fry** – *Newburg Rd* – Lenten Friday fish fry at St. Agnes on Newburg Road.
+* **St. Albert the Great Fish Fry** – *Girard Dr* – Lenten Friday fish fry at St. Albert the Great.
+* **St. Athanasius Fish Fry** – *Outer Loop* – Lenten Friday fish fry at St. Athanasius on the Outer Loop.
+* **St. Augustine Fish Fry** – *W Broadway* – Lenten Friday fish fry at St. Augustine on West Broadway.
 * **[Suburban Social Club Fish Fry](https://suburbanfishfry.com)** – *Fern Creek* – 1919 – Runs well beyond Lent. See Oldest Restaurants.
 
 ---
 
-*Something closed, moved or missing? Post it here or on the site's [Community Board](https://fartmasterflex.github.io/LouisvilleWiki/). Everything is checked before it's added.*
+*Something closed, moved or missing? Post it here or with the site's [Suggest form](https://fartmasterflex.github.io/LouisvilleWiki/). Everything is checked before it's added.*

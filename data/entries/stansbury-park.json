@@ -5,5 +5,6 @@
     "parks": "Olmsted Parks"
   },
   "coords": [38.21516, -85.76296],
-  "coordsSource": "OSM: Stansbury Park, Louisville, Kentucky"
+  "coordsSource": "OSM: Stansbury Park, Louisville, Kentucky",
+  "note": "Small Olmsted-firm park near UofL."
 }
