@@ -1,0 +1,12 @@
+{
+  "title": "Cheap Date",
+  "emoji": "💸",
+  "colors": [
+    "#ff48b0",
+    "#00838a"
+  ],
+  "description": "Free or close to it, and still a good story: sunsets, old cemeteries, Shakespeare in the park, a walk over the river and pie after.",
+  "type": "gathered",
+  "tag": "cheap-date",
+  "grid": true
+}

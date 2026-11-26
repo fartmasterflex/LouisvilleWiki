@@ -1,0 +1,12 @@
+{
+  "title": "Open on Mondays",
+  "emoji": "📆",
+  "colors": [
+    "#67b346",
+    "#ff4c3b"
+  ],
+  "description": "Half the good spots in town are dark on Mondays. These aren't: the all-nighters, the parks and the places that never close.",
+  "type": "gathered",
+  "tag": "open-mondays",
+  "grid": true
+}

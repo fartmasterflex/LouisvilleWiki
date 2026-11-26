@@ -1,0 +1,12 @@
+{
+  "title": "Rainy Day",
+  "emoji": "☔",
+  "colors": [
+    "#3d5588",
+    "#5ec8e5"
+  ],
+  "description": "Indoors and worth the drive: museums, bookstores, theaters, a cave under the city and places to burn off energy without getting wet.",
+  "type": "gathered",
+  "tag": "indoor",
+  "grid": true
+}

@@ -83,12 +83,26 @@ export function drawHouseAds([a, b]) {
 
 let found = null;
 
-// Resolves to the loaded <img> elements, in order. Empty if the folder has none.
+// Resolves to what the billboard rotates through: today's community notices
+// (data/notices.json, drawn on canvas by js/notices.js) first, then the /ads images.
 // ads/index.json (written by tools/build.mjs) lists the files, so nothing 404s.
 // Without it, fall back to counting up 1.png, 2.png … until one is missing.
 export function loadAds() {
     if (found) return found;
     found = (async () => {
+        let notices = [];
+        try {
+            const { loadNotices, drawNotice } = await import('./notices.js');
+            await document.fonts?.ready;
+            notices = (await loadNotices()).map(n => drawNotice(n));
+        } catch (e) { /* no notice board */ }
+        return [...notices, ...await images()];
+    })();
+    return found;
+}
+
+function images() {
+    return (async () => {
         try {
             const res = await fetch(`${ADS.folder}index.json`, { cache: 'no-cache' });
             if (res.ok) {
@@ -110,5 +124,4 @@ export function loadAds() {
         }
         return imgs;
     })();
-    return found;
 }

@@ -1,10 +1,10 @@
 // --- js/data.js ---
 // Derived data on top of library_data.js: closures, neighborhoods, cross-links,
 // gathered lists, seasons, slugs, emoji and the search index.
-import { wikiData } from '../library_data.js';
+import { wikiData, listMeta, gatheredLists } from '../library_data.js';
 import { slugify } from './utils.js';
 
-export { wikiData };
+export { wikiData, listMeta, gatheredLists };
 
 // The four that lead the home page, in their own bigger cards
 export const PINNED = ["Dining Directory", "Oldest Restaurants", "Oldest Landmarks", "Louisville History Timeline"];
@@ -41,8 +41,9 @@ for (const cat of Object.keys(wikiData)) {
     wikiData[cat].items = kept;
 }
 if (closedEntries.length && wikiData[LOST]) {
-    wikiData[LOST].items.push({ header: "Recently Closed" });
+    wikiData[LOST].items.push({ header: "In Memoriam" });
     closedEntries.forEach(e => wikiData[LOST].items.push({
+        ...e,
         name: e.name,
         year: `closed ${e.closed === true ? '' : e.closed}`.trim(),
         note: [e.note || (e.dish ? `Known for ${e.dish.toLowerCase()}.` : ''), `It was on ${e.from}.`].filter(Boolean).join(' '),
@@ -84,38 +85,15 @@ export function areaOf(loc) {
 
 // The neighborhood an entry sits in: its location, or a note that opens with one ("Germantown. Dark, friendly…")
 export function hoodOf(item) {
-    return areaOf(item.location) || (item.note ? areaOf(item.note.split(/[.;]/)[0]) : '');
+    return areaOf(item.location) || (item.note ? areaOf(item.note.split(/[.;]/)[0]) : '') || item.hood || '';
 }
 
 // ---------------------------------------------------------------
 // PRESENTATION
 // ---------------------------------------------------------------
-const EMOJI = {
-    "Dining Directory": "🍽️",
-    "Oldest Restaurants": "🥘",
-    "Oldest Landmarks": "🏛️",
-    "Bars & Late Night": "🍺",
-    "Shops & Digging": "🛍️",
-    "Groceries & Markets": "🧺",
-    "Museums & Galleries": "🖼️",
-    "Attractions & Outings": "🎡",
-    "Active Louisville": "🚴",
-    "Parks": "🌳",
-    "Notable Annual Events": "📅",
-    "Breweries & Distilleries": "🥃",
-    "Coffee": "☕",
-    "Louisville Media": "📰",
-    "Day Trips": "🚗",
-    "Neighborhoods": "🏘️",
-    "Louisville History Timeline": "⏳",
-    "Eats & Lingo": "🗣️",
-    "Church Picnics & Fish Fries": "🐟",
-    "Lost Louisville": "🕯️",
-    "Weird & Wonderful": "🦇",
-    "Books, Libraries & Schools": "📚",
-    "Sports, Clubs & Activities": "🎳",
-    "Music, Stage & Screen": "🎸"
-};
+// Emoji and riso inks per list live in data/lists/*.json (compiled into listMeta)
+const EMOJI = Object.fromEntries(Object.entries(listMeta).map(([k, m]) => [k, m.emoji]));
+export const colorsOf = (key) => listMeta[key]?.colors || gatheredLists[key]?.colors || PRESETS[key]?.colors || ['#e5484d', '#0078bf'];
 
 // Categories without a sensible map view
 export const NO_MAP = new Set(["Louisville History Timeline", "Notable Annual Events", "Louisville Media", "Neighborhoods", "Eats & Lingo", "Lost Louisville"]);
@@ -129,7 +107,7 @@ export const orderedKeys = [...PINNED.filter(k => wikiData[k]), ...categoryKeys.
 
 const slugToKey = {};
 const keyToSlug = {};
-categoryKeys.forEach(k => { const s = slugify(k); slugToKey[s] = k; keyToSlug[k] = s; });
+categoryKeys.forEach(k => { const s = listMeta[k]?.slug || slugify(k); slugToKey[s] = k; keyToSlug[k] = s; });
 // old links from before a category was renamed or merged
 const RENAMED = {
     'dive-bars': 'Bars & Late Night', 'bars': 'Bars & Late Night', 'late-night-and-24-7': 'Bars & Late Night',
@@ -349,59 +327,33 @@ const between = (d, a, b) => dayOnly(d) >= dayOnly(a) && dayOnly(d) <= dayOnly(b
 //   grid: shown as a card in the Every List grid
 //   season(date): only offered on the home page while it returns true
 // ---------------------------------------------------------------
-// Every name a gathered list asks for by hand, so tools/validate.mjs can flag typos and renames
-export const NAMED_REFS = [];
-const named = (...names) => { NAMED_REFS.push(...names); const s = new Set(names.map(placeKey)); return (item) => s.has(placeKey(item.name)); };
 
-export const PRESETS = {
-    free: {
-        title: "Free Louisville",
-        emoji: "🆓",
-        desc: "Everything on the wiki that costs nothing to get into. Parks, libraries, legends, sunsets and a summer of parish picnics.",
-        test: (item) => item.free,
-        grid: true,
-    },
-    derby: {
-        title: "Derby Season",
-        emoji: "🏇",
-        desc: "Thunder to the Twin Spires: the two weeks when the whole city wears a hat. Fireworks, balloons, parades, Hot Browns and what Oaks Day means.",
-        test: named("Thunder Over Louisville", "Great Balloon Race", "Kentucky Derby Festival Marathon & miniMarathon", "Pegasus Parade", "Steamboat Race",
-            "Kentucky Derby & Kentucky Oaks", "Churchill Downs", "Kentucky Derby Museum", "Waterfront Park", "Big Four Station Park", "Big Four Bridge at Sunset",
-            "Hot Brown", "Mint Julep", "That Chocolate-Walnut Pie", "Thunder", "Oaks Day", "Gallopalooza Horses", "Brown Hotel Lobby Bar & Grill"),
-        season: (d) => between(d, addDays(thunderDay(d.getFullYear()), -10), derbyDay(d.getFullYear())),
-    },
-    lent: {
-        title: "Fish Fry Fridays",
-        emoji: "🐟",
-        desc: "From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here's where, plus the year-round fish legends.",
-        test: (item, cat) => (cat === "Church Picnics & Fish Fries" && /fish|frynder/i.test(item.name)) || /^Lenten Fish Fry/.test(item.name)
-            || named("Mike Linnig's", "Suburban Social Club Fish Fry", "Hungry Pelican", "The Fishery", "Moby Dick")(item),
-        season: (d) => between(d, addDays(easter(d.getFullYear()), -46), easter(d.getFullYear())),
-    },
-    picnics: {
-        title: "Picnic Season",
-        emoji: "🎡",
-        desc: "Parish picnics run nearly every summer weekend: rides, bingo, beer booths and a good cause. Check the parish for this year's dates.",
-        test: (item, cat) => (cat === "Church Picnics & Fish Fries" && /picnic/i.test(item.name)) || /picnic/i.test(item.name) && cat === "Notable Annual Events",
-        season: (d) => between(d, new Date(d.getFullYear(), 4, 15), new Date(d.getFullYear(), 8, 20)),
-    },
-    spooky: {
-        title: "Spooky Louisville",
-        emoji: "🎃",
-        desc: "October in a city of cursed trees, goat-men and the most haunted hospital in America. Jack-o'-lanterns, ghosts and where the bodies are.",
-        test: named("The Witches' Tree", "Pope Lick Trestle", "Waverly Hills Sanatorium", "Eastern Cemetery", "Cave Hill Cemetery", "Cave Hill's Famous Graves",
-            "Jack O'Lantern Spectacular", "Caufield's Vampire Bat", "Caufield's Novelty", "Hunter S. Thompson's Boyhood Home"),
-        season: (d) => d.getMonth() === 9 || (d.getMonth() === 10 && d.getDate() <= 2),
-    },
-    winter: {
-        title: "Lights & Snow Days",
-        emoji: "❄️",
-        desc: "Holiday lights, house tours, Christmas cookies and, if we get the 2 to 3 inches, the hills worth dragging a sled to.",
-        test: (item, cat) => named("Light Up Louisville", "Lights Under Louisville", "Fete de Noel", "Old Louisville Holiday Home Tour", "Plehns Bakery", "Plehn's Bakery")(item)
-            || (cat === "Weird & Wonderful" && /Dog Hill|Creason|Rogers Clark|McNeely|Vettiner/.test(item.name)),
-        season: (d) => (d.getMonth() === 10 && d.getDate() >= 20) || d.getMonth() === 11 || d.getMonth() <= 1,
-    },
-};
+// A season like "10-01..11-02", "derby-24..derby" or "easter-46..easter" → (date) => in season?
+function seasonTest(rule) {
+    if (!rule) return null;
+    const point = (p, y) => {
+        const m = p.match(/^(\d\d)-(\d\d)$/);
+        if (m) return new Date(y, +m[1] - 1, Math.min(+m[2], new Date(y, +m[1], 0).getDate()));
+        const k = p.match(/^(derby|easter)([+-]\d+)?$/);
+        return addDays(k[1] === 'derby' ? derbyDay(y) : easter(y), +(k[2] || 0));
+    };
+    const [a, b] = rule.split('..');
+    return (d) => {
+        const y = d.getFullYear();
+        const start = point(a, y), end = point(b, y);
+        if (start <= end) return between(d, start, end);
+        return dayOnly(d) >= dayOnly(start) || dayOnly(d) <= dayOnly(end); // wraps the new year
+    };
+}
+const hasTag = (tag) => (item) => item[tag] === true || !!item.tags?.includes(tag);
+
+// Gathered lists come from data/lists/*.json (type "gathered"): everything tagged `tag`
+export const PRESETS = {};
+for (const [id, g] of Object.entries(gatheredLists)) {
+    PRESETS[id] = { title: g.title, emoji: g.emoji, desc: g.description, colors: g.colors, tag: g.tag, test: hasTag(g.tag), grid: !!g.grid, ...(g.season ? { season: seasonTest(g.season) } : {}) };
+}
+// Names gathered lists ask for by hand: none any more (they're tags), kept for tools that import it
+export const NAMED_REFS = [];
 
 // One gathered list per neighborhood: "everything in Germantown"
 AREAS.filter(a => a !== 'Multiple Locations').forEach(a => {
@@ -409,6 +361,7 @@ AREAS.filter(a => a !== 'Multiple Locations').forEach(a => {
         title: `Everything in ${a}`,
         emoji: "📍",
         desc: `Every spot on the wiki filed under ${a}: restaurants, bars, parks, shops and oddities.`,
+        colors: ['#00a95c', '#ff48b0'],
         test: (item) => hoodOf(item) === a,
         hood: a,
     };

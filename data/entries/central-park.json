@@ -1,6 +1,6 @@
 {
   "name": "Central Park",
-  "tags": ["parks", "free"],
+  "tags": ["parks", "free", "open-mondays"],
   "sections": {
     "parks": "Olmsted Parks"
   },

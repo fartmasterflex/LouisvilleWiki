@@ -1,6 +1,6 @@
 {
   "name": "Burger Boy",
-  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night", "late"],
+  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night", "late", "open-mondays"],
   "sections": {
     "bars-and-late-night": "The 24/7 Legends"
   },

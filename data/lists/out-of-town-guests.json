@@ -1,0 +1,12 @@
+{
+  "title": "Out-of-Town Guests",
+  "emoji": "🧳",
+  "colors": [
+    "#e5484d",
+    "#0078bf"
+  ],
+  "description": "Your cousin is here for the weekend. The Hot Brown, the bridge, the bat, the Champ, the track and a bourbon. Show off.",
+  "type": "gathered",
+  "tag": "guests",
+  "grid": true
+}

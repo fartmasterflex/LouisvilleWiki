@@ -1,6 +1,6 @@
 {
   "name": "Burger Girl Diner",
-  "tags": ["dining-directory", "bars-and-late-night", "late"],
+  "tags": ["dining-directory", "bars-and-late-night", "late", "open-mondays"],
   "sections": {
     "bars-and-late-night": "The 24/7 Legends"
   },

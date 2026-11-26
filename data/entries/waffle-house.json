@@ -1,6 +1,6 @@
 {
   "name": "Waffle House",
-  "tags": ["bars-and-late-night", "late"],
+  "tags": ["bars-and-late-night", "late", "open-mondays"],
   "sections": {
     "bars-and-late-night": "The 24/7 Legends"
   },

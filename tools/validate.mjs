@@ -22,14 +22,19 @@ let src;
 try { src = W.loadSource(); }
 catch (e) { console.error(`✖ a file in data/ is not valid JSON:\n${e.message}`); process.exit(1); }
 {
-    const listSlugs = new Set(Object.keys(src.lists));
-    const LIST_TYPES = new Set(['table', 'ranked', 'alpha', 'events', 'custom']);
+    const listSlugs = new Set(Object.keys(src.lists).filter(s => src.lists[s].type !== 'gathered'));
+    const gatheredTags = new Set(Object.values(src.lists).filter(l => l.type === 'gathered').map(l => l.tag));
+    const LIST_TYPES = new Set(['table', 'ranked', 'alpha', 'events', 'custom', 'gathered']);
+    const SEASON = /^(\d\d-\d\d|derby|easter)([+-]\d+)?\.\.(\d\d-\d\d|derby|easter)([+-]\d+)?$/;
     for (const [slug, L] of Object.entries(src.lists)) {
         const at = `data/lists/${slug}.json`;
         for (const f of ['title', 'emoji', 'description', 'type']) if (!L[f]) err(at, `missing "${f}"`);
         if (!LIST_TYPES.has(L.type)) err(at, `unknown type "${L.type}"`);
         if (!Array.isArray(L.colors) || L.colors.length !== 2 || !L.colors.every(c => /^#[0-9a-f]{6}$/i.test(c))) err(at, 'colors should be two hex inks, like ["#ff48b0", "#00838a"]');
-        if (!['name', 'year', 'order'].includes(L.sort)) err(at, `sort should be "name", "year" or "order"`);
+        if (L.type === 'gathered') {
+            if (!L.tag) err(at, 'a gathered list needs a "tag"');
+            if (L.season && !SEASON.test(L.season)) err(at, `season "${L.season}" should look like "10-01..11-02" or "derby-24..derby"`);
+        } else if (!['name', 'year', 'order'].includes(L.sort)) err(at, `sort should be "name", "year" or "order"`);
         if (L.parent && !listSlugs.has(L.parent)) err(at, `parent "${L.parent}" isn't a list`);
     }
     const DISH = new Set(W.DISH_CATEGORIES.map(d => d.name));
@@ -40,7 +45,7 @@ catch (e) { console.error(`✖ a file in data/ is not valid JSON:\n${e.message}`
         const tags = e.tags || [];
         const onLists = tags.filter(t => listSlugs.has(t));
         if (!onLists.length) err(at, `isn't on any list (add a list's slug to "tags": ${[...listSlugs].slice(0, 3).join(', ')}…)`);
-        for (const t of tags) if (!listSlugs.has(t) && !W.ATTRIBUTE_TAGS[t]) err(at, `unknown tag "${t}" (lists: data/lists/*.json; others: ATTRIBUTE_TAGS in tools/lib/wiki.mjs)`);
+        for (const t of tags) if (!listSlugs.has(t) && !W.ATTRIBUTE_TAGS[t] && !gatheredTags.has(t)) err(at, `unknown tag "${t}" (lists: data/lists/*.json; others: ATTRIBUTE_TAGS in tools/lib/wiki.mjs)`);
         if (new Set(tags).size !== tags.length) err(at, 'a tag is listed twice');
         for (const [l, s] of Object.entries(e.sections || {})) {
             if (!onLists.includes(l)) err(at, `has a section for "${l}" but isn't tagged with it`);

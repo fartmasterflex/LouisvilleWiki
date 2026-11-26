@@ -442,7 +442,7 @@
 19. **1977** – **[The Bristol Bar & Grille](https://bristolbarandgrille.com)** – The original Highlands spot closed in 2026; Hurstbourne carries on
 20. **1978** – **[Hungry Pelican](https://hungrypelican.com)** – Opened as the Cape Codder in 1974
 21. **1978** – **[Kern's Korner](https://www.facebook.com/Kernskorner)**
-22. **1979** – **Frank's Meat and Produce**
+22. **1979** – **[Frank's Meat and Produce](https://www.franksmeatandproduce.com/deli-menu)**
 23. **1979** – **[Impellizzeri's](https://impellizzeris.com)**
 24. **1980** – **[Burger Boy Diner](https://burgerboydiner.com)** – Juanita's era began in 1980; a diner on this corner since the 1960s
 25. **1980** – **The Fishery**
@@ -1028,7 +1028,7 @@
 * **Choi's Asian Food Market**
 * **Dong Phuong Oriental Market**
 * **Five Star Halal Grocery**
-* **[Frank's Meat & Produce](https://www.franksmeatandproduce.com/deli-menu)** – *Preston Hwy*
+* **[Frank's Meat & Produce](https://www.franksmeatandproduce.com/deli-menu)** – *Preston Hwy* – 1979
 * **Golden Key Market** – European
 * **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
 * **[Highland Fish Market](https://highlandfish.com/)** – *Middletown*

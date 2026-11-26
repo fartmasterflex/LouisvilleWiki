@@ -1,6 +1,15 @@
 {
   "name": "Big Four Bridge",
-  "tags": ["oldest-landmarks", "free", "attractions-and-outings"],
+  "tags": [
+    "oldest-landmarks",
+    "free",
+    "attractions-and-outings",
+    "kids",
+    "accessible",
+    "cheap-date",
+    "open-mondays",
+    "guests"
+  ],
   "sections": {
     "attractions-and-outings": "Icons & Green Spaces"
   },

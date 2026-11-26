@@ -1,0 +1,12 @@
+{
+  "title": "With Kids",
+  "emoji": "🧒",
+  "colors": [
+    "#ffb511",
+    "#0078bf"
+  ],
+  "description": "Zoo, science center, butterflies, playgrounds, library story times and ice cream. Places that are happy to see your kids.",
+  "type": "gathered",
+  "tag": "kids",
+  "grid": true
+}

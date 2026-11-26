@@ -1,6 +1,6 @@
 {
   "name": "Frank's Meat & Produce",
-  "tags": ["dining-directory", "groceries-and-markets"],
+  "tags": ["dining-directory", "groceries-and-markets", "oldest-restaurants"],
   "sections": {
     "groceries-and-markets": "Grocers & Specialty Markets"
   },
@@ -11,5 +11,9 @@
   "price": "$",
   "url": "https://www.franksmeatandproduce.com/deli-menu",
   "coords": [38.19878, -85.73241],
-  "coordsSource": "addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213"
+  "coordsSource": "addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213",
+  "year": "1979",
+  "aka": {
+    "oldest-restaurants": "Frank's Meat and Produce"
+  }
 }
