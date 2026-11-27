@@ -1,0 +1,13 @@
+{
+  "about": "The community notice board. Approved notices show on the 3D billboard and on the Play page, between their from and until dates. Submissions arrive through the site's form (see SUBMISSIONS.md); paste the JSON line from a submission into the list below. kind: event, lost-pet, shoutout, news, sale or ad. Keep headlines under 26 characters and subs under 48.",
+  "notices": [
+    {
+      "headline": "Your notice here",
+      "sub": "Lost cat? Bake sale? Band night? Tell the city.",
+      "by": "The Louisville Wiki",
+      "kind": "ad",
+      "from": "2026-11-01",
+      "until": "2027-12-31"
+    }
+  ]
+}

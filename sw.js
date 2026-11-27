@@ -10,7 +10,7 @@
 // served CACHE-FIRST.
 //
 // Bump VERSION to drop every old cache on the next visit.
-const VERSION = '2026-11-16a';
+const VERSION = '2026-11-27c';
 const CACHE = `louwiki-${VERSION}`;
 
 // Same month rule as monthKey() in js/monthly-core.js (the visitor's local time)
@@ -29,8 +29,9 @@ const SHELL = [
     './icon-192.png',
     './icon-512.png',
     './ads/index.json',
-    './list/',
+    './data/notices.json', './list/dining-directory/',
     './js/main.js', './js/ui.js', './js/data.js', './js/utils.js', './js/state.js', './js/search.js',
+    './js/router.js', './js/config.js', './js/dishes.js', './js/listmap.js', './js/dining.js', './js/hood.js', './js/submit.js', './js/notices.js',
     './js/bracket.js', './js/crawl.js', './js/walk.js', './js/slot.js', './js/bingo.js', './js/map.js',
     './js/easter_eggs.js', './js/secrets.js', './js/audio.js', './js/ads.js', './js/coordinates.js',
     './js/monthly.js', './js/monthly-core.js',
@@ -84,9 +85,10 @@ self.addEventListener('fetch', (event) => {
             return res;
         }).catch(() =>
             // ignoreSearch: main.js?v=… still matches the cached main.js; a visited list/…/ page
-            // matches itself, and anything else that is a page falls back to the app shell
+            // matches itself. Any other page gets 404.html: its <base> is absolute, so it can
+            // stand in at any address, and the app then draws the right page.
             caches.match(req, { ignoreSearch: true }).then(hit =>
-                hit || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error()))
+                hit || (req.mode === 'navigate' ? caches.match('./404.html') : Response.error()))
         )
     );
 });

@@ -13,9 +13,13 @@ import { state, isBeen, toggleBeen, beenCount } from './state.js';
 import { gSearch, escapeHtml as esc, openModal, prefersReducedMotion, rand, store, $, slugify } from './utils.js';
 import { foundCount, SECRETS } from './secrets.js';
 import { sfx } from './audio.js';
+import { href } from './router.js';
+import { mountListMap } from './listmap.js';
 
 const content = () => document.getElementById('content-area');
-const catHref = (key, idx) => `#/c/${slugOf(key)}${idx !== undefined ? '/' + idx : ''}`;
+// Real page addresses: list/<slug>/, list/<slug>/#<entry id>, hood/<slug>/
+const catHref = (key, x) => href.list(slugOf(key), typeof x === 'number' ? wikiData[key]?.items[x]?.id : x);
+export const presetHref = (id) => PRESETS[id]?.hood ? href.hood(slugify(PRESETS[id].hood)) : href.list(id);
 
 // ---------------------------------------------------------------
 // THEME
@@ -73,7 +77,7 @@ export function renderHome() {
     const presetCard = (id, i) => {
         const p = PRESETS[id], n = presetCount(id);
         return `
-        <a class="cat-card" href="#/p/${id}" style="--i:${i}" data-tilt>
+        <a class="cat-card" href="${presetHref(id)}" style="--i:${i}" data-tilt>
             <span class="cc-count">${n} ${n === 1 ? 'ENTRY' : 'ENTRIES'}</span>
             <span class="cc-emoji" aria-hidden="true">${p.emoji}</span>
             <span class="cc-name">${esc(p.title)}</span>
@@ -129,7 +133,7 @@ export function renderHome() {
 
         ${seasons.length ? `
         <section class="season-row" aria-label="In season now">
-            ${seasons.map(id => `<a class="season-card" href="#/p/${id}"><span class="sc-emoji" aria-hidden="true">${PRESETS[id].emoji}</span><span><small>IN SEASON NOW</small><b>${esc(PRESETS[id].title)}</b><span class="sc-desc">${presetCount(id)} spots →</span></span></a>`).join('')}
+            ${seasons.map(id => `<a class="season-card" href="${presetHref(id)}"><span class="sc-emoji" aria-hidden="true">${PRESETS[id].emoji}</span><span><small>IN SEASON NOW</small><b>${esc(PRESETS[id].title)}</b><span class="sc-desc">${presetCount(id)} spots →</span></span></a>`).join('')}
         </section>` : ''}
 
         <div class="divider"></div>
@@ -254,8 +258,7 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
     const next = orderedKeys[(i + 1) % orderedKeys.length];
 
     let body = '';
-    if (data.type === 'table') body = diningShell(key);
-    else if (data.type === 'ranked') body = renderRanked(key, data);
+    if (data.type === 'ranked') body = renderRanked(key, data);
     else if (data.type === 'alpha') body = renderAlpha(key, data);
     else if (data.type === 'events') body = renderEvents(key, data);
     else if (key === 'Louisville History Timeline') body = renderTimeline(key, data);
@@ -270,13 +273,14 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
     content().innerHTML = `
     <div class="view cat-page">
         <nav class="crumbs" aria-label="Breadcrumb">
-            <a class="back-btn" href="#/">← INDEX</a>
+            <a class="back-btn" href="${href.home()}">← INDEX</a>
             <span class="crumb-trail">/ ${esc(key)}</span>
             <span class="crumb-actions">
-                ${!NO_MAP.has(key) ? `<button type="button" class="btn-map" data-action="map">🗺️ Map View</button>` : ''}
+                ${mapEntries(key).length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
                 <button type="button" class="btn-map" data-action="pick-cat">🎲 Pick One</button>
                 <button type="button" class="btn-map" data-action="giscus" title="Tips, corrections and arguments about this list">💬 Discuss</button>
-                <button type="button" class="btn-map" data-action="share" data-slug="${slugOf(key)}" title="Share a link that previews nicely">🔗 Share</button>
+                <button type="button" class="btn-map" data-action="share" title="Share a link to this list">🔗 Share</button>
+                <button type="button" class="btn-map" data-action="submit" data-kind="new" data-list="${slugOf(key)}">＋ Suggest</button>
             </span>
         </nav>
 
@@ -296,35 +300,52 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
             <span class="meter"><i id="beenBar" style="width:${n ? Math.round(been / n * 100) : 0}%"></i></span>
         </div>` : ''}
 
-        <div class="cat-body">${body}</div>
+        ${withMap(key, body)}
 
         <nav class="pager" aria-label="More categories">
             <a class="prev" href="${catHref(prev)}"><small>← PREVIOUS</small><strong>${emojiOf(prev)} ${esc(prev)}</strong></a>
-            <a class="home chip-btn" href="#/">⌂ index</a>
+            <a class="home chip-btn" href="${href.home()}">⌂ index</a>
             <a class="next" href="${catHref(next)}"><small>NEXT →</small><strong>${esc(next)} ${emojiOf(next)}</strong></a>
         </nav>
     </div>`;
 
-    if (data.type === 'table') renderDining(focusIdx !== null);
+    mountMap(mapEntries(key));
+    if (focusIdx !== null) focusEntry(focusIdx, afterHero);
+}
 
-    if (focusIdx !== null) {
-        // when arriving from home the hero is still shrinking; wait so we land in the right spot
-        setTimeout(() => {
-            const el = document.getElementById(`e-${slugOf(key)}-${focusIdx}`);
-            if (el) {
-                el.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
-                el.classList.add('flash');
-            }
-        }, afterHero && !prefersReducedMotion() ? 850 : 40);
-    }
+// Scroll to one entry and flash it. When arriving from home the hero is still shrinking; wait so we land in the right spot
+export function focusEntry(id, afterHero = false) {
+    setTimeout(() => {
+        const el = id && document.getElementById(id);
+        if (!el) return;
+        el.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
+        el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+    }, afterHero && !prefersReducedMotion() ? 850 : 40);
+}
+
+// ---------------------------------------------------------------
+// LIST + MAP side by side (the map follows along on wide screens; on phones it opens with the Map button)
+// ---------------------------------------------------------------
+const pinned = (item) => Array.isArray(item.ll) && !item.closed;
+export function mapEntries(key) {
+    if (NO_MAP.has(key) || !wikiData[key]) return [];
+    return realItems(key).filter(pinned).map(item => ({ cat: key, item }));
+}
+export function withMap(key, body, entries = mapEntries(key)) {
+    if (!entries.length) return `<div class="cat-body">${body}</div>`;
+    return `<div class="split has-map"><div class="cat-body split-list">${body}</div><aside class="split-map" aria-label="Map"><div id="listMap" class="map-frame"></div><p class="map-status" id="mapStatus"></p></aside></div>`;
+}
+export function mountMap(entries) {
+    const el = document.getElementById('listMap');
+    if (el) mountListMap(el, entries);
 }
 
 // "Everything in Germantown" links: one gathered list per neighborhood
-export function hoodChips(title = 'Everything in one neighborhood') {
-    const ids = hoodPresets(3);
+export function hoodChips(title = 'Everything in one neighborhood', skip = null) {
+    const ids = hoodPresets(3).filter(id => id !== skip);
     if (!ids.length) return '';
     return `<nav class="hood-chips" aria-label="${esc(title)}"><span class="filter-label">${esc(title)}</span>${ids.map(id =>
-        `<a class="filter-chip" href="#/p/${id}">${esc(PRESETS[id].hood)} <small>${presetCount(id)}</small></a>`).join('')}</nav>`;
+        `<a class="filter-chip" href="${presetHref(id)}">${esc(PRESETS[id].hood)} <small>${presetCount(id)}</small></a>`).join('')}</nav>`;
 }
 
 function typeLabel(type, key) {
@@ -372,11 +393,11 @@ function siteBtn(item) {
         : `<a class="btn-site" href="${gSearch(item.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(item.name)} Louisville">Google ↗</a>`;
 }
 
-function entryHTML(cat, item, idx, { rank = null, extraClass = '', i = 0 } = {}) {
+export function entryHTML(cat, item, idx, { rank = null, extraClass = '', i = 0 } = {}) {
     const been = isBeen(cat, item.name);
     const meta = [item.year ? `(${esc(item.year)})` : '', item.month ? `(${esc(item.month)})` : ''].join('');
     return `
-    <li class="entry ${been ? 'is-been' : ''} ${extraClass}" id="e-${slugOf(cat)}-${idx}" data-cat="${esc(cat)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
+    <li class="entry ${been ? 'is-been' : ''} ${extraClass}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(cat)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
         <div class="entry-main">
             ${rank !== null ? `<span class="rank">#${rank}</span>` : ''}
             <a class="entry-name" href="${gSearch(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>
@@ -440,7 +461,7 @@ function renderRanked(key, data) {
         const age = parseInt(item.year, 10) ? nowYear - parseInt(item.year, 10) : null;
         const been = isBeen(key, item.name);
         return `
-        <li class="entry ${been ? 'is-been' : ''}" id="e-${slugOf(key)}-${idx}" data-cat="${esc(key)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
+        <li class="entry ${been ? 'is-been' : ''}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(key)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
             <div class="yr">${esc(item.year || '—')}</div>
             <div class="entry-main">
                 ${rank ? `<span class="rank">#${rank}</span>` : ''}
@@ -486,7 +507,7 @@ function renderEvents(key, data) {
             ${m === now ? '<span class="now-note">you are here ↓</span>' : ''}
             <h3>${MONTHS[m] || 'Sometime'} <small>${byMonth[m].length} EVENT${byMonth[m].length > 1 ? 'S' : ''}</small></h3>
             <ul>${byMonth[m].map(({ item, idx }) => `
-                <li id="e-${slugOf(key)}-${idx}" class="entry-lite">
+                <li id="${esc(item.id || '')}" class="entry-lite">
                     <span class="ev-main">
                         <a href="${gSearch(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>${freeTag(item)}
                         ${item.rule ? `<span class="ev-date" title="Next one">${esc(shortDate(nextRuleDate(item.rule)))}</span>` : ''}
@@ -506,7 +527,7 @@ function renderTimeline(key, data) {
     data.items.forEach((item, idx) => {
         if (item.header) { html += `<li class="tl-era"><span>${esc(item.header)}</span></li>`; side = 0; return; }
         html += `
-        <li class="tl-item ${side++ % 2 ? 'right' : 'left'}" id="e-${slugOf(key)}-${idx}" style="--i:${Math.min(i++, 40)}">
+        <li class="tl-item ${side++ % 2 ? 'right' : 'left'}" id="${esc(item.id || '')}" style="--i:${Math.min(i++, 40)}">
             <div class="tl-card">
                 <div class="tl-year">${esc(item.name)}</div>
                 ${item.note ? `<p>${esc(item.note)}</p>` : ''}
@@ -519,7 +540,7 @@ function renderTimeline(key, data) {
 // ---------------------------------------------------------------
 // GATHERED LISTS  (#/p/<id>) — entries pulled from across the wiki
 // ---------------------------------------------------------------
-export function renderPreset(id) {
+export function renderPreset(id, focusId = null) {
     const p = PRESETS[id];
     if (!p) return renderHome();
     state.currentCategory = '';
@@ -533,8 +554,12 @@ export function renderPreset(id) {
     content().innerHTML = `
     <div class="view cat-page">
         <nav class="crumbs" aria-label="Breadcrumb">
-            <a class="back-btn" href="#/">← INDEX</a>
+            <a class="back-btn" href="${href.home()}">← INDEX</a>
             <span class="crumb-trail">/ ${esc(p.title)}</span>
+            <span class="crumb-actions">
+                ${presetMapEntries(sections).length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
+                <button type="button" class="btn-map" data-action="share" title="Share a link to this list">🔗 Share</button>
+            </span>
         </nav>
 
         <header class="cat-hero">
@@ -549,170 +574,18 @@ export function renderPreset(id) {
         <p class="cat-desc">${esc(p.desc)}</p>
         ${p.hood ? hoodChips('Other neighborhoods') : ''}
 
-        <div class="cat-body"><ul class="entries">${list}</ul></div>
+        ${withMap(null, `<ul class="entries">${list}</ul>`, presetMapEntries(sections))}
     </div>`;
+    mountMap(presetMapEntries(sections));
+    if (focusId) focusEntry(focusId);
 }
-
-// ---------------------------------------------------------------
-// DINING TABLE
-// ---------------------------------------------------------------
-function diningShell() {
-    return `
-    <div class="dining-tools">
-        <div class="dining-top">
-            <input type="search" id="diningText" class="text-input" placeholder="filter by name, dish, cuisine…" autocomplete="off" value="${esc(state.filters.text)}" aria-label="Filter restaurants">
-            <button type="button" class="btn-map" data-action="pick-cat">🎲 Pick for me</button>
-        </div>
-        <div id="diningChips"></div>
-    </div>
-    <div id="diningTable"></div>`;
-}
-
-function diningFiltered() {
-    const f = state.filters;
-    const q = f.text.trim().toLowerCase();
-    return wikiData["Dining Directory"].items
-        .map((item, idx) => ({ item, idx }))
-        .filter(({ item }) => item.name && !item.header)
-        .filter(({ item }) => !f.cuisine.length || f.cuisine.includes(item.cuisine))
-        .filter(({ item }) => !f.price.length || f.price.includes(item.price))
-        .filter(({ item }) => !f.area.length || f.area.includes(areaOf(item.location)))
-        .filter(({ item }) => !f.feature?.length || f.feature.every(k => practical("Dining Directory", item)[k]))
-        .filter(({ item }) => !q || [item.name, item.dish, item.cuisine, item.location].join(' ').toLowerCase().includes(q));
-}
-
-// The rows the map should show: whatever the filters currently leave
-export function diningFilteredItems() { return diningFiltered().map(r => r.item); }
+const presetMapEntries = (sections) => sections.flatMap(s => NO_MAP.has(s.cat) ? [] : s.entries.filter(e => pinned(e.item)).map(e => ({ cat: e.cat, item: e.item })));
 
 const emptyFilters = () => ({ cuisine: [], price: [], area: [], feature: [], text: '' });
 
-function renderDining(clearForFocus = false) {
-    if (clearForFocus) state.filters = emptyFilters();
-    renderDiningChips();
-    renderDiningTable();
-}
-
-function renderDiningChips() {
-    const all = realItems("Dining Directory");
-    const tally = (fn) => { const o = {}; all.forEach(i => { const v = fn(i); if (v) o[v] = (o[v] || 0) + 1; }); return o; };
-    const cuisines = tally(i => i.cuisine);
-    const prices = tally(i => i.price);
-    const areas = tally(i => areaOf(i.location));
-    const feats = {};
-    all.forEach(i => { const p = practical("Dining Directory", i); FEATURES.forEach(ft => { if (p[ft.key]) feats[ft.key] = (feats[ft.key] || 0) + 1; }); });
-    const f = state.filters;
-    f.feature ||= [];
-    const label = (type, v) => type === 'feature' ? (FEATURES.find(x => x.key === v)?.label || v) : v;
-    const chips = (type, obj, sortFn) => Object.keys(obj).sort(sortFn).map(v =>
-        `<button type="button" class="filter-chip ${f[type].includes(v) ? 'active' : ''}" data-action="filter" data-type="${type}" data-value="${esc(v)}" aria-pressed="${f[type].includes(v)}">${esc(label(type, v))} <small>${obj[v]}</small></button>`).join('');
-    const active = f.cuisine.length + f.price.length + f.area.length + f.feature.length;
-    const has = active || f.text;
-    const wrap = document.getElementById('diningChips');
-    const open = wrap.classList.contains('open');
-
-    wrap.innerHTML = `
-        <button type="button" class="filters-toggle" data-action="toggle-filters" aria-expanded="${open}" aria-controls="diningChipGroups">Filters${active ? ` <b>${active}</b>` : ''} <span aria-hidden="true">${open ? '▴' : '▾'}</span></button>
-        <div id="diningChipGroups" class="chip-groups">
-        <div class="filter-group"><span class="filter-label">Price</span>${chips('price', prices, (a, b) => a.length - b.length)}</div>
-        <div class="filter-group"><span class="filter-label">Cuisine</span>${chips('cuisine', cuisines)}</div>
-        <div class="filter-group"><span class="filter-label">Area</span>${chips('area', areas, (a, b) => AREAS.indexOf(a) - AREAS.indexOf(b))}</div>
-        ${Object.keys(feats).length ? `<div class="filter-group"><span class="filter-label">Extras</span>${chips('feature', feats, (a, b) => FEATURES.findIndex(x => x.key === a) - FEATURES.findIndex(x => x.key === b))}</div>` : ''}
-        </div>
-        <div class="dining-foot">
-            <div class="toggle-group">
-                ${['location', 'cuisine', 'dish'].map(c => `<label><input type="checkbox" data-action="col" data-col="${c}" ${state.visibleCols[c] ? 'checked' : ''}> ${c}</label>`).join('')}
-            </div>
-            <div>
-                ${has ? `<button type="button" class="filter-clear" data-action="clear-filters">clear filters</button>` : ''}
-                <span class="filter-count" id="diningCount"></span>
-            </div>
-        </div>`;
-}
-
-function renderDiningTable() {
-    const rows = diningFiltered();
-    const { col, asc } = state.tableSort;
-    const val = (item) => {
-        if (col === 'price') return (item.price || '').length;
-        if (col === 'location') return areaOf(item.location).toLowerCase();
-        return String(item[col] || '').toLowerCase();
-    };
-    rows.sort((a, b) => {
-        const A = val(a.item), B = val(b.item);
-        if (A < B) return asc ? -1 : 1;
-        if (A > B) return asc ? 1 : -1;
-        return a.item.name.localeCompare(b.item.name);
-    });
-    const vc = state.visibleCols;
-    const th = (c, label) => `<th scope="col" data-action="sort" data-col="${c}" aria-sort="${col === c ? (asc ? 'ascending' : 'descending') : 'none'}">${label} <span class="arrow">${col === c ? (asc ? '↓' : '↑') : ''}</span></th>`;
-
-    const count = document.getElementById('diningCount');
-    if (count) count.textContent = `${rows.length} result${rows.length !== 1 ? 's' : ''}`;
-
-    document.getElementById('diningTable').innerHTML = rows.length ? `
-    <div class="zine-table-container">
-        <table class="zine-table">
-            <thead><tr>
-                ${th('name', 'Name')}${th('price', 'Price')}
-                ${vc.dish ? th('dish', 'Dish') : ''}${vc.location ? th('location', 'Location') : ''}${vc.cuisine ? th('cuisine', 'Cuisine') : ''}
-            </tr></thead>
-            <tbody>
-                ${rows.map(({ item, idx }) => `
-                <tr id="e-${slugOf('Dining Directory')}-${idx}">
-                    <td class="td-name"><a href="${gSearch(item.name)}" target="_blank" rel="noopener" class="table-link" title="Search Google for ${esc(item.name)} Louisville">${esc(item.name)}</a><span class="td-links">${item.url ? `<a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(LINK_LABEL[linkKind(item.url)])} ↗</a>` : ''}<a href="${gSearch(item.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(item.name)} Louisville">Google ↗</a></span>${featureBadges("Dining Directory", item)}${item.note ? `<small class="td-note">${esc(item.note)}</small>` : ''}</td>
-                    <td data-label="Price"><span class="price-tag">${esc(item.price || '')}</span></td>
-                    ${vc.dish ? `<td data-label="Dish">${esc(item.dish || '')}</td>` : ''}
-                    ${vc.location ? `<td data-label="Where"><a class="area-link" href="#/p/hood-${slugify(areaOf(item.location))}">${esc((item.location || '').trim())}</a></td>` : ''}
-                    ${vc.cuisine ? `<td data-label="Cuisine"><span class="cuisine-tag">${esc(item.cuisine || '')}</span></td>` : ''}
-                </tr>`).join('')}
-            </tbody>
-        </table>
-    </div>` : `<div class="empty-note">nothing matches. loosen up a little. ¯\\_(ツ)_/¯</div>`;
-}
-
-export function toggleFiltersDrawer() {
-    const wrap = document.getElementById('diningChips');
-    if (!wrap) return;
-    wrap.classList.toggle('open');
-    renderDiningChips();
-    wrap.querySelector('.filters-toggle')?.focus();
-}
-
-export function onDiningText(value) {
-    state.filters.text = value;
-    const clear = !!(state.filters.cuisine.length || state.filters.price.length || state.filters.area.length || state.filters.feature?.length || value);
-    if (!!document.querySelector('.filter-clear') !== clear) renderDiningChips();
-    renderDiningTable();
-}
-
-export function toggleFilter(type, value) {
-    const arr = (state.filters[type] ||= []);
-    const i = arr.indexOf(value);
-    if (i > -1) arr.splice(i, 1); else arr.push(value);
-    renderDiningChips();
-    renderDiningTable();
-}
-
-export function clearFilters() {
-    state.filters = emptyFilters();
-    const t = document.getElementById('diningText');
-    if (t) t.value = '';
-    renderDiningChips();
-    renderDiningTable();
-}
-
-export function sortTable(column) {
-    if (state.tableSort.col === column) state.tableSort.asc = !state.tableSort.asc;
-    else { state.tableSort.col = column; state.tableSort.asc = true; }
-    state.savePrefs();
-    renderDiningTable();
-}
-
-export function toggleCol(column) {
-    state.visibleCols[column] = !state.visibleCols[column];
-    state.savePrefs();
-    renderDiningTable();
-}
+// The Dining database lives in dining.js; it tells us what its filters leave, for "Pick for me"
+let diningPool = null;
+export function setDiningPool(fn) { diningPool = fn; }
 
 // ---------------------------------------------------------------
 // BEEN THERE
@@ -747,9 +620,9 @@ export function surprisePick(cat = null) {
     lastPickSource = cat;
     let entry;
     if (cat === 'Dining Directory') {
-        const pool = diningFiltered();
-        const pick = pool.length ? rand(pool) : rand(realItems(cat).map((item) => ({ item, idx: wikiData[cat].items.indexOf(item) })));
-        entry = { cat, idx: pick.idx, item: pick.item };
+        const pool = diningPool?.() || [];
+        const item = pool.length ? rand(pool) : rand(realItems(cat));
+        entry = { cat, idx: wikiData[cat].items.indexOf(item), item };
     } else if (cat) {
         const items = wikiData[cat].items.map((item, idx) => ({ item, idx })).filter(x => x.item.name && !x.item.header);
         const pick = rand(items);
@@ -775,7 +648,5 @@ export function surprisePick(cat = null) {
 
 export function pickAgain() { surprisePick(lastPickSource); }
 
-// Legacy globals (bookmarklets / old inline handlers)
-Object.assign(window, { renderTOC: () => { location.hash = '#/'; }, renderList: (k) => { location.hash = catHref(k); }, sortTable, toggleCol, toggleTheme, toggleFilter, clearFilters });
 
 export { catHref, $ };

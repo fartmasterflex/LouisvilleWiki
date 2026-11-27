@@ -17,7 +17,7 @@ const LEAFLET_CSS = 'vendor/leaflet/leaflet.css';
 // show what's saved in coordinates.js and skip the lookups (run tools/geocode.mjs instead)
 const LIVE_LOOKUP_MAX = 25;
 
-function loadLeaflet() {
+export function loadLeaflet() {
     loadCss(LEAFLET_CSS);
     return loadScript(LEAFLET_JS);
 }
@@ -186,3 +186,28 @@ export async function initCrawlMap(names, elId = 'crawlMap') {
 }
 
 window.openCategoryMap = openCategoryMap;
+
+// ---------------------------------------------------------------
+// The live map beside a list (listmap.js)
+// ---------------------------------------------------------------
+export function listPin(label, { active = false } = {}) {
+    return L.divIcon({
+        className: '',
+        html: `<div class="zine-pin list-pin ${active ? 'active' : ''}">${label}</div>`,
+        iconSize: [28, 28],
+        iconAnchor: [14, 14],
+        popupAnchor: [0, -14],
+    });
+}
+
+export function newMap(el) {
+    const map = L.map(el, { zoomControl: true, scrollWheelZoom: false }).setView(LOU, 12);
+    L.tileLayer(TILE_URL, TILE_OPTS).addTo(map);
+    const paint = () => el.classList.toggle('map-dark', isDark());
+    paint();
+    window.addEventListener('wiki:theme', paint);
+    // scroll-zoom only after a click, so the page still scrolls past the map
+    map.on('click focus', () => map.scrollWheelZoom.enable());
+    map.on('mouseout', () => map.scrollWheelZoom.disable());
+    return map;
+}

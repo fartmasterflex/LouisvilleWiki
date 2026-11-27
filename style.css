@@ -2470,3 +2470,107 @@ body.gonzo #app { animation: hue 2.4s linear infinite; }
 .mb-pick:disabled { cursor: default; }
 .mb-code { width: 100%; font: 700 .8rem var(--f-mono); padding: 10px; border: 2px dashed var(--ink); background: var(--paper); color: var(--ink); box-sizing: border-box; }
 .mb-champ { text-align: center; font: 400 1.4rem var(--f-display); text-transform: uppercase; padding: 14px; background: var(--highlight); color: #111; border: 3px solid #111; transform: rotate(-1deg); }
+
+/* =================================================================
+   LIST + MAP, DINING DATABASE, NEIGHBORHOODS, SUGGEST FORM (2026-11-27)
+   ================================================================= */
+.only-narrow { display: none; }
+@media (max-width: 899px) { .only-narrow { display: inline-flex; } }
+
+/* a list beside its map */
+.split { margin-top: 30px; }
+.split .cat-body { margin-top: 0; }
+.split-map { display: none; }
+.map-frame { position: relative; z-index: 0; isolation: isolate; height: 100%; min-height: 320px; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--shadow); background: var(--paper-3); }
+.map-status { margin: 8px 0 0; font: 700 .7rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+@media (min-width: 900px) {
+    .split.has-map { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 38%); gap: 26px; align-items: start; }
+    .split.has-map .split-map { display: block; position: sticky; top: 20px; height: calc(100svh - 60px); max-height: 760px; }
+    .split.has-map .split-map .map-frame { height: calc(100% - 26px); }
+    .split.has-map .entries { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+}
+@media (max-width: 899px) {
+    .split.map-open .split-map { display: block; margin-bottom: 22px; }
+    .split.map-open .map-frame { height: 56svh; }
+}
+.zine-pin.list-pin { width: 28px !important; height: 28px !important; position: relative; font-size: .95rem; box-shadow: 2px 2px 0 #111; animation: none; }
+.zine-pin.list-pin.active { background: var(--pink); transform: scale(1.25); z-index: 2; }
+.zine-pin .pin-n { position: absolute; top: -9px; right: -10px; min-width: 17px; height: 17px; padding: 0 3px; display: grid; place-items: center; background: #111; color: var(--highlight); border-radius: 9px; font: 700 .62rem/1 var(--f-mono); font-style: normal; }
+.leaflet-popup-content hr { border: 0; border-top: 1px dashed var(--ink-3); margin: 8px 0; }
+.leaflet-popup-content .pin-count { font: 700 .66rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+
+/* ---------- DINING DATABASE ---------- */
+.db { margin-top: 26px; display: grid; gap: 16px; }
+.db-map .map-frame { height: clamp(260px, 38vh, 420px); }
+.db-dishes { display: flex; gap: 10px; overflow-x: auto; padding: 4px 6px 12px 2px; scroll-snap-type: x proximity; }
+.dish {
+    flex: none; width: 104px; min-height: 104px; scroll-snap-align: start;
+    display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: 4px; padding: 10px 6px 8px;
+    background: var(--paper-2); color: var(--ink); border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--shadow);
+    font: 700 .66rem/1.15 var(--f-mono); text-transform: uppercase; letter-spacing: .03em; text-align: center; cursor: pointer;
+    transition: transform .15s var(--spring), background .12s;
+}
+.dish .dish-e { font-size: 1.7rem; line-height: 1; }
+.dish small { font-weight: 400; opacity: .7; }
+.dish:hover:not(:disabled) { background: var(--highlight); color: #111; transform: rotate(-2deg); }
+.dish.on { background: var(--ink); color: var(--paper); box-shadow: 4px 4px 0 var(--highlight); }
+.dish:disabled { opacity: .35; cursor: default; }
+.db-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.db-bar .text-input { flex: 1 1 260px; }
+.db-sort { display: inline-flex; align-items: center; gap: 6px; font: 700 .72rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; }
+.db-select { min-height: 40px; padding: 6px 8px; border: 2px solid var(--ink); border-radius: 0; background: var(--paper-2); color: var(--ink); font: 700 .8rem var(--f-mono); }
+.db-bar .btn-map[aria-pressed="true"], .db-bar .btn-map[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
+.db-filters { display: grid; gap: 8px; padding: 14px; border: 3px solid var(--ink); background: var(--paper-2); box-shadow: 5px 5px 0 var(--shadow); }
+.db-filters[hidden] { display: none; }
+.db-applied { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.db-applied:empty { display: none; }
+.db-table th button { all: unset; cursor: pointer; }
+.db-table th button:focus-visible { outline: 2px solid var(--highlight); }
+.db-table .td-name { min-width: 170px; }
+.db-name { all: unset; cursor: pointer; font: 400 .95rem/1.15 var(--f-display); text-transform: uppercase; }
+.db-name:hover, .db-row.open .db-name { text-decoration: underline; text-decoration-color: var(--highlight); text-decoration-thickness: 4px; }
+.db-name:focus-visible { outline: 3px solid var(--highlight); }
+.db-table .td-name .td-links { display: inline-block; margin: 3px 0 0 8px; }
+.db-table .c-dish { min-width: 150px; }
+/* the category stacks onto two lines, like the name, so the whole table fits */
+.db-table .c-cat { width: 158px; }
+.cat-cell { display: grid; grid-template-columns: auto 1fr; gap: 6px; align-items: start; font: 700 .72rem/1.25 var(--f-mono); width: 150px; }
+.db-table .cuisine-tag { white-space: normal; }
+.db-table .c-price { white-space: nowrap; }
+.db-group th { position: static !important; background: var(--highlight) !important; color: #111 !important; cursor: default !important; }
+.db-group small { font-weight: 400; margin-left: 6px; }
+.db-row.open { background: var(--paper-3); }
+.db-more td { background: var(--paper-3); border-bottom: 3px solid var(--ink) !important; padding: 4px 14px 16px !important; }
+.row-more { display: grid; gap: 10px; }
+.more-note { margin: 8px 0 0; max-width: 70ch; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.fact { padding: 2px 8px; border: 2px solid var(--ink); background: var(--paper-2); font: 700 .72rem var(--f-mono); }
+.more-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.more-also { margin: 0; font: 700 .76rem var(--f-mono); }
+.more-also a { margin-right: 8px; }
+
+/* ---------- NEIGHBORHOOD PAGES ---------- */
+.crumb-trail a { color: inherit; }
+.hood-page .entry-header h3 small { font: 400 .8rem var(--f-mono); margin-left: 6px; }
+
+/* ---------- SUGGEST FORM ---------- */
+.submit-box { width: 640px; }
+.submit-form { display: grid; gap: 14px; }
+.field { display: grid; gap: 5px; font: 700 .8rem var(--f-mono); color: var(--ink); }
+.field input, .field select, .field textarea {
+    width: 100%; min-height: 42px; padding: 9px 11px; border: 2px solid var(--ink); border-radius: 0;
+    background: var(--paper-2); color: var(--ink); font: 400 1rem var(--f-mono);
+}
+.field textarea { resize: vertical; min-height: 90px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid var(--highlight); outline-offset: 0; }
+.field .count { font: 400 .7rem var(--f-mono); color: var(--ink-3); justify-self: end; margin-top: -18px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sub-notice { display: grid; gap: 12px; margin: 0; padding: 14px; border: 2px dashed var(--ink); }
+.sub-notice legend { padding: 0 6px; font: 700 .72rem var(--f-mono); text-transform: uppercase; letter-spacing: .1em; }
+.notice-preview { width: 100%; height: auto; border: 2px solid var(--ink); background: var(--paper-3); }
+.fine { font-size: .76rem; color: var(--ink-3); margin: 0; }
+@media (max-width: 560px) { .field-row { grid-template-columns: 1fr; } }
+
+/* ---------- FOOTER CONTACT ---------- */
+.footer-contact { margin: 14px 0 0; text-align: center; font: 700 .78rem var(--f-mono); }
+.footer-contact a { color: inherit; text-decoration-color: var(--highlight); text-decoration-thickness: 3px; }

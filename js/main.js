@@ -1,6 +1,9 @@
 // --- js/main.js ---
 // Main entry: router, global event wiring, 3D hero boot.
-import { initTheme, toggleTheme, currentTheme, renderHome, renderCategory, onBeenClick, surprisePick, pickAgain, toggleFilter, clearFilters, sortTable, toggleCol, onDiningText } from './ui.js';
+import { initTheme, toggleTheme, currentTheme, renderHome, renderCategory, onBeenClick, surprisePick, pickAgain } from './ui.js';
+import { parse, go, href, setRouteHandler } from './router.js';
+import { toggleMapPanel } from './listmap.js';
+import { openSubmit } from './submit.js';
 import { keyOfSlug } from './data.js';
 // Namespace imports for exports newer than 2026-10-10f, so a cached ui.js/data.js can't break module linking
 import * as uiNs from './ui.js';
@@ -12,7 +15,6 @@ import { openHistoryWalk, generateWalk } from './walk.js';
 import { openMonthly } from './monthly.js';
 import { openSlotMachine, initSlot } from './slot.js';
 import { openBingo, initBingo } from './bingo.js';
-import { openCategoryMap } from './map.js';
 import { initEasterEggs, setHero, onHeroEgg } from './easter_eggs.js';
 import { updateBadge, openStickerBook, resetSecrets } from './secrets.js';
 import { setSound } from './audio.js';
@@ -22,53 +24,82 @@ import { openModal, closeModal, topModal, prefersReducedMotion, store, toast as 
 let hero = null;
 
 // ---------------------------------------------------------------
-// ROUTER  (#/  ·  #/c/<slug>  ·  #/c/<slug>/<itemIndex>  ·  #/p/<quick-list>)
+// ROUTER: real page addresses (js/router.js)
+//   ./  ·  list/<slug>/  ·  list/<slug>/#<entry>  ·  list/<gathered-list>/  ·  hood/<slug>/
 // ---------------------------------------------------------------
 let homeScroll = 0;
-let lastRoute = null;
+let lastPage = null;
 
-function route() {
-    const h = location.hash || '#/';
-    const m = h.match(/^#\/c\/([^/]+)(?:\/([^/]+))?/);
-    const key = m ? keyOfSlug(decodeURIComponent(m[1])) : null;
-    const pm = h.match(/^#\/p\/([^/]+)/);
+// Old links (#/c/<slug>/<index>, #/p/<id>) still work: they're turned into real addresses
+function legacy(hash) {
+    const m = hash.match(/^#\/c\/([^/]+)(?:\/([^/]+))?/);
+    if (m) {
+        const slug = decodeURIComponent(m[1]);
+        const key = keyOfSlug(slug);
+        let entry = m[2] ? decodeURIComponent(m[2]) : null;
+        if (key && entry && /^\d+$/.test(entry)) entry = dataNs.wikiData[key].items[+entry]?.id || null;
+        return href.list(slug, entry);
+    }
+    const p = hash.match(/^#\/p\/([^/]+)/);
+    if (p) return uiNs.presetHref(decodeURIComponent(p[1]));
+    return href.home();
+}
+
+async function route({ hashOnly = false, pop = false } = {}) {
+    const r = parse();
     const PRESETS = dataNs.PRESETS || {};
-    const preset = pm && PRESETS[pm[1]] && uiNs.renderPreset ? pm[1] : null;
-    const wasHome = lastRoute === 'home';
+    if (r.name === 'home' && r.legacy) { go(legacy(r.legacy), { replace: true }); return; }
+    // list/hood-nulu/ was the neighborhood's gathered list before neighborhoods got their own pages
+    if (r.name === 'list' && /^hood-/.test(r.slug) && PRESETS[r.slug]) { go(href.hood(r.slug.slice(5)) + (r.entry ? '#' + r.entry : ''), { replace: true }); return; }
+
+    const page = `${r.name}/${r.slug || ''}`;
+    if (hashOnly && page === lastPage) { if (r.entry) uiNs.focusEntry(r.entry); return; }
+    const wasHome = lastPage === 'home/';
+    if (wasHome) homeScroll = scrollY;
     // first paint: jump straight to the right hero size instead of animating
-    if (lastRoute === null) {
+    if (lastPage === null) {
         document.body.classList.add('no-hero-anim');
         requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove('no-hero-anim')));
     }
+    const home = r.name === 'home';
+    document.body.classList.toggle('is-compact', !home);
+    hero?.setCompact(!home);
 
-    if (preset) {
-        if (wasHome) homeScroll = scrollY;
-        document.body.classList.add('is-compact');
-        hero?.setCompact(true);
-        uiNs.renderPreset(preset);
-        scrollTo({ top: 0, behavior: 'instant' });
-        document.title = `${PRESETS[preset].title} · The Louisville Wiki`;
-        lastRoute = 'p/' + preset;
-    } else if (key) {
-        if (wasHome) homeScroll = scrollY;
-        document.body.classList.add('is-compact');
-        hero?.setCompact(true);
-        const raw = m[2];
-        const idx = raw === undefined ? null : (/^\d+$/.test(raw) ? +raw : raw);
-        renderCategory(key, idx, { afterHero: wasHome });
-        if (idx === null) scrollTo({ top: 0, behavior: 'instant' });
-        document.title = `${key} · The Louisville Wiki`;
-        lastRoute = key;
-    } else {
-        if (h !== '#/' && h !== '#' && h !== '') history.replaceState(null, '', '#/');
-        document.body.classList.remove('is-compact');
-        hero?.setCompact(false);
+    let title = 'The Louisville Wiki';
+    if (home) {
         renderHome();
         bindSearch();
-        document.title = 'The Louisville Wiki';
-        if (lastRoute && lastRoute !== 'home') requestAnimationFrame(() => scrollTo({ top: homeScroll, behavior: 'instant' }));
-        lastRoute = 'home';
-    }
+    } else if (r.name === 'list') {
+        const key = keyOfSlug(r.slug);
+        if (key === 'Dining Directory') {
+            const { renderDining } = await import('./dining.js');
+            renderDining(r.entry, { afterHero: wasHome });
+            title = `${key} · The Louisville Wiki`;
+        } else if (key) {
+            renderCategory(key, r.entry, { afterHero: wasHome });
+            title = `${key} · The Louisville Wiki`;
+        } else if (PRESETS[r.slug]) {
+            uiNs.renderPreset(r.slug, r.entry);
+            title = `${PRESETS[r.slug].title} · The Louisville Wiki`;
+        } else missing();
+    } else if (r.name === 'hood') {
+        const { renderHood, areaOfSlug } = await import('./hood.js');
+        if (areaOfSlug(r.slug)) { renderHood(r.slug, r.entry); title = `${areaOfSlug(r.slug)} · The Louisville Wiki`; } else missing();
+    } else missing();
+
+    document.title = title;
+    if (home && lastPage && lastPage !== 'home/') requestAnimationFrame(() => scrollTo({ top: homeScroll, behavior: 'instant' }));
+    else if (!home && !r.entry && !pop) scrollTo({ top: 0, behavior: 'instant' });
+    lastPage = page;
+}
+
+function missing() {
+    document.getElementById('content-area').innerHTML = `
+    <div class="view cat-page">
+        <nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="${href.home()}">← INDEX</a><span class="crumb-trail">/ not here</span></nav>
+        <header class="cat-hero"><div class="ch-emoji" aria-hidden="true">🕳️</div><h2 class="cat-title">Nothing here</h2></header>
+        <p class="cat-desc">That page moved, closed, or never existed. Like the Louisville Zoo's monorail.</p>
+    </div>`;
 }
 
 // ---------------------------------------------------------------
@@ -85,12 +116,10 @@ window.addEventListener('wiki:board', (e) => openGiscus(e.detail));
 export const GISCUS_PREFIX = 'Louisville Wiki · ';
 let giscusTerm = null;
 function currentBoard() {
-    const h = location.hash || '#/';
-    const m = h.match(/^#\/c\/([^/]+)/);
-    const key = m ? keyOfSlug(decodeURIComponent(m[1])) : null;
+    const r = parse();
+    const key = r.name === 'list' ? keyOfSlug(r.slug) : null;
     if (key) return { term: GISCUS_PREFIX + key, title: key };
-    const pm = h.match(/^#\/p\/([^/]+)/);
-    const p = pm && (dataNs.PRESETS || {})[pm[1]];
+    const p = r.name === 'list' ? (dataNs.PRESETS || {})[r.slug] : r.name === 'hood' ? (dataNs.PRESETS || {})['hood-' + r.slug] : null;
     if (p) return { term: GISCUS_PREFIX + p.title, title: p.title };
     return { term: '', title: '' };
 }
@@ -125,15 +154,14 @@ function openGiscus(override = null) {
     mount.appendChild(s);
 }
 
-// Share the list's static page (list/<slug>/): it has real titles and previews,
-// and its big button opens this interactive version
-async function shareList(slug) {
-    const url = new URL(`list/${slug}/`, location.href.split('#')[0]).href;
+// Share the page you're on (every page has a real address with a proper title and preview)
+async function shareList() {
+    const url = location.href.split('#')[0];
     const title = document.title;
     try {
         if (navigator.share) { await navigator.share({ title, url }); return; }
         await navigator.clipboard.writeText(url);
-        toastMsg(`Link copied. It opens a page that previews nicely in texts and posts.`, { kicker: "🔗 SHARE" });
+        toastMsg(`Link copied.`, { kicker: "🔗 SHARE" });
     } catch (e) { /* share sheet dismissed */ }
 }
 
@@ -146,15 +174,12 @@ document.addEventListener('click', (e) => {
     switch (a.dataset.action) {
         case 'surprise': surprisePick(); break;
         case 'pick-cat': surprisePick(state.currentCategory); break;
-        case 'map': openCategoryMap(state.currentCategory, state.currentCategory === 'Dining Directory' ? uiNs.diningFilteredItems?.() : null); break;
-        case 'toggle-filters': uiNs.toggleFiltersDrawer?.(); break;
+        case 'toggle-map': toggleMapPanel(); break;
+        case 'submit': openSubmit({ kind: a.dataset.kind, entry: a.dataset.entry, list: a.dataset.list }); break;
         case 'been': onBeenClick(a); break;
-        case 'filter': toggleFilter(a.dataset.type, a.dataset.value); break;
-        case 'clear-filters': clearFilters(); break;
-        case 'sort': sortTable(a.dataset.col); break;
         case 'tool': TOOLS[a.dataset.tool]?.(); break;
         case 'giscus': openGiscus(); break;
-        case 'share': shareList(a.dataset.slug); break;
+        case 'share': shareList(); break;
         case 'stickers': openStickerBook(); break;
         case 'jump':
             e.preventDefault();
@@ -163,12 +188,7 @@ document.addEventListener('click', (e) => {
     }
 });
 
-document.addEventListener('change', (e) => {
-    if (e.target.matches('input[data-action="col"]')) toggleCol(e.target.dataset.col);
-});
-
 document.addEventListener('input', (e) => {
-    if (e.target.id === 'diningText') onDiningText(e.target.value);
     // then/now photo slider
     if (e.target.classList.contains('ba-range')) e.target.closest('.ba')?.style.setProperty('--pos', e.target.value + '%');
 });
@@ -186,7 +206,7 @@ document.addEventListener('keydown', (e) => {
             s.focus({ preventScroll: true });
         };
         if (document.getElementById('globalSearch')) focus();
-        else { location.hash = '#/'; setTimeout(focus, 80); }
+        else { go(href.home()); setTimeout(focus, 120); }
     }
 });
 
@@ -292,7 +312,7 @@ document.getElementById('liteBtn')?.addEventListener('click', () => {
 
 // Offline support (sw.js caches the shell; network-first so deploys show up right away)
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => { }));
+    window.addEventListener('load', () => navigator.serviceWorker.register(new URL('sw.js', document.baseURI)).catch(() => { }));
 }
 
 initTheme();
@@ -302,7 +322,7 @@ initSlot();
 initBingo();
 initEasterEggs();
 updateBadge();
-window.addEventListener('hashchange', route);
+setRouteHandler(route);
 route();
 // The 3D skyline (three.js + the scene, ~700 KB) waits until the page is up and the browser is idle,
 // so the lists and search are usable first. The flat skyline shows until then.

@@ -1,59 +1,355 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fish Fry Fridays · The Louisville Wiki</title>
-<meta name="description" content="From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here&#39;s where, plus the year-round fish legends.">
-<link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/list/lent/">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="The Louisville Wiki">
-<meta property="og:title" content="🐟 Fish Fry Fridays · The Louisville Wiki">
-<meta property="og:description" content="From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here&#39;s where, plus the year-round fish legends. 13 entries.">
-<meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/lent/">
-<meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../../icon-192.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Fish Fry Fridays · The Louisville Wiki","description":"From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here's where, plus the year-round fish legends.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/lent/","numberOfItems":13,"itemListElement":[{"@type":"ListItem","position":1,"name":"The Fishery"},{"@type":"ListItem","position":2,"name":"Hungry Pelican"},{"@type":"ListItem","position":3,"name":"Mike Linnig's"},{"@type":"ListItem","position":4,"name":"Moby Dick"},{"@type":"ListItem","position":5,"name":"Suburban Social Club Fish Fry"},{"@type":"ListItem","position":6,"name":"Ascension Fish Fry"},{"@type":"ListItem","position":7,"name":"Holy Family Fish Fry"},{"@type":"ListItem","position":8,"name":"LPM's Fish Frynder"},{"@type":"ListItem","position":9,"name":"St. Agnes Fish Fry"},{"@type":"ListItem","position":10,"name":"St. Albert the Great Fish Fry"},{"@type":"ListItem","position":11,"name":"St. Athanasius Fish Fry"},{"@type":"ListItem","position":12,"name":"St. Augustine Fish Fry"},{"@type":"ListItem","position":13,"name":"Lenten Fish Fry Fridays"}]}</script>
-<style>:root{--paper:#f2eee3;--paper-2:#fbf9f3;--ink:#141414;--ink-3:#635e58;--hl:#eaff00}
-@media (prefers-color-scheme:dark){:root{--paper:#080b16;--paper-2:#0f1528;--ink:#eef0f6;--ink-3:#9aa3c2;--hl:#d9ff3a}}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 'Space Mono','Courier New',monospace}
-@font-face{font-family:'Archivo Black';src:url('../../vendor/fonts/archivo-black-latin-400-normal.woff2') format('woff2');font-display:swap}
-@font-face{font-family:'Space Mono';src:url('../../vendor/fonts/space-mono-latin-400-normal.woff2') format('woff2');font-display:swap}
-a{color:inherit}main{max-width:820px;margin:0 auto;padding:24px 18px 60px}
-.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.85rem;margin-bottom:28px}
-.brand{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;text-decoration:none;font-size:1.1rem}
-h1{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;font-size:clamp(2rem,7vw,3.4rem);line-height:1;margin:0 0 10px}
-.desc{border-left:4px solid var(--hl);padding-left:12px;font-style:italic}
-.meta{font-size:.78rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em}
-.cta{display:inline-block;margin:14px 0 26px;background:var(--hl);color:#111;border:2px solid #111;padding:10px 16px;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 #111}
-h2{font-family:'Archivo Black',Impact,sans-serif;text-transform:uppercase;font-size:1.15rem;border-bottom:3px solid var(--ink);padding-bottom:4px;margin:30px 0 10px}
-ul{list-style:none;padding:0;margin:0}li{padding:10px 0;border-bottom:1px dashed var(--ink-3)}
-.n{font-weight:700;text-transform:uppercase}.s{color:var(--ink-3);font-size:.85rem}.note{margin:3px 0 0;font-size:.9rem}
-.also{font-size:.75rem;color:var(--ink-3)}footer{margin-top:40px;font-size:.8rem;color:var(--ink-3)}</style>
+    <meta charset="UTF-8">
+    <base href="../../">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here&#39;s where, plus the year-round fish legends. 13 entries.">
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#141414">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/list/lent/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Louisville Wiki">
+    <meta property="og:title" content="Fish Fry Fridays · The Louisville Wiki">
+    <meta property="og:description" content="From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here&#39;s where, plus the year-round fish legends. 13 entries.">
+    <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/lent/">
+    <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
+    <title>Fish Fry Fridays · The Louisville Wiki</title>
+
+    <!-- Theme before paint (avoids a light flash for dark-mode folks) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('wikiTheme');
+                if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- Fonts: self-hosted (vendor/fonts) -->
+    <link rel="preload" href="vendor/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+
+    <!-- three.js, self-hosted. Loaded lazily after the page is up (js/three/core.js); the site works without it -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "./vendor/three/three.module.min.js",
+            "three/addons/": "./vendor/three/addons/"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css?v=2026-11-27c">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Fish Fry Fridays · The Louisville Wiki","description":"From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here's where, plus the year-round fish legends. 13 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/lent/","numberOfItems":13,"itemListElement":[{"@type":"ListItem","position":1,"name":"The Fishery"},{"@type":"ListItem","position":2,"name":"Hungry Pelican"},{"@type":"ListItem","position":3,"name":"Mike Linnig's"},{"@type":"ListItem","position":4,"name":"Moby Dick"},{"@type":"ListItem","position":5,"name":"Suburban Social Club Fish Fry"},{"@type":"ListItem","position":6,"name":"Ascension Fish Fry"},{"@type":"ListItem","position":7,"name":"Holy Family Fish Fry"},{"@type":"ListItem","position":8,"name":"LPM's Fish Frynder"},{"@type":"ListItem","position":9,"name":"St. Agnes Fish Fry"},{"@type":"ListItem","position":10,"name":"St. Albert the Great Fish Fry"},{"@type":"ListItem","position":11,"name":"St. Athanasius Fish Fry"},{"@type":"ListItem","position":12,"name":"St. Augustine Fish Fry"},{"@type":"ListItem","position":13,"name":"Lenten Fish Fry Fridays"}]}</script>
 </head>
+
 <body>
-<main>
-<nav class="top"><a class="brand" href="../../">⚜ The Louisville Wiki</a><a href="../">every list</a></nav>
-<p class="meta">🐟 13 entries</p>
-<h1>Fish Fry Fridays</h1>
-<p class="desc">From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here&#39;s where, plus the year-round fish legends.</p>
-<a class="cta" href="../../#/p/lent">Open the interactive version →</a>
-<h2><a href="../dining-directory/">🍽️ Dining Directory</a></h2><ul><li><span class="n">The Fishery</span> <span class="s">(Est. 1980 · Seafood · St. Matthews · $)</span> · <a href="https://www.google.com/search?q=The%20Fishery%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Platter</p><p class="also">Also on: <a href="../oldest-restaurants/">Oldest Restaurants</a></p></li><li><span class="n">Hungry Pelican</span> <span class="s">(Est. 1978 · Seafood · Fern Creek · $)</span> · <a href="https://hungrypelican.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Hungry%20Pelican%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Platter</p><p class="also">Also on: <a href="../oldest-restaurants/">Oldest Restaurants</a></p></li><li><span class="n">Mike Linnig&#39;s</span> <span class="s">(Est. 1925 · Seafood · South End · $)</span> · <a href="https://mikelinnigsrestaurant.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Mike%20Linnig's%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Sandwich &amp; Onion Rings</p><p class="also">Also on: <a href="../oldest-restaurants/">Oldest Restaurants</a></p></li><li><span class="n">Moby Dick</span> <span class="s">(Est. 1967 · Seafood · Multiple Locations · $)</span> · <a href="https://www.google.com/search?q=Moby%20Dick%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Fried Fish Sandwich</p><p class="also">Also on: <a href="../oldest-restaurants/">Oldest Restaurants</a></p></li><li><span class="n">Suburban Social Club Fish Fry</span> <span class="s">(Est. 1919 · Seafood · South End · $)</span> · <a href="https://suburbanfishfry.com" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=Suburban%20Social%20Club%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Green River Style Fish</p><p class="also">Also on: <a href="../church-picnics-and-fish-fries/">Church Picnics &amp; Fish Fries</a></p></li></ul><h2><a href="../church-picnics-and-fish-fries/">🐟 Church Picnics &amp; Fish Fries</a></h2><ul><li><span class="n">Ascension Fish Fry</span> <span class="s">(Lynnbrook Dr)</span> · <a href="https://www.google.com/search?q=Ascension%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-</li><li><span class="n">Holy Family Fish Fry</span> <span class="s">(Poplar Level Rd)</span> · <a href="https://www.google.com/search?q=Holy%20Family%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-</li><li><span class="n">LPM&#39;s Fish Frynder</span> · <a href="https://www.lpm.org/news/2026-02-20/order-up-here-is-the-2026-fish-frynder" rel="noopener">Site ↗</a> · <a href="https://www.google.com/search?q=LPM's%20Fish%20Frynder%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Louisville Public Media&#39;s searchable map of 50+ fish fries, rebuilt every Lent. The easiest way to find this year&#39;s.</p></li><li><span class="n">St. Agnes Fish Fry</span> <span class="s">(Newburg Rd)</span> · <a href="https://www.google.com/search?q=St.%20Agnes%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-</li><li><span class="n">St. Albert the Great Fish Fry</span> <span class="s">(Girard Dr)</span> · <a href="https://www.google.com/search?q=St.%20Albert%20the%20Great%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-</li><li><span class="n">St. Athanasius Fish Fry</span> <span class="s">(Outer Loop)</span> · <a href="https://www.google.com/search?q=St.%20Athanasius%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-</li><li><span class="n">St. Augustine Fish Fry</span> <span class="s">(W Broadway)</span> · <a href="https://www.google.com/search?q=St.%20Augustine%20Fish%20Fry%20Louisville" rel="noopener nofollow">Google ↗</a>
-</li></ul><h2><a href="../notable-annual-events/">📅 Notable Annual Events</a></h2><ul><li><span class="n">Lenten Fish Fry Fridays</span> <span class="s">(Feb-Apr)</span> · <a href="https://www.google.com/search?q=Lenten%20Fish%20Fry%20Fridays%20Louisville" rel="noopener nofollow">Google ↗</a>
-<p class="note">Next: Fri, Feb 12. Fridays from Ash Wednesday to Easter.</p></li></ul>
-<footer>The Louisville Wiki: a wiki, directory and toybox for Louisville, KY. Spot something wrong? Use “💬 Discuss” on the <a href="../../#/p/lent">interactive page</a>.</footer>
-</main>
+    <a class="skip-link" href="#content-area">Skip to the wiki</a>
+
+    <!-- HERO: live 3D city + title -->
+    <header id="hero" class="hero">
+        <canvas id="heroCanvas" aria-label="An interactive 3D Louisville skyline"></canvas>
+        <div class="hero-fallback" aria-hidden="true"></div>
+
+        <div class="hero-overlay">
+            <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
+                    <span class="t-lou">Louisville</span>
+                    <span class="t-wiki">Wiki</span>
+                </a>
+            </h1>
+        </div>
+
+        <div class="hero-controls">
+            <button type="button" id="neon-switch" title="flip it" aria-label="Neon sign switch" aria-pressed="false">
+                <span id="neon-switch-lever"></span>
+                <span id="neon-switch-dot"></span>
+            </button>
+            <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+        </div>
+
+        <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
+        <div class="hero-keys" role="group" aria-label="Things to click in the skyline">
+            <span class="hk-label">The skyline is clickable. Keyboard shortcuts:</span>
+            <button type="button" data-hero="bridge">Bridge lights</button>
+            <button type="button" data-hero="belle">Toot the Belle</button>
+            <button type="button" data-hero="billboard">Next billboard</button>
+            <button type="button" data-hero="bat">Swing the bat</button>
+            <button type="button" data-hero="horse">The horse</button>
+            <button type="button" data-hero="fleur">Spin the fleur-de-lis</button>
+            <button type="button" data-hero="island">The island</button>
+            <button type="button" data-hero="night">Sun / moon</button>
+        </div>
+    </header>
+
+    <div id="app">
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Fish Fry Fridays</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Fish Fry Fridays</h1><div class="cat-sub"><span class="stamp ink">13 entries</span></div></header><p class="cat-desc">From Ash Wednesday to Easter, parish halls all over town fry cod on Fridays. Here&#39;s where, plus the year-round fish legends.</p><h3 class="group-title"><a href="list/dining-directory/">🍽️ Dining Directory</a></h3><ul class="entries"><li><a href="list/dining-directory/#the-fishery"><b>The Fishery</b></a> · Get the Fried Fish Platter <small>St. Matthews</small></li><li><a href="list/dining-directory/#hungry-pelican"><b>Hungry Pelican</b></a> · Get the Fried Fish Platter <small>Fern Creek</small></li><li><a href="list/dining-directory/#mike-linnigs"><b>Mike Linnig&#39;s</b></a> · Get the Fried Fish Sandwich &amp; Onion Rings <small>South End</small></li><li><a href="list/dining-directory/#moby-dick"><b>Moby Dick</b></a> · Get the Fried Fish Sandwich <small>Multiple Locations</small></li><li><a href="list/dining-directory/#suburban-social-club-fish-fry"><b>Suburban Social Club Fish Fry</b></a> · Get the Green River Style Fish <small>South End</small></li></ul><h3 class="group-title"><a href="list/church-picnics-and-fish-fries/">🐟 Church Picnics &amp; Fish Fries</a></h3><ul class="entries"><li><a href="list/church-picnics-and-fish-fries/#ascension-fish-fry"><b>Ascension Fish Fry</b></a> <small>Lynnbrook Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#holy-family-fish-fry"><b>Holy Family Fish Fry</b></a> <small>Poplar Level Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#lpms-fish-frynder"><b>LPM&#39;s Fish Frynder</b></a> · Louisville Public Media&#39;s searchable map of 50+ fish fries, rebuilt every Lent.</li><li><a href="list/church-picnics-and-fish-fries/#st-agnes-fish-fry"><b>St. Agnes Fish Fry</b></a> <small>Newburg Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-albert-the-great-fish-fry"><b>St. Albert the Great Fish Fry</b></a> <small>Girard Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-athanasius-fish-fry"><b>St. Athanasius Fish Fry</b></a> <small>Outer Loop</small></li><li><a href="list/church-picnics-and-fish-fries/#st-augustine-fish-fry"><b>St. Augustine Fish Fry</b></a> <small>W Broadway</small></li></ul><h3 class="group-title"><a href="list/notable-annual-events/">📅 Notable Annual Events</a></h3><ul class="entries"><li><a href="list/notable-annual-events/#lenten-fish-fry-fridays"><b>Lenten Fish Fry Fridays</b></a> · Next: Fri, Feb 12 · Fridays from Ash Wednesday to Easter.</li></ul></div></main>
+    </div>
+
+    <footer class="site-footer">
+        <svg class="river" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+            <path class="river-1" d="M0 30 Q 75 10 150 30 T 300 30 T 450 30 T 600 30 T 750 30 T 900 30 T 1050 30 T 1200 30 T 1350 30 V60 H0Z" />
+            <path class="river-2" d="M0 38 Q 75 22 150 38 T 300 38 T 450 38 T 600 38 T 750 38 T 900 38 T 1050 38 T 1200 38 T 1350 38 V60 H0Z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-row">
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
+                <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
+            </div>
+            <div class="footer-row small">
+                <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
+                <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
+                <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+            </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <!-- ============ MODALS ============ -->
+
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
+
+    <!-- Bracket Selector -->
+    <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="selector-header">
+                <h2 id="selectorTitle" class="modal-title">🏆 Bracket Maker</h2>
+                <p class="modal-sub">Pick a category, choose your Sweet 16, battle it out.</p>
+                <select id="bracketCategoryDropdown" class="dropdown-tool"></select>
+                <div class="selector-tools">
+                    <input type="search" id="selectorFilter" class="text-input" placeholder="filter…" autocomplete="off">
+                    <button type="button" class="btn-map" id="randomSixteenBtn">🎲 random 16</button>
+                    <button type="button" class="btn-map" id="clearSixteenBtn">clear</button>
+                </div>
+                <div id="selectorCounter" class="selector-counter">0/16</div>
+            </div>
+            <div id="selectorList" class="selector-list"></div>
+            <div id="makeBracketArea" class="make-bracket" hidden>
+                <button type="button" class="btn-tool" id="generateBracketBtn">Generate Bracket! →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket View -->
+    <div id="bracketModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bracketTitleDisplay" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large bracket-box">
+            <button type="button" class="modal-close light" data-close aria-label="Close">×</button>
+            <div id="bracketCaptureArea" class="bracket-capture-area">
+                <h2 id="bracketTitleDisplay" class="bracket-title">SWEET 16</h2>
+                <div id="bracketView" class="bracket-container"></div>
+                <div class="bracket-foot">generated by The Louisville Wiki ⚜</div>
+            </div>
+            <div id="shareControls" class="share-controls" hidden>
+                <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket of the Month (community vote) -->
+    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box monthly-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
+            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
+            <div id="monthlyMeta" class="mb-meta"></div>
+            <div id="monthlyRounds" class="mb-rounds"></div>
+            <div id="monthlyVote" class="modal-actions" hidden>
+                <label for="monthlyCode" class="field-label">Your vote code:</label>
+                <input id="monthlyCode" class="mb-code" readonly>
+                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
+            </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
+        </div>
+    </div>
+
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
+
+    <!-- What high school did you go to? (egg) -->
+    <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box hs-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="hsTitle" class="modal-title">What high school did you go to?</h2>
+            <select id="hsSelect" class="dropdown-tool" aria-labelledby="hsTitle"></select>
+        </div>
+    </div>
+    <div id="dorkModal" class="modal" role="dialog" aria-modal="true" aria-label="dork" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box dork-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <p class="dork-word">dork.</p>
+        </div>
+    </div>
+
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
+
+    <!-- Bingo -->
+    <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box bingo-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="bingoTitle" class="modal-title">🃏 Weird Louisville Bingo</h2>
+            <div class="bingo-letters" aria-hidden="true"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+            <div id="bingoBoard" class="bingo-grid"></div>
+            <div class="bingo-custom">
+                <label for="customBingoInput" class="field-label">Add a custom square:</label>
+                <div class="bingo-input-area">
+                    <input type="text" id="customBingoInput" class="text-input" placeholder="e.g. See the Pope Lick Monster" maxlength="40">
+                    <button type="button" class="btn-tool slim" id="addBingoBtn">Add</button>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="reshuffleBingoBtn">Reshuffle Board</button>
+                <button type="button" class="btn-map" id="clearBingoBtn">Clear Custom</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Board (giscus is injected on first open) -->
+    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
+            <p class="modal-sub" id="giscusSub">Discuss Louisville with fellow wiki visitors. Requires a GitHub account.</p>
+            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
+        </div>
+    </div>
+
+    <!-- Hidden Gems -->
+    <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU BEAT CINCINNATI · HERE'S YOUR PRIZE</div>
+            <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
+            <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
+            <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- The Vault (secrets) -->
+    <div id="stickerBookModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="stickerTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="stickerTitle" class="modal-title">🗝️ The Vault</h2>
+            <p class="modal-sub" id="stickerSub">There's more on this site than meets the eye.</p>
+            <div class="sticker-meter"><div class="sticker-meter-fill" id="stickerMeter"></div></div>
+            <div id="stickerGrid" class="sticker-grid"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-map" id="resetSecretsBtn">reset my secrets</button>
+            </div>
+            <p id="vaultWhisper" class="vault-whisper"></p>
+        </div>
+    </div>
+
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Boat race (3D, with a DOM fallback) -->
+    <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide race-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="raceTitle" class="modal-title">The Great Steamboat Race</h2>
+            <p class="modal-sub" id="raceInstructions">MASH SPACE TO BEAT CINCINNATI!</p>
+            <div id="raceStage" class="race-stage"></div>
+            <div id="raceStatus" class="race-status">READY… SET…</div>
+            <button type="button" id="rowButton" class="btn-tool row-btn">🚢 ROW! ROW! ROW! 🚢</button>
+        </div>
+    </div>
+
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script type="module" src="js/main.js?v=2026-11-27c"></script>
 </body>
+
 </html>

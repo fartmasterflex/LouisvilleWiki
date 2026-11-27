@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <base href="./">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="A wiki, directory and toybox for Louisville, KY.">
     <!-- PWA Meta Tags -->
@@ -47,7 +48,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-16a">
+    <link rel="stylesheet" href="style.css?v=2026-11-27c">
 </head>
 
 <body>
@@ -100,30 +101,30 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="#/">⌂ index</a>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
-    <!-- Map View -->
-    <div id="categoryMapModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="categoryMapTitle" hidden>
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large map-box">
+        <div class="modal-box submit-box">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <div class="modal-head">
-                <h2 id="categoryMapTitle" class="modal-title">Map</h2>
-                <span id="mapStatus" class="map-status"></span>
-            </div>
-            <div id="categoryMapContainer" class="map-frame"></div>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
         </div>
     </div>
 
@@ -346,7 +347,7 @@
 
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-16a"></script>
+    <script type="module" src="js/main.js?v=2026-11-27c"></script>
 </body>
 
 </html>

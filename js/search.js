@@ -1,6 +1,7 @@
 // --- js/search.js ---
 // Global search box with keyboard navigation.
-import { search, emojiOf, slugOf } from './data.js';
+import { search, emojiOf, slugOf, wikiData } from './data.js';
+import { href, go } from './router.js';
 import { escapeHtml as esc } from './utils.js';
 
 let activeIdx = -1;
@@ -31,12 +32,12 @@ export function bindSearch() {
         let html = '';
         if (cats.length) {
             html += `<div class="sr-group">Categories</div>`;
-            html += cats.map(c => `<a class="sr-item" role="option" href="#/c/${slugOf(c)}"><span>${emojiOf(c)}</span><span class="sr-name">${highlight(c, q)}</span></a>`).join('');
+            html += cats.map(c => `<a class="sr-item" role="option" href="${href.list(slugOf(c))}"><span>${emojiOf(c)}</span><span class="sr-name">${highlight(c, q)}</span></a>`).join('');
         }
         if (hits.length) {
             html += `<div class="sr-group">Places & things · ${total}${total > hits.length ? ` (top ${hits.length})` : ''}</div>`;
             html += hits.map(h => `
-                <a class="sr-item" role="option" href="#/c/${slugOf(h.cat)}/${h.idx}">
+                <a class="sr-item" role="option" href="${href.list(slugOf(h.cat), wikiData[h.cat]?.items[h.idx]?.id)}">
                     <span aria-hidden="true">${emojiOf(h.cat)}</span>
                     <span class="sr-name">${highlight(h.item.name, q)}</span>
                     <span class="sr-sub">${esc(h.cat)}${h.sub ? ' · ' + esc(String(h.sub)) : ''}</span>
@@ -73,7 +74,7 @@ export function bindSearch() {
             const egg = eggWords[input.value.trim().toLowerCase()];
             if (egg) { e.preventDefault(); input.value = ''; close(); input.blur(); egg(); return; }
             const target = items[activeIdx] || items[0];
-            if (target) { e.preventDefault(); location.hash = target.getAttribute('href'); close(); input.blur(); }
+            if (target) { e.preventDefault(); go(target.getAttribute('href')); close(); input.blur(); }
         } else if (e.key === 'Escape') {
             if (!box.hidden) { e.stopPropagation(); close(); } else input.blur();
         }

@@ -390,7 +390,7 @@ export function toggleWeird() {
     weirdMode = !weirdMode;
     document.body.classList.toggle('weird', weirdMode);
     const btn = document.getElementById('weirdBtn');
-    if (btn) btn.textContent = weirdMode ? 'ok that’s weird enough' : 'keep Louisville weird, pls';
+    if (btn) btn.textContent = weirdMode ? 'ok that’s weird enough' : 'Keep Louisville Weird';
     if (weirdMode) { sfx.kazoo(); unlock('weird'); }
 }
 
