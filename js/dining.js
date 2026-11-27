@@ -89,7 +89,6 @@ export function renderDining(entryId = null, { afterHero = false } = {}) {
             <span class="crumb-trail">/ ${esc(KEY)}</span>
             <span class="crumb-actions">
                 <button type="button" class="btn-map" data-action="pick-cat">🎲 Pick One</button>
-                <button type="button" class="btn-map" data-action="giscus" title="Tips, corrections and arguments about this list">💬 Discuss</button>
                 <button type="button" class="btn-map" data-action="share" title="Share this view, filters and all">🔗 Share</button>
                 <button type="button" class="btn-map" data-action="submit" data-kind="new" data-list="dining-directory">＋ Suggest</button>
             </span>

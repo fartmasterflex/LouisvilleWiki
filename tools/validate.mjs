@@ -165,7 +165,7 @@ const pinned = dining.filter(i => manualCoords[i.name]).length;
 if (pinned < dining.length) warn('Dining map', `${dining.length - pinned} of ${dining.length} restaurants have no saved coordinates (run node tools/geocode.mjs on your computer)`);
 
 // ---------------------------------------------------------------
-// Billboard ads and the monthly bracket
+// Billboard ads
 // ---------------------------------------------------------------
 const adFiles = fs.readdirSync(new URL('ads/', ROOT)).filter(f => /^\d+\.(png|jpe?g|webp|gif)$/i.test(f)).sort((a, b) => parseInt(a) - parseInt(b));
 const nums = adFiles.map(f => parseInt(f));
@@ -174,15 +174,6 @@ try {
     const idx = JSON.parse(fs.readFileSync(new URL('ads/index.json', ROOT), 'utf8'));
     if (JSON.stringify(idx.ads) !== JSON.stringify(adFiles)) warn('ads/index.json', 'out of date (run node tools/build.mjs)');
 } catch { warn('ads/index.json', 'missing (run node tools/build.mjs)'); }
-
-const bdir = new URL('data/bracket/', ROOT);
-if (fs.existsSync(bdir)) for (const f of fs.readdirSync(bdir).filter(f => f.endsWith('.json'))) {
-    try {
-        const b = JSON.parse(fs.readFileSync(new URL(f, bdir), 'utf8'));
-        if (b.seeds?.length !== 16 || new Set(b.seeds).size !== 16) err(`data/bracket/${f}`, 'needs 16 different seeds');
-        for (const [r, len] of [['R1', 8], ['R2', 4], ['R3', 2], ['R4', 1]]) if (b.results?.[r] && !new RegExp(`^[AB]{${len}}$`).test(b.results[r])) err(`data/bracket/${f}`, `${r} result should be ${len} A/B letters`);
-    } catch (e) { err(`data/bracket/${f}`, 'is not valid JSON'); }
-}
 
 // ---------------------------------------------------------------
 // "updated" dates that didn't move with the content (local runs with git)

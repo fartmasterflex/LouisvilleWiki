@@ -4,6 +4,7 @@ import { initTheme, toggleTheme, currentTheme, renderHome, renderCategory, onBee
 import { parse, go, href, setRouteHandler } from './router.js';
 import { toggleMapPanel } from './listmap.js';
 import { openSubmit } from './submit.js';
+import { isWikiMode, setWikiMode, wikiHome, wikiList, wikiPreset, wikiHood } from './wikimode.js';
 import { keyOfSlug } from './data.js';
 // Namespace imports for exports newer than 2026-10-10f, so a cached ui.js/data.js can't break module linking
 import * as uiNs from './ui.js';
@@ -12,7 +13,6 @@ import { bindSearch } from './search.js';
 import { openBracketSetup, initBracket } from './bracket.js';
 import { openCrawlGenerator, generateCrawl } from './crawl.js';
 import { openHistoryWalk, generateWalk } from './walk.js';
-import { openMonthly } from './monthly.js';
 import { openSlotMachine, initSlot } from './slot.js';
 import { openBingo, initBingo } from './bingo.js';
 import { initEasterEggs, setHero, onHeroEgg } from './easter_eggs.js';
@@ -66,7 +66,19 @@ async function route({ hashOnly = false, pop = false } = {}) {
     hero?.setCompact(!home);
 
     let title = 'The Louisville Wiki';
-    if (home) {
+    if (isWikiMode()) {
+        if (home) { wikiHome(); bindSearch(); }
+        else if (r.name === 'list') {
+            const key = keyOfSlug(r.slug);
+            if (key) { wikiList(key, r.entry); title = `${key} · The Louisville Wiki`; }
+            else if (PRESETS[r.slug]) { wikiPreset(r.slug, r.entry); title = `${PRESETS[r.slug].title} · The Louisville Wiki`; }
+            else missing();
+        } else if (r.name === 'hood') {
+            const { areaOfSlug } = await import('./hood.js');
+            const area = areaOfSlug(r.slug);
+            if (area) { wikiHood(r.slug, area, r.entry); title = `${area} · The Louisville Wiki`; } else missing();
+        } else missing();
+    } else if (home) {
         renderHome();
         bindSearch();
     } else if (r.name === 'list') {
@@ -103,55 +115,20 @@ function missing() {
 }
 
 // ---------------------------------------------------------------
-// TOOLS / COMMUNITY
+// TOOLS
 // ---------------------------------------------------------------
-const TOOLS = { bracket: openBracketSetup, crawl: openCrawlGenerator, slot: openSlotMachine, bingo: openBingo, walk: openHistoryWalk, monthly: openMonthly };
-// The monthly bracket posts votes in its own thread
-window.addEventListener('wiki:board', (e) => openGiscus(e.detail));
+const TOOLS = { bracket: openBracketSetup, crawl: openCrawlGenerator, slot: openSlotMachine, bingo: openBingo, walk: openHistoryWalk };
 
-// One discussion per page. The site lives on a single URL (#/ routes), so
-// giscus's "pathname" mapping put every page in the same thread. The home page
-// keeps that original thread; each list or gathered page gets its own, keyed
-// by a fixed title, e.g. "Louisville Wiki · Dining Directory".
-export const GISCUS_PREFIX = 'Louisville Wiki · ';
-let giscusTerm = null;
-function currentBoard() {
-    const r = parse();
-    const key = r.name === 'list' ? keyOfSlug(r.slug) : null;
-    if (key) return { term: GISCUS_PREFIX + key, title: key };
-    const p = r.name === 'list' ? (dataNs.PRESETS || {})[r.slug] : r.name === 'hood' ? (dataNs.PRESETS || {})['hood-' + r.slug] : null;
-    if (p) return { term: GISCUS_PREFIX + p.title, title: p.title };
-    return { term: '', title: '' };
-}
-function openGiscus(override = null) {
-    openModal('giscusModal');
-    const { term, title } = override || currentBoard();
-    document.getElementById('giscusTitle').textContent = title ? `💬 ${title}` : '💬 Community Board';
-    document.getElementById('giscusSub').textContent = title
-        ? `Tips, corrections and arguments about ${title}. Requires a GitHub account.`
-        : 'Discuss Louisville with fellow wiki visitors. Requires a GitHub account.';
-    if (giscusTerm === term) return;
-    giscusTerm = term;
-    const s = document.createElement('script');
-    s.src = 'https://giscus.app/client.js';
-    Object.entries({
-        'data-repo': 'FartmasterFlex/LouisvilleWiki',
-        'data-repo-id': 'R_kgDORVhqTg',
-        'data-category': 'Announcements',
-        'data-category-id': 'DIC_kwDORVhqTs4C4Lr2',
-        ...(term ? { 'data-mapping': 'specific', 'data-term': term } : { 'data-mapping': 'pathname' }),
-        'data-strict': '0',
-        'data-reactions-enabled': '1',
-        'data-emit-metadata': '1',
-        'data-input-position': 'top',
-        'data-theme': currentTheme() === 'dark' ? 'dark' : 'light',
-        'data-lang': 'en',
-    }).forEach(([k, v]) => s.setAttribute(k, v));
-    s.crossOrigin = 'anonymous';
-    s.async = true;
-    const mount = document.getElementById('giscusMount');
-    mount.innerHTML = '';
-    mount.appendChild(s);
+// Wiki view: plain text, no 3D. Leaving it brings the skyline back.
+function toggleWikiMode() {
+    const on = !isWikiMode();
+    setWikiMode(on);
+    document.querySelectorAll('[data-action="wiki-mode"]').forEach(b => b.setAttribute('aria-pressed', on));
+    if (on) { hero?.dispose(); hero = null; }
+    lastPage = null;
+    route();
+    scrollTo({ top: 0, behavior: 'instant' });
+    if (!on && !hero) initHero();
 }
 
 // Share the page you're on (every page has a real address with a proper title and preview)
@@ -175,10 +152,11 @@ document.addEventListener('click', (e) => {
         case 'surprise': surprisePick(); break;
         case 'pick-cat': surprisePick(state.currentCategory); break;
         case 'toggle-map': toggleMapPanel(); break;
+        case 'wiki-mode': toggleWikiMode(); break;
+        case 'wk-theme': toggleTheme(); break;
         case 'submit': openSubmit({ kind: a.dataset.kind, entry: a.dataset.entry, list: a.dataset.list }); break;
         case 'been': onBeenClick(a); break;
         case 'tool': TOOLS[a.dataset.tool]?.(); break;
-        case 'giscus': openGiscus(); break;
         case 'share': shareList(); break;
         case 'stickers': openStickerBook(); break;
         case 'jump':
@@ -259,6 +237,7 @@ function paintLite() {
 }
 
 async function initHero() {
+    if (isWikiMode()) return;
     const heroEl = document.getElementById('hero');
     const canvas = document.getElementById('heroCanvas');
     liteOn = await wantsLite();
@@ -331,4 +310,4 @@ if (document.readyState === 'complete') idle(initHero, { timeout: 2500 });
 else window.addEventListener('load', () => idle(initHero, { timeout: 2500 }), { once: true });
 
 // Legacy globals for old bookmarks/inline handlers
-Object.assign(window, { toggleTheme, openGiscus, openModal, closeModal });
+Object.assign(window, { toggleTheme, openModal, closeModal });

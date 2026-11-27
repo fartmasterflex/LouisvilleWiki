@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,7 +49,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-27c">
+    <link rel="stylesheet" href="style.css?v=2026-11-27d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Dining Directory · The Louisville Wiki","description":"285 Louisville restaurants you can filter by featured dish (Hot Browns & Kentucky Classics, Burgers, Hot Chicken & Fried Chicken, Wings, BBQ & Smoked, Pizza…), price, neighborhood and cuisine, all on a map.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/","numberOfItems":285,"itemListElement":[{"@type":"ListItem","position":1,"name":"610 Magnolia"},{"@type":"ListItem","position":2,"name":"80/20 at Kaelin's"},{"@type":"ListItem","position":3,"name":"A Chau Restaurant"},{"@type":"ListItem","position":4,"name":"Abyssinia"},{"@type":"ListItem","position":5,"name":"Acai-Ville Cafe"},{"@type":"ListItem","position":6,"name":"Agave & Rye"},{"@type":"ListItem","position":7,"name":"Al Watan"},{"@type":"ListItem","position":8,"name":"Aladdin's"},{"@type":"ListItem","position":9,"name":"Aljazzar Meats & Grill"},{"@type":"ListItem","position":10,"name":"Anko Sushi"},{"@type":"ListItem","position":11,"name":"Annie's Pizza"},{"@type":"ListItem","position":12,"name":"Bahn Thai"},{"@type":"ListItem","position":13,"name":"Bambi Bar"},{"@type":"ListItem","position":14,"name":"Banh Mi & Pho Lounge"},{"@type":"ListItem","position":15,"name":"Bar Genevieve"},{"@type":"ListItem","position":16,"name":"Bar Vetti"},{"@type":"ListItem","position":17,"name":"Barret Bar"},{"@type":"ListItem","position":18,"name":"Bearno's Pizza"},{"@type":"ListItem","position":19,"name":"Beechmont Bakeshop"},{"@type":"ListItem","position":20,"name":"Bellissimo"},{"@type":"ListItem","position":21,"name":"Biscuit Belly"},{"@type":"ListItem","position":22,"name":"The Black Italian"},{"@type":"ListItem","position":23,"name":"Blue Dog Bakery"},{"@type":"ListItem","position":24,"name":"Born 2 Bagel"},{"@type":"ListItem","position":25,"name":"Bourbon and Burgers"},{"@type":"ListItem","position":26,"name":"Bourbons Bistro"},{"@type":"ListItem","position":27,"name":"Brasserie Provence"},{"@type":"ListItem","position":28,"name":"Brendon's Catch 23"},{"@type":"ListItem","position":29,"name":"Bristol Bar & Grille"},{"@type":"ListItem","position":30,"name":"Brown Hotel Lobby Bar & Grill"},{"@type":"ListItem","position":31,"name":"Bruegger's Bagels"},{"@type":"ListItem","position":32,"name":"Buck's Restaurant"},{"@type":"ListItem","position":33,"name":"Buds Tavern"},{"@type":"ListItem","position":34,"name":"Bunz Burgerz"},{"@type":"ListItem","position":35,"name":"Burger Boy"},{"@type":"ListItem","position":36,"name":"Burger Girl Diner"},{"@type":"ListItem","position":37,"name":"The Cafe"},{"@type":"ListItem","position":38,"name":"Cafe Lou Lou"},{"@type":"ListItem","position":39,"name":"Caffe Classico"},{"@type":"ListItem","position":40,"name":"Captain's Quarters Riverside Grille"},{"@type":"ListItem","position":41,"name":"Carali's Rotisserie Chicken"},{"@type":"ListItem","position":42,"name":"Caribbean Cafe"},{"@type":"ListItem","position":43,"name":"Cask Southern Kitchen"},{"@type":"ListItem","position":44,"name":"The Charcoal Restaurant"},{"@type":"ListItem","position":45,"name":"Check's Cafe"},{"@type":"ListItem","position":46,"name":"Chicken King"},{"@type":"ListItem","position":47,"name":"Christi's Cafe"},{"@type":"ListItem","position":48,"name":"Ciao Ristorante"},{"@type":"ListItem","position":49,"name":"Cipollini"},{"@type":"ListItem","position":50,"name":"Classico Pizzeria"},{"@type":"ListItem","position":51,"name":"Clay Oven"},{"@type":"ListItem","position":52,"name":"Clifton Tavern"},{"@type":"ListItem","position":53,"name":"CM Chicken of Louisville"},{"@type":"ListItem","position":54,"name":"Coals Artisan Pizza"},{"@type":"ListItem","position":55,"name":"Cold Smoke Bagels"},{"@type":"ListItem","position":56,"name":"Comfy Cow"},{"@type":"ListItem","position":57,"name":"Con Huevos"},{"@type":"ListItem","position":58,"name":"Crave Cafe"},{"@type":"ListItem","position":59,"name":"Cunningham's Creekside"},{"@type":"ListItem","position":60,"name":"Daddy Vic's Soul Food"},{"@type":"ListItem","position":61,"name":"Dairy Del"},{"@type":"ListItem","position":62,"name":"Dairy Kastle"},{"@type":"ListItem","position":63,"name":"DaLat's Cafe"},{"@type":"ListItem","position":64,"name":"Danny Mac's Pizza"},{"@type":"ListItem","position":65,"name":"Decade"},{"@type":"ListItem","position":66,"name":"District 6"},{"@type":"ListItem","position":67,"name":"Ditto's"},{"@type":"ListItem","position":68,"name":"Dizzy Whizz"},{"@type":"ListItem","position":69,"name":"Doc Crow's"},{"@type":"ListItem","position":70,"name":"Dragon King's Daughter"},{"@type":"ListItem","position":71,"name":"The Eagle"},{"@type":"ListItem","position":72,"name":"Eden & Kissi"},{"@type":"ListItem","position":73,"name":"El Molcajete"},{"@type":"ListItem","position":74,"name":"El Mundo"},{"@type":"ListItem","position":75,"name":"El Pastorcito"},{"@type":"ListItem","position":76,"name":"El Rey Market"},{"@type":"ListItem","position":77,"name":"Emmy Squared"},{"@type":"ListItem","position":78,"name":"The Exchange Pub + Kitchen"},{"@type":"ListItem","position":79,"name":"The Fat Lamb"},{"@type":"ListItem","position":80,"name":"Feast BBQ"},{"@type":"ListItem","position":81,"name":"The Fishery"},{"@type":"ListItem","position":82,"name":"Flanagan's Ale House"},{"@type":"ListItem","position":83,"name":"Foko"},{"@type":"ListItem","position":84,"name":"Four Pegs"},{"@type":"ListItem","position":85,"name":"Frank's Meat & Produce"},{"@type":"ListItem","position":86,"name":"Frankfort Avenue Beer Depot"},{"@type":"ListItem","position":87,"name":"Franny's Seafood"},{"@type":"ListItem","position":88,"name":"Game"},{"@type":"ListItem","position":89,"name":"Garage Bar"},{"@type":"ListItem","position":90,"name":"Gigi's Kitchen"},{"@type":"ListItem","position":91,"name":"The Goose Eatery & Hangout"},{"@type":"ListItem","position":92,"name":"Gralehaus"},{"@type":"ListItem","position":93,"name":"Granville Pub"},{"@type":"ListItem","position":94,"name":"Grassa Gramma"},{"@type":"ListItem","position":95,"name":"Grind Burger Kitchen"},{"@type":"ListItem","position":96,"name":"Hammerheads"},{"@type":"ListItem","position":97,"name":"Hauck's Corner"},{"@type":"ListItem","position":98,"name":"Havana Rumba"},{"@type":"ListItem","position":99,"name":"Heart & Soy / Roots"},{"@type":"ListItem","position":100,"name":"Heitzman Bakery"},{"@type":"ListItem","position":101,"name":"Highland Fish Market"},{"@type":"ListItem","position":102,"name":"Highland Morning"},{"@type":"ListItem","position":103,"name":"Holy Grale"},{"@type":"ListItem","position":104,"name":"Homemade Ice Cream and Pie Kitchen"},{"@type":"ListItem","position":105,"name":"Hungry Pelican"},{"@type":"ListItem","position":106,"name":"Hurry for Curry"},{"@type":"ListItem","position":107,"name":"I love Tacos"},{"@type":"ListItem","position":108,"name":"Imanka"},{"@type":"ListItem","position":109,"name":"Impellizzeri's Pizza"},{"@type":"ListItem","position":110,"name":"Indi's Chicken"},{"@type":"ListItem","position":111,"name":"The Irish Rover"},{"@type":"ListItem","position":112,"name":"Jack Fry's"},{"@type":"ListItem","position":113,"name":"Jade Palace"},{"@type":"ListItem","position":114,"name":"Jamaican Jerk Center"},{"@type":"ListItem","position":115,"name":"Jasmin Bakery European Bread"},{"@type":"ListItem","position":116,"name":"Jaymar Japanese Grill"},{"@type":"ListItem","position":117,"name":"Jays Burgers"},{"@type":"ListItem","position":118,"name":"Jeff Ruby's Steakhouse"},{"@type":"ListItem","position":119,"name":"Joella's Hot Chicken"},{"@type":"ListItem","position":120,"name":"Kashmir Indian Restaurant"},{"@type":"ListItem","position":121,"name":"Kathmandu Kitchen"},{"@type":"ListItem","position":122,"name":"Kebab House"},{"@type":"ListItem","position":123,"name":"Kern's Korner"},{"@type":"ListItem","position":124,"name":"KingFish"},{"@type":"ListItem","position":125,"name":"Kingsley Meats"},{"@type":"ListItem","position":126,"name":"koko + rae"},{"@type":"ListItem","position":127,"name":"Koreana Restaurant III"},{"@type":"ListItem","position":128,"name":"Kum's Cafe & Arirang"},{"@type":"ListItem","position":129,"name":"La Chiquita Bakery"},{"@type":"ListItem","position":130,"name":"La Guanaquita 2"},{"@type":"ListItem","position":131,"name":"La Rosita"},{"@type":"ListItem","position":132,"name":"La Rosita Sol"},{"@type":"ListItem","position":133,"name":"La Suerte"},{"@type":"ListItem","position":134,"name":"La Torta Loca"},{"@type":"ListItem","position":135,"name":"La Tropicana"},{"@type":"ListItem","position":136,"name":"Las Gorditas"},{"@type":"ListItem","position":137,"name":"Le Moo"},{"@type":"ListItem","position":138,"name":"Le Relais"},{"@type":"ListItem","position":139,"name":"Lee's Chicken"},{"@type":"ListItem","position":140,"name":"Lee's Korean Restaurant"},{"@type":"ListItem","position":141,"name":"Lori's Fish Market"},{"@type":"ListItem","position":142,"name":"Lotsa Pasta"},{"@type":"ListItem","position":143,"name":"Lou Lou on Market"},{"@type":"ListItem","position":144,"name":"Louie's Hot Chicken"},{"@type":"ListItem","position":145,"name":"Lucia's Cafecito y Mas"},{"@type":"ListItem","position":146,"name":"Lucretia's Kitchen"},{"@type":"ListItem","position":147,"name":"M. Peppers"},{"@type":"ListItem","position":148,"name":"Maira"},{"@type":"ListItem","position":149,"name":"Malone's"},{"@type":"ListItem","position":150,"name":"The Manhattan Project"},{"@type":"ListItem","position":151,"name":"Mark's Feed Store"},{"@type":"ListItem","position":152,"name":"Martin's Bar-B-Que Joint"},{"@type":"ListItem","position":153,"name":"Martini Italian Bistro"},{"@type":"ListItem","position":154,"name":"Mashup Food Hall"},{"@type":"ListItem","position":155,"name":"Maya Bagel Express"},{"@type":"ListItem","position":156,"name":"Mayan Cafe"},{"@type":"ListItem","position":157,"name":"MeeshMeesh"},{"@type":"ListItem","position":158,"name":"Mellwood Tavern"},{"@type":"ListItem","position":159,"name":"Merle's Whiskey Kitchen"},{"@type":"ListItem","position":160,"name":"Mesh"},{"@type":"ListItem","position":161,"name":"Mike Linnig's"},{"@type":"ListItem","position":162,"name":"Mill Iron 4"},{"@type":"ListItem","position":163,"name":"Mimi's Ethiopian"},{"@type":"ListItem","position":164,"name":"Mirage Mediterranean"},{"@type":"ListItem","position":165,"name":"Mixmix Cafe"},{"@type":"ListItem","position":166,"name":"Moby Dick"},{"@type":"ListItem","position":167,"name":"Mojito in Havana"},{"@type":"ListItem","position":168,"name":"Molly Malone's"},{"@type":"ListItem","position":169,"name":"Momma's Mustard Pickles & BBQ"},{"@type":"ListItem","position":170,"name":"Momo House"},{"@type":"ListItem","position":171,"name":"Monnik Beer Co."},{"@type":"ListItem","position":172,"name":"Morning Fork"},{"@type":"ListItem","position":173,"name":"Morris' Deli"},{"@type":"ListItem","position":174,"name":"Murray's Creole Pub"},{"@type":"ListItem","position":175,"name":"Mussel & Burger Bar"},{"@type":"ListItem","position":176,"name":"Nam Nam Cafe"},{"@type":"ListItem","position":177,"name":"Noche Mexican BBQ"},{"@type":"ListItem","position":178,"name":"Nord's Bakery"},{"@type":"ListItem","position":179,"name":"North of Bourbon"},{"@type":"ListItem","position":180,"name":"O'Shea's Irish Pub"},{"@type":"ListItem","position":181,"name":"Old Louisville Tavern"},{"@type":"ListItem","position":182,"name":"Old Spaghetti Factory"},{"@type":"ListItem","position":183,"name":"Ollie's Trolley"},{"@type":"ListItem","position":184,"name":"OMA"},{"@type":"ListItem","position":185,"name":"Open Caribbean Kitchen"},{"@type":"ListItem","position":186,"name":"Oriental House"},{"@type":"ListItem","position":187,"name":"Osaka Japanese Restaurant"},{"@type":"ListItem","position":188,"name":"Oskar's Slider Bar"},{"@type":"ListItem","position":189,"name":"Osteria Italian Seafood"},{"@type":"ListItem","position":190,"name":"Ott's Tavern"},{"@type":"ListItem","position":191,"name":"Palermo's"},{"@type":"ListItem","position":192,"name":"Panchitos"},{"@type":"ListItem","position":193,"name":"Parkway Diner"},{"@type":"ListItem","position":194,"name":"Passtime Fish House"},{"@type":"ListItem","position":195,"name":"Pasta Garage"},{"@type":"ListItem","position":196,"name":"Pat's Steakhouse"},{"@type":"ListItem","position":197,"name":"Payne Street Bakehouse"},{"@type":"ListItem","position":198,"name":"Perso"},{"@type":"ListItem","position":199,"name":"Peru Peruvian"},{"@type":"ListItem","position":200,"name":"Pide Point"}]}</script>
 </head>
 
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -90,6 +92,15 @@
             <button type="button" data-hero="night">Sun / moon</button>
         </div>
     </header>
+
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
         <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Dining Directory</span></nav>
@@ -112,6 +123,7 @@
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
                 <a class="chip-btn" href="./">⌂ index</a>
                 <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
             <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
@@ -165,23 +177,6 @@
             </div>
             <div id="shareControls" class="share-controls" hidden>
                 <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
             </div>
         </div>
     </div>
@@ -282,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Discuss Louisville with fellow wiki visitors. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -349,7 +334,7 @@
 
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-27c"></script>
+    <script type="module" src="js/main.js?v=2026-11-27d"></script>
 </body>
 
 </html>

@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,7 +49,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-27c">
+    <link rel="stylesheet" href="style.css?v=2026-11-27d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Free Louisville · The Louisville Wiki","description":"Everything on the wiki that costs nothing to get into. Parks, libraries, legends, sunsets and a summer of parish picnics. 125 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/free/","numberOfItems":125,"itemListElement":[{"@type":"ListItem","position":1,"name":"Eastern Cemetery"},{"@type":"ListItem","position":2,"name":"Cave Hill Cemetery"},{"@type":"ListItem","position":3,"name":"Whiskey Row"},{"@type":"ListItem","position":4,"name":"Old Louisville Historic District"},{"@type":"ListItem","position":5,"name":"St. James Court"},{"@type":"ListItem","position":6,"name":"Olmsted Parks Founded"},{"@type":"ListItem","position":7,"name":"Big Four Bridge"},{"@type":"ListItem","position":8,"name":"Zachary Taylor National Cemetery"},{"@type":"ListItem","position":9,"name":"Beckley Creek Park"},{"@type":"ListItem","position":10,"name":"Cherokee Park Loop"},{"@type":"ListItem","position":11,"name":"Jefferson Memorial Forest"},{"@type":"ListItem","position":12,"name":"Louisville Champions Park"},{"@type":"ListItem","position":13,"name":"The Louisville Loop"},{"@type":"ListItem","position":14,"name":"The Parklands of Floyds Fork"},{"@type":"ListItem","position":15,"name":"David Armstrong Extreme Park"},{"@type":"ListItem","position":16,"name":"Charlie Vettiner Park"},{"@type":"ListItem","position":17,"name":"Cherokee Park"},{"@type":"ListItem","position":18,"name":"Iroquois Park"},{"@type":"ListItem","position":19,"name":"Seneca Park"},{"@type":"ListItem","position":20,"name":"Shawnee Park"},{"@type":"ListItem","position":21,"name":"Waterfront Park"},{"@type":"ListItem","position":22,"name":"Bon Air"},{"@type":"ListItem","position":23,"name":"Crescent Hill"},{"@type":"ListItem","position":24,"name":"Fairdale"},{"@type":"ListItem","position":25,"name":"Fern Creek"},{"@type":"ListItem","position":26,"name":"Highlands-Shelby Park"},{"@type":"ListItem","position":27,"name":"Iroquois"},{"@type":"ListItem","position":28,"name":"Jeffersontown"},{"@type":"ListItem","position":29,"name":"LFPL Main Branch"},{"@type":"ListItem","position":30,"name":"Middletown"},{"@type":"ListItem","position":31,"name":"Newburg"},{"@type":"ListItem","position":32,"name":"Northeast Regional"},{"@type":"ListItem","position":33,"name":"Parkland"},{"@type":"ListItem","position":34,"name":"Shawnee"},{"@type":"ListItem","position":35,"name":"Shively"},{"@type":"ListItem","position":36,"name":"South Central Regional"},{"@type":"ListItem","position":37,"name":"Southwest Regional"},{"@type":"ListItem","position":38,"name":"St. Matthews"},{"@type":"ListItem","position":39,"name":"Western"},{"@type":"ListItem","position":40,"name":"Ascension Picnic"},{"@type":"ListItem","position":41,"name":"Good Shepherd Picnic"},{"@type":"ListItem","position":42,"name":"Holy Family Picnic"},{"@type":"ListItem","position":43,"name":"Holy Trinity Picnic"},{"@type":"ListItem","position":44,"name":"Most Blessed Sacrament Picnic"},{"@type":"ListItem","position":45,"name":"Our Lady of Mount Carmel Picnic"},{"@type":"ListItem","position":46,"name":"St. Agnes Picnic"},{"@type":"ListItem","position":47,"name":"St. Albert the Great Picnic"},{"@type":"ListItem","position":48,"name":"St. Bernard Picnic"},{"@type":"ListItem","position":49,"name":"St. Edward Picnic"},{"@type":"ListItem","position":50,"name":"St. Gabriel Picnic"},{"@type":"ListItem","position":51,"name":"St. Joe's Picnic"},{"@type":"ListItem","position":52,"name":"St. Lawrence Picnic"},{"@type":"ListItem","position":53,"name":"St. Martha Picnic"},{"@type":"ListItem","position":54,"name":"St. Paul Picnic"},{"@type":"ListItem","position":55,"name":"St. Peter the Apostle Picnic"},{"@type":"ListItem","position":56,"name":"St. Raphael Picnic"},{"@type":"ListItem","position":57,"name":"St. Rita Picnic"},{"@type":"ListItem","position":58,"name":"Bardstown Road Farmers Market"},{"@type":"ListItem","position":59,"name":"Douglass Loop Farmers Market"},{"@type":"ListItem","position":60,"name":"East End Farmers Market"},{"@type":"ListItem","position":61,"name":"Jeffersontown Farmers Market"},{"@type":"ListItem","position":62,"name":"Old Louisville Farmers Market"},{"@type":"ListItem","position":63,"name":"South End Community & Artisan Market"},{"@type":"ListItem","position":64,"name":"St. Matthews Farmers Market"},{"@type":"ListItem","position":65,"name":"Beulah Church Farmers Market"},{"@type":"ListItem","position":66,"name":"Crescent Hill Community Market"},{"@type":"ListItem","position":67,"name":"Gray Street Farmers Market"},{"@type":"ListItem","position":68,"name":"Logan Street Market"},{"@type":"ListItem","position":69,"name":"Phoenix Hill/NuLu Farmers Market"},{"@type":"ListItem","position":70,"name":"Riverside Farmers Market"},{"@type":"ListItem","position":71,"name":"West End Farmers Market"},{"@type":"ListItem","position":72,"name":"Kentucky Shakespeare"},{"@type":"ListItem","position":73,"name":"Cherokee Triangle Art Fair"},{"@type":"ListItem","position":74,"name":"Church Picnic Season"},{"@type":"ListItem","position":75,"name":"Frankfort Ave Easter Parade"},{"@type":"ListItem","position":76,"name":"KY Shakespeare Festival"},{"@type":"ListItem","position":77,"name":"Light Up Louisville"},{"@type":"ListItem","position":78,"name":"St. James Court Art Show"},{"@type":"ListItem","position":79,"name":"St. Patrick's Day Parade"},{"@type":"ListItem","position":80,"name":"Steamboat Race"},{"@type":"ListItem","position":81,"name":"Thunder Over Louisville"},{"@type":"ListItem","position":82,"name":"Waterfront Wednesday"},{"@type":"ListItem","position":83,"name":"World Championship Dainty Contest"},{"@type":"ListItem","position":84,"name":"Algonquin Park"},{"@type":"ListItem","position":85,"name":"Baxter Square"},{"@type":"ListItem","position":86,"name":"Bingham Park"},{"@type":"ListItem","position":87,"name":"Boone Square"},{"@type":"ListItem","position":88,"name":"Central Park"},{"@type":"ListItem","position":89,"name":"Chickasaw Park"},{"@type":"ListItem","position":90,"name":"Elliott Park"},{"@type":"ListItem","position":91,"name":"Shelby Park"},{"@type":"ListItem","position":92,"name":"Stansbury Park"},{"@type":"ListItem","position":93,"name":"Tyler Park"},{"@type":"ListItem","position":94,"name":"Victory Park"},{"@type":"ListItem","position":95,"name":"Wayside Park"},{"@type":"ListItem","position":96,"name":"Willow Park"},{"@type":"ListItem","position":97,"name":"Blackacre State Nature Preserve"},{"@type":"ListItem","position":98,"name":"McNeely Lake Park"},{"@type":"ListItem","position":99,"name":"Tom Sawyer State Park"},{"@type":"ListItem","position":100,"name":"Waverly Park"},{"@type":"ListItem","position":101,"name":"Beargrass Creek State Nature Preserve"},{"@type":"ListItem","position":102,"name":"Big Rock"},{"@type":"ListItem","position":103,"name":"Caperton Swamp"},{"@type":"ListItem","position":104,"name":"Creasey Mahan Nature Preserve"},{"@type":"ListItem","position":105,"name":"Fairmount Falls"},{"@type":"ListItem","position":106,"name":"Hogan's Fountain"},{"@type":"ListItem","position":107,"name":"Thurman-Hutchins Park"},{"@type":"ListItem","position":108,"name":"Gallopalooza Horses"},{"@type":"ListItem","position":109,"name":"Hunter S. Thompson's Boyhood Home"},{"@type":"ListItem","position":110,"name":"Pope Lick Trestle"},{"@type":"ListItem","position":111,"name":"The Witches' Tree"},{"@type":"ListItem","position":112,"name":"Caufield's Vampire Bat"},{"@type":"ListItem","position":113,"name":"The World's Largest Bat"},{"@type":"ListItem","position":114,"name":"Cave Hill's Famous Graves"},{"@type":"ListItem","position":115,"name":"Daniel Boone Statue"},{"@type":"ListItem","position":116,"name":"Lincoln Memorial at Waterfront Park"},{"@type":"ListItem","position":117,"name":"The Thinker"},{"@type":"ListItem","position":118,"name":"Big Four Bridge at Sunset"},{"@type":"ListItem","position":119,"name":"Big Four Station Park"},{"@type":"ListItem","position":120,"name":"Iroquois Park North Overlook"},{"@type":"ListItem","position":121,"name":"Louisville Astronomical Society Star Parties"},{"@type":"ListItem","position":122,"name":"Shawnee Park Riverbank"},{"@type":"ListItem","position":123,"name":"Dog Hill (Cherokee Park)"},{"@type":"ListItem","position":124,"name":"George Rogers Clark Park"},{"@type":"ListItem","position":125,"name":"Joe Creason Park"}]}</script>
 </head>
 
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -90,6 +92,15 @@
             <button type="button" data-hero="night">Sun / moon</button>
         </div>
     </header>
+
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
         <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Free Louisville</span></nav>
@@ -112,6 +123,7 @@
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
                 <a class="chip-btn" href="./">⌂ index</a>
                 <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
             <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
@@ -165,23 +177,6 @@
             </div>
             <div id="shareControls" class="share-controls" hidden>
                 <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
             </div>
         </div>
     </div>
@@ -282,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Discuss Louisville with fellow wiki visitors. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -349,7 +334,7 @@
 
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-27c"></script>
+    <script type="module" src="js/main.js?v=2026-11-27d"></script>
 </body>
 
 </html>

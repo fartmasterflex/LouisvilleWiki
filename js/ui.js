@@ -93,8 +93,6 @@ export function renderHome() {
         ...orderedKeys.filter(k => !featured.includes(k) && k !== ANNUAL_EVENTS && !companions.includes(k)).map(k => ({ name: k, html: (i) => card(k, i) })),
         ...Object.keys(PRESETS).filter(id => PRESETS[id].grid).map(id => ({ name: PRESETS[id].title, html: (i) => presetCard(id, i) })),
     ].sort((a, b) => a.name.localeCompare(b.name));
-    const nFound = foundCount();
-    const seasons = activeSeasons();
 
     content().innerHTML = `
     <div class="view home">
@@ -131,10 +129,6 @@ export function renderHome() {
             </a>
         </section>` : ''}
 
-        ${seasons.length ? `
-        <section class="season-row" aria-label="In season now">
-            ${seasons.map(id => `<a class="season-card" href="${presetHref(id)}"><span class="sc-emoji" aria-hidden="true">${PRESETS[id].emoji}</span><span><small>IN SEASON NOW</small><b>${esc(PRESETS[id].title)}</b><span class="sc-desc">${presetCount(id)} spots →</span></span></a>`).join('')}
-        </section>` : ''}
 
         <div class="divider"></div>
 
@@ -155,13 +149,6 @@ export function renderHome() {
                 <span class="tc-name">Bracket Maker</span>
                 <span class="tc-desc">Pick 16 favorites from any list. Fight to the death. Save the carnage as an image.</span>
                 <span class="tc-cta">START A BRACKET →</span>
-            </button>
-            <button type="button" class="tool-card" data-action="tool" data-tool="monthly" style="--i:1">
-                <span class="tc-badge">COMMUNITY VOTE</span>
-                <span class="tc-emoji">🗳️</span>
-                <span class="tc-name">Bracket of the Month</span>
-                <span class="tc-desc">Same 16 for everybody. A round a week, decided by the community board. One champion by month's end.</span>
-                <span class="tc-cta">CAST YOUR VOTE →</span>
             </button>
             <button type="button" class="tool-card" data-action="tool" data-tool="crawl" style="--i:1">
                 <span class="tc-badge">MAPPED</span>
@@ -201,22 +188,6 @@ export function renderHome() {
         </div>
         <div class="cat-grid">${lists.map((r, i) => r.html(i + 4)).join('')}</div>
 
-        <div class="divider"></div>
-
-        <div class="section-head">
-            <h2 class="section-title">Community</h2>
-            <span class="scrawl">be nice ♥</span>
-        </div>
-        <div class="community-grid">
-            <button type="button" class="big-link" data-action="giscus">
-                <span class="bl-emoji">💬</span>
-                <span><span class="bl-name">Community Board</span><span class="bl-desc">Tips, corrections, hot takes about Hot Browns. Requires GitHub.</span></span>
-            </button>
-            <button type="button" class="big-link secrets" data-action="stickers">
-                <span class="bl-emoji">${nFound === SECRETS.length ? '🏅' : nFound ? '🔓' : '🔒'}</span>
-                <span><span class="bl-name">Secrets: <span data-secret-count>${nFound}/${SECRETS.length}</span></span><span class="bl-desc">This site is full of easter eggs. The vault keeps track of the ones you've found.</span></span>
-            </button>
-        </div>
     </div>`;
 
     bindTilt();
@@ -278,7 +249,6 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
             <span class="crumb-actions">
                 ${mapEntries(key).length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
                 <button type="button" class="btn-map" data-action="pick-cat">🎲 Pick One</button>
-                <button type="button" class="btn-map" data-action="giscus" title="Tips, corrections and arguments about this list">💬 Discuss</button>
                 <button type="button" class="btn-map" data-action="share" title="Share a link to this list">🔗 Share</button>
                 <button type="button" class="btn-map" data-action="submit" data-kind="new" data-list="${slugOf(key)}">＋ Suggest</button>
             </span>

@@ -1,6 +1,6 @@
 # The Louisville Wiki
 
-A wiki, directory and toybox for Louisville, KY: about 1,000 entries across 24 lists (restaurants, bars, parks, history, oddities, events, neighborhoods), plus generators for when you can't decide (bracket maker, bar crawl, history walk, night-out slot machine, bingo, a monthly community bracket). It works offline after the first visit, has no build step for the app itself, and has no trackers.
+A wiki, directory and toybox for Louisville, KY: about 1,000 entries across 24 lists (restaurants, bars, parks, history, oddities, events, neighborhoods), plus generators for when you can't decide (bracket maker, bar crawl, history walk, night-out slot machine, bingo). It works offline after the first visit, has no build step for the app itself, and has no trackers.
 
 Live site: https://fartmasterflex.github.io/LouisvilleWiki/
 

@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,7 +49,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-27c">
+    <link rel="stylesheet" href="style.css?v=2026-11-27d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Louisville History Timeline · The Louisville Wiki","description":"A deep dive into the events that shaped the Derby City. 67 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/louisville-history-timeline/","numberOfItems":67,"itemListElement":[{"@type":"ListItem","position":1,"name":"1778"},{"@type":"ListItem","position":2,"name":"1779"},{"@type":"ListItem","position":3,"name":"1780"},{"@type":"ListItem","position":4,"name":"1783"},{"@type":"ListItem","position":5,"name":"1797"},{"@type":"ListItem","position":6,"name":"1803"},{"@type":"ListItem","position":7,"name":"1811"},{"@type":"ListItem","position":8,"name":"1828"},{"@type":"ListItem","position":9,"name":"1830"},{"@type":"ListItem","position":10,"name":"1837"},{"@type":"ListItem","position":11,"name":"1840s"},{"@type":"ListItem","position":12,"name":"1842"},{"@type":"ListItem","position":13,"name":"1852"},{"@type":"ListItem","position":14,"name":"1855"},{"@type":"ListItem","position":15,"name":"1858"},{"@type":"ListItem","position":16,"name":"1860"},{"@type":"ListItem","position":17,"name":"1861"},{"@type":"ListItem","position":18,"name":"1870"},{"@type":"ListItem","position":19,"name":"1875"},{"@type":"ListItem","position":20,"name":"1883"},{"@type":"ListItem","position":21,"name":"1884"},{"@type":"ListItem","position":22,"name":"1890"},{"@type":"ListItem","position":23,"name":"1891"},{"@type":"ListItem","position":24,"name":"1893"},{"@type":"ListItem","position":25,"name":"1895"},{"@type":"ListItem","position":26,"name":"1905"},{"@type":"ListItem","position":27,"name":"1905"},{"@type":"ListItem","position":28,"name":"1910"},{"@type":"ListItem","position":29,"name":"1914"},{"@type":"ListItem","position":30,"name":"1919"},{"@type":"ListItem","position":31,"name":"1920"},{"@type":"ListItem","position":32,"name":"1923"},{"@type":"ListItem","position":33,"name":"1928"},{"@type":"ListItem","position":34,"name":"1934"},{"@type":"ListItem","position":35,"name":"1937"},{"@type":"ListItem","position":36,"name":"1942"},{"@type":"ListItem","position":37,"name":"1947"},{"@type":"ListItem","position":38,"name":"1950"},{"@type":"ListItem","position":39,"name":"1954"},{"@type":"ListItem","position":40,"name":"1956"},{"@type":"ListItem","position":41,"name":"1968"},{"@type":"ListItem","position":42,"name":"1974"},{"@type":"ListItem","position":43,"name":"1975"},{"@type":"ListItem","position":44,"name":"1982"},{"@type":"ListItem","position":45,"name":"1982"},{"@type":"ListItem","position":46,"name":"1985"},{"@type":"ListItem","position":47,"name":"1990"},{"@type":"ListItem","position":48,"name":"2000"},{"@type":"ListItem","position":49,"name":"2002"},{"@type":"ListItem","position":50,"name":"2003"},{"@type":"ListItem","position":51,"name":"2005"},{"@type":"ListItem","position":52,"name":"2006"},{"@type":"ListItem","position":53,"name":"2010"},{"@type":"ListItem","position":54,"name":"2013"},{"@type":"ListItem","position":55,"name":"2015"},{"@type":"ListItem","position":56,"name":"2016"},{"@type":"ListItem","position":57,"name":"2019"},{"@type":"ListItem","position":58,"name":"2020"},{"@type":"ListItem","position":59,"name":"2020"},{"@type":"ListItem","position":60,"name":"2022"},{"@type":"ListItem","position":61,"name":"2023"},{"@type":"ListItem","position":62,"name":"2024"},{"@type":"ListItem","position":63,"name":"2025"},{"@type":"ListItem","position":64,"name":"2025"},{"@type":"ListItem","position":65,"name":"2026"},{"@type":"ListItem","position":66,"name":"2026"},{"@type":"ListItem","position":67,"name":"2026"}]}</script>
 </head>
 
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -90,6 +92,15 @@
             <button type="button" data-hero="night">Sun / moon</button>
         </div>
     </header>
+
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
         <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Louisville History Timeline</span></nav>
@@ -112,6 +123,7 @@
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
                 <a class="chip-btn" href="./">⌂ index</a>
                 <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
             <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
@@ -165,23 +177,6 @@
             </div>
             <div id="shareControls" class="share-controls" hidden>
                 <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
             </div>
         </div>
     </div>
@@ -282,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Discuss Louisville with fellow wiki visitors. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -349,7 +334,7 @@
 
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-27c"></script>
+    <script type="module" src="js/main.js?v=2026-11-27d"></script>
 </body>
 
 </html>

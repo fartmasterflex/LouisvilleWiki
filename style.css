@@ -2574,3 +2574,125 @@ body.gonzo #app { animation: hue 2.4s linear infinite; }
 /* ---------- FOOTER CONTACT ---------- */
 .footer-contact { margin: 14px 0 0; text-align: center; font: 700 .78rem var(--f-mono); }
 .footer-contact a { color: inherit; text-decoration-color: var(--highlight); text-decoration-thickness: 3px; }
+
+/* Billboard submission (js/submit.js) */
+.bb-size { font: 400 .8rem/1.5 var(--f-mono); padding: 10px 12px; background: var(--highlight); color: #111; border: 2px solid var(--ink); }
+.bb-check { margin: -4px 0 0; font: 700 .78rem/1.4 var(--f-mono); min-height: 1em; }
+.bb-check.ok { color: #1a7f37; }
+.bb-check.warn { color: #c2410c; }
+[data-theme="dark"] .bb-check.ok { color: #6ee787; }
+[data-theme="dark"] .bb-check.warn { color: #ffa657; }
+.bb-text summary { cursor: pointer; font: 700 .78rem var(--f-mono); text-transform: uppercase; letter-spacing: .06em; }
+.bb-text-fields { display: grid; gap: 12px; margin-top: 12px; }
+.field input[type=file] { padding: 8px; }
+
+/* ---------- "wiki" button by the light switch and sun ---------- */
+.wiki-btn {
+    height: 44px; padding: 0 14px; border: 2px solid var(--ink); border-radius: 22px;
+    background: var(--paper-2); color: var(--ink); cursor: pointer;
+    font: 700 .95rem Georgia, "Times New Roman", serif; letter-spacing: .02em;
+    box-shadow: 3px 3px 0 var(--shadow); transition: transform .25s var(--spring);
+}
+.wiki-btn:hover { transform: rotate(-4deg) scale(1.05); }
+.wk-bar { display: none; }
+
+/* ---------- WIKI VIEW (js/wikimode.js): plain text, encyclopedia style ---------- */
+html[data-skin="wiki"] {
+    --wk-bg: #ffffff; --wk-text: #202122; --wk-muted: #54595d; --wk-line: #a2a9b1; --wk-soft: #f8f9fa;
+    --wk-link: #3366cc; --wk-visited: #795cb2; --wk-hit: #fef6e7;
+    scroll-behavior: auto;
+}
+html[data-skin="wiki"][data-theme="dark"] {
+    --wk-bg: #101418; --wk-text: #eaecf0; --wk-muted: #a2a9b1; --wk-line: #54595d; --wk-soft: #1b1f24;
+    --wk-link: #88a3e8; --wk-visited: #a799cd; --wk-hit: #2b2416;
+}
+html[data-skin="wiki"] body {
+    background: var(--wk-bg); color: var(--wk-text);
+    font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    transition: none;
+}
+html[data-skin="wiki"] body::before, html[data-skin="wiki"] body::after { display: none !important; }
+html[data-skin="wiki"] #hero,
+html[data-skin="wiki"] .skip-link,
+html[data-skin="wiki"] .river,
+html[data-skin="wiki"] #weirdBtn,
+html[data-skin="wiki"] #secretBoat,
+html[data-skin="wiki"] #stickerBookBtn,
+html[data-skin="wiki"] #soundBtn,
+html[data-skin="wiki"] #liteBtn,
+html[data-skin="wiki"] .footer-row.small a.chip-btn { display: none !important; }
+
+html[data-skin="wiki"] .wk-bar {
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+    max-width: 960px; margin: 0 auto; padding: 14px 20px 10px; border-bottom: 1px solid var(--wk-line);
+}
+html[data-skin="wiki"] .wk-brand { font: 400 1.5rem/1.2 "Linux Libertine", Georgia, "Times New Roman", serif; color: var(--wk-text); text-decoration: none; }
+html[data-skin="wiki"] .wk-bar-actions { margin-left: auto; display: flex; gap: 14px; }
+html[data-skin="wiki"] .wk-bar button,
+html[data-skin="wiki"] .wk-table th button {
+    background: none; border: 0; padding: 0; cursor: pointer; color: var(--wk-link); font: inherit;
+}
+html[data-skin="wiki"] .wk-bar button { font-size: .9rem; }
+html[data-skin="wiki"] .wk-bar button:hover { text-decoration: underline; }
+
+html[data-skin="wiki"] #app { max-width: 960px; padding: 0 20px; }
+html[data-skin="wiki"] .wk-page { padding: 8px 0 24px; }
+html[data-skin="wiki"] .wk-page a { color: var(--wk-link); text-decoration: none; }
+html[data-skin="wiki"] .wk-page a:visited { color: var(--wk-visited); }
+html[data-skin="wiki"] .wk-page a:hover { text-decoration: underline; }
+html[data-skin="wiki"] .wk-page h1,
+html[data-skin="wiki"] .wk-page h2 {
+    font-family: "Linux Libertine", Georgia, "Times New Roman", serif; font-weight: 400;
+    border-bottom: 1px solid var(--wk-line); margin: 1.1em 0 .4em; padding-bottom: 2px; line-height: 1.3;
+}
+html[data-skin="wiki"] .wk-page h1 { font-size: 1.9rem; margin-top: .3em; }
+html[data-skin="wiki"] .wk-page h2 { font-size: 1.45rem; }
+html[data-skin="wiki"] .wk-page h3 { font-size: 1.05rem; font-weight: 700; margin: 1em 0 .3em; }
+html[data-skin="wiki"] .wk-crumbs { font-size: .85rem; color: var(--wk-muted); margin-top: 10px; }
+html[data-skin="wiki"] .wk-lede { margin: .4em 0; }
+html[data-skin="wiki"] .wk-meta { color: var(--wk-muted); font-size: .88em; }
+html[data-skin="wiki"] .wk-ext { font-size: .85em; }
+html[data-skin="wiki"] .wk-list { margin: .3em 0 .6em; padding-left: 1.4em; }
+html[data-skin="wiki"] .wk-list li { margin: .15em 0; }
+html[data-skin="wiki"] .wk-list li.wk-hit, html[data-skin="wiki"] .wk-table tr.wk-hit { background: var(--wk-hit); }
+html[data-skin="wiki"] .wk-cols { columns: 2 260px; column-gap: 32px; padding-left: 1.4em; margin: .3em 0; }
+html[data-skin="wiki"] .wk-cols li { break-inside: avoid; margin: .1em 0; }
+html[data-skin="wiki"] .wk-toc {
+    display: inline-block; border: 1px solid var(--wk-line); background: var(--wk-soft);
+    padding: 8px 18px 8px 12px; margin: .8em 0; font-size: .92rem;
+}
+html[data-skin="wiki"] .wk-toc b { display: block; text-align: center; }
+html[data-skin="wiki"] .wk-toc ol { margin: .3em 0 0; padding-left: 1.4em; }
+html[data-skin="wiki"] .wk-search { position: relative; max-width: 520px; margin: 12px 0; }
+html[data-skin="wiki"] .wk-search input {
+    width: 100%; padding: 7px 10px; font: inherit; color: var(--wk-text);
+    background: var(--wk-bg); border: 1px solid var(--wk-line); border-radius: 2px;
+}
+html[data-skin="wiki"] .wk-search input:focus { outline: 2px solid var(--wk-link); outline-offset: -1px; }
+html[data-skin="wiki"] .search-results {
+    top: 100%; background: var(--wk-bg); border: 1px solid var(--wk-line); box-shadow: 0 2px 6px rgba(0,0,0,.15); animation: none; z-index: 20;
+}
+html[data-skin="wiki"] .sr-item { border-left: 0; color: var(--wk-link); padding: 5px 12px; }
+html[data-skin="wiki"] .sr-item > span[aria-hidden],
+html[data-skin="wiki"] .sr-item > span:first-child:not(.sr-name) { display: none; }
+html[data-skin="wiki"] .sr-item .sr-name { font-weight: 400; }
+html[data-skin="wiki"] .sr-item.active, html[data-skin="wiki"] .sr-item:hover { background: var(--wk-soft); }
+html[data-skin="wiki"] .sr-group, html[data-skin="wiki"] .sr-empty { color: var(--wk-muted); }
+
+html[data-skin="wiki"] .wk-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: .6em 0; }
+html[data-skin="wiki"] .wk-table th,
+html[data-skin="wiki"] .wk-table td { border: 1px solid var(--wk-line); padding: 4px 8px; text-align: left; vertical-align: top; }
+html[data-skin="wiki"] .wk-table th { background: var(--wk-soft); position: sticky; top: 0; }
+html[data-skin="wiki"] .wk-table th button { color: var(--wk-text); font-weight: 700; }
+@media (max-width: 700px) {
+    html[data-skin="wiki"] .wk-table { display: block; overflow-x: auto; }
+}
+
+/* plain footer: just the two send-in links and the contact line */
+html[data-skin="wiki"] .site-footer { background: var(--wk-bg); color: var(--wk-muted); border-top: 1px solid var(--wk-line); margin-top: 32px; max-width: 960px; margin-left: auto; margin-right: auto; }
+html[data-skin="wiki"] .footer-inner { padding: 14px 20px 24px; gap: 8px; }
+html[data-skin="wiki"] .footer-row { gap: 18px; }
+html[data-skin="wiki"] .site-footer .chip-btn { background: none; border: 0; box-shadow: none; padding: 0; color: var(--wk-link); font: .9rem/1.4 inherit; font-family: inherit; text-transform: none; letter-spacing: 0; transform: none; }
+html[data-skin="wiki"] .site-footer .chip-btn:hover { text-decoration: underline; }
+html[data-skin="wiki"] .footer-contact { font-size: .85rem; }
+html[data-skin="wiki"] .footer-contact a { color: var(--wk-link); }
