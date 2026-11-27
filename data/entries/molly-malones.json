@@ -1,6 +1,6 @@
 {
   "name": "Molly Malone's",
-  "tags": ["dining-directory", "bars-and-late-night"],
+  "tags": ["dining-directory", "bars-and-late-night", "patio"],
   "sections": {
     "bars-and-late-night": "Bars"
   },
@@ -9,7 +9,7 @@
   "dish": "Fish and Chips",
   "dishCategory": "Seafood & Fish",
   "price": "$$",
-  "url": "https://mollymalonesirishpub.com",
+  "url": "",
   "coords": [38.24167, -85.72534],
   "coordsSource": "addr: 933 BAXTER AVE, LOUISVILLE, KY, 40204"
 }

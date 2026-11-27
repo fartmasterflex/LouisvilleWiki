@@ -55,11 +55,11 @@
 * **[Bambi Bar](https://www.facebook.com/TheBambiBar)** (Highlands, $) – The Bambi Burger
 * **[Bourbon and Burgers](https://bourbon-burgers.com)** (St. Matthews, $$) – Truffle Burger & Boozy Shakes
 * **[Bristol Bar & Grille](https://bristolbarandgrille.com)** (East End, $$) – Green Chili Wontons
-* **[Bunz Burgerz](https://www.villagemarketfoodhall.com)** (Paristown, $$) – Baxter Ave Burger & Fries
+* **Bunz Burgerz** (Paristown, $$) – Baxter Ave Burger & Fries
 * **[Burger Boy](https://burgerboydiner.com)** (Old Louisville, $) – 24/7 Diner Food
 * **[Burger Girl Diner](https://burgergirl.com)** (St. Matthews, $) – 24/7 Diner Food & Milkshakes
 * **[Check's Cafe](https://www.checkscafe.com)** (Germantown / Schnitzelburg, $) – Chili & Fish Sandwich
-* **[Christi's Cafe](https://www.christiscafe.com)** (South End, $) – The Big Dixie Burger & Breakfast
+* **Christi's Cafe** (South End, $) – The Big Dixie Burger & Breakfast
 * **Crave Cafe** (Clifton, $) – Granny Ruth's Chicken Salad
 * **[Ditto's](https://dittosgrill.com)** (Highlands, $$) – Thai Wings & The Grill
 * **[Dizzy Whizz](https://dizzywhizz.com)** (Old Louisville, $) – The Whizzburger
@@ -96,7 +96,7 @@
 
 ### American (Upscale & Contemporary)
 
-* **[610 Magnolia](https://610magnolia.com)** (Old Louisville, $$$) – Chef's Tasting Menu
+* **[610 Magnolia](https://610magnolia.com)** (Old Louisville, $$$$) – Chef's Tasting Menu
 * **[Bar Genevieve](https://bargenevieve.com)** (NuLu, $$$) – Smashburger & Rooftop Cocktails
 * **[Bourbons Bistro](https://bourbonsbistro.com)** (Clifton, $$$) – Bourbon Selection & Pork Chop
 * **[Brown Hotel Lobby Bar & Grill](https://www.brownhotel.com/dining/lobby-bar)** (Downtown, $$$) – The 'Original' Hot Brown
@@ -106,7 +106,7 @@
 * **[Lou Lou on Market](https://loulouonmarket.com)** (NuLu, $$) – Cajun/Creole Fusion
 * **[Mesh](https://www.meshrestaurants.com)** (East End, $$) – Steak Frites & Patio Dining
 * **[North of Bourbon](https://northofbourbon.com)** (Germantown / Schnitzelburg, $$) – Bourbon & Cajun/Creole
-* **OMA** (Shelby Park, $$$) – 14-seat chef's counter tasting menu
+* **OMA** (Shelby Park, $$$$) – 14-seat chef's counter tasting menu
 * **[Proof on Main](https://proofonmain.com)** (Downtown, $$$) – Bison Burger & Charred Octopus
 * **Red Yeti** (Southern Indiana, $$$) – Appalachian-inspired: prime rib, shrimp & grits, fried chicken
 * **[Selena's at Willow Lake Tavern](https://selenasrestaurant.com)** (East End, $$) – Creole Cuisine & Outdoor Patio
@@ -134,7 +134,7 @@
 * **Mixmix Cafe** (Highlands, $) – Filipino cafe: croffles & halo-halo
 * **Momo House** (Buechel / Hikes Point, $$) – Momos & Nepali Thali
 * **[Nam Nam Cafe](https://namnamcafe.com)** (St. Matthews, $$) – Vietnamese Crepe (Banh Xeo) & Shaking Beef
-* **[Oriental House](https://orientalhouselouisville.com)** (St. Matthews, $$) – Authentic Dim Sum
+* **[Oriental House](https://www.orientalhousekentucky.com)** (St. Matthews, $$) – Authentic Dim Sum
 * **Osaka Japanese Restaurant** (Crescent Hill, $$) – Sushi Rolls
 * **Ramen House** (Irish Hill, $$) – Tonkotsu Ramen
 * **[Sapporo Japanese Grill](https://sapporolouisville.com)** (Highlands, $$) – Sushi & Teppanyaki
@@ -265,7 +265,7 @@
 * **[Con Huevos](https://conhuevos.com)** (Crescent Hill, $$) – Huevos Rancheros & Tres Leches
 * **[El Molcajete](https://elmolcajetelouisville.com)** (South End, $$) – Molcajete Dish
 * **El Mundo** (Highlands, $$) – Fish Tacos & Margaritas
-* **[El Pastorcito](https://orderelpastorcitotaqueria2.com)** (Buechel / Hikes Point, $) – Tacos Al Pastor & Birria
+* **El Pastorcito** (Buechel / Hikes Point, $) – Tacos Al Pastor & Birria
 * **El Rey Market** (South End, $) – Mexican market & carniceria on National Turnpike
 * **Foko** (Shelby Park, $) – Breakfast Burritos
 * **[Havana Rumba](https://www.havanarumbaonline.com)** (Highlands, $$) – Masas de Puerco & Mojitos
@@ -277,7 +277,7 @@
 * **La Rosita** (Preston Hwy, $) – Authentic Tacos & Tortas
 * **La Rosita Sol** (East End, $) – Carne Asada Tacos & Horchata
 * **La Suerte** (Highlands, $) – Latin Classics
-* **[La Torta Loca](https://www.facebook.com/LasTortasLocasLouisville)** (South End, $) – Tortas & Tacos
+* **[La Torta Loca](https://www.facebook.com/LasTortasLocasLouisville)** (Preston Hwy, $) – Tortas & Tacos
 * **[La Tropicana](https://www.facebook.com/LaTropicanaLouisville)** (Preston Hwy, $) – Authentic Tacos
 * **[Las Gorditas](https://www.facebook.com/LasGorditasLouisville)** (Buechel / Hikes Point, $) – Authentic Gorditas & Tacos
 * **Lucia's Cafecito y Mas** (Highlands, $) – Latin coffee & bites
@@ -315,7 +315,7 @@
 ### Pub & Bar
 
 * **[Barret Bar](https://www.facebook.com/barretbar/)** (Highlands, $) – Brisket Quesadilla & Dry Rub Wings
-* **[Buds Tavern](https://budstavern.com)** (Jeffersontown, $) – Fried Fish & Cold Beer
+* **Buds Tavern** (Jeffersontown, $) – Fried Fish & Cold Beer
 * **Clifton Tavern** (Clifton, $) – Neighborhood tavern in the old Hilltop space
 * **[Flanagan's Ale House](https://flanagansalehouse.com)** (Highlands, $$) – Pub Grub & Beer
 * **[Four Pegs](https://fourpegs.com)** (Germantown / Schnitzelburg, $$) – Smoked Wings & Craft Beer
@@ -325,7 +325,7 @@
 * **[Kern's Korner](https://www.facebook.com/Kernskorner)** (Highlands, $) – The Burger (Wait List)
 * **[Mellwood Tavern](https://themellwoodtavern.com)** (Clifton, $$) – Fried Chicken (Tue/Thu)
 * **[Merle's Whiskey Kitchen](https://merleswhiskeykitchen.com)** (Downtown, $$) – Whiskey Selection & Tacos
-* **[Molly Malone's](https://mollymalonesirishpub.com)** (Highlands, $$) – Fish and Chips
+* **Molly Malone's** (Highlands, $$) – Fish and Chips
 * **[Monnik Beer Co.](https://www.monnikbeer.com)** (Germantown / Schnitzelburg, $$) – Craft Beer & Fries
 * **Murray's Creole Pub** (Highlands, $$) – British-style pub with Creole cooking from chef Lawrence Weeks
 * **[O'Shea's Irish Pub](https://osheaslouisville.com)** (Highlands, $$) – Pub Food & Patio
@@ -371,7 +371,7 @@
 
 ### Steakhouse
 
-* **[Jeff Ruby's Steakhouse](https://jeffruby.com/louisville)** (Downtown, $$$) – The Collinsworth Steak & Sushi
+* **[Jeff Ruby's Steakhouse](https://jeffruby.com/louisville)** (Downtown, $$$$) – The Collinsworth Steak & Sushi
 * **[Le Moo](https://lemoorestaurant.com/dinner-menu/)** (Irish Hill, $$$) – Steak & Drunk Cut Fries
 * **[Malone's](https://bluegrasshospitality.com/malones)** (Multiple Locations, $$$) – Prime Beef & Lexington Salad
 * **Mill Iron 4** (Clifton, $$$) – Live-fire steakhouse with whole-animal butchery (old Enso space, 1758 Frankfort Ave)
@@ -434,7 +434,7 @@
 11. **1958** – **[Pat's Steakhouse](https://patssteakhouselouisville.com)**
 12. **1962** – **Twig and Leaf**
 13. **1963** – **[Ott's Tavern](https://www.facebook.com/OttsTavern)**
-14. **1964** – **[Oriental House](https://orientalhouselouisville.com)**
+14. **1964** – **[Oriental House](https://www.orientalhousekentucky.com)**
 15. **1967** – **Moby Dick** – Louisville's own fish-sandwich chain
 16. **1973** – **[Ollie's Trolley](https://www.facebook.com/OlliesTrolleyLouisville)**
 17. **1976** – **[Dairy Kastle](https://www.facebook.com/DairyKastle)**
@@ -773,7 +773,7 @@
 * **[Bar Vetti](https://barvetti.com)** – *NuLu*
 * **[Barret Bar](https://www.facebook.com/barretbar/)** – *Highlands*
 * **Big Rock Bar & Brew**
-* **[Bud's Tavern](https://budstavern.com)** – *Jeffersontown*
+* **Bud's Tavern** – *Jeffersontown*
 * **Canary Club**
 * **Clifton Tavern** – *Clifton*
 * **Dive Bar on Frankfort**
@@ -793,7 +793,7 @@
 * **[Mellwood Tavern](https://themellwoodtavern.com)** – *Clifton* – 1885 – Claims to be the longest continually running tavern in town
 * **[Merle's Whiskey Kitchen](https://merleswhiskeykitchen.com)** – *Downtown*
 * **The Merryweather**
-* **[Molly Malone's](https://mollymalonesirishpub.com)** – *Highlands*
+* **Molly Malone's** – *Highlands*
 * **[O'Shea's Irish Pub](https://osheaslouisville.com)** – *Highlands*
 * **Shenanigans** – *Highlands*
 * **Sidebar at Whiskey Row** – *Downtown*
