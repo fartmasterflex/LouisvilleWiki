@@ -64,6 +64,7 @@ export function listGroups(lists, entries, slug) {
 // An entry as one list shows it (the shape library_data.js has always had)
 export function itemFor(slug, id, e) {
     const item = { name: e.aka?.[slug] || e.name, id };
+    if (Array.isArray(e.coords)) item.ll = e.coords;
     for (const [k, v] of Object.entries(e)) if (!SOURCE_ONLY.has(k) && k !== 'name') item[k] = v;
     // Dining's location is always a neighborhood; other lists may say more ("Fern Creek, at the club")
     if (slug === 'dining-directory' ? e.area : e.location === undefined && e.area) item.location = e.area;

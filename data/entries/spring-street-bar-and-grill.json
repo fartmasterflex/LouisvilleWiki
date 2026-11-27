@@ -15,5 +15,8 @@
     "bars-and-late-night": "Spring Street Bar"
   },
   "coords": [38.25614, -85.72316],
-  "coordsSource": "addr: 300 N Spring St, Louisville, KY 40206"
+  "coordsSource": "addr: 300 N Spring St, Louisville, KY 40206",
+  "notes": {
+    "dining-directory": ""
+  }
 }

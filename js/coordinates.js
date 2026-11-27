@@ -219,7 +219,7 @@ export const manualCoords = {
     "Foxing Bookstore": [38.1795, -85.78375], // addr: 1314 BLUEGRASS AVE, LOUISVILLE, KY, 40215
     "Frank's Meat & Produce": [38.19878, -85.73241], // addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213
     "Frank's Meat and Produce": [38.19878, -85.73241], // addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213
-    "Frankfort Ave Beer Depot": [38.25428, -85.67549], // addr: 3204 FRANKFORT AVE, LOUISVILLE, KY, 40206
+    "Frankfort Ave Beer Depot": [38.25428, -85.67549], // addr: 3204 Frankfort Ave, Louisville, KY 40206
     "Frankfort Avenue Beer Depot": [38.25428, -85.67549], // addr: 3204 Frankfort Ave, Louisville, KY 40206
     "Franny's Seafood": [38.22783, -85.73649], // addr: 998 Goss Ave, Louisville, KY 40217
     "Frazier History Museum": [38.25785, -85.76447], // OSM: Frazier History Museum, 827-833, West Main Street, Louisville, Kentucky, 40202, United State
@@ -459,7 +459,7 @@ export const manualCoords = {
     "Momma's Mustard Pickles & BBQ": [38.25286, -85.66226], // OSM: Momma's Mustard, Pickles & BBQ, 102, Bauer Avenue, Cherrywood Village
     "Momo House": [38.19417, -85.65109], // addr: 3952 Bardstown Rd, Louisville, KY 40218
     "Monnik Beer Co.": [38.22256, -85.73938], // OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville
-    "Monnik Beer Company": [38.22256, -85.73938], // OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville, Kentucky, 40217, Uni
+    "Monnik Beer Company": [38.22256, -85.73938], // OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville
     "Morning Fork": [38.25735, -85.71853], // addr: 1722 Frankfort Ave, Louisville, KY 40206
     "Morris' Deli": [38.22315, -85.68351], // OSM: Morris' Liquors and Deli, Taylorsville Road, Highlands Douglass Neighborhood, St
     "Most Blessed Sacrament Picnic": [38.1959, -85.78292], // addr: 3509 TAYLOR BLVD, LOUISVILLE, KY, 40215

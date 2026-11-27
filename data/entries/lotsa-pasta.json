@@ -12,5 +12,8 @@
   "url": "https://lotsapasta.com",
   "note": "Lexington Rd. Italian specialty mini-grocery: fresh pasta, imports and a deli counter",
   "coords": [38.25203, -85.66012],
-  "coordsSource": "addr: 3717 LEXINGTON RD, LOUISVILLE, KY, 40207"
+  "coordsSource": "addr: 3717 LEXINGTON RD, LOUISVILLE, KY, 40207",
+  "notes": {
+    "dining-directory": ""
+  }
 }

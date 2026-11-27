@@ -12,5 +12,8 @@
   "url": "https://recbarlouisville.com",
   "note": "Jeffersontown. Massive arcade bar with 130+ vintage cabinets and pinball machines.",
   "coords": [38.19584, -85.56605],
-  "coordsSource": "OSM: RecBar, Jefferson Street, Jeffersontown, Kentucky, 40299"
+  "coordsSource": "OSM: RecBar, Jefferson Street, Jeffersontown, Kentucky, 40299",
+  "notes": {
+    "dining-directory": ""
+  }
 }

@@ -14,5 +14,8 @@
   "year": "1885",
   "note": "Claims to be the longest continually running tavern in town",
   "coords": [38.26147, -85.71596],
-  "coordsSource": "addr: 1801 MELLWOOD AVE, LOUISVILLE, KY, 40206"
+  "coordsSource": "addr: 1801 MELLWOOD AVE, LOUISVILLE, KY, 40206",
+  "notes": {
+    "dining-directory": ""
+  }
 }

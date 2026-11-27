@@ -11,5 +11,8 @@
   "year": "1944",
   "note": "Schnitzelburg corner institution",
   "coords": [38.2228, -85.73872],
-  "coordsSource": "OSM: Check's Cafe, 1101, East Burnett Avenue, Germantown, Louisville, Kentucky, 40217, United Sta"
+  "coordsSource": "OSM: Check's Cafe, 1101, East Burnett Avenue, Germantown, Louisville, Kentucky, 40217, United Sta",
+  "notes": {
+    "dining-directory": ""
+  }
 }

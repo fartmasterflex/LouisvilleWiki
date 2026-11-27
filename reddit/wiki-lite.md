@@ -376,7 +376,7 @@
 * **Dive Bar on Frankfort**
 * **Flanagan's Ale House**
 * **Four Pegs**
-* **Frankfort Ave Beer Depot**
+* **Frankfort Ave Beer Depot** – Beer store and bar in one: a long cooler wall and taps to try before you buy.
 * **Galaxie**
 * **Garage Bar**
 * **Granville Pub** – 1939
@@ -525,7 +525,7 @@
 * **Holsopple Brewing**
 * **Hop Atomica**
 * **Mile Wide Beer Co** – Barret Ave.
-* **Monnik Beer Company** – Germantown.
+* **Monnik Beer Company**
 * **Noble Funk**
 * **Old Louisville Brewery**
 * **TEN20**
@@ -625,7 +625,7 @@
 * **Choi's Asian Food Market**
 * **Dong Phuong Oriental Market**
 * **Five Star Halal Grocery**
-* **Frank's Meat & Produce**
+* **Frank's Meat & Produce** – 1979
 * **Golden Key Market** – European
 * **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
 * **Highland Fish Market**
@@ -1083,7 +1083,7 @@
 
 ## 📍 Everything in one neighborhood
 
-[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (57) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (28) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (23) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (22) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (22) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (22) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (18) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (16) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (15) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (8) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (8)
+[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (57) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (28) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (23) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (22) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (22) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (22) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (18) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (16) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (15) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (9) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (8) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8)
 
 ## 🎲 On the site, not on this page
 

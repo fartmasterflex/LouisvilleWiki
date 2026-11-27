@@ -13,5 +13,8 @@
   "hours": "24/7",
   "note": "Frankfort Ave. The sister diner to Burger Boy, also open around the clock.",
   "coords": [38.25386, -85.67088],
-  "coordsSource": "OSM: Burger Girl Diner, 3334, Frankfort Avenue, Cherokee Garden, Metro Council District 9, Louisville, Jeffers"
+  "coordsSource": "OSM: Burger Girl Diner, 3334, Frankfort Avenue, Cherokee Garden, Metro Council District 9, Louisville, Jeffers",
+  "notes": {
+    "dining-directory": ""
+  }
 }
