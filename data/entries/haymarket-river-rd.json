@@ -1,10 +1,10 @@
 {
-  "name": "Haymarket River Rd",
+  "name": "Haymarket | River Road",
   "tags": ["coffee"],
   "sections": {
     "coffee": "Cafe"
   },
-  "note": "River Road (3020). Haymarket by Ashbourne Farms, a cafe and market in a restored building near the Water Tower.",
+  "note": "A spacious farm-to-table market and café with outdoor patio seating and a drive-through.",
   "coords": [38.27824, -85.69652],
   "coordsSource": "OSM: Haymarket, 3020, River Road, Metro Council District 9, Louisville, Kentucky, 40207, United S"
 }

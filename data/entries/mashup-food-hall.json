@@ -1,13 +1,11 @@
 {
   "name": "Mashup Food Hall",
-  "tags": ["dining-directory"],
-  "sections": {},
-  "area": "NuLu",
-  "cuisine": "American (Casual & Burgers)",
-  "dish": "Variety (Bagels Burgers Tacos)",
-  "dishCategory": "Global & Fusion",
-  "price": "$$",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Market & Food Halls"
+  },
   "url": "",
   "coords": [38.25166, -85.73864],
-  "coordsSource": "OSM: Mashup Food Hall, 750, East Jefferson Street, Louisville"
+  "coordsSource": "OSM: Mashup Food Hall, 750, East Jefferson Street, Louisville",
+  "note": "NuLu (750 E Jefferson). A food hall with a handful of counters under one roof: bagels, burgers, tacos and more."
 }

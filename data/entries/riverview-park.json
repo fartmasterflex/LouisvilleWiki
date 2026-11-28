@@ -1,0 +1,14 @@
+{
+  "name": "Riverview Park",
+  "tags": ["active-louisville", "parks", "free"],
+  "sections": {
+    "active-louisville": "Parks & Trails",
+    "parks": "Other Notable Parks"
+  },
+  "notes": {
+    "active-louisville": "Valley Station. Ohio River park with a boat ramp, riverwalk trail and playground.",
+    "parks": "Valley Station. A riverside park on the Ohio with a splash pad, playground and boat ramp."
+  },
+  "coords": [38.146, -85.889],
+  "coordsSource": "approx: Riverview Park, Greenwood Rd, Valley Station"
+}

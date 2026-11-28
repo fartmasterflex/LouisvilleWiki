@@ -1,11 +1,15 @@
 {
   "name": "George Rogers Clark Park",
-  "tags": ["weird-and-wonderful", "free"],
+  "tags": ["weird-and-wonderful", "free", "parks"],
   "sections": {
-    "weird-and-wonderful": "Snow Day Sledding Hills"
+    "weird-and-wonderful": "Snow Day Sledding Hills",
+    "parks": "Hidden Gems"
   },
   "location": "Thruston Ave",
   "note": "1024 Thruston Ave, behind the playground near McKinley Ave.",
   "coords": [38.2157, -85.73],
-  "coordsSource": "addr: 1024 THRUSTON AVE, LOUISVILLE, KY, 40217"
+  "coordsSource": "addr: 1024 THRUSTON AVE, LOUISVILLE, KY, 40217",
+  "notes": {
+    "parks": "Audubon area (1024 Thruston Ave). Rolling hills, old trees and the site of the Clark family's Mulberry Hill farm."
+  }
 }

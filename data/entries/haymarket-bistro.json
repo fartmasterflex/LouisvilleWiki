@@ -1,0 +1,10 @@
+{
+  "name": "Haymarket Bistro",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "A casual breakfast and lunch spot serving made-to-order deli sandwiches and flatbreads.",
+  "coords": [38.2546, -85.7485],
+  "coordsSource": "approx: 300 E Market St"
+}

@@ -21,11 +21,11 @@ export const ATTRIBUTE_TAGS = {
     free: 'Free to get in', patio: 'Patio', dogs: 'Dog friendly', kids: 'Kid friendly', cash: 'Cash only', late: 'Open late',
     accessible: 'Wheelchair accessible', 'accessible-partial': 'Partly wheelchair accessible',
     indoor: 'Indoors (good on a rainy day)', sober: 'Fun without drinking', 'cheap-date': 'Cheap date', 'open-mondays': 'Open on Mondays',
-    bourbon: 'Bourbon', guests: 'Take out-of-town guests', newcomers: 'New to town', derby: 'Derby season', spooky: 'Spooky', winter: 'Winter',
+    bourbon: 'Bourbon', guests: 'Take out-of-town guests', newcomers: 'New to town', derby: 'Derby season', spooky: 'Spooky', winter: 'Winter', 'black-owned': 'Black-owned',
 };
 const BOOL_ATTRS = ['free', 'patio', 'dogs', 'kids', 'cash', 'late'];
 // Fields that only matter to the source files, not to the page
-const SOURCE_ONLY = new Set(['tags', 'sections', 'aka', 'notes', 'order', 'coords', 'coordsSource', 'area']);
+const SOURCE_ONLY = new Set(['tags', 'sections', 'aka', 'notes', 'order', 'coords', 'coordsSource', 'area', 'first']);
 
 export const readJson = (u) => JSON.parse(fs.readFileSync(u, 'utf8'));
 
@@ -55,9 +55,12 @@ export function listGroups(lists, entries, slug) {
         }
     }
     const nameOf = (m) => m.e.aka?.[slug] || m.e.name;
-    const cmp = L.sort === 'year' ? (a, b) => yearNum(a.e.year) - yearNum(b.e.year) || sortName(nameOf(a)).localeCompare(sortName(nameOf(b)))
+    // `first: ["<list slug>"]` floats an entry to the top of its section on that list
+    const pin = (m) => ([].concat(m.e.first || []).includes(slug) ? 0 : 1);
+    const cmp0 = L.sort === 'year' ? (a, b) => yearNum(a.e.year) - yearNum(b.e.year) || sortName(nameOf(a)).localeCompare(sortName(nameOf(b)))
         : L.sort === 'order' ? (a, b) => (a.e.order?.[slug] ?? 1e9) - (b.e.order?.[slug] ?? 1e9) || nameOf(a).localeCompare(nameOf(b))
         : (a, b) => sortName(nameOf(a)).localeCompare(sortName(nameOf(b)));
+    const cmp = (a, b) => pin(a) - pin(b) || cmp0(a, b);
     return [...groups].map(([section, items]) => ({ section, items: items.sort(cmp) })).filter(g => g.items.length);
 }
 
@@ -93,6 +96,7 @@ export function compile({ lists, entries }) {
             g.items.forEach(({ id, e }) => items.push(itemFor(slug, id, e)));
         }
         wikiData[L.title] = { description: L.description, type: L.type, updated: L.updated, items };
+        if (L.callout) wikiData[L.title].callout = L.callout;
         if (hm.length) wikiData[L.title].honorableMentions = hm;
         meta[L.title] = { slug, emoji: L.emoji, colors: L.colors, ...(L.parent ? { parent: L.parent } : {}), ...(L.intro ? { intro: L.intro } : {}), ...(L.hidden ? { hidden: true } : {}) };
     }
@@ -122,7 +126,7 @@ export function writeGenerated(src = loadSource()) {
 export const wikiData = {\n`;
     for (const k of keys) {
         const L = wikiData[k];
-        out += `    ${js(k)}: {\n        description: ${js(L.description)},\n        type: ${js(L.type)},\n        updated: ${js(L.updated)},\n        items: [\n`;
+        out += `    ${js(k)}: {\n        description: ${js(L.description)},\n        type: ${js(L.type)},\n        updated: ${js(L.updated)},\n${L.callout ? `        callout: ${js(L.callout)},\n` : ''}        items: [\n`;
         for (const item of L.items) out += `            ${js(item)},\n`;
         out += `        ],\n`;
         if (L.honorableMentions) out += `        honorableMentions: [\n${L.honorableMentions.map(i => `            ${js(i)},\n`).join('')}        ],\n`;

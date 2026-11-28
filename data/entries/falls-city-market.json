@@ -1,0 +1,10 @@
+{
+  "name": "Falls City Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Market & Food Halls"
+  },
+  "note": "Downtown, inside the Omni Hotel (400 S 2nd St). A market with a deli, grab-and-go food, coffee and local goods.",
+  "coords": [38.2512, -85.756],
+  "coordsSource": "approx: Omni Louisville Hotel, 400 S 2nd St"
+}

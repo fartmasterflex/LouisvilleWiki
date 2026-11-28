@@ -1,0 +1,11 @@
+{
+  "name": "1908",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "20th Century: Floods, Flights, and Fights"
+  },
+  "note": "The Louisville Free Public Library's Carnegie-funded Main Library opens at 4th and York. The Western Branch moves into its own building the same year, the first library in the country run by and for Black patrons.",
+  "order": {
+    "louisville-history-timeline": 399
+  }
+}

@@ -1,7 +1,9 @@
 {
   "name": "Phoenix Hill Tavern",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "All-Time Greats"
+  },
   "year": "1976–2015",
   "note": "The sprawling Baxter Ave music club. Closed abruptly in 2015 and torn down in 2017. Its moose head went to the Frazier."
 }

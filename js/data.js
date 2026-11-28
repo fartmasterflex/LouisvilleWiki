@@ -15,14 +15,15 @@ export const LOST = "Lost Louisville";
 export const COMPANIONS = {
     "Louisville History Timeline": ["Neighborhoods", "Lost Louisville"],
     "Notable Annual Events": ["Church Picnics & Fish Fries"],
-    "Dining Directory": ["Eats & Lingo"],
 };
+// Lists that are reachable by link and search but kept off the home grid and pager
+// (Eats & Lingo opens from the cardinal instead)
+export const HIDDEN_LISTS = new Set(["Eats & Lingo"]);
 // Banner line for each companion, given its entry count
 export const COMPANION_NOTES = {
     "Neighborhoods": (n) => `The history continues street by street: ${n} neighborhoods →`,
     "Lost Louisville": (n) => `${n} places we still give directions by →`,
     "Church Picnics & Fish Fries": (n) => `${n} parish picnics and Lenten fish fries →`,
-    "Eats & Lingo": () => `Hot Browns, Modjeskas, and what "the Watterson" means →`,
 };
 
 // ---------------------------------------------------------------
@@ -40,14 +41,24 @@ for (const cat of Object.keys(wikiData)) {
     }
     wikiData[cat].items = kept;
 }
+// Lost Louisville has two sides: the all-time greats, and what closed in the last five years.
+export const LOST_RECENT = "Recently Closed (Last 5 Years)";
 if (closedEntries.length && wikiData[LOST]) {
-    wikiData[LOST].items.push({ header: "Recently Closed" });
-    closedEntries.forEach(e => wikiData[LOST].items.push({
+    const items = wikiData[LOST].items;
+    let at = items.findIndex(i => i.header === LOST_RECENT);
+    if (at < 0) { items.push({ header: LOST_RECENT }); at = items.length - 1; }
+    let end = at + 1;
+    while (end < items.length && !items[end].header) end++;
+    const recent = items.slice(at + 1, end).concat(closedEntries.map(e => ({
         name: e.name,
+        id: e.id,
         year: `closed ${e.closed === true ? '' : e.closed}`.trim(),
         note: [e.note || (e.dish ? `Known for ${e.dish.toLowerCase()}.` : ''), `It was on ${e.from}.`].filter(Boolean).join(' '),
         from: e.from,
-    }));
+    })));
+    const sortName = (n) => String(n).toLowerCase().replace(/^the\s+/, '');
+    recent.sort((a, b) => sortName(a.name).localeCompare(sortName(b.name)));
+    items.splice(at + 1, end - at - 1, ...recent);
 }
 
 // ---------------------------------------------------------------
@@ -96,6 +107,7 @@ const EMOJI = {
     "Oldest Landmarks": "🏛️",
     "Bars & Late Night": "🍺",
     "Shops & Digging": "🛍️",
+    "Made in Louisville": "🎁",
     "Groceries & Markets": "🧺",
     "Museums & Galleries": "🖼️",
     "Attractions & Outings": "🎡",
@@ -392,6 +404,13 @@ export const PRESETS = {
         test: named("The Witches' Tree", "Pope Lick Trestle", "Waverly Hills Sanatorium", "Eastern Cemetery", "Cave Hill Cemetery", "Cave Hill's Famous Graves",
             "Jack O'Lantern Spectacular", "Caufield's Vampire Bat", "Caufield's Novelty", "Hunter S. Thompson's Boyhood Home"),
         season: (d) => d.getMonth() === 9 || (d.getMonth() === 10 && d.getDate() <= 2),
+    },
+    "black-owned": {
+        title: "Black-Owned Louisville",
+        emoji: "✊🏾",
+        desc: "Coffee, soul food, bourbon, books, radio and history, all from Black-owned businesses and Black-led institutions around town.",
+        test: (item) => (item.tags || []).includes('black-owned'),
+        grid: true,
     },
     winter: {
         title: "Lights & Snow Days",

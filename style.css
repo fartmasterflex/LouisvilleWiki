@@ -2696,3 +2696,29 @@ html[data-skin="wiki"] .site-footer .chip-btn { background: none; border: 0; box
 html[data-skin="wiki"] .site-footer .chip-btn:hover { text-decoration: underline; }
 html[data-skin="wiki"] .footer-contact { font-size: .85rem; }
 html[data-skin="wiki"] .footer-contact a { color: var(--wk-link); }
+
+/* Two lists side by side (Lost Louisville: the greats | recent losses) */
+.split-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.split-col .entries { grid-template-columns: 1fr; }
+.split-title { display: inline-block; margin: 0 0 16px; font: 400 1.3rem/1 var(--f-display); text-transform: uppercase; background: var(--ink); color: var(--paper); padding: 7px 12px; box-shadow: 4px 4px 0 var(--highlight); transform: rotate(-.8deg); }
+.split-title small { font: 700 .8rem var(--f-mono); opacity: .75; margin-left: 6px; }
+@media (max-width: 860px) { .split-lists { grid-template-columns: 1fr; } }
+
+/* A big link at the top of a list */
+.list-callout {
+    display: flex; align-items: center; gap: 16px;
+    margin: 0 0 24px; padding: 20px 22px;
+    background: var(--highlight); color: #111;
+    border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--shadow);
+    text-decoration: none; transition: transform .2s var(--spring), box-shadow .2s;
+}
+.list-callout:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--shadow); }
+.list-callout .lc-emoji { font-size: 2.6rem; line-height: 1; }
+.list-callout .lc-text { flex: 1; }
+.list-callout b { display: block; font: 400 1.6rem/1.05 var(--f-display); text-transform: uppercase; }
+.list-callout small { display: block; font-size: .85rem; margin-top: 6px; }
+.list-callout .lc-go { font: 700 .85rem var(--f-mono, monospace); text-transform: uppercase; white-space: nowrap; border: 2px solid #111; padding: 8px 12px; background: #fff; }
+@media (max-width: 600px) { .list-callout { flex-wrap: wrap; } .list-callout .lc-go { width: 100%; text-align: center; } }
+[data-theme="dark"] .list-callout { background: var(--paper-2); color: var(--ink); border-color: var(--neon-lime); border-radius: 12px; box-shadow: 0 0 14px -2px rgba(217, 255, 58, .3), 5px 6px 0 rgba(0, 0, 0, .55); }
+[data-theme="dark"] .list-callout .lc-go { background: transparent; color: var(--ink); border-color: var(--neon-lime); }
+.lingo-head { margin: 18px 0 4px; font: 400 1.1rem/1 var(--f-display); text-transform: uppercase; }

@@ -1,7 +1,9 @@
 {
   "name": "Fontaine Ferry Park",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "All-Time Greats"
+  },
   "year": "1905–1969",
   "note": "A riverside amusement park in the West End with 50+ rides, a pool and a skating rink. It barred Black visitors until 1964, and it closed after unrest on opening day in 1969."
 }

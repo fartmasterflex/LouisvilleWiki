@@ -1,0 +1,10 @@
+{
+  "name": "Alpine Ice Arena",
+  "tags": ["active-louisville", "indoor"],
+  "sections": {
+    "active-louisville": "Adrenaline & Movement"
+  },
+  "note": "Near Bowman Field (1825 Gardiner Ln). The city's public ice rink: open skating, lessons and hockey.",
+  "coords": [38.212, -85.674],
+  "coordsSource": "approx: 1825 Gardiner Ln"
+}

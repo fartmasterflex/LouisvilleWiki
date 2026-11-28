@@ -1,6 +1,6 @@
 // --- js/ui.js ---
 // Home + category rendering, dining table, been-there stamps, surprise picks.
-import { wikiData, orderedKeys, PINNED, ANNUAL_EVENTS, COMPANIONS, NO_MAP, MONTHS, slugOf, emojiOf, realItems, countOf, totalCount, areaOf, eventsInMonth, randomEntry, categoryKeys } from './data.js';
+import { wikiData, orderedKeys, PINNED, ANNUAL_EVENTS, COMPANIONS, HIDDEN_LISTS, NO_MAP, MONTHS, slugOf, emojiOf, realItems, countOf, totalCount, areaOf, eventsInMonth, randomEntry, categoryKeys } from './data.js';
 import { eventMonth, AREAS, FEATURES, featuresOf, practical, alsoIn, linkKind, LINK_LABEL, prettyDate, nextRuleDate, shortDate, activeSeasons, hoodPresets, LOST } from './data.js';
 // Namespace import: if GitHub Pages serves a cached data.js from before quick lists, this degrades instead of blanking the page
 import * as dataNs from './data.js';
@@ -90,7 +90,7 @@ export function renderHome() {
     // companions (Neighborhoods, Lost Louisville, …) live inside their parent's page only
     const companions = Object.keys(COMPANIONS).flatMap(companionsOf);
     const lists = [
-        ...orderedKeys.filter(k => !featured.includes(k) && k !== ANNUAL_EVENTS && !companions.includes(k)).map(k => ({ name: k, html: (i) => card(k, i) })),
+        ...orderedKeys.filter(k => !featured.includes(k) && k !== ANNUAL_EVENTS && !companions.includes(k) && !HIDDEN_LISTS.has(k)).map(k => ({ name: k, html: (i) => card(k, i) })),
         ...Object.keys(PRESETS).filter(id => PRESETS[id].grid).map(id => ({ name: PRESETS[id].title, html: (i) => presetCard(id, i) })),
     ].sort((a, b) => a.name.localeCompare(b.name));
 
@@ -118,7 +118,7 @@ export function renderHome() {
                 <div class="month-row">
                     <div class="month-label"><small>HAPPENING IN</small><strong>${MONTHS[m]}</strong></div>
                     <div class="month-items">
-                        ${events.length ? events.map(e => { const d = e.rule && nextRuleDate(e.rule); const soon = d && d - Date.now() < 70 * 864e5; return `<a href="${evHref(e)}">${esc(e.name)}${soon ? `<small class="md">${esc(shortDate(d))}</small>` : ''}</a>`; }).join('') : '<span class="month-none">Nothing on the calendar yet.</span>'}
+                        ${events.length ? events.map(e => { const d = e.rule && nextRuleDate(e.rule); const soon = d && d - Date.now() < 70 * 864e5; return `<a href="${e.link ? esc(e.link) : evHref(e)}"${e.link ? ' target="_blank" rel="noopener" class="ext"' : ''}>${esc(e.name)}${e.link ? ' ↗' : ''}${soon ? `<small class="md">${esc(shortDate(d))}</small>` : ''}</a>`; }).join('') : '<span class="month-none">Nothing on the calendar yet.</span>'}
                     </div>
                 </div>`).join('')}
             </div>
@@ -224,16 +224,19 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
 
     const n = countOf(key);
     const been = beenCount(key, data.items);
-    const i = orderedKeys.indexOf(key);
-    const prev = orderedKeys[(i - 1 + orderedKeys.length) % orderedKeys.length];
-    const next = orderedKeys[(i + 1) % orderedKeys.length];
+    const navKeys = orderedKeys.filter(k => !HIDDEN_LISTS.has(k) || k === key);
+    const i = navKeys.indexOf(key);
+    const prev = navKeys[(i - 1 + navKeys.length) % navKeys.length];
+    const next = navKeys[(i + 1) % navKeys.length];
 
     let body = '';
     if (data.type === 'ranked') body = renderRanked(key, data);
     else if (data.type === 'alpha') body = renderAlpha(key, data);
     else if (data.type === 'events') body = renderEvents(key, data);
     else if (key === 'Louisville History Timeline') body = renderTimeline(key, data);
+    else if (key === LOST) body = renderSplit(key, data);
     else body = renderSections(key, data, key === 'Neighborhoods' ? 'hood-grid' : '');
+    if (data.callout) body = calloutHTML(data.callout) + body;
     if (key === 'Neighborhoods') body = hoodChips() + body;
     const subs = companionsOf(key);
     const parent = Object.keys(COMPANIONS).find(k => companionsOf(k).includes(key));
@@ -394,6 +397,32 @@ function renderSections(key, data, extraGridClass) {
         html += entryHTML(key, item, idx, { i: i++ });
     });
     return html + '</ul>';
+}
+
+// Two lists side by side, one per section (Lost Louisville: the greats | the recent losses)
+function renderSplit(key, data) {
+    const groups = [];
+    data.items.forEach((item, idx) => {
+        if (item.header) { groups.push({ header: item.header, rows: [] }); return; }
+        if (!item.name) return;
+        if (!groups.length) groups.push({ header: '', rows: [] });
+        groups[groups.length - 1].rows.push({ item, idx });
+    });
+    let i = 0;
+    return `<div class="split-lists">${groups.filter(g => g.rows.length).map(g => `
+        <section class="split-col">
+            ${g.header ? `<h3 class="split-title">${esc(g.header)} <small>${g.rows.length}</small></h3>` : ''}
+            <ul class="entries">${g.rows.map(r => entryHTML(key, r.item, r.idx, { i: i++ })).join('')}</ul>
+        </section>`).join('')}</div>`;
+}
+
+// A big link at the top of a list (the Fish Frynder on Church Picnics & Fish Fries)
+function calloutHTML(c) {
+    return `<a class="list-callout" href="${esc(c.url)}" target="_blank" rel="noopener">
+        <span class="lc-emoji" aria-hidden="true">${esc(c.emoji || '👉')}</span>
+        <span class="lc-text"><b>${esc(c.title)}</b><small>${esc(c.text || '')}</small></span>
+        <span class="lc-go">${esc(c.label || 'Open')} ↗</span>
+    </a>`;
 }
 
 function renderAlpha(key, data) {

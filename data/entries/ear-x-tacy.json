@@ -1,7 +1,9 @@
 {
   "name": "ear X-tacy",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "All-Time Greats"
+  },
   "year": "1985–2011",
   "note": "The Bardstown Road record store that defined Louisville music for 25 years. Its sign now hangs in the Frazier History Museum."
 }

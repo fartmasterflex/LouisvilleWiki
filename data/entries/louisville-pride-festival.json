@@ -4,5 +4,7 @@
   "sections": {},
   "month": "Sept",
   "monthIndex": 9,
-  "when": "A Saturday in September, on Bardstown Rd in the Highlands."
+  "when": "The second Saturday in September, on Bardstown Rd in the Highlands.",
+  "url": "https://louprideky.org/",
+  "rule": "nth-sat:9:2"
 }

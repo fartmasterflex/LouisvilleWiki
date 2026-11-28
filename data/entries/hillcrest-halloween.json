@@ -1,0 +1,10 @@
+{
+  "name": "Hillcrest Avenue Halloween",
+  "tags": ["notable-annual-events", "free"],
+  "sections": {},
+  "month": "October",
+  "monthIndex": 10,
+  "when": "All of October, and packed on Halloween night. Nearly every house on Hillcrest Ave in Crescent Hill goes all out.",
+  "url": "https://www.hillcresthalloween.kendrickcoleman.com/",
+  "rule": "date:10:31"
+}

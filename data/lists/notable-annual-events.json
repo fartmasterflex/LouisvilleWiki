@@ -5,9 +5,9 @@
     "#ff4c3b",
     "#5ec8e5"
   ],
-  "description": "Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year's day; for the rest, check the organizer.",
+  "description": "Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year's day; the rest show the month, with a link to the organizer for exact dates.",
   "type": "events",
   "sort": "name",
-  "updated": "2026-11-16",
+  "updated": "2026-11-28",
   "sections": []
 }

@@ -3,7 +3,7 @@
 // No 3D, no maps, no emoji, no cards. Lists become bulleted lists, the
 // Dining Directory becomes one sortable table. The choice is remembered.
 import { wikiData, PRESETS, presetSections, presetCount, orderedKeys, realItems, slugOf, keyOfSlug,
-    ANNUAL_EVENTS, COMPANIONS, PINNED, MONTHS, eventsInMonth, hoodPresets, prettyDate, featuresOf } from './data.js';
+    ANNUAL_EVENTS, COMPANIONS, HIDDEN_LISTS, PINNED, MONTHS, eventsInMonth, hoodPresets, prettyDate, featuresOf } from './data.js';
 import { escapeHtml, slugify, store } from './utils.js';
 import { href } from './router.js';
 
@@ -60,7 +60,7 @@ function toc(heads) {
 
 export function wikiHome() {
     const m = new Date().getMonth() + 1;
-    const lists = orderedKeys.filter(k => !Object.values(COMPANIONS).flat().includes(k));
+    const lists = orderedKeys.filter(k => !Object.values(COMPANIONS).flat().includes(k) && !HIDDEN_LISTS.has(k));
     const gathered = Object.keys(PRESETS).filter(id => PRESETS[id].grid);
     const hoods = hoodPresets(3);
     const months = [m, m % 12 + 1].map(n => ({ n, ev: eventsInMonth(n) }));
@@ -82,7 +82,7 @@ export function wikiHome() {
         <h2 id="neighborhoods">Neighborhoods</h2>
         <ul class="wk-cols">${hoods.map(id => `<li><a href="${hoodHref(id)}">${esc(PRESETS[id].hood)}</a> <span class="wk-meta">(${presetCount(id)})</span></li>`).join('')}</ul>
         <h2 id="calendar">This month and next</h2>
-        ${months.map(({ n, ev }) => `<h3>${MONTHS[n]}</h3>${ev.length ? `<ul class="wk-list">${ev.map(e => `<li><a href="${href.list(slugOf(ANNUAL_EVENTS), e.id)}">${esc(e.name)}</a>${e.note ? ` &ndash; ${esc(e.note)}` : ''}</li>`).join('')}</ul>` : '<p>Nothing on the calendar.</p>'}`).join('')}
+        ${months.map(({ n, ev }) => `<h3>${MONTHS[n]}</h3>${ev.length ? `<ul class="wk-list">${ev.map(e => `<li><a href="${e.link ? esc(e.link) : href.list(slugOf(ANNUAL_EVENTS), e.id)}"${e.link ? ' target="_blank" rel="noopener"' : ''}>${esc(e.name)}</a>${e.note ? ` &ndash; ${esc(e.note)}` : ''}</li>`).join('')}</ul>` : '<p>Nothing on the calendar.</p>'}`).join('')}
         <p class="wk-more"><a href="${href.list(slugOf(ANNUAL_EVENTS))}">Full year of annual events</a></p>
     </article>`;
 }
@@ -102,6 +102,7 @@ export function wikiList(key, entryId) {
         <h1>${esc(key)}</h1>
         <p class="wk-lede">${key === 'Dining Directory' ? 'Every restaurant on the wiki. Click a column heading to sort. Names go to a Google search; [site] goes to their own page.' : esc(data.description || '')}</p>
         <p class="wk-meta">${realItems(key).length} entries${data.updated ? ` &middot; updated ${esc(prettyDate(data.updated))}` : ''}</p>
+        ${data.callout ? `<p class="wk-lede"><b><a href="${esc(data.callout.url)}" target="_blank" rel="noopener">${esc(data.callout.title)}</a></b> &ndash; ${esc(data.callout.text || '')}</p>` : ''}
         ${toc(heads)}
         ${body}
         ${comps.map(c => `<h2>${esc(c)}</h2><p class="wk-lede">${esc(wikiData[c].description || '')}</p>${itemsBlock(c, wikiData[c].items)}`).join('')}

@@ -1,0 +1,17 @@
+{
+  "title": "Made in Louisville",
+  "emoji": "🎁",
+  "colors": [
+    "#e5484d",
+    "#f5b342"
+  ],
+  "description": "Things made here, by people from here. Candy, sauces, pottery and goods that make the best gifts and the best souvenirs.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-11-28",
+  "sections": [
+    "Sweets & Snacks",
+    "Pantry & Sauces",
+    "Pottery, Goods & Gifts"
+  ]
+}

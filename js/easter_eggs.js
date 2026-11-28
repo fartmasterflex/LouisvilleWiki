@@ -559,6 +559,25 @@ function domRace(stage, cb) {
 }
 
 // -----------------------------------------------
+// EATS & LINGO, behind the cardinal
+// -----------------------------------------------
+async function openLingo() {
+    const { wikiData } = await import('./data.js');
+    const data = wikiData['Eats & Lingo'];
+    const box = document.getElementById('lingoBody');
+    if (!data || !box) return;
+    let html = '', open = false;
+    for (const item of data.items) {
+        if (item.header) { if (open) html += '</ul>'; html += `<h3 class="lingo-head">${escapeHtml(item.header)}</h3><ul class="gems-list">`; open = true; continue; }
+        if (!item.name) continue;
+        if (!open) { html += '<ul class="gems-list">'; open = true; }
+        html += `<li class="gem"><div class="gem-head"><div><div class="gem-name">${escapeHtml(item.name)}</div></div></div><p class="gem-note">${escapeHtml(item.note || '')}</p></li>`;
+    }
+    box.innerHTML = html + (open ? '</ul>' : '');
+    openModal('lingoModal');
+}
+
+// -----------------------------------------------
 // IDLE CARDINAL (sit still 60s)
 // -----------------------------------------------
 let idleTimer = null;
@@ -583,6 +602,7 @@ function spawnCardinal() {
     el.addEventListener('pointerdown', () => {
         sfx.chirp();
         if (unlock('cardinal')) toast('The northern cardinal: Kentucky’s state bird, and our favorite team color.', { kicker: 'BIRD WATCHING', emoji: '🐦' });
+        openLingo();
         hop.pause();
         el.animate([{ transform: getComputedStyle(el).transform, opacity: 1 }, { transform: `translate(${innerWidth * .6}px, -${innerHeight}px) scaleX(-1) rotate(-20deg)`, opacity: 0 }], { duration: 1400, fill: 'forwards' });
         setTimeout(() => el.remove(), 1400);

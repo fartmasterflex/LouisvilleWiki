@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <base href="../../">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Coffee, soul food, bourbon, books, radio and history, all from Black-owned businesses and Black-led institutions around town. 9 entries.">
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#141414">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="canonical" href="https://fartmasterflex.github.io/LouisvilleWiki/list/black-owned/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Louisville Wiki">
+    <meta property="og:title" content="Black-Owned Louisville · The Louisville Wiki">
+    <meta property="og:description" content="Coffee, soul food, bourbon, books, radio and history, all from Black-owned businesses and Black-led institutions around town. 9 entries.">
+    <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/black-owned/">
+    <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
+    <title>Black-Owned Louisville · The Louisville Wiki</title>
+
+    <!-- Theme before paint (avoids a light flash for dark-mode folks) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('wikiTheme');
+                if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
+            } catch (e) { }
+        })();
+    </script>
+
+    <!-- Fonts: self-hosted (vendor/fonts) -->
+    <link rel="preload" href="vendor/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="vendor/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+
+    <!-- three.js, self-hosted. Loaded lazily after the page is up (js/three/core.js); the site works without it -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "./vendor/three/three.module.min.js",
+            "three/addons/": "./vendor/three/addons/"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Black-Owned Louisville · The Louisville Wiki","description":"Coffee, soul food, bourbon, books, radio and history, all from Black-owned businesses and Black-led institutions around town. 9 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/black-owned/","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"name":"Chicken King"},{"@type":"ListItem","position":2,"name":"Shirley Mae's Cafe"},{"@type":"ListItem","position":3,"name":"Sweet Peaches"},{"@type":"ListItem","position":4,"name":"Brough Brothers Distillery"},{"@type":"ListItem","position":5,"name":"Blak Koffee"},{"@type":"ListItem","position":6,"name":"Louisville Defender"},{"@type":"ListItem","position":7,"name":"WLOU 1350 AM / 104.7 FM"},{"@type":"ListItem","position":8,"name":"Roots 101 African American Museum"},{"@type":"ListItem","position":9,"name":"Kentucky Center for African American Heritage"}]}</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#content-area">Skip to the wiki</a>
+
+    <!-- HERO: live 3D city + title -->
+    <header id="hero" class="hero">
+        <canvas id="heroCanvas" aria-label="An interactive 3D Louisville skyline"></canvas>
+        <div class="hero-fallback" aria-hidden="true"></div>
+
+        <div class="hero-overlay">
+            <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
+                    <span class="t-lou">Louisville</span>
+                    <span class="t-wiki">Wiki</span>
+                </a>
+            </h1>
+        </div>
+
+        <div class="hero-controls">
+            <button type="button" id="neon-switch" title="flip it" aria-label="Neon sign switch" aria-pressed="false">
+                <span id="neon-switch-lever"></span>
+                <span id="neon-switch-dot"></span>
+            </button>
+            <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
+        </div>
+
+        <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
+        <div class="hero-keys" role="group" aria-label="Things to click in the skyline">
+            <span class="hk-label">The skyline is clickable. Keyboard shortcuts:</span>
+            <button type="button" data-hero="bridge">Bridge lights</button>
+            <button type="button" data-hero="belle">Toot the Belle</button>
+            <button type="button" data-hero="billboard">Next billboard</button>
+            <button type="button" data-hero="bat">Swing the bat</button>
+            <button type="button" data-hero="horse">The horse</button>
+            <button type="button" data-hero="fleur">Spin the fleur-de-lis</button>
+            <button type="button" data-hero="island">The island</button>
+            <button type="button" data-hero="night">Sun / moon</button>
+        </div>
+    </header>
+
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
+
+    <div id="app">
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Black-Owned Louisville</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Black-Owned Louisville</h1><div class="cat-sub"><span class="stamp ink">9 entries</span></div></header><p class="cat-desc">Coffee, soul food, bourbon, books, radio and history, all from Black-owned businesses and Black-led institutions around town.</p><h3 class="group-title"><a href="list/dining-directory/">🍽️ Dining Directory</a></h3><ul class="entries"><li><a href="list/dining-directory/#chicken-king"><b>Chicken King</b></a> · Get the Spicy Chicken (Gold Sauce) <small>Downtown</small></li><li><a href="list/dining-directory/#shirley-maes-cafe"><b>Shirley Mae&#39;s Cafe</b></a> · Get the Soul Food (Ribs &amp; Wings) <small>Smoketown</small></li><li><a href="list/dining-directory/#sweet-peaches"><b>Sweet Peaches</b></a> · Get the Soul food on W Muhammad Ali Blvd <small>West End</small></li></ul><h3 class="group-title"><a href="list/breweries-and-distilleries/">🥃 Breweries &amp; Distilleries</a></h3><ul class="entries"><li><a href="list/breweries-and-distilleries/#brough-brothers-distillery"><b>Brough Brothers Distillery</b></a> · Kentucky&#39;s first Black-owned distillery, founded by three brothers.</li></ul><h3 class="group-title"><a href="list/coffee/">☕ Coffee</a></h3><ul class="entries"><li><a href="list/coffee/#blak-koffee"><b>Blak Koffee</b></a> · Russell (MOLO Village, 1219 W Jefferson) and Parkland (Goodwill Opportunity Campus).</li></ul><h3 class="group-title"><a href="list/louisville-media/">📰 Louisville Media</a></h3><ul class="entries"><li><a href="list/louisville-media/#louisville-defender"><b>Louisville Defender</b></a> · Historic Black weekly, founded in 1933.</li><li><a href="list/louisville-media/#wlou-1350-am-104-7-fm"><b>WLOU 1350 AM / 104.7 FM</b></a> · Historic R&amp;B and Soul station, serving the Black community since 1951.</li></ul><h3 class="group-title"><a href="list/museums-and-galleries/">🖼️ Museums &amp; Galleries</a></h3><ul class="entries"><li><a href="list/museums-and-galleries/#roots-101-african-american-museum"><b>Roots 101 African American Museum</b></a> · Dedicated to telling the story of the African American journey from Africa to Kentucky.</li><li><a href="list/museums-and-galleries/#kentucky-center-for-african-american-heritage"><b>Kentucky Center for African American Heritage</b></a> · Russell (1701 W Muhammad Ali Blvd).</li></ul></div></main>
+    </div>
+
+    <footer class="site-footer">
+        <svg class="river" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true">
+            <path class="river-1" d="M0 30 Q 75 10 150 30 T 300 30 T 450 30 T 600 30 T 750 30 T 900 30 T 1050 30 T 1200 30 T 1350 30 V60 H0Z" />
+            <path class="river-2" d="M0 38 Q 75 22 150 38 T 300 38 T 450 38 T 600 38 T 750 38 T 900 38 T 1050 38 T 1200 38 T 1350 38 V60 H0Z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-row">
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
+                <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
+            </div>
+            <div class="footer-row small">
+                <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
+                <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
+                <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
+            </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
+        </div>
+    </footer>
+
+    <!-- ============ MODALS ============ -->
+
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
+
+    <!-- Bracket Selector -->
+    <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="selector-header">
+                <h2 id="selectorTitle" class="modal-title">🏆 Bracket Maker</h2>
+                <p class="modal-sub">Pick a category, choose your Sweet 16, battle it out.</p>
+                <select id="bracketCategoryDropdown" class="dropdown-tool"></select>
+                <div class="selector-tools">
+                    <input type="search" id="selectorFilter" class="text-input" placeholder="filter…" autocomplete="off">
+                    <button type="button" class="btn-map" id="randomSixteenBtn">🎲 random 16</button>
+                    <button type="button" class="btn-map" id="clearSixteenBtn">clear</button>
+                </div>
+                <div id="selectorCounter" class="selector-counter">0/16</div>
+            </div>
+            <div id="selectorList" class="selector-list"></div>
+            <div id="makeBracketArea" class="make-bracket" hidden>
+                <button type="button" class="btn-tool" id="generateBracketBtn">Generate Bracket! →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bracket View -->
+    <div id="bracketModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bracketTitleDisplay" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box large bracket-box">
+            <button type="button" class="modal-close light" data-close aria-label="Close">×</button>
+            <div id="bracketCaptureArea" class="bracket-capture-area">
+                <h2 id="bracketTitleDisplay" class="bracket-title">SWEET 16</h2>
+                <div id="bracketView" class="bracket-container"></div>
+                <div class="bracket-foot">generated by The Louisville Wiki ⚜</div>
+            </div>
+            <div id="shareControls" class="share-controls" hidden>
+                <button type="button" class="btn-tool" id="downloadBracketBtn">Save Bracket Image</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
+            </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
+        </div>
+    </div>
+
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
+
+    <!-- What high school did you go to? (egg) -->
+    <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box hs-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="hsTitle" class="modal-title">What high school did you go to?</h2>
+            <select id="hsSelect" class="dropdown-tool" aria-labelledby="hsTitle"></select>
+        </div>
+    </div>
+    <div id="dorkModal" class="modal" role="dialog" aria-modal="true" aria-label="dork" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box dork-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <p class="dork-word">dork.</p>
+        </div>
+    </div>
+
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
+
+    <!-- Bingo -->
+    <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box bingo-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="bingoTitle" class="modal-title">🃏 Weird Louisville Bingo</h2>
+            <div class="bingo-letters" aria-hidden="true"><span>B</span><span>I</span><span>N</span><span>G</span><span>O</span></div>
+            <div id="bingoBoard" class="bingo-grid"></div>
+            <div class="bingo-custom">
+                <label for="customBingoInput" class="field-label">Add a custom square:</label>
+                <div class="bingo-input-area">
+                    <input type="text" id="customBingoInput" class="text-input" placeholder="e.g. See the Pope Lick Monster" maxlength="40">
+                    <button type="button" class="btn-tool slim" id="addBingoBtn">Add</button>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="reshuffleBingoBtn">Reshuffle Board</button>
+                <button type="button" class="btn-map" id="clearBingoBtn">Clear Custom</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Hidden Gems -->
+    <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU BEAT CINCINNATI · HERE'S YOUR PRIZE</div>
+            <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
+            <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
+            <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
+        </div>
+    </div>
+
+    <!-- The Vault (secrets) -->
+    <div id="stickerBookModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="stickerTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide scroll-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="stickerTitle" class="modal-title">🗝️ The Vault</h2>
+            <p class="modal-sub" id="stickerSub">There's more on this site than meets the eye.</p>
+            <div class="sticker-meter"><div class="sticker-meter-fill" id="stickerMeter"></div></div>
+            <div id="stickerGrid" class="sticker-grid"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-map" id="resetSecretsBtn">reset my secrets</button>
+            </div>
+            <p id="vaultWhisper" class="vault-whisper"></p>
+        </div>
+    </div>
+
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Boat race (3D, with a DOM fallback) -->
+    <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide race-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="raceTitle" class="modal-title">The Great Steamboat Race</h2>
+            <p class="modal-sub" id="raceInstructions">MASH SPACE TO BEAT CINCINNATI!</p>
+            <div id="raceStage" class="race-stage"></div>
+            <div id="raceStatus" class="race-status">READY… SET…</div>
+            <button type="button" id="rowButton" class="btn-tool row-btn">🚢 ROW! ROW! ROW! 🚢</button>
+        </div>
+    </div>
+
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
+</body>
+
+</html>

@@ -5,9 +5,12 @@
     "#765ba7",
     "#82d8d5"
   ],
-  "description": "Gone but not forgotten. A memorial wall for the places we still give directions by.",
+  "description": "Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.",
   "type": "custom",
   "sort": "name",
-  "updated": "2026-10-31",
-  "sections": []
+  "updated": "2026-11-28",
+  "sections": [
+    "All-Time Greats",
+    "Recently Closed (Last 5 Years)"
+  ]
 }

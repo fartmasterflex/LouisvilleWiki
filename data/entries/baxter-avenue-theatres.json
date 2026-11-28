@@ -1,7 +1,9 @@
 {
   "name": "Baxter Avenue Theatres",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "Recently Closed (Last 5 Years)"
+  },
   "year": "1996–2025",
   "note": "The Highlands' indie and midnight-movie house. It closed Dec. 31, 2025."
 }

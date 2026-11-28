@@ -1,7 +1,9 @@
 {
   "name": "Casa Grisanti",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "All-Time Greats"
+  },
   "year": "until 1991",
   "note": "The Grisanti family's white-tablecloth Italian room. Its alumni went on to run Vincenzo's, Corbett's and the English Grill, and Ditto's and Stevens & Stevens grew out of the same group."
 }

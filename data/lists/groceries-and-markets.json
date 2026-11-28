@@ -8,9 +8,10 @@
   "description": "Local provisions, international grocers and farmers markets. Shop local whenever you can.",
   "type": "custom",
   "sort": "name",
-  "updated": "2026-10-31",
+  "updated": "2026-11-28",
   "sections": [
     "Grocers & Specialty Markets",
+    "Market & Food Halls",
     "Farmers Markets: Saturday Staples",
     "Farmers Markets: Weeknights & Sundays"
   ]

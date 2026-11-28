@@ -10,5 +10,8 @@
   "url": "https://www.facebook.com/OlliesTrolleyLouisville",
   "year": "1973",
   "coords": [38.23887, -85.75811],
-  "coordsSource": "OSM: Ollie's Trolley, 978, South 3rd Street, Louisville, Kentucky, 40203"
+  "coordsSource": "OSM: Ollie's Trolley, 978, South 3rd Street, Louisville, Kentucky, 40203",
+  "notes": {
+    "oldest-restaurants": "Ollie's Trolley was a national burger chain in the 1970s. This walk-up trolley on S 3rd St is one of the very last ones left."
+  }
 }

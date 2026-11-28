@@ -1,9 +1,10 @@
 {
   "name": "Cellar Door Chocolates",
-  "tags": ["shops-and-digging"],
+  "tags": ["made-in-louisville"],
   "sections": {
-    "shops-and-digging": "Made Here"
+    "made-in-louisville": "Sweets & Snacks"
   },
   "coords": [38.25556, -85.72911],
-  "coordsSource": "same spot as Work the Metal"
+  "coordsSource": "same spot as Work the Metal",
+  "note": "Butchertown. Small-batch truffles, bourbon flavors included."
 }

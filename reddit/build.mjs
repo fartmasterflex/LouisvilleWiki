@@ -112,7 +112,7 @@ ${order.filter(k => !PINNED.includes(k)).map(k => `* ${emojiOf(k)} [${k}](${link
 **Need it fast**
 
 * 🌙 [Bars & Late Night](${link('Bars & Late Night')}): what's open after 2 AM
-* 🗣️ [Eats & Lingo](${link('Eats & Lingo')}): Hot Browns, Modjeskas, "the Watterson"
+* 🎁 [Made in Louisville](${link('Made in Louisville')}): gifts made here, from Modjeskas to Derby-Pie
 * 📅 [Annual Events](${link(ANNUAL_EVENTS)}): what's on this month
 
 *Spot something closed or wrong? Post it and it gets fixed.*
