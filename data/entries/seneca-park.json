@@ -1,11 +1,10 @@
 {
   "name": "Seneca Park",
-  "tags": ["active-louisville", "parks", "free", "open-mondays"],
+  "tags": ["active-louisville", "parks", "free"],
   "sections": {
     "active-louisville": "Ball Golf Courses",
     "parks": "Olmsted Parks"
   },
   "coords": [38.24074, -85.67457],
-  "coordsSource": "OSM: Seneca Park, Cherokee Garden, Metro Council District 9, Louisville, Kentucky",
-  "note": "The Olmsted park with a public golf course, ball fields and a long loop for walking or biking."
+  "coordsSource": "OSM: Seneca Park, Cherokee Garden, Metro Council District 9, Louisville, Kentucky"
 }

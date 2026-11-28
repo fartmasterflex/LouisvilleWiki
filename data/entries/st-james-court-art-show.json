@@ -5,5 +5,6 @@
   "month": "October",
   "monthIndex": 10,
   "when": "The first full weekend of October, in Old Louisville.",
-  "rule": "first-fri:10"
+  "rule": "first-fri:10",
+  "url": "https://stjamescourtartshow.com/"
 }

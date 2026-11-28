@@ -1,12 +1,14 @@
 {
   "name": "Cherokee Park",
-  "tags": ["active-louisville", "parks", "free", "kids", "cheap-date", "open-mondays", "moving-to-louisville"],
+  "tags": ["active-louisville", "parks", "free"],
   "sections": {
-    "active-louisville": "Ball Golf Courses",
-    "parks": "Olmsted Parks",
-    "moving-to-louisville": "Your First Weekend"
+    "active-louisville": ["Parks & Trails", "Ball Golf Courses"],
+    "parks": "Olmsted Parks"
   },
   "note": "Olmsted's masterpiece. The 2.4-mile scenic loop is mandatory.",
   "coords": [38.23746, -85.69698],
-  "coordsSource": "OSM: Cherokee Park, Cherokee Garden, Metro Council District 9, Louisville, Kentucky, United State"
+  "coordsSource": "OSM: Cherokee Park, Cherokee Garden, Metro Council District 9, Louisville, Kentucky, United State",
+  "notes": {
+    "active-louisville": "The 2.4-mile Scenic Loop is the city's favorite run and ride (one lane is set aside for people on foot and bikes), and Cherokee Golf Course is a hilly 9-hole public course inside the park."
+  }
 }

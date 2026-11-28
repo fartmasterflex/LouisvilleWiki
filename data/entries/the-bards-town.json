@@ -1,10 +1,9 @@
 {
   "name": "The Bard's Town",
-  "tags": ["music-stage-and-screen", "indoor"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
     "music-stage-and-screen": "The Stage: Theatre, Dance, Opera & Comedy"
   },
   "coords": [38.22832, -85.70075],
-  "coordsSource": "addr: 1801 BARDSTOWN RD, LOUISVILLE, KY, 40205",
-  "note": "Bardstown Road bar with a small theater upstairs: plays, comedy and cabaret."
+  "coordsSource": "addr: 1801 BARDSTOWN RD, LOUISVILLE, KY, 40205"
 }

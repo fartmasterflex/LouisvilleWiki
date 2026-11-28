@@ -1,8 +1,8 @@
 {
   "name": "Rabbit Hole Distillery",
-  "tags": ["breweries-and-distilleries", "bourbon"],
+  "tags": ["breweries-and-distilleries"],
   "sections": {
-    "breweries-and-distilleries": "Craft Distilleries"
+    "breweries-and-distilleries": "Distilleries: The Big Houses"
   },
   "note": "NuLu. Stunning architecture, open-concept rickhouse. The Cavehill bourbon is exceptional.",
   "coords": [38.25204, -85.74002],

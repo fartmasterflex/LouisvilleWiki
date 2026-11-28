@@ -5,5 +5,6 @@
   "month": "June",
   "monthIndex": 6,
   "when": "The third Saturday in June. The parade runs through NuLu to Waterfront Park's Great Lawn.",
-  "rule": "nth-sat:6:3"
+  "rule": "nth-sat:6:3",
+  "url": "https://kypride.com/festival/"
 }

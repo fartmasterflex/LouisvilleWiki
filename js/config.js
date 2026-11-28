@@ -27,6 +27,6 @@ export const SUBMIT = {
             page: '',      // Page it came from (short answer)
         },
     },
-    email: '',
+    email: 'thefartmasterflex@gmail.com',
     discussions: 'https://github.com/FartmasterFlex/LouisvilleWiki/discussions',
 };

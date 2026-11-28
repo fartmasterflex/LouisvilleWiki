@@ -1,11 +1,14 @@
 {
   "name": "Mag Bar",
-  "tags": ["music-stage-and-screen", "bars-and-late-night", "late", "indoor"],
+  "tags": ["music-stage-and-screen", "bars-and-late-night", "late"],
   "sections": {
     "music-stage-and-screen": "Music Venues",
     "bars-and-late-night": "4 AM Bars (Some or All Nights)"
   },
   "note": "Old Louisville. Cheap beer, punk rock, malört, and a 4 AM last call every night.",
   "coords": [38.22886, -85.75817],
-  "coordsSource": "OSM: Mag Bar, 1398, South 2nd Street, Louisville, Kentucky, 40208"
+  "coordsSource": "OSM: Mag Bar, 1398, South 2nd Street, Louisville, Kentucky, 40208",
+  "notes": {
+    "music-stage-and-screen": "Old Louisville. A small punk and garage room with shows and DJ nights most weeks."
+  }
 }

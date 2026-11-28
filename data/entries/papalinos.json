@@ -1,0 +1,14 @@
+{
+  "name": "Papalino's",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Germantown / Schnitzelburg",
+  "cuisine": "Pizza",
+  "dish": "New York-Style Slices",
+  "dishCategory": "Pizza",
+  "price": "$",
+  "url": "https://papalinospizzaky.com/",
+  "coords": [38.2118, -85.7378],
+  "coordsSource": "approx: 1022 Clarks Ln",
+  "note": "The New York slice shop is back after 11 years, now on Clarks Lane."
+}

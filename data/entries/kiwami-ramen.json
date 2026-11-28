@@ -1,0 +1,14 @@
+{
+  "name": "Kiwami Ramen",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Highlands",
+  "cuisine": "Asian",
+  "dish": "Tonkotsu Ramen & Gyoza",
+  "dishCategory": "Noodles, Pho & Ramen",
+  "price": "$$",
+  "url": "",
+  "coords": [38.2287, -85.7078],
+  "coordsSource": "approx: 1700 Bardstown Rd",
+  "note": "In the old Wild Ginger space on Bardstown Rd."
+}

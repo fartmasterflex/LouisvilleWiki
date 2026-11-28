@@ -1,10 +1,9 @@
 {
   "name": "Idlewild Butterfly Farm",
-  "tags": ["attractions-and-outings", "kids"],
+  "tags": ["attractions-and-outings"],
   "sections": {
     "attractions-and-outings": "Entertainment & Oddities"
   },
   "coords": [38.23516, -85.7397],
-  "coordsSource": "addr: 1100 LOGAN ST, LOUISVILLE, KY, 40204",
-  "note": "A butterfly farm in the middle of the city. Walk among them in season."
+  "coordsSource": "addr: 1100 LOGAN ST, LOUISVILLE, KY, 40204"
 }

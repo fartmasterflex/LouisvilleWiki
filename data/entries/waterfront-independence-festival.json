@@ -1,9 +1,10 @@
 {
-  "name": "Waterfront Independence Festival",
+  "name": "Fourth of July at Waterfront Park",
   "tags": ["notable-annual-events"],
   "sections": {},
   "month": "July",
   "monthIndex": 7,
   "when": "July 4 at Waterfront Park.",
-  "rule": "date:7:4"
+  "rule": "date:7:4",
+  "url": "https://ourwaterfront.org/"
 }

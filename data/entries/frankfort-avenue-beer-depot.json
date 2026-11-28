@@ -1,13 +1,22 @@
 {
   "name": "Frankfort Avenue Beer Depot",
-  "tags": ["dining-directory", "patio"],
-  "sections": {},
+  "tags": ["dining-directory", "patio", "bars-and-late-night"],
+  "sections": {
+    "bars-and-late-night": "Bars"
+  },
+  "coords": [38.25428, -85.67549],
+  "coordsSource": "addr: 3204 Frankfort Ave, Louisville, KY 40206",
+  "note": "Crescent Hill bar with barbecue and a patio.",
   "area": "Crescent Hill",
   "cuisine": "Barbecue",
   "dish": "BBQ & Patio",
   "dishCategory": "BBQ & Smoked",
   "price": "$",
-  "url": "",
-  "coords": [38.25428, -85.67549],
-  "coordsSource": "addr: 3204 Frankfort Ave, Louisville, KY 40206"
+  "aka": {
+    "bars-and-late-night": "Frankfort Ave Beer Depot"
+  },
+  "notes": {
+    "bars-and-late-night": "Beer store and bar in one: a long cooler wall and taps to try before you buy.",
+    "dining-directory": ""
+  }
 }

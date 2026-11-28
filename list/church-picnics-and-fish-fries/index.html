@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,7 +49,7 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-26a">
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Church Picnics & Fish Fries · The Louisville Wiki","description":"Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first. 26 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/church-picnics-and-fish-fries/","numberOfItems":26,"itemListElement":[{"@type":"ListItem","position":1,"name":"Ascension Picnic"},{"@type":"ListItem","position":2,"name":"Good Shepherd Picnic"},{"@type":"ListItem","position":3,"name":"Holy Family Picnic"},{"@type":"ListItem","position":4,"name":"Holy Trinity Picnic"},{"@type":"ListItem","position":5,"name":"Most Blessed Sacrament Picnic"},{"@type":"ListItem","position":6,"name":"Our Lady of Mount Carmel Picnic"},{"@type":"ListItem","position":7,"name":"St. Agnes Picnic"},{"@type":"ListItem","position":8,"name":"St. Albert the Great Picnic"},{"@type":"ListItem","position":9,"name":"St. Bernard Picnic"},{"@type":"ListItem","position":10,"name":"St. Edward Picnic"},{"@type":"ListItem","position":11,"name":"St. Gabriel Picnic"},{"@type":"ListItem","position":12,"name":"St. Joe's Picnic"},{"@type":"ListItem","position":13,"name":"St. Lawrence Picnic"},{"@type":"ListItem","position":14,"name":"St. Martha Picnic"},{"@type":"ListItem","position":15,"name":"St. Paul Picnic"},{"@type":"ListItem","position":16,"name":"St. Peter the Apostle Picnic"},{"@type":"ListItem","position":17,"name":"St. Raphael Picnic"},{"@type":"ListItem","position":18,"name":"St. Rita Picnic"},{"@type":"ListItem","position":19,"name":"Ascension Fish Fry"},{"@type":"ListItem","position":20,"name":"Holy Family Fish Fry"},{"@type":"ListItem","position":21,"name":"LPM's Fish Frynder"},{"@type":"ListItem","position":22,"name":"St. Agnes Fish Fry"},{"@type":"ListItem","position":23,"name":"St. Albert the Great Fish Fry"},{"@type":"ListItem","position":24,"name":"St. Athanasius Fish Fry"},{"@type":"ListItem","position":25,"name":"St. Augustine Fish Fry"},{"@type":"ListItem","position":26,"name":"Suburban Social Club Fish Fry"}]}</script>
 </head>
 
@@ -62,7 +63,7 @@
 
         <div class="hero-overlay">
             <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
-                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
                     <span class="t-lou">Louisville</span>
                     <span class="t-wiki">Wiki</span>
                 </a>
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -91,19 +93,18 @@
         </div>
     </header>
 
-    <nav class="topnav" aria-label="Main">
-        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
-        <a href="list/dining-directory/" data-tab="dining">Dining</a>
-        <a href="lists/" data-tab="lists">Lists</a>
-        <a href="near/" data-tab="near">Near me</a>
-        <a href="decide/" data-tab="decide">Decide for me</a>
-        <a href="play/" data-tab="play">Play</a>
-        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
-    </nav>
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
-        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li aria-current="page">Church Picnics &amp; Fish Fries</li></ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">🐟 26 entries · updated Oct 31, 2026</p><h1 class="riso-title">Church Picnics &amp; Fish Fries</h1><p class="riso-desc">Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.</p></div></header><h2 class="group-title">Summer Picnics</h2><ul class="rows"><li><a href="list/church-picnics-and-fish-fries/#ascension-picnic"><b>Ascension Picnic</b></a> · Late May. <small>Lynnbrook Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#good-shepherd-picnic"><b>Good Shepherd Picnic</b></a> · Mid September. <small>Portland</small></li><li><a href="list/church-picnics-and-fish-fries/#holy-family-picnic"><b>Holy Family Picnic</b></a> · Late June. <small>Poplar Level Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#holy-trinity-picnic"><b>Holy Trinity Picnic</b></a> · Late July into August. <small>Cherrywood Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#most-blessed-sacrament-picnic"><b>Most Blessed Sacrament Picnic</b></a> · Early June. <small>Taylor Blvd</small></li><li><a href="list/church-picnics-and-fish-fries/#our-lady-of-mount-carmel-picnic"><b>Our Lady of Mount Carmel Picnic</b></a> · Mid June. <small>New Cut Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-agnes-picnic"><b>St. Agnes Picnic</b></a> · Mid July. <small>Newburg Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-albert-the-great-picnic"><b>St. Albert the Great Picnic</b></a> · Mid to late June. <small>Girard Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-bernard-picnic"><b>St. Bernard Picnic</b></a> · Early June. <small>Tangelo Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-edward-picnic"><b>St. Edward Picnic</b></a> · Early June. <small>Jeffersontown</small></li><li><a href="list/church-picnics-and-fish-fries/#st-gabriel-picnic"><b>St. Gabriel Picnic</b></a> · Mid July. <small>Bardstown Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-joes-picnic"><b>St. Joe&#39;s Picnic</b></a> · Next: Sat, Aug 14 · Friday evening and Saturday of the second weekend in August, on the lawn at St. Joseph Children&#39;s Home in Crescent Hill. <small>Frankfort Ave</small></li><li><a href="list/church-picnics-and-fish-fries/#st-lawrence-picnic"><b>St. Lawrence Picnic</b></a> · Mid June. <small>Lewiston Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-martha-picnic"><b>St. Martha Picnic</b></a> · Late June. <small>Klondike Ln</small></li><li><a href="list/church-picnics-and-fish-fries/#st-paul-picnic"><b>St. Paul Picnic</b></a> · Mid to late June. <small>Dixie Hwy</small></li><li><a href="list/church-picnics-and-fish-fries/#st-peter-the-apostle-picnic"><b>St. Peter the Apostle Picnic</b></a> · Early June. <small>Johnsontown Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-raphael-picnic"><b>St. Raphael Picnic</b></a> · Mid to late June. <small>Lancashire Ave</small></li><li><a href="list/church-picnics-and-fish-fries/#st-rita-picnic"><b>St. Rita Picnic</b></a> · The third Thursday through Saturday of July. <small>Preston Hwy</small></li></ul><h2 class="group-title">Lenten Fish Fries (Fridays, Late Feb to Easter)</h2><ul class="rows"><li><a href="list/church-picnics-and-fish-fries/#ascension-fish-fry"><b>Ascension Fish Fry</b></a> · Lenten Friday fish fry at Ascension parish. <small>Lynnbrook Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#holy-family-fish-fry"><b>Holy Family Fish Fry</b></a> · Lenten Friday fish fry at Holy Family parish. <small>Poplar Level Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#lpms-fish-frynder"><b>LPM&#39;s Fish Frynder</b></a> · Louisville Public Media&#39;s searchable map of 50+ fish fries, rebuilt every Lent.</li><li><a href="list/church-picnics-and-fish-fries/#st-agnes-fish-fry"><b>St. Agnes Fish Fry</b></a> · Lenten Friday fish fry at St. <small>Newburg Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-albert-the-great-fish-fry"><b>St. Albert the Great Fish Fry</b></a> · Lenten Friday fish fry at St. <small>Girard Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-athanasius-fish-fry"><b>St. Athanasius Fish Fry</b></a> · Lenten Friday fish fry at St. <small>Outer Loop</small></li><li><a href="list/church-picnics-and-fish-fries/#st-augustine-fish-fry"><b>St. Augustine Fish Fry</b></a> · Lenten Friday fish fry at St. <small>W Broadway</small></li><li><a href="list/church-picnics-and-fish-fries/#suburban-social-club-fish-fry"><b>Suburban Social Club Fish Fry</b></a> · Runs well beyond Lent. <small>Fern Creek</small></li></ul></div></main>
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Church Picnics &amp; Fish Fries</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Church Picnics &amp; Fish Fries</h1><div class="cat-sub"><span class="stamp ink">26 entries</span></div></header><p class="cat-desc">Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.</p><h3 class="group-title">Summer Picnics</h3><ul class="entries"><li><a href="list/church-picnics-and-fish-fries/#ascension-picnic"><b>Ascension Picnic</b></a> · Late May. <small>Lynnbrook Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#good-shepherd-picnic"><b>Good Shepherd Picnic</b></a> · Mid September. <small>Portland</small></li><li><a href="list/church-picnics-and-fish-fries/#holy-family-picnic"><b>Holy Family Picnic</b></a> · Late June. <small>Poplar Level Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#holy-trinity-picnic"><b>Holy Trinity Picnic</b></a> · Late July into August. <small>Cherrywood Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#most-blessed-sacrament-picnic"><b>Most Blessed Sacrament Picnic</b></a> · Early June. <small>Taylor Blvd</small></li><li><a href="list/church-picnics-and-fish-fries/#our-lady-of-mount-carmel-picnic"><b>Our Lady of Mount Carmel Picnic</b></a> · Mid June. <small>New Cut Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-agnes-picnic"><b>St. Agnes Picnic</b></a> · Mid July. <small>Newburg Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-albert-the-great-picnic"><b>St. Albert the Great Picnic</b></a> · Mid to late June. <small>Girard Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-bernard-picnic"><b>St. Bernard Picnic</b></a> · Early June. <small>Tangelo Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-edward-picnic"><b>St. Edward Picnic</b></a> · Early June. <small>Jeffersontown</small></li><li><a href="list/church-picnics-and-fish-fries/#st-gabriel-picnic"><b>St. Gabriel Picnic</b></a> · Mid July. <small>Bardstown Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-joes-picnic"><b>St. Joe&#39;s Picnic</b></a> · Next: Sat, Aug 14 · Friday evening and Saturday of the second weekend in August, on the lawn at St. Joseph Children&#39;s Home in Crescent Hill. <small>Frankfort Ave</small></li><li><a href="list/church-picnics-and-fish-fries/#st-lawrence-picnic"><b>St. Lawrence Picnic</b></a> · Mid June. <small>Lewiston Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-martha-picnic"><b>St. Martha Picnic</b></a> · Late June. <small>Klondike Ln</small></li><li><a href="list/church-picnics-and-fish-fries/#st-paul-picnic"><b>St. Paul Picnic</b></a> · Mid to late June. <small>Dixie Hwy</small></li><li><a href="list/church-picnics-and-fish-fries/#st-peter-the-apostle-picnic"><b>St. Peter the Apostle Picnic</b></a> · Early June. <small>Johnsontown Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-raphael-picnic"><b>St. Raphael Picnic</b></a> · Mid to late June. <small>Lancashire Ave</small></li><li><a href="list/church-picnics-and-fish-fries/#st-rita-picnic"><b>St. Rita Picnic</b></a> · The third Thursday through Saturday of July. <small>Preston Hwy</small></li></ul><h3 class="group-title">Lenten Fish Fries (Fridays, Late Feb to Easter)</h3><ul class="entries"><li><a href="list/church-picnics-and-fish-fries/#ascension-fish-fry"><b>Ascension Fish Fry</b></a> <small>Lynnbrook Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#holy-family-fish-fry"><b>Holy Family Fish Fry</b></a> <small>Poplar Level Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#lpms-fish-frynder"><b>LPM&#39;s Fish Frynder</b></a> · Louisville Public Media&#39;s searchable map of 50+ fish fries, rebuilt every Lent.</li><li><a href="list/church-picnics-and-fish-fries/#st-agnes-fish-fry"><b>St. Agnes Fish Fry</b></a> <small>Newburg Rd</small></li><li><a href="list/church-picnics-and-fish-fries/#st-albert-the-great-fish-fry"><b>St. Albert the Great Fish Fry</b></a> <small>Girard Dr</small></li><li><a href="list/church-picnics-and-fish-fries/#st-athanasius-fish-fry"><b>St. Athanasius Fish Fry</b></a> <small>Outer Loop</small></li><li><a href="list/church-picnics-and-fish-fries/#st-augustine-fish-fry"><b>St. Augustine Fish Fry</b></a> <small>W Broadway</small></li><li><a href="list/church-picnics-and-fish-fries/#suburban-social-club-fish-fry"><b>Suburban Social Club Fish Fry</b></a> · Runs well beyond Lent. <small>Fern Creek</small></li></ul></div></main>
     </div>
 
     <footer class="site-footer">
@@ -113,21 +114,33 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="lists/">⌂ every list</a>
-                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
 
     <!-- Bracket Selector -->
     <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
@@ -168,24 +181,45 @@
         </div>
     </div>
 
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
+        <div class="modal-box wide">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
             </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
         </div>
     </div>
 
-
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
 
     <!-- What high school did you go to? (egg) -->
     <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
@@ -204,6 +238,22 @@
         </div>
     </div>
 
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
 
     <!-- Bingo -->
     <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
@@ -227,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -247,6 +287,18 @@
             <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
             <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
             <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
         </div>
     </div>
 
@@ -266,6 +318,18 @@
         </div>
     </div>
 
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Boat race (3D, with a DOM fallback) -->
     <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
@@ -280,28 +344,9 @@
         </div>
     </div>
 
-    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
-    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box submit-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="submitTitle" class="modal-title">Send it in</h2>
-            <p class="modal-sub" id="submitSub"></p>
-            <div id="submitBody"></div>
-        </div>
-    </div>
-
-    <nav class="tabbar" aria-label="Main">
-        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
-        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
-        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
-        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
-        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
-    </nav>
-
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
 </body>
 
 </html>

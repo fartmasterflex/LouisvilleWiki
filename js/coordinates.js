@@ -23,6 +23,7 @@ export const manualCoords = {
     "Aladdin's": [38.28355, -85.82065], // addr: 37 Bank St, New Albany, IN 47150
     "Algonquin Park": [38.22792, -85.80187], // OSM: Algonquin Park, 1614, South Parkland, Louisville, Kentucky, 40210
     "Aljazzar Meats & Grill": [38.18839, -85.64], // addr: 4213 Bardstown Rd, Louisville, KY 40218
+    "Alpine Ice Arena": [38.212, -85.674], // approx: 1825 Gardiner Ln
     "AMC Stonybrook": [38.21042, -85.59635], // OSM: AMC Stonybrook 20 + IMAX, 2745, South Hurstbourne Parkway, Louisville, Kentucky, 40220, Unit
     "American Printing House for the Blind": [38.25762, -85.71417], // OSM: American Printing House for the Blind, APH Wellness Team Walking Path, Clifton, Metro Council District 9,
     "Anar Food Mart": [38.2806, -85.59162], // addr: 8730 WESTPORT RD, LOUISVILLE, KY, 40242
@@ -88,7 +89,6 @@ export const manualCoords = {
     "Bristol Bar & Grille": [38.25081, -85.57896], // addr: 300 N Hurstbourne Pkwy, Louisville, KY 40222
     "Brough Brothers Distillery": [38.2294, -85.79025], // OSM: Brough Brothers Distillery, 1460, Dixie Highway, Louisville, Jefferson County, Kentucky, 40210, Unit
     "Brown Hotel Lobby Bar & Grill": [38.24606, -85.75731], // addr: 335 W Broadway, Louisville, KY 40202
-    "Bruegger's Bagels": [38.25217, -85.65473], // addr: 119 Breckenridge Ln, Louisville, KY 40207
     "Buck's Restaurant": [38.23323, -85.76209], // OSM: Buck's, 425, West Ormsby Avenue, Louisville
     "Bud's Tavern": [38.19835, -85.58871], // addr: 9119 Galene Dr, Louisville, KY 40299
     "Buds Tavern": [38.19835, -85.58871], // addr: 9119 Galene Dr, Louisville, KY 40299
@@ -111,6 +111,7 @@ export const manualCoords = {
     "Caribbean Cafe": [38.18188, -85.76739], // OSM: Caribbean Cafe, 317, West Woodlawn Avenue, Beechmont, Louisville
     "Carmichael's Bookstore": [38.23557, -85.71548], // OSM: Carmichael's Bookstore, 1295, Bardstown Road, Highlands, Louisville, Kentucky, 40204, United
     "Carmichael's Kids": null, // no verified address yet: no pin, no lookup
+    "Carnegie Center (New Albany)": [38.2862, -85.8215], // approx: 201 E Spring St, New Albany
     "Cask Southern Kitchen": [38.22582, -85.57399], // addr: 9980 Linn Station Rd, Louisville, KY 40223
     "Cathedral of the Assumption": [38.25184, -85.75852], // OSM: Cathedral of the Assumption, 443, South 5th Street, Louisville, Kentucky, 40202, United Stat
     "Caufield's Novelty": [38.25768, -85.76679], // addr: 1006 W MAIN ST, LOUISVILLE, KY, 40202
@@ -123,7 +124,6 @@ export const manualCoords = {
     "Charlie Vettiner Park": [38.16842, -85.56794], // addr: 10207 MARY DELL LN, LOUISVILLE, KY, 40299
     "Check's Cafe": [38.2228, -85.73872], // OSM: Check's Cafe, 1101, East Burnett Avenue, Germantown, Louisville, Kentucky, 40217, United Sta
     "Cherokee Park": [38.23746, -85.69698], // OSM: Cherokee Park, Cherokee Garden, Metro Council District 9, Louisville, Kentucky, United State
-    "Cherokee Park Loop": [38.24142, -85.69531], // OSM: Cherokee Park Road, Louisville, Kentucky, 40206
     "Chickasaw Park": [38.24265, -85.8323], // OSM: Chickasaw Park, Shawnee, Louisville, Kentucky
     "Chicken Cock Tasting Room": [38.25319, -85.73757], // addr: 821 E MARKET ST, LOUISVILLE, KY, 40206
     "Chicken King": [38.24522, -85.74183], // OSM: Chicken King, 639, East Broadway, Louisville
@@ -142,7 +142,6 @@ export const manualCoords = {
     "Clay Oven": [38.24566, -85.5221], // OSM: Clay Oven Indian Restaurant, 12567, Shelbyville Road, Middletown
     "Clifton Tavern": [38.25672, -85.71662], // addr: 1800 FRANKFORT AVE, LOUISVILLE, KY, 40206
     "Climb NuLu": [38.25216, -85.73382], // OSM: Climb Nulu, 1000, East Market Street, Louisville, Kentucky, 40206
-    "CM Chicken of Louisville": [38.25361, -85.70522], // OSM: CM Chicken, 2221, Frankfort Avenue, Clifton
     "Coals Artisan Pizza": [38.2532, -85.65979], // addr: 3730 Frankfort Ave, Louisville, KY 40207
     "Cold Smoke Bagels": [38.25185, -85.73928], // addr: 750 E Jefferson St, Louisville, KY 40202
     "Columbia Gym": [38.24364, -85.75888], // addr: 824 S 4TH ST, LOUISVILLE, KY, 40203
@@ -194,13 +193,14 @@ export const manualCoords = {
     "El Rey Market": [38.13933, -85.75428], // OSM: El Rey Market, 7600, National Turnpike, Louisville
     "Elixir Cafe": [38.25455, -85.69332], // addr: 2714 FRANKFORT AVE, LOUISVILLE, KY, 40206
     "Elliott Park": [38.25155, -85.79878], // OSM: Elliott Square Park, Louisville, Kentucky
-    "Emmy Squared": [38.25318, -85.73749], // addr: 825 E Market St, Louisville, KY 40206
+    "Empanadas Alchemy": [38.2497, -85.7355], // approx: Falls City Beer complex, E Liberty St
     "English Grill at the Brown Hotel": [38.24639, -85.75797], // OSM: The Brown Hotel, 335, West Broadway, Louisville, Kentucky, 40202
     "Evan Williams Bourbon Experience": [38.25666, -85.75948], // OSM: Evan Williams Bourbon Experience, 528, West Main Street, Louisville, Kentucky, 40202, United
     "Fairdale": [38.10622, -85.76054], // OSM: Fairdale Library, 10620, West Manslick Road, Fairdale, Louisville, Kentucky, 40118, United S
     "Fairmount Falls": [38.09118, -85.57701], // OSM: Fairmount Falls Park, Thixton, Louisville, Jefferson County, Kentucky, United States
     "Falls City Community Bikeworks": [38.24392, -85.73849], // OSM: Falls City Community BikeWorks, 716, Logan Street, Louisville, Kentucky, 40204, United State
     "Falls City Community BikeWorks!": [38.24392, -85.73849], // OSM: Falls City Community BikeWorks, 716, Logan Street, Louisville, Kentucky, 40204, United State
+    "Falls City Market": [38.2512, -85.756], // approx: Omni Louisville Hotel, 400 S 2nd St
     "Falls of the Ohio State Park": [38.27534, -85.76288], // OSM: Falls of the Ohio State Park, Clarksville, Clark County, Indiana
     "Fante's Coffee": [38.24868, -85.69574], // addr: 2501 GRINSTEAD DR, LOUISVILLE, KY, 40206
     "Farmington": [38.21306, -85.67264], // addr: 3033 BARDSTOWN RD, LOUISVILLE, KY, 40205
@@ -219,7 +219,7 @@ export const manualCoords = {
     "Foxing Bookstore": [38.1795, -85.78375], // addr: 1314 BLUEGRASS AVE, LOUISVILLE, KY, 40215
     "Frank's Meat & Produce": [38.19878, -85.73241], // addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213
     "Frank's Meat and Produce": [38.19878, -85.73241], // addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213
-    "Frankfort Ave Beer Depot": [38.25428, -85.67549], // addr: 3204 FRANKFORT AVE, LOUISVILLE, KY, 40206
+    "Frankfort Ave Beer Depot": [38.25428, -85.67549], // addr: 3204 Frankfort Ave, Louisville, KY 40206
     "Frankfort Avenue Beer Depot": [38.25428, -85.67549], // addr: 3204 Frankfort Ave, Louisville, KY 40206
     "Franny's Seafood": [38.22783, -85.73649], // addr: 998 Goss Ave, Louisville, KY 40217
     "Frazier History Museum": [38.25785, -85.76447], // OSM: Frazier History Museum, 827-833, West Main Street, Louisville, Kentucky, 40202, United State
@@ -254,8 +254,9 @@ export const manualCoords = {
     "Harrods Creek": [38.34229, -85.49386], // OSM: South Fork Harrods Creek, Park Lake, Crestwood, Oldham County, Kentucky, 40056
     "Hauck's Corner": [38.22764, -85.73642], // OSM: Hauck's Corner, 1000, Goss Avenue, Germantown, Louisville
     "Havana Rumba": [38.2243, -85.69339], // addr: 2210 Bardstown Rd, Louisville, KY 40205
+    "Haymarket | River Road": [38.27824, -85.69652], // OSM: Haymarket, 3020, River Road, Metro Council District 9, Louisville, Kentucky, 40207, United S
+    "Haymarket Bistro": [38.2546, -85.7485], // approx: 300 E Market St
     "Haymarket by Ashbourne Farms": [38.27772, -85.69859], // addr: 3020 RIVER RD, LOUISVILLE, KY, 40207
-    "Haymarket River Rd": [38.27824, -85.69652], // OSM: Haymarket, 3020, River Road, Metro Council District 9, Louisville, Kentucky, 40207, United S
     "Headliners": [38.25055, -85.72078], // addr: 1386 LEXINGTON RD, LOUISVILLE, KY, 40204
     "Heart & Soy / Roots": [38.23667, -85.71794], // addr: 1216 Bardstown Rd, Louisville, KY 40204
     "Heigold House Facade": [38.26391, -85.72505], // OSM: Heigold House Facade, Frankfort Avenue, Clifton, Louisville, Kentucky, 40206
@@ -287,13 +288,13 @@ export const manualCoords = {
     "Hunter S. Thompson's Boyhood Home": [38.23976, -85.71073], // addr: 2437 RANSDELL AVE, LOUISVILLE, KY, 40204
     "Hurry for Curry": [38.23093, -85.70541], // addr: 1582 Bardstown Rd, Louisville, KY 40205
     "I love Tacos": [38.25265, -85.75393], // addr: 400 S 2nd St, Louisville, KY 40202
+    "Iceland Sports Complex": [38.183, -85.728], // approx: 1701 UPS Dr
     "Idlewild Butterfly Farm": [38.23516, -85.7397], // addr: 1100 LOGAN ST, LOUISVILLE, KY, 40204
     "Imanka": [38.24552, -85.76515], // addr: 737 S 8th St, Louisville, KY 40203
     "Impellizzeri's": [38.2336, -85.71211], // addr: 1381 Bardstown Rd, Louisville, KY 40204
     "Impellizzeri's Pizza": [38.2336, -85.71211], // addr: 1381 Bardstown Rd, Louisville, KY 40204
     "Indi's Chicken": [38.17452, -85.76739], // addr: 5009 S 3rd St, Louisville, KY 40214
     "Indiana University Southeast": [38.34367, -85.81964], // OSM: Indiana University Southeast, Countryside Drive, New Albany, Floyd County, Indiana, 47150
-    "Insomnia Cookies": [38.24097, -85.72495], // addr: 948 BAXTER AVE, LOUISVILLE, KY, 40204
     "Irish Rover": [38.25371, -85.70247], // OSM: The Irish Rover, 2319, Frankfort Avenue
     "Iroquois": [38.18265, -85.77154], // OSM: Iroquois Branch Public Library, 601, West Woodlawn Avenue, Beechmont, Hazelwood, Louisville,
     "Iroquois Amphitheater": [38.15952, -85.78007], // addr: 1080 AMPHLITHEATER RD, LOUISVILLE, KY, 40214
@@ -323,11 +324,11 @@ export const manualCoords = {
     "Kebab House": [38.24089, -85.72471], // addr: 969 Baxter Ave, Louisville, KY 40204
     "Keeneland": [38.0475, -84.608], // manual: Keeneland Race Course, Lexington
     "Keith's Hardware": [38.23739, -85.71899], // addr: 1201 BARDSTOWN RD, LOUISVILLE, KY, 40204
+    "Kentucky Center for African American Heritage": [38.2546, -85.784], // approx: 1701 W Muhammad Ali Blvd
     "Kentucky Derby Museum": [38.20538, -85.77136], // OSM: Kentucky Derby Museum, 704, Central Avenue, Louisville, Kentucky, 40208
     "Kentucky Highland Renaissance Festival": [38.37007, -85.18051], // OSM: Eminence, KY (approx.)
     "Kentucky Kingdom": [38.19408, -85.73887], // addr: 937 PHILLIPS LN, LOUISVILLE, KY, 40209
     "Kentucky Peerless Distilling": [38.25801, -85.76647], // addr: 120 N 10TH ST, LOUISVILLE, KY, 40202
-    "Kentucky School for the Blind": [38.25608, -85.71426], // addr: 1867 FRANKFORT AVE, LOUISVILLE, KY, 40206
     "Kentucky Science Center": [38.25765, -85.76256], // OSM: Kentucky Science Center, 727, West Main Street, Louisville, Kentucky, 40202
     "Kentucky Shakespeare": [38.23045, -85.76284], // same spot as Central Park
     "Kern's Korner": [38.22221, -85.68357], // OSM: Kern's Korner, 2600, Bardstown Road, Highlands Douglass Neighborhood, Strathmoor Gardens, Louisville, Jef
@@ -335,12 +336,14 @@ export const manualCoords = {
     "KingFish": [38.28113, -85.69944], // OSM: Kingfish Restaurant, 3021, River Road, Metro Council District 9, Louisville, Kentucky, 40207
     "Kingsley Meats": [38.22324, -85.66929], // OSM: Kingsley Meats & Catering, 2701, Taylorsville Road, Highlands Douglass Neighborh
     "Kingsley Meats & Catering": [38.22324, -85.66929], // OSM: Kingsley Meats & Catering, 2701, Taylorsville Road, Highlands Douglass Neighborh
+    "Kiwami Ramen": [38.2287, -85.7078], // approx: 1700 Bardstown Rd
     "KMAC Museum": [38.25736, -85.7622], // OSM: KMAC Museum, 715, West Main Street, Louisville, Kentucky, 40202
     "koko + rae": [38.23184, -85.70862], // OSM: koko+rAe, 1511, Bardstown Road, Highlands, Louisville
     "Koreana Restaurant III": [38.17523, -85.71326], // addr: 5009 Preston Hwy, Louisville, KY 40213
     "Kum's Cafe & Arirang": [38.1853, -85.70038], // addr: 4544 Poplar Level Rd, Louisville, KY 40213
     "KY Center for the Performing Arts": [38.25686, -85.75824], // addr: 501 W MAIN ST, LOUISVILLE, KY, 40202
     "KY Opera": [38.24645, -85.75747], // performs at the Brown Theatre, 315 W Broadway
+    "La Bodeguita de Mima": [38.2526, -85.7395], // approx: 725 E Market St
     "La Chiquita Bakery": null, // two different addresses listed online; no pin until confirmed
     "La Guanaquita 2": [38.24492, -85.7435], // addr: 600 E Broadway, Louisville, KY 40202
     "La Pana Bakery": [38.23668, -85.73933], // addr: 991 LOGAN ST, LOUISVILLE, KY, 40204
@@ -356,13 +359,14 @@ export const manualCoords = {
     "Le Moo": [38.24517, -85.70331], // OSM: Le Moo, 2300, Lexington Road
     "Le Relais": [38.22352, -85.66623], // OSM: Bistro Le Relais, 2817, Taylorsville Road, Highlands Douglass Neighborhood, Stra
     "Leatherhead": [38.23068, -85.70414], // OSM: LeatherHead, 1601, Bardstown Road, Bonnycastle Neighborhood, Highlands, Louisville, Kentucky
-    "Lee's Chicken": null, // chain with several stores; no single pin
     "Lee's Korean": [38.20276, -85.68302], // addr: 1941 Bishop Ln, Louisville, KY 40218
     "Lee's Korean Restaurant": [38.20276, -85.68302], // addr: 1941 Bishop Ln, Louisville, KY 40218
     "Left Field Lounge": [38.22405, -85.69131], // addr: 2282 BARDSTOWN RD, LOUISVILLE, KY, 40205
     "Lexington, KY": [38.04641, -84.49704], // OSM: Lexington, Fayette County, Kentucky
     "LFPL Main Branch": [38.24411, -85.75712], // addr: 301 YORK ST, LOUISVILLE, KY, 40203
+    "LFPL Portland Branch": [38.2722, -85.8005], // approx: 3305 Northwestern Pkwy
     "Lincoln Memorial at Waterfront Park": [38.26206, -85.73967], // OSM: Lincoln Memorial, Louisville Loop
+    "Little Loomhouse": [38.1716, -85.7735], // approx: 328 Kenwood Hill Rd
     "Locust Grove": [38.28707, -85.66192], // OSM: Locust Grove Historical Home, Blankenbaker Lane, Louisville, Kentucky, 40207
     "Logan Street Market": [38.23566, -85.73926], // OSM: Logan Street Market, Logan Street, Germantown, Louisville, Kentucky, 40217
     "Long Run Park": [38.26672, -85.41848], // OSM: Long Run Park, Louisville, Kentucky
@@ -459,7 +463,7 @@ export const manualCoords = {
     "Momma's Mustard Pickles & BBQ": [38.25286, -85.66226], // OSM: Momma's Mustard, Pickles & BBQ, 102, Bauer Avenue, Cherrywood Village
     "Momo House": [38.19417, -85.65109], // addr: 3952 Bardstown Rd, Louisville, KY 40218
     "Monnik Beer Co.": [38.22256, -85.73938], // OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville
-    "Monnik Beer Company": [38.22256, -85.73938], // OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville, Kentucky, 40217, Uni
+    "Monnik Beer Company": [38.22256, -85.73938], // OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville
     "Morning Fork": [38.25735, -85.71853], // addr: 1722 Frankfort Ave, Louisville, KY 40206
     "Morris' Deli": [38.22315, -85.68351], // OSM: Morris' Liquors and Deli, Taylorsville Road, Highlands Douglass Neighborhood, St
     "Most Blessed Sacrament Picnic": [38.1959, -85.78292], // addr: 3509 TAYLOR BLVD, LOUISVILLE, KY, 40215
@@ -508,6 +512,7 @@ export const manualCoords = {
     "Palermo's": [38.24128, -85.7252], // addr: 938 Baxter Ave, Louisville, KY 40204
     "Panchitos": [38.13446, -85.68462], // addr: 8118 Preston Hwy, Louisville, KY 40219
     "Pandora Productions": [38.2486, -85.75632], // addr: 604 S 3RD ST, LOUISVILLE, KY, 40202
+    "Papalino's": [38.2118, -85.7378], // approx: 1022 Clarks Ln
     "Paristown Hall": [38.24266, -85.73498], // OSM: Old Foresters Paristown Hall, 724, Accessibility Ramp, Louisville, Kentucky, 40204, United S
     "Parkland": [38.23808, -85.79935], // addr: 2743 VIRGINIA AVE, LOUISVILLE, KY, 40211
     "Parklands of Floyds Fork": [38.21794, -85.47543], // OSM: Beckley Creek Park, 1411, Louisville, Kentucky, 40245
@@ -563,6 +568,7 @@ export const manualCoords = {
     "River House Restaurant and Raw Bar": [38.27847, -85.69778], // addr: 3015 River Rd, Louisville, KY 40207
     "Riverside Farmers Market": [38.09666, -85.89492], // addr: 7410 MOORMAN RD, LOUISVILLE, KY, 40272
     "Riverside, the Farnsley-Moremen Landing": [38.09666, -85.89492], // addr: 7410 MOORMAN RD, LOUISVILLE, KY, 40272
+    "Riverview Park": [38.146, -85.889], // approx: Riverview Park, Greenwood Rd, Valley Station
     "ROC": [38.23498, -85.71424], // OSM: ROC, 1327, Bardstown Road, Highlands, Louisville
     "Rocksport": [38.20918, -85.55436], // OSM: Rocksport, Plantside Drive, Jeffersontown, Kentucky, 40299
     "Roots 101 African American Museum": [38.25715, -85.75154], // OSM: Roots 101 African American Museum, North 1st Street, Louisville, Kentucky, 40202, United Sta
@@ -587,6 +593,7 @@ export const manualCoords = {
     "Serai": [38.25344, -85.70279], // addr: 2311 FRANKFORT AVE, LOUISVILLE, KY, 40206
     "Set & Setting": [38.26145, -85.77482], // addr: 1535 LYTLE ST, LOUISVILLE, KY, 40203
     "Seviche A Latin Restaurant": [38.23133, -85.7071], // addr: 1538 Bardstown Rd, Louisville, KY 40205
+    "Shack in the Back BBQ": [38.0985, -85.756], // approx: 406 Mount Holly Rd, Fairdale
     "Shady Lane Cafe": [38.27783, -85.63662], // OSM: Shady Lane Cafe, Rudy Lane, Windy Hills
     "Shaker Village of Pleasant Hill": [37.8303, -84.75332], // OSM: Shaker Village of Pleasant Hill, Mercer County, Kentucky, United States
     "Shalimar Indian Restaurant": [38.22021, -85.5818], // addr: 1820 S Hurstbourne Pkwy, Louisville, KY 40220
@@ -636,6 +643,7 @@ export const manualCoords = {
     "St. Joes Picnic": [38.25481, -85.6903], // addr: 2823 FRANKFORT AVE, LOUISVILLE, KY, 40206
     "St. Lawrence Picnic": [38.17297, -85.83198], // addr: 1925 LEWISTON DR, LOUISVILLE, KY, 40216
     "St. Martha Picnic": [38.20184, -85.64142], // addr: 2825 KLONDIKE LN, LOUISVILLE, KY, 40218
+    "St. Martin of Tours Relics": [38.2465, -85.738], // approx: 639 S Shelby St
     "St. Matthews": [38.2492, -85.64956], // OSM: Saint Matthews Branch Public Library, 3940, Grandview Avenue, Herriston, Broad Fields, Metro Council Dist
     "St. Matthews": [38.2492, -85.64956], // OSM: Saint Matthews Branch Public Library, 3940, Grandview Avenue, Herriston, Broad Fields, Metro Council Dist
     "St. Matthews Farmers Market": [38.25212, -85.64645], // addr: 4100 SHELBYVILLE RD, LOUISVILLE, KY, 40207
@@ -715,6 +723,7 @@ export const manualCoords = {
     "Toastys Tavern": [38.23133, -85.7419], // addr: 1258 S Shelby St, Louisville, KY 40203
     "TOGO India": [38.19171, -85.64613], // addr: 4109 Bardstown Rd, Louisville, KY 40218
     "Tom Sawyer State Park": [38.28007, -85.55713], // OSM: E.P. "Tom" Sawyer State Park, Lakeland, Louisville, Kentucky
+    "Top 1 Korean BBQ & Hotpot": [38.2263, -85.7046], // approx: 1803 Bardstown Rd
     "Topgolf": [38.24523, -85.61072], // OSM: Topgolf, 301, Oxmoor Lane, Louisville, Jefferson County, Kentucky, 40222, United States
     "Trellis Brewing": [38.24078, -85.73877], // addr: 827 LOGAN ST, LOUISVILLE, KY, 40204
     "Troll Pub Under the Bridge": [38.25689, -85.75289], // OSM: Troll Pub Under the Bridge, 150, West Washington Street, Louisville
@@ -740,6 +749,7 @@ export const manualCoords = {
     "Vietnam Oriental Market": [38.17436, -85.76742], // addr: 5019 S 3RD ST, LOUISVILLE, KY, 40214
     "VinBun": [38.24598, -85.52576], // addr: 12422 Shelbyville Rd, Louisville, KY 40243
     "Vincenzo's": [38.25562, -85.75869], // OSM: Vincenzo's Italian Restaurant, 150, South 5th Street, Louisville
+    "Voilà": [38.2478, -85.7607], // approx: 425 W Chestnut St
     "Volare Italian Ristorante": [38.25331, -85.70311], // addr: 2300 Frankfort Ave, Louisville, KY 40206
     "W.W. Cousins": [38.23486, -85.6399], // OSM: W.W.Cousins, 900, Dupont Road, Springlee, St. Matthews
     "Waffle House": [38.24018, -85.72428], // addr: 972 BAXTER AVE, LOUISVILLE, KY, 40204
@@ -760,6 +770,7 @@ export const manualCoords = {
     "Whirling Tiger": [38.25681, -85.72685], // OSM: The Whirling Tiger, 1335, Story Avenue, Clifton, Louisville, Kentucky, 40206
     "Whirling Tiger Coffee": [38.25681, -85.72685], // OSM: The Whirling Tiger, 1335, Story Avenue, Clifton, Louisville, Kentucky, 40206
     "Whiskey Row": [38.2566, -85.753], // manual: W Main St 100 block (Whiskey Row)
+    "Whitehall": [38.2463, -85.663], // approx: 3110 Lexington Rd
     "Wick's Pizza Parlor": [38.24078, -85.72463], // addr: 975 Baxter Ave, Louisville, KY 40204
     "Wild Eggs": [38.234, -85.63453], // OSM: Wild Eggs, 3985, Dutchmans Lane, Springlee, St. Matthews
     "Wild Swann": [38.25704, -85.7599], // addr: 601 W Main St, Louisville, KY 40202

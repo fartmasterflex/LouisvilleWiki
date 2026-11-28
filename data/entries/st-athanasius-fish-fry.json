@@ -1,11 +1,10 @@
 {
   "name": "St. Athanasius Fish Fry",
-  "tags": ["church-picnics-and-fish-fries", "lent"],
+  "tags": ["church-picnics-and-fish-fries"],
   "sections": {
     "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
   },
   "location": "Outer Loop",
   "coords": [38.13856, -85.65234],
-  "coordsSource": "addr: 5915 OUTER LOOP, LOUISVILLE, KY, 40219",
-  "note": "Lenten Friday fish fry at St. Athanasius on the Outer Loop."
+  "coordsSource": "addr: 5915 OUTER LOOP, LOUISVILLE, KY, 40219"
 }

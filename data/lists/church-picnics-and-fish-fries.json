@@ -8,9 +8,16 @@
   "description": "Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.",
   "type": "custom",
   "sort": "name",
-  "updated": "2026-10-31",
+  "updated": "2026-11-28",
   "sections": [
     "Summer Picnics",
     "Lenten Fish Fries (Fridays, Late Feb to Easter)"
-  ]
+  ],
+  "callout": {
+    "emoji": "🐟",
+    "title": "LPM's Fish Frynder",
+    "text": "Every Lent, Louisville Public Media maps every parish fish fry in town, with hours, menus and drive-thru options. Start there on a Friday.",
+    "label": "Find a fish fry",
+    "url": "https://www.lpm.org/news/2026-02-20/order-up-here-is-the-2026-fish-frynder"
+  }
 }

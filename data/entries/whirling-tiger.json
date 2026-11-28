@@ -1,11 +1,18 @@
 {
   "name": "Whirling Tiger",
-  "tags": ["music-stage-and-screen", "bars-and-late-night", "indoor"],
+  "tags": ["music-stage-and-screen", "bars-and-late-night", "coffee"],
   "sections": {
+    "coffee": "Cafe",
     "music-stage-and-screen": "Music Venues",
     "bars-and-late-night": "Bars"
   },
   "note": "Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.",
   "coords": [38.25681, -85.72685],
-  "coordsSource": "OSM: The Whirling Tiger, 1335, Story Avenue, Clifton, Louisville, Kentucky, 40206"
+  "coordsSource": "OSM: The Whirling Tiger, 1335, Story Avenue, Clifton, Louisville, Kentucky, 40206",
+  "aka": {
+    "coffee": "Whirling Tiger Coffee"
+  },
+  "notes": {
+    "coffee": "Butchertown (Story Ave), at the music venue. Moving down Story Ave in early 2027."
+  }
 }

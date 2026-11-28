@@ -1,10 +1,9 @@
 {
   "name": "Preston Arts Center",
-  "tags": ["shops-and-digging", "indoor"],
+  "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Odds & Ends"
   },
   "coords": [38.2629, -85.60767],
-  "coordsSource": "addr: 8101 WARWICK AVE, LOUISVILLE, KY, 40222",
-  "note": "Art supplies and framing."
+  "coordsSource": "addr: 8101 WARWICK AVE, LOUISVILLE, KY, 40222"
 }

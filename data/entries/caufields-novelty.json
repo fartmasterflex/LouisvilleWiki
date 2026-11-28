@@ -1,10 +1,9 @@
 {
   "name": "Caufield's Novelty",
-  "tags": ["shops-and-digging", "spooky", "indoor"],
+  "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Odds & Ends"
   },
   "coords": [38.25768, -85.76679],
-  "coordsSource": "addr: 1006 W MAIN ST, LOUISVILLE, KY, 40202",
-  "note": "The Halloween and costume shop downtown with the giant vampire bat on the building."
+  "coordsSource": "addr: 1006 W MAIN ST, LOUISVILLE, KY, 40202"
 }

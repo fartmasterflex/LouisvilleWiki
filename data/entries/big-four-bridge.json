@@ -1,19 +1,8 @@
 {
   "name": "Big Four Bridge",
-  "tags": [
-    "oldest-landmarks",
-    "free",
-    "attractions-and-outings",
-    "kids",
-    "accessible",
-    "cheap-date",
-    "open-mondays",
-    "guests",
-    "moving-to-louisville"
-  ],
+  "tags": ["oldest-landmarks", "free", "attractions-and-outings"],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces",
-    "moving-to-louisville": "Your First Weekend"
+    "attractions-and-outings": "Icons & Green Spaces"
   },
   "year": "1895",
   "note": "The pedestrian bridge connecting Louisville to Indiana. Best walked at sunset.",

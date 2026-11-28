@@ -1,10 +1,9 @@
 {
   "name": "Matt Anthony's Record Shop",
-  "tags": ["shops-and-digging", "indoor"],
+  "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Records & Music"
   },
   "coords": [38.25352, -85.70114],
-  "coordsSource": "addr: 2354 FRANKFORT AVE, LOUISVILLE, KY, 40206",
-  "note": "Used-record store in Clifton."
+  "coordsSource": "addr: 2354 FRANKFORT AVE, LOUISVILLE, KY, 40206"
 }

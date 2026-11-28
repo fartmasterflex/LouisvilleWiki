@@ -1,9 +1,10 @@
 {
   "name": "Old Louisville Holiday Home Tour",
-  "tags": ["notable-annual-events", "winter"],
+  "tags": ["notable-annual-events"],
   "sections": {},
   "month": "December",
   "monthIndex": 12,
-  "when": "The first weekend of December, Saturday and Sunday afternoons, inside Old Louisville's Victorian mansions.",
-  "rule": "nth-sat:12:1"
+  "when": "The first weekend of December, Friday to Sunday, inside Old Louisville's Victorian mansions.",
+  "rule": "first-fri:12",
+  "url": "https://oldlouisville.org/"
 }

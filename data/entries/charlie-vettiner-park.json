@@ -1,12 +1,15 @@
 {
   "name": "Charlie Vettiner Park",
-  "tags": ["active-louisville", "weird-and-wonderful", "free", "winter"],
+  "tags": ["active-louisville", "weird-and-wonderful", "free"],
   "sections": {
     "active-louisville": ["Ball Golf Courses", "Disc Golf Courses"],
     "weird-and-wonderful": "Snow Day Sledding Hills"
   },
   "location": "Jeffersontown",
-  "note": "Near the Easum Rd entrance.",
   "coords": [38.16842, -85.56794],
-  "coordsSource": "addr: 10207 MARY DELL LN, LOUISVILLE, KY, 40299"
+  "coordsSource": "addr: 10207 MARY DELL LN, LOUISVILLE, KY, 40299",
+  "notes": {
+    "active-louisville": "Jeffersontown. Charlie Vettiner Golf Course, an 18-hole Metro course, plus a disc golf course in the same park.",
+    "weird-and-wonderful": "Near the Easum Rd entrance."
+  }
 }

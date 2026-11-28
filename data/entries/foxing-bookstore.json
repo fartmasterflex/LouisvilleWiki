@@ -1,10 +1,9 @@
 {
   "name": "Foxing Bookstore",
-  "tags": ["books-libraries-and-schools", "indoor"],
+  "tags": ["books-libraries-and-schools"],
   "sections": {
     "books-libraries-and-schools": "Bookstores"
   },
   "coords": [38.1795, -85.78375],
-  "coordsSource": "addr: 1314 BLUEGRASS AVE, LOUISVILLE, KY, 40215",
-  "note": "Used and rare books in the South End."
+  "coordsSource": "addr: 1314 BLUEGRASS AVE, LOUISVILLE, KY, 40215"
 }

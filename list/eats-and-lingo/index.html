@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <base href="../../">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it. 31 entries.">
+    <meta name="description" content="The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it. 24 entries.">
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#141414">
     <link rel="manifest" href="manifest.json">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="The Louisville Wiki">
     <meta property="og:title" content="Eats &amp; Lingo · The Louisville Wiki">
-    <meta property="og:description" content="The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it. 31 entries.">
+    <meta property="og:description" content="The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it. 24 entries.">
     <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/eats-and-lingo/">
     <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,8 +49,8 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-26a">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eats & Lingo · The Louisville Wiki","description":"The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it. 31 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/eats-and-lingo/","numberOfItems":31,"itemListElement":[{"@type":"ListItem","position":1,"name":"Benedictine"},{"@type":"ListItem","position":2,"name":"Bourbon Balls"},{"@type":"ListItem","position":3,"name":"Burgoo"},{"@type":"ListItem","position":4,"name":"The Cheeseburger (Allegedly)"},{"@type":"ListItem","position":5,"name":"Church Fish Sandwich"},{"@type":"ListItem","position":6,"name":"Henry Bain Sauce"},{"@type":"ListItem","position":7,"name":"Hot Brown"},{"@type":"ListItem","position":8,"name":"Mint Julep"},{"@type":"ListItem","position":9,"name":"Modjeska"},{"@type":"ListItem","position":10,"name":"The Old Fashioned"},{"@type":"ListItem","position":11,"name":"Rolled Oysters"},{"@type":"ListItem","position":12,"name":"Spaghetti With Chili On It"},{"@type":"ListItem","position":13,"name":"That Chocolate-Walnut Pie"},{"@type":"ListItem","position":14,"name":"The 502"},{"@type":"ListItem","position":15,"name":"Across the River"},{"@type":"ListItem","position":16,"name":"The Big Four"},{"@type":"ListItem","position":17,"name":"Cards or Cats"},{"@type":"ListItem","position":18,"name":"The Dainty"},{"@type":"ListItem","position":19,"name":"Iroquois"},{"@type":"ListItem","position":20,"name":"J-town"},{"@type":"ListItem","position":21,"name":"Keep Louisville Weird"},{"@type":"ListItem","position":22,"name":"Louisville"},{"@type":"ListItem","position":23,"name":"NuLu"},{"@type":"ListItem","position":24,"name":"Oaks Day"},{"@type":"ListItem","position":25,"name":"The Snyder"},{"@type":"ListItem","position":26,"name":"Spaghetti Junction"},{"@type":"ListItem","position":27,"name":"TARC"},{"@type":"ListItem","position":28,"name":"Thunder"},{"@type":"ListItem","position":29,"name":"Versailles"},{"@type":"ListItem","position":30,"name":"The Watterson"},{"@type":"ListItem","position":31,"name":"\"What high school did you go to?\""}]}</script>
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Eats & Lingo · The Louisville Wiki","description":"The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it. 24 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/eats-and-lingo/","numberOfItems":24,"itemListElement":[{"@type":"ListItem","position":1,"name":"Benedictine"},{"@type":"ListItem","position":2,"name":"Bourbon Balls"},{"@type":"ListItem","position":3,"name":"Burgoo"},{"@type":"ListItem","position":4,"name":"The Cheeseburger (Allegedly)"},{"@type":"ListItem","position":5,"name":"Church Fish Sandwich"},{"@type":"ListItem","position":6,"name":"Henry Bain Sauce"},{"@type":"ListItem","position":7,"name":"Hot Brown"},{"@type":"ListItem","position":8,"name":"Mint Julep"},{"@type":"ListItem","position":9,"name":"Modjeska"},{"@type":"ListItem","position":10,"name":"The Old Fashioned"},{"@type":"ListItem","position":11,"name":"Rolled Oysters"},{"@type":"ListItem","position":12,"name":"Spaghetti With Chili On It"},{"@type":"ListItem","position":13,"name":"That Chocolate-Walnut Pie"},{"@type":"ListItem","position":14,"name":"The 502"},{"@type":"ListItem","position":15,"name":"Across the River"},{"@type":"ListItem","position":16,"name":"Cards or Cats"},{"@type":"ListItem","position":17,"name":"The Dainty"},{"@type":"ListItem","position":18,"name":"Keep Louisville Weird"},{"@type":"ListItem","position":19,"name":"Oaks Day"},{"@type":"ListItem","position":20,"name":"The Snyder"},{"@type":"ListItem","position":21,"name":"Spaghetti Junction"},{"@type":"ListItem","position":22,"name":"Thunder"},{"@type":"ListItem","position":23,"name":"The Watterson"},{"@type":"ListItem","position":24,"name":"\"What high school did you go to?\""}]}</script>
 </head>
 
 <body>
@@ -62,7 +63,7 @@
 
         <div class="hero-overlay">
             <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
-                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
                     <span class="t-lou">Louisville</span>
                     <span class="t-wiki">Wiki</span>
                 </a>
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -91,19 +93,18 @@
         </div>
     </header>
 
-    <nav class="topnav" aria-label="Main">
-        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
-        <a href="list/dining-directory/" data-tab="dining">Dining</a>
-        <a href="lists/" data-tab="lists">Lists</a>
-        <a href="near/" data-tab="near">Near me</a>
-        <a href="decide/" data-tab="decide">Decide for me</a>
-        <a href="play/" data-tab="play">Play</a>
-        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
-    </nav>
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
-        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li aria-current="page">Eats &amp; Lingo</li></ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">🗣️ 31 entries · updated Oct 31, 2026</p><h1 class="riso-title">Eats &amp; Lingo</h1><p class="riso-desc">The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it.</p></div></header><h2 class="group-title">Only-in-Louisville Eats</h2><ul class="rows"><li><a href="list/eats-and-lingo/#lingo-benedictine"><b>Benedictine</b></a> · A pale-green cucumber and cream cheese spread created by Louisville caterer Jennie Benedict around 1900.</li><li><a href="list/eats-and-lingo/#lingo-bourbon-balls"><b>Bourbon Balls</b></a> · Bourbon-spiked candy invented in 1938 by Rebecca Ruth Candy in Frankfort.</li><li><a href="list/eats-and-lingo/#lingo-burgoo"><b>Burgoo</b></a> · A slow-cooked stew of whatever meat and vegetables are around, made by the vat.</li><li><a href="list/eats-and-lingo/#lingo-the-cheeseburger-allegedly"><b>The Cheeseburger (Allegedly)</b></a> · Kaelin&#39;s on Newburg Road claimed to have invented it in 1934.</li><li><a href="list/eats-and-lingo/#lingo-church-fish-sandwich"><b>Church Fish Sandwich</b></a> · A slab of fried cod three times the size of its bun, eaten at a Lenten fish fry with a side of hushpuppies.</li><li><a href="list/eats-and-lingo/#lingo-henry-bain-sauce"><b>Henry Bain Sauce</b></a> · A sweet-and-tangy steak sauce dreamed up by Henry Bain, the Pendennis Club&#39;s maître d&#39;.</li><li><a href="list/eats-and-lingo/#lingo-hot-brown"><b>Hot Brown</b></a> · Open-faced turkey and bacon drowned in Mornay sauce and broiled.</li><li><a href="list/eats-and-lingo/#lingo-mint-julep"><b>Mint Julep</b></a> · Bourbon, mint, sugar and crushed ice.</li><li><a href="list/eats-and-lingo/#lingo-modjeska"><b>Modjeska</b></a> · A marshmallow dipped in caramel, named in 1883 for the Polish actress Helena Modjeska.</li><li><a href="list/eats-and-lingo/#lingo-the-old-fashioned"><b>The Old Fashioned</b></a> · The Pendennis Club claims the cocktail was born there in the 1880s.</li><li><a href="list/eats-and-lingo/#lingo-rolled-oysters"><b>Rolled Oysters</b></a> · Three oysters battered, rolled in cracker meal and fried into one fist-sized ball.</li><li><a href="list/eats-and-lingo/#lingo-spaghetti-with-chili-on-it"><b>Spaghetti With Chili On It</b></a> · That&#39;s Cincinnati.</li><li><a href="list/eats-and-lingo/#lingo-that-chocolate-walnut-pie"><b>That Chocolate-Walnut Pie</b></a> · Derby-Pie® is a registered trademark of Kern&#39;s Kitchen, a Louisville family business that has defended the name for decades.</li></ul><h2 class="group-title">The Lingo</h2><ul class="rows"><li><a href="list/eats-and-lingo/#lingo-the-502"><b>The 502</b></a> · The area code, worn on T-shirts, tattoos and bumper stickers as a personality.</li><li><a href="list/eats-and-lingo/#lingo-across-the-river"><b>Across the River</b></a> · Southern Indiana: Jeffersonville, New Albany, Clarksville.</li><li><a href="list/eats-and-lingo/#lingo-the-big-four"><b>The Big Four</b></a> · The old railroad bridge, now a walking and biking bridge to Jeffersonville.</li><li><a href="list/eats-and-lingo/#lingo-cards-or-cats"><b>Cards or Cats</b></a> · UofL Cardinals or UK Wildcats.</li><li><a href="list/eats-and-lingo/#lingo-the-dainty"><b>The Dainty</b></a> · The World Championship Dainty Contest, a street game in Schnitzelburg where you whack a small stick as far as it will go.</li><li><a href="list/eats-and-lingo/#lingo-iroquois"><b>Iroquois</b></a> · The park, the high school, the neighborhood.</li><li><a href="list/eats-and-lingo/#lingo-j-town"><b>J-town</b></a> · Jeffersontown, out east past the Watterson.</li><li><a href="list/eats-and-lingo/#lingo-keep-louisville-weird"><b>Keep Louisville Weird</b></a> · The rallying cry for independent local businesses, seen on bumper stickers all over the Highlands.</li><li><a href="list/eats-and-lingo/#lingo-louisville"><b>Louisville</b></a> · Locals swallow the middle of it.</li><li><a href="list/eats-and-lingo/#lingo-nulu"><b>NuLu</b></a> · Short for New Louisville: the stretch of East Market Street east of downtown with the galleries, shops and restaurants.</li><li><a href="list/eats-and-lingo/#lingo-oaks-day"><b>Oaks Day</b></a> · The Friday before the Derby.</li><li><a href="list/eats-and-lingo/#lingo-the-snyder"><b>The Snyder</b></a> · I-265, the outer loop (the Gene Snyder Freeway).</li><li><a href="list/eats-and-lingo/#lingo-spaghetti-junction"><b>Spaghetti Junction</b></a> · The Kennedy Interchange downtown, where I-64, I-65 and I-71 tangle together by the river.</li><li><a href="list/eats-and-lingo/#lingo-tarc"><b>TARC</b></a> · The bus.</li><li><a href="list/eats-and-lingo/#lingo-thunder"><b>Thunder</b></a> · As in &#39;You going to Thunder?&#39; Thunder Over Louisville, the giant riverfront fireworks show that kicks off the Derby Festival.</li><li><a href="list/eats-and-lingo/#lingo-versailles"><b>Versailles</b></a> · The town in bourbon country near Lexington, home of Woodford Reserve.</li><li><a href="list/eats-and-lingo/#lingo-the-watterson"><b>The Watterson</b></a> · I-264, the inner loop.</li><li><a href="list/eats-and-lingo/#lingo-what-high-school-did-you-go-to"><b>&quot;What high school did you go to?&quot;</b></a> · The first question anyone asks you here.</li></ul></div></main>
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Eats &amp; Lingo</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Eats &amp; Lingo</h1><div class="cat-sub"><span class="stamp ink">24 entries</span></div></header><p class="cat-desc">The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it.</p><h3 class="group-title">Only-in-Louisville Eats</h3><ul class="entries"><li><a href="list/eats-and-lingo/#lingo-benedictine"><b>Benedictine</b></a> · A pale-green cucumber and cream cheese spread created by Louisville caterer Jennie Benedict around 1900.</li><li><a href="list/eats-and-lingo/#lingo-bourbon-balls"><b>Bourbon Balls</b></a> · Bourbon-spiked candy invented in 1938 by Rebecca Ruth Candy in Frankfort.</li><li><a href="list/eats-and-lingo/#lingo-burgoo"><b>Burgoo</b></a> · A slow-cooked stew of whatever meat and vegetables are around, made by the vat.</li><li><a href="list/eats-and-lingo/#lingo-the-cheeseburger-allegedly"><b>The Cheeseburger (Allegedly)</b></a> · Kaelin&#39;s on Newburg Road claimed to have invented it in 1934.</li><li><a href="list/eats-and-lingo/#lingo-church-fish-sandwich"><b>Church Fish Sandwich</b></a> · A slab of fried cod three times the size of its bun, eaten at a Lenten fish fry with a side of hushpuppies.</li><li><a href="list/eats-and-lingo/#lingo-henry-bain-sauce"><b>Henry Bain Sauce</b></a> · A sweet-and-tangy steak sauce dreamed up by Henry Bain, the Pendennis Club&#39;s maître d&#39;.</li><li><a href="list/eats-and-lingo/#lingo-hot-brown"><b>Hot Brown</b></a> · Open-faced turkey and bacon drowned in Mornay sauce and broiled.</li><li><a href="list/eats-and-lingo/#lingo-mint-julep"><b>Mint Julep</b></a> · Bourbon, mint, sugar and crushed ice.</li><li><a href="list/eats-and-lingo/#lingo-modjeska"><b>Modjeska</b></a> · A marshmallow dipped in caramel, named in 1883 for the Polish actress Helena Modjeska.</li><li><a href="list/eats-and-lingo/#lingo-the-old-fashioned"><b>The Old Fashioned</b></a> · The Pendennis Club claims the cocktail was born there in the 1880s.</li><li><a href="list/eats-and-lingo/#lingo-rolled-oysters"><b>Rolled Oysters</b></a> · Three oysters battered, rolled in cracker meal and fried into one fist-sized ball.</li><li><a href="list/eats-and-lingo/#lingo-spaghetti-with-chili-on-it"><b>Spaghetti With Chili On It</b></a> · That&#39;s Cincinnati.</li><li><a href="list/eats-and-lingo/#lingo-that-chocolate-walnut-pie"><b>That Chocolate-Walnut Pie</b></a> · Derby-Pie® is a registered trademark of Kern&#39;s Kitchen, a Louisville family business that has defended the name for decades.</li></ul><h3 class="group-title">The Lingo</h3><ul class="entries"><li><a href="list/eats-and-lingo/#lingo-the-502"><b>The 502</b></a> · The area code, worn on T-shirts, tattoos and bumper stickers as a personality.</li><li><a href="list/eats-and-lingo/#lingo-across-the-river"><b>Across the River</b></a> · Southern Indiana: Jeffersonville, New Albany, Clarksville.</li><li><a href="list/eats-and-lingo/#lingo-cards-or-cats"><b>Cards or Cats</b></a> · UofL Cardinals or UK Wildcats.</li><li><a href="list/eats-and-lingo/#lingo-the-dainty"><b>The Dainty</b></a> · The World Championship Dainty Contest, a street game in Schnitzelburg where you whack a small stick as far as it will go.</li><li><a href="list/eats-and-lingo/#lingo-keep-louisville-weird"><b>Keep Louisville Weird</b></a> · The rallying cry for independent local businesses, seen on bumper stickers all over the Highlands.</li><li><a href="list/eats-and-lingo/#lingo-oaks-day"><b>Oaks Day</b></a> · The Friday before the Derby.</li><li><a href="list/eats-and-lingo/#lingo-the-snyder"><b>The Snyder</b></a> · I-265, the outer loop (the Gene Snyder Freeway).</li><li><a href="list/eats-and-lingo/#lingo-spaghetti-junction"><b>Spaghetti Junction</b></a> · The Kennedy Interchange downtown, where I-64, I-65 and I-71 tangle together by the river.</li><li><a href="list/eats-and-lingo/#lingo-thunder"><b>Thunder</b></a> · As in &#39;You going to Thunder?&#39; Thunder Over Louisville, the giant riverfront fireworks show that kicks off the Derby Festival.</li><li><a href="list/eats-and-lingo/#lingo-the-watterson"><b>The Watterson</b></a> · I-264, the inner loop.</li><li><a href="list/eats-and-lingo/#lingo-what-high-school-did-you-go-to"><b>&quot;What high school did you go to?&quot;</b></a> · The first question anyone asks you here.</li></ul></div></main>
     </div>
 
     <footer class="site-footer">
@@ -113,21 +114,33 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="lists/">⌂ every list</a>
-                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
 
     <!-- Bracket Selector -->
     <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
@@ -168,24 +181,45 @@
         </div>
     </div>
 
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
+        <div class="modal-box wide">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
             </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
         </div>
     </div>
 
-
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
 
     <!-- What high school did you go to? (egg) -->
     <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
@@ -204,6 +238,22 @@
         </div>
     </div>
 
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
 
     <!-- Bingo -->
     <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
@@ -227,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -247,6 +287,18 @@
             <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
             <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
             <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
         </div>
     </div>
 
@@ -266,6 +318,18 @@
         </div>
     </div>
 
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Boat race (3D, with a DOM fallback) -->
     <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
@@ -280,28 +344,9 @@
         </div>
     </div>
 
-    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
-    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box submit-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="submitTitle" class="modal-title">Send it in</h2>
-            <p class="modal-sub" id="submitSub"></p>
-            <div id="submitBody"></div>
-        </div>
-    </div>
-
-    <nav class="tabbar" aria-label="Main">
-        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
-        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
-        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
-        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
-        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
-    </nav>
-
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
 </body>
 
 </html>

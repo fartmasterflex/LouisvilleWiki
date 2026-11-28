@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <base href="../../">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year&#39;s day; for the rest, check the organizer. 40 entries.">
+    <meta name="description" content="Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year&#39;s day; the rest show the month, with a link to the organizer for exact dates. 44 entries.">
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#141414">
     <link rel="manifest" href="manifest.json">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="The Louisville Wiki">
     <meta property="og:title" content="Notable Annual Events · The Louisville Wiki">
-    <meta property="og:description" content="Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year&#39;s day; for the rest, check the organizer. 40 entries.">
+    <meta property="og:description" content="Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year&#39;s day; the rest show the month, with a link to the organizer for exact dates. 44 entries.">
     <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/notable-annual-events/">
     <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,8 +49,8 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-26a">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Notable Annual Events · The Louisville Wiki","description":"Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year's day; for the rest, check the organizer. 40 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/notable-annual-events/","numberOfItems":40,"itemListElement":[{"@type":"ListItem","position":1,"name":"Actors Theatre of Louisville"},{"@type":"ListItem","position":2,"name":"Bourbon & Beyond"},{"@type":"ListItem","position":3,"name":"Butchertown Art Fair"},{"@type":"ListItem","position":4,"name":"Butchertown Oktoberfest"},{"@type":"ListItem","position":5,"name":"Cherokee Triangle Art Fair"},{"@type":"ListItem","position":6,"name":"Church Picnic Season"},{"@type":"ListItem","position":7,"name":"F.A.T. Friday Trolley Hop"},{"@type":"ListItem","position":8,"name":"Fete de Noel"},{"@type":"ListItem","position":9,"name":"Flyover Film Festival"},{"@type":"ListItem","position":10,"name":"Frankfort Ave Easter Parade"},{"@type":"ListItem","position":11,"name":"Garvin Gate Blues Festival"},{"@type":"ListItem","position":12,"name":"Great Balloon Race"},{"@type":"ListItem","position":13,"name":"Jack O'Lantern Spectacular"},{"@type":"ListItem","position":14,"name":"Juneteenth Jubilee"},{"@type":"ListItem","position":15,"name":"Kentuckiana Pride Festival"},{"@type":"ListItem","position":16,"name":"Kentucky Bourbon Festival"},{"@type":"ListItem","position":17,"name":"Kentucky Derby & Kentucky Oaks"},{"@type":"ListItem","position":18,"name":"Kentucky Derby Festival Marathon & miniMarathon"},{"@type":"ListItem","position":19,"name":"Kentucky Highland Renaissance Festival"},{"@type":"ListItem","position":20,"name":"KY Shakespeare Festival"},{"@type":"ListItem","position":21,"name":"KY State Fair"},{"@type":"ListItem","position":22,"name":"Lenten Fish Fry Fridays"},{"@type":"ListItem","position":23,"name":"Light Up Louisville"},{"@type":"ListItem","position":24,"name":"Lights Under Louisville"},{"@type":"ListItem","position":25,"name":"Louder Than Life"},{"@type":"ListItem","position":26,"name":"Louisville Pride Festival"},{"@type":"ListItem","position":27,"name":"Nulu Bock Beer Fest"},{"@type":"ListItem","position":28,"name":"NULU Fest"},{"@type":"ListItem","position":29,"name":"Old Louisville Holiday Home Tour"},{"@type":"ListItem","position":30,"name":"Pegasus Parade"},{"@type":"ListItem","position":31,"name":"St. James Court Art Show"},{"@type":"ListItem","position":32,"name":"St. Joes Picnic"},{"@type":"ListItem","position":33,"name":"St. Patrick's Day Parade"},{"@type":"ListItem","position":34,"name":"Steamboat Race"},{"@type":"ListItem","position":35,"name":"Thunder Over Louisville"},{"@type":"ListItem","position":36,"name":"Waterfront Independence Festival"},{"@type":"ListItem","position":37,"name":"Waterfront Wednesday"},{"@type":"ListItem","position":38,"name":"WHAS Crusade for Children"},{"@type":"ListItem","position":39,"name":"World Championship Dainty Contest"},{"@type":"ListItem","position":40,"name":"World Fest"}]}</script>
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Notable Annual Events · The Louisville Wiki","description":"Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year's day; the rest show the month, with a link to the organizer for exact dates. 44 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/notable-annual-events/","numberOfItems":44,"itemListElement":[{"@type":"ListItem","position":1,"name":"A Christmas Carol at Actors Theatre"},{"@type":"ListItem","position":2,"name":"Abbey Road on the River"},{"@type":"ListItem","position":3,"name":"Bourbon & Beyond"},{"@type":"ListItem","position":4,"name":"Butchertown Art Fair"},{"@type":"ListItem","position":5,"name":"Cherokee Triangle Art Fair"},{"@type":"ListItem","position":6,"name":"Christmas Lights Map"},{"@type":"ListItem","position":7,"name":"Church Picnic Season"},{"@type":"ListItem","position":8,"name":"F.A.T. Friday Trolley Hop"},{"@type":"ListItem","position":9,"name":"Fete de Noel"},{"@type":"ListItem","position":10,"name":"Flyover Film Festival"},{"@type":"ListItem","position":11,"name":"Fourth of July at Waterfront Park"},{"@type":"ListItem","position":12,"name":"Frankfort Ave Easter Parade"},{"@type":"ListItem","position":13,"name":"Garvin Gate Blues Festival"},{"@type":"ListItem","position":14,"name":"Gaslight Festival"},{"@type":"ListItem","position":15,"name":"Great Balloon Race"},{"@type":"ListItem","position":16,"name":"Hillcrest Avenue Halloween"},{"@type":"ListItem","position":17,"name":"Jack O'Lantern Spectacular"},{"@type":"ListItem","position":18,"name":"Juneteenth Jubilee"},{"@type":"ListItem","position":19,"name":"Kentuckiana Pride Festival"},{"@type":"ListItem","position":20,"name":"Kentucky Bourbon Festival"},{"@type":"ListItem","position":21,"name":"Kentucky Derby & Kentucky Oaks"},{"@type":"ListItem","position":22,"name":"Kentucky Derby Festival Marathon & miniMarathon"},{"@type":"ListItem","position":23,"name":"Kentucky Highland Renaissance Festival"},{"@type":"ListItem","position":24,"name":"KY Shakespeare Festival"},{"@type":"ListItem","position":25,"name":"KY State Fair"},{"@type":"ListItem","position":26,"name":"Lenten Fish Fry Fridays"},{"@type":"ListItem","position":27,"name":"Light Up Louisville"},{"@type":"ListItem","position":28,"name":"Lights Under Louisville"},{"@type":"ListItem","position":29,"name":"Louder Than Life"},{"@type":"ListItem","position":30,"name":"Louisville Greek Festival"},{"@type":"ListItem","position":31,"name":"Louisville Pride Festival"},{"@type":"ListItem","position":32,"name":"Nulu Bock Beer Fest"},{"@type":"ListItem","position":33,"name":"NULU Fest"},{"@type":"ListItem","position":34,"name":"Old Louisville Holiday Home Tour"},{"@type":"ListItem","position":35,"name":"Pegasus Parade"},{"@type":"ListItem","position":36,"name":"St. James Court Art Show"},{"@type":"ListItem","position":37,"name":"St. Joes Picnic"},{"@type":"ListItem","position":38,"name":"St. Patrick's Day Parade"},{"@type":"ListItem","position":39,"name":"Steamboat Race"},{"@type":"ListItem","position":40,"name":"Thunder Over Louisville"},{"@type":"ListItem","position":41,"name":"Waterfront Wednesday"},{"@type":"ListItem","position":42,"name":"WHAS Crusade for Children"},{"@type":"ListItem","position":43,"name":"World Championship Dainty Contest"},{"@type":"ListItem","position":44,"name":"World Fest"}]}</script>
 </head>
 
 <body>
@@ -62,7 +63,7 @@
 
         <div class="hero-overlay">
             <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
-                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
                     <span class="t-lou">Louisville</span>
                     <span class="t-wiki">Wiki</span>
                 </a>
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -91,19 +93,18 @@
         </div>
     </header>
 
-    <nav class="topnav" aria-label="Main">
-        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
-        <a href="list/dining-directory/" data-tab="dining">Dining</a>
-        <a href="lists/" data-tab="lists">Lists</a>
-        <a href="near/" data-tab="near">Near me</a>
-        <a href="decide/" data-tab="decide">Decide for me</a>
-        <a href="play/" data-tab="play">Play</a>
-        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
-    </nav>
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
-        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li aria-current="page">Notable Annual Events</li></ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">📅 40 entries · updated Nov 16, 2026</p><h1 class="riso-title">Notable Annual Events</h1><p class="riso-desc">Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year&#39;s day; for the rest, check the organizer.</p></div></header><ul class="rows"><li><a href="list/notable-annual-events/#actors-theatre-of-louisville"><b>Actors Theatre of Louisville</b></a> · The season runs from September into spring, on Main St downtown. A Christmas Carol is the holiday tradition. <small>Downtown</small></li><li><a href="list/notable-annual-events/#bourbon-and-beyond"><b>Bourbon &amp; Beyond</b></a> · September, at the Highland Festival Grounds at the Expo Center.</li><li><a href="list/notable-annual-events/#butchertown-art-fair"><b>Butchertown Art Fair</b></a> · Early June on Washington St; 60+ artists, free.</li><li><a href="list/notable-annual-events/#butchertown-oktoberfest"><b>Butchertown Oktoberfest</b></a> · Butchertown’s fall street party: beer, brats and bands.</li><li><a href="list/notable-annual-events/#cherokee-triangle-art-fair"><b>Cherokee Triangle Art Fair</b></a> · Next: Sat, Apr 24 · The weekend before the Derby, along Cherokee Parkway. 200+ artists.</li><li><a href="list/notable-annual-events/#church-picnic-season"><b>Church Picnic Season</b></a> · Weekends from late May through the summer, one parish at a time. Each parish sets its own dates; see the Church Picnics &amp; Fish Fries list.</li><li><a href="list/notable-annual-events/#f-a-t-friday-trolley-hop"><b>F.A.T. Friday Trolley Hop</b></a> · The last Friday of every month on Frankfort Ave.</li><li><a href="list/notable-annual-events/#fete-de-noel"><b>Fete de Noel</b></a> · Next: Fri, Nov 27 · Opens the day after Thanksgiving and runs into the first days of January. An outdoor ice rink and holiday market in Paristown.</li><li><a href="list/notable-annual-events/#flyover-film-festival"><b>Flyover Film Festival</b></a> · Late July, several days of screenings at Speed Cinema and other venues around town.</li><li><a href="list/notable-annual-events/#frankfort-ave-easter-parade"><b>Frankfort Ave Easter Parade</b></a> · Next: Sat, Mar 27 · The Saturday before Easter, 11:30 AM from St. Mark&#39;s Episcopal to Pope St.</li><li><a href="list/notable-annual-events/#garvin-gate-blues-festival"><b>Garvin Gate Blues Festival</b></a> · A weekend in October at Garvin Gate in Old Louisville.</li><li><a href="list/notable-annual-events/#great-balloon-race"><b>Great Balloon Race</b></a> · Next: Sat, Apr 24 · The Saturday a week before the Derby, 7 AM from Bowman Field. BalloonFest glows run Thursday and Friday.</li><li><a href="list/notable-annual-events/#jack-olantern-spectacular"><b>Jack O&#39;Lantern Spectacular</b></a> · Evenings from late September through October in Iroquois Park.</li><li><a href="list/notable-annual-events/#juneteenth-jubilee"><b>Juneteenth Jubilee</b></a> · Next: Sat, Jun 19 · Centered on June 19. The city&#39;s Juneteenth Jubilee Commission puts on events around Louisville, some years over more than a week.</li><li><a href="list/notable-annual-events/#kentuckiana-pride-festival"><b>Kentuckiana Pride Festival</b></a> · Next: Sat, Jun 19 · The third Saturday in June. The parade runs through NuLu to Waterfront Park&#39;s Great Lawn.</li><li><a href="list/notable-annual-events/#kentucky-bourbon-festival"><b>Kentucky Bourbon Festival</b></a> · Four days in mid-September, Thursday through Sunday, in Bardstown, about 45 minutes south.</li><li><a href="list/notable-annual-events/#kentucky-derby-and-kentucky-oaks"><b>Kentucky Derby &amp; Kentucky Oaks</b></a> · Next: Sat, May 1 · Derby: the first Saturday in May. Oaks: the Friday before.</li><li><a href="list/notable-annual-events/#kentucky-derby-festival-marathon-and-minimarathon"><b>Kentucky Derby Festival Marathon &amp; miniMarathon</b></a> · Next: Sat, Apr 24 · The Saturday a week before the Derby.</li><li><a href="list/notable-annual-events/#kentucky-highland-renaissance-festival"><b>Kentucky Highland Renaissance Festival</b></a> · Weekends from the end of May through mid-July, in Eminence, about 40 minutes east.</li><li><a href="list/notable-annual-events/#ky-shakespeare-festival"><b>KY Shakespeare Festival</b></a> · Late May through August, free in Central Park.</li><li><a href="list/notable-annual-events/#ky-state-fair"><b>KY State Fair</b></a> · Eleven days in mid-to-late August at the Expo Center.</li><li><a href="list/notable-annual-events/#lenten-fish-fry-fridays"><b>Lenten Fish Fry Fridays</b></a> · Next: Fri, Feb 12 · Fridays from Ash Wednesday to Easter.</li><li><a href="list/notable-annual-events/#light-up-louisville"><b>Light Up Louisville</b></a> · Next: Fri, Nov 27 · The Friday after Thanksgiving, downtown.</li><li><a href="list/notable-annual-events/#lights-under-louisville"><b>Lights Under Louisville</b></a> · Mid-November into January, a drive-through light show in the Mega Cavern.</li><li><a href="list/notable-annual-events/#louder-than-life"><b>Louder Than Life</b></a> · September, at the Highland Festival Grounds at the Expo Center.</li><li><a href="list/notable-annual-events/#louisville-pride-festival"><b>Louisville Pride Festival</b></a> · A Saturday in September, on Bardstown Rd in the Highlands.</li><li><a href="list/notable-annual-events/#nulu-bock-beer-fest"><b>Nulu Bock Beer Fest</b></a> · A Saturday in the second half of March, noon to 6, on E. Market St in NuLu. Bock beer, wurst and goat races.</li><li><a href="list/notable-annual-events/#nulu-fest"><b>NULU Fest</b></a> · A Saturday in September, free, along E. Market St in NuLu.</li><li><a href="list/notable-annual-events/#old-louisville-holiday-home-tour"><b>Old Louisville Holiday Home Tour</b></a> · Next: Sat, Dec 5 · The first weekend of December, Saturday and Sunday afternoons, inside Old Louisville&#39;s Victorian mansions.</li><li><a href="list/notable-annual-events/#pegasus-parade"><b>Pegasus Parade</b></a> · Next: Sun, Apr 25 · The Sunday that opens Derby week, down Broadway. The festival&#39;s oldest event (1956).</li><li><a href="list/notable-annual-events/#st-james-court-art-show"><b>St. James Court Art Show</b></a> · Next: Fri, Oct 1 · The first full weekend of October, in Old Louisville.</li><li><a href="list/notable-annual-events/#st-joes-picnic"><b>St. Joes Picnic</b></a> · Next: Sat, Aug 14 · Friday evening and Saturday of the second weekend in August, on the lawn at St. Joseph Children&#39;s Home in Crescent Hill. <small>Frankfort Ave</small></li><li><a href="list/notable-annual-events/#st-patricks-day-parade"><b>St. Patrick&#39;s Day Parade</b></a> · A Saturday afternoon in early-to-mid March, down Baxter Ave and Bardstown Rd. Run by the Ancient Order of Hibernians.</li><li><a href="list/notable-annual-events/#steamboat-race"><b>Steamboat Race</b></a> · Next: Wed, Apr 28 · The Wednesday of Derby week, Belle of Louisville vs. the Mary M. Miller.</li><li><a href="list/notable-annual-events/#thunder-over-louisville"><b>Thunder Over Louisville</b></a> · Next: Sat, Apr 17 · The Saturday two weeks before the Derby.</li><li><a href="list/notable-annual-events/#waterfront-independence-festival"><b>Waterfront Independence Festival</b></a> · Next: Sun, Jul 4 · July 4 at Waterfront Park.</li><li><a href="list/notable-annual-events/#waterfront-wednesday"><b>Waterfront Wednesday</b></a> · The last Wednesday of each month, April to September. Free WFPK concerts on the waterfront.</li><li><a href="list/notable-annual-events/#whas-crusade-for-children"><b>WHAS Crusade for Children</b></a> · Next: Sat, Jun 5 · The first Saturday of June, running into Sunday. A telethon on WHAS TV and radio.</li><li><a href="list/notable-annual-events/#world-championship-dainty-contest"><b>World Championship Dainty Contest</b></a> · Next: Mon, Jul 26 · The last Monday in July at George Hauck Way (Goss &amp; Hoertz). Players must be 45 or older.</li><li><a href="list/notable-annual-events/#world-fest"><b>World Fest</b></a> · Labor Day weekend, Friday through Monday, at the Belvedere downtown. Free.</li></ul></div></main>
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Notable Annual Events</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Notable Annual Events</h1><div class="cat-sub"><span class="stamp ink">44 entries</span></div></header><p class="cat-desc">Mark your calendar. Dates that follow a rule (Thunder, the Derby, the Dainty) show this year&#39;s day; the rest show the month, with a link to the organizer for exact dates.</p><ul class="entries"><li><a href="list/notable-annual-events/#a-christmas-carol-at-actors-theatre"><b>A Christmas Carol at Actors Theatre</b></a> · Late November to just before Christmas in the Pamela Brown Auditorium downtown. The city&#39;s holiday theater tradition.</li><li><a href="list/notable-annual-events/#abbey-road-on-the-river"><b>Abbey Road on the River</b></a> · Memorial Day weekend on the Jeffersonville riverfront. The world&#39;s biggest Beatles festival.</li><li><a href="list/notable-annual-events/#bourbon-and-beyond"><b>Bourbon &amp; Beyond</b></a> · Four days in late September, usually the weekend after Louder Than Life, at the Highland Festival Grounds at the Expo Center.</li><li><a href="list/notable-annual-events/#butchertown-art-fair"><b>Butchertown Art Fair</b></a> · Next: Sat, Jun 5 · The first weekend in June on E. Washington St. 60+ artists, free.</li><li><a href="list/notable-annual-events/#cherokee-triangle-art-fair"><b>Cherokee Triangle Art Fair</b></a> · Next: Sat, Apr 24 · The weekend before the Derby, along Cherokee Parkway. 200+ artists.</li><li><a href="list/notable-annual-events/#christmas-lights-map"><b>Christmas Lights Map</b></a> · A crowd-sourced Google map of the houses and streets that go all out for the holidays.</li><li><a href="list/notable-annual-events/#church-picnic-season"><b>Church Picnic Season</b></a> · Weekends from late May through the summer, one parish at a time. Each parish sets its own dates; see the Church Picnics &amp; Fish Fries list.</li><li><a href="list/notable-annual-events/#f-a-t-friday-trolley-hop"><b>F.A.T. Friday Trolley Hop</b></a> · Select Friday evenings, 4 to 9 PM, on Frankfort Ave. It came back in 2025 after a six-year break; the dates change each year.</li><li><a href="list/notable-annual-events/#fete-de-noel"><b>Fete de Noel</b></a> · Next: Fri, Nov 26 · The day after Thanksgiving into the first days of January at Paristown. An outdoor ice rink and holiday market.</li><li><a href="list/notable-annual-events/#flyover-film-festival"><b>Flyover Film Festival</b></a> · Four days in late July, mostly at Speed Cinema.</li><li><a href="list/notable-annual-events/#waterfront-independence-festival"><b>Fourth of July at Waterfront Park</b></a> · Next: Sun, Jul 4 · July 4 at Waterfront Park.</li><li><a href="list/notable-annual-events/#frankfort-ave-easter-parade"><b>Frankfort Ave Easter Parade</b></a> · Next: Sat, Mar 27 · The Saturday before Easter, 11:30 AM from St. Mark&#39;s Episcopal to Pope St.</li><li><a href="list/notable-annual-events/#garvin-gate-blues-festival"><b>Garvin Gate Blues Festival</b></a> · Next: Sat, Oct 9 · The second weekend of October, Friday night and Saturday, at Garvin Place and Oak St in Old Louisville. Free.</li><li><a href="list/notable-annual-events/#gaslight-festival"><b>Gaslight Festival</b></a> · About ten days in mid-September in downtown Jeffersontown: a parade, balloon glow, 5K and concerts.</li><li><a href="list/notable-annual-events/#great-balloon-race"><b>Great Balloon Race</b></a> · Next: Sat, Apr 24 · The Saturday a week before the Derby, 7 AM from Bowman Field. BalloonFest glows run Thursday and Friday.</li><li><a href="list/notable-annual-events/#hillcrest-halloween"><b>Hillcrest Avenue Halloween</b></a> · Next: Sun, Oct 31 · All of October, and packed on Halloween night. Nearly every house on Hillcrest Ave in Crescent Hill goes all out.</li><li><a href="list/notable-annual-events/#jack-olantern-spectacular"><b>Jack O&#39;Lantern Spectacular</b></a> · Wednesday to Sunday evenings through October. It moved from Iroquois Park to Kentucky Kingdom in 2026.</li><li><a href="list/notable-annual-events/#juneteenth-jubilee"><b>Juneteenth Jubilee</b></a> · Next: Sat, Jun 19 · Centered on June 19. The city&#39;s Juneteenth Jubilee Commission puts on events around Louisville, some years over more than a week.</li><li><a href="list/notable-annual-events/#kentuckiana-pride-festival"><b>Kentuckiana Pride Festival</b></a> · Next: Sat, Jun 19 · The third Saturday in June. The parade runs through NuLu to Waterfront Park&#39;s Great Lawn.</li><li><a href="list/notable-annual-events/#kentucky-bourbon-festival"><b>Kentucky Bourbon Festival</b></a> · Four days in mid-September, Thursday through Sunday, in Bardstown, about 45 minutes south. 2027: Sept 16 to 19.</li><li><a href="list/notable-annual-events/#kentucky-derby-and-kentucky-oaks"><b>Kentucky Derby &amp; Kentucky Oaks</b></a> · Next: Sat, May 1 · Derby: the first Saturday in May. Oaks: the Friday before.</li><li><a href="list/notable-annual-events/#kentucky-derby-festival-marathon-and-minimarathon"><b>Kentucky Derby Festival Marathon &amp; miniMarathon</b></a> · Next: Sat, Apr 24 · The Saturday a week before the Derby.</li><li><a href="list/notable-annual-events/#kentucky-highland-renaissance-festival"><b>Kentucky Highland Renaissance Festival</b></a> · Weekends from the end of May through mid-July, in Eminence, about 40 minutes east.</li><li><a href="list/notable-annual-events/#ky-shakespeare-festival"><b>KY Shakespeare Festival</b></a> · Late May through August, free in Central Park.</li><li><a href="list/notable-annual-events/#ky-state-fair"><b>KY State Fair</b></a> · Eleven days in mid-to-late August at the Expo Center.</li><li><a href="list/notable-annual-events/#lenten-fish-fry-fridays"><b>Lenten Fish Fry Fridays</b></a> · Next: Fri, Feb 12 · Fridays from Ash Wednesday to Easter.</li><li><a href="list/notable-annual-events/#light-up-louisville"><b>Light Up Louisville</b></a> · Next: Sat, Dec 5 · The first Saturday in December at Jefferson Square Park downtown. Tree lighting, music and fireworks.</li><li><a href="list/notable-annual-events/#lights-under-louisville"><b>Lights Under Louisville</b></a> · Mid-November into January, a drive-through light show in the Mega Cavern.</li><li><a href="list/notable-annual-events/#louder-than-life"><b>Louder Than Life</b></a> · Four days in mid-September at the Highland Festival Grounds at the Expo Center.</li><li><a href="list/notable-annual-events/#louisville-greek-festival"><b>Louisville Greek Festival</b></a> · A Friday and Saturday in early June at 930 Ormsby Ln. Gyros, baklava and Greek dancing.</li><li><a href="list/notable-annual-events/#louisville-pride-festival"><b>Louisville Pride Festival</b></a> · Next: Sat, Sep 11 · The second Saturday in September, on Bardstown Rd in the Highlands.</li><li><a href="list/notable-annual-events/#nulu-bock-beer-fest"><b>Nulu Bock Beer Fest</b></a> · A Saturday in the second half of March, noon to 6, on E. Market St in NuLu. Bock beer, wurst and goat races.</li><li><a href="list/notable-annual-events/#nulu-fest"><b>NULU Fest</b></a> · A weekend in mid to late September, free, along E. Market St in NuLu.</li><li><a href="list/notable-annual-events/#old-louisville-holiday-home-tour"><b>Old Louisville Holiday Home Tour</b></a> · Next: Fri, Dec 4 · The first weekend of December, Friday to Sunday, inside Old Louisville&#39;s Victorian mansions.</li><li><a href="list/notable-annual-events/#pegasus-parade"><b>Pegasus Parade</b></a> · Next: Sun, Apr 25 · The Sunday before Derby week, down Broadway. The festival&#39;s oldest event (1956).</li><li><a href="list/notable-annual-events/#st-james-court-art-show"><b>St. James Court Art Show</b></a> · Next: Fri, Oct 1 · The first full weekend of October, in Old Louisville.</li><li><a href="list/notable-annual-events/#st-joes-picnic"><b>St. Joes Picnic</b></a> · Next: Sat, Aug 14 · Friday evening and Saturday of the second weekend in August, on the lawn at St. Joseph Children&#39;s Home in Crescent Hill. <small>Frankfort Ave</small></li><li><a href="list/notable-annual-events/#st-patricks-day-parade"><b>St. Patrick&#39;s Day Parade</b></a> · The Saturday before St. Patrick&#39;s Day, down Baxter Ave and Bardstown Rd. Run by the Ancient Order of Hibernians.</li><li><a href="list/notable-annual-events/#steamboat-race"><b>Steamboat Race</b></a> · Next: Wed, Apr 28 · The Wednesday of Derby week, Belle of Louisville vs. the Mary M. Miller.</li><li><a href="list/notable-annual-events/#thunder-over-louisville"><b>Thunder Over Louisville</b></a> · Next: Sat, Apr 17 · The Saturday two weeks before the Derby. It came back in 2026 after the 2025 flood cancelled it.</li><li><a href="list/notable-annual-events/#waterfront-wednesday"><b>Waterfront Wednesday</b></a> · The last Wednesday of each month, April to September. Free WFPK concerts on the waterfront.</li><li><a href="list/notable-annual-events/#whas-crusade-for-children"><b>WHAS Crusade for Children</b></a> · Next: Sat, Jun 5 · The first Saturday of June, running into Sunday. A telethon on WHAS TV and radio.</li><li><a href="list/notable-annual-events/#world-championship-dainty-contest"><b>World Championship Dainty Contest</b></a> · Next: Mon, Jul 26 · The last Monday in July at George Hauck Way (Goss &amp; Hoertz). Players must be 45 or older.</li><li><a href="list/notable-annual-events/#world-fest"><b>World Fest</b></a> · Labor Day weekend, Friday through Monday, at the Belvedere downtown. Free.</li></ul></div></main>
     </div>
 
     <footer class="site-footer">
@@ -113,21 +114,33 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="lists/">⌂ every list</a>
-                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
 
     <!-- Bracket Selector -->
     <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
@@ -168,24 +181,45 @@
         </div>
     </div>
 
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
+        <div class="modal-box wide">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
             </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
         </div>
     </div>
 
-
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
 
     <!-- What high school did you go to? (egg) -->
     <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
@@ -204,6 +238,22 @@
         </div>
     </div>
 
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
 
     <!-- Bingo -->
     <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
@@ -227,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -247,6 +287,18 @@
             <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
             <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
             <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
         </div>
     </div>
 
@@ -266,6 +318,18 @@
         </div>
     </div>
 
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Boat race (3D, with a DOM fallback) -->
     <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
@@ -280,28 +344,9 @@
         </div>
     </div>
 
-    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
-    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box submit-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="submitTitle" class="modal-title">Send it in</h2>
-            <p class="modal-sub" id="submitSub"></p>
-            <div id="submitBody"></div>
-        </div>
-    </div>
-
-    <nav class="tabbar" aria-label="Main">
-        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
-        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
-        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
-        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
-        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
-    </nav>
-
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
 </body>
 
 </html>

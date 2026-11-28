@@ -1,9 +1,10 @@
 {
   "name": "Light Up Louisville",
-  "tags": ["notable-annual-events", "free", "winter", "kids"],
+  "tags": ["notable-annual-events", "free"],
   "sections": {},
-  "month": "Nov/Dec",
-  "monthIndex": 11,
-  "when": "The Friday after Thanksgiving, downtown.",
-  "rule": "thanksgiving+1"
+  "month": "December",
+  "monthIndex": 12,
+  "when": "The first Saturday in December at Jefferson Square Park downtown. Tree lighting, music and fireworks.",
+  "rule": "nth-sat:12:1",
+  "url": "https://louisvilleky.gov/government/city-events/light-louisville"
 }

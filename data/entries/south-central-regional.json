@@ -1,10 +1,9 @@
 {
   "name": "South Central Regional",
-  "tags": ["books-libraries-and-schools", "free", "indoor", "kids"],
+  "tags": ["books-libraries-and-schools", "free"],
   "sections": {
     "books-libraries-and-schools": "Libraries"
   },
   "coords": [38.1448, -85.67566],
-  "coordsSource": "OSM: South Central Regional Library, 7300, Jefferson Boulevard, Okolona, Louisville, Kentucky, 40",
-  "note": "One of the big regional branches of the Louisville Free Public Library."
+  "coordsSource": "OSM: South Central Regional Library, 7300, Jefferson Boulevard, Okolona, Louisville, Kentucky, 40"
 }

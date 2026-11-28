@@ -1,15 +1,10 @@
 {
   "name": "LVL1 Hackerspace",
-  "tags": [
-    "sports-clubs-and-activities"
-  ],
+  "tags": ["sports-clubs-and-activities"],
   "sections": {
     "sports-clubs-and-activities": "The DIY & Maker Scene"
   },
   "note": "A 24/7 community lab for geeks, engineers, and artists. If you want to build a flamethrower or a robot, go here.",
-  "coords": [
-    38.25741,
-    -85.72955
-  ],
+  "coords": [38.25741, -85.72955],
   "coordsSource": "OSM: LVL1, 1205, East Washington Street, Louisville, Kentucky, 40206"
 }

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <base href="../../">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games. 44 entries.">
+    <meta name="description" content="Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games. 41 entries.">
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#141414">
     <link rel="manifest" href="manifest.json">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="The Louisville Wiki">
     <meta property="og:title" content="Sports, Clubs &amp; Activities · The Louisville Wiki">
-    <meta property="og:description" content="Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games. 44 entries.">
+    <meta property="og:description" content="Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games. 41 entries.">
     <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/sports-clubs-and-activities/">
     <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,8 +49,8 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-26a">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Sports, Clubs & Activities · The Louisville Wiki","description":"Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games. 44 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/sports-clubs-and-activities/","numberOfItems":44,"itemListElement":[{"@type":"ListItem","position":1,"name":"Bellarmine Knights"},{"@type":"ListItem","position":2,"name":"Churchill Downs"},{"@type":"ListItem","position":3,"name":"Louisville Bats"},{"@type":"ListItem","position":4,"name":"Louisville Cardinals Baseball"},{"@type":"ListItem","position":5,"name":"Louisville Cardinals Basketball"},{"@type":"ListItem","position":6,"name":"Louisville Cardinals Football"},{"@type":"ListItem","position":7,"name":"Louisville Cardinals Hockey"},{"@type":"ListItem","position":8,"name":"Louisville Cardinals Volleyball"},{"@type":"ListItem","position":9,"name":"Louisville Cardinals Women's Basketball"},{"@type":"ListItem","position":10,"name":"Louisville City FC"},{"@type":"ListItem","position":11,"name":"Louisville Kings (UFL)"},{"@type":"ListItem","position":12,"name":"Racing Louisville FC"},{"@type":"ListItem","position":13,"name":"Derby City Run Club"},{"@type":"ListItem","position":14,"name":"Iroquois Hill Runners"},{"@type":"ListItem","position":15,"name":"Louisville APA Poolplayers Association"},{"@type":"ListItem","position":16,"name":"Louisville Darts"},{"@type":"ListItem","position":17,"name":"Louisville Hardcourt Bike Polo"},{"@type":"ListItem","position":18,"name":"Louisville Race Club"},{"@type":"ListItem","position":19,"name":"Louisville Roller Derby"},{"@type":"ListItem","position":20,"name":"Louisville Rowing Club"},{"@type":"ListItem","position":21,"name":"LXC Sports"},{"@type":"ListItem","position":22,"name":"Falls City Community Bikeworks"},{"@type":"ListItem","position":23,"name":"Louisville Tool Library"},{"@type":"ListItem","position":24,"name":"LVL1 Hackerspace"},{"@type":"ListItem","position":25,"name":"Payne Street Pottery"},{"@type":"ListItem","position":26,"name":"Louisville Board Gamers"},{"@type":"ListItem","position":27,"name":"Zanzabar Pinball League"},{"@type":"ListItem","position":28,"name":"Beckham Bird Club"},{"@type":"ListItem","position":29,"name":"Louisville Grotto"},{"@type":"ListItem","position":30,"name":"Louisville Grows"},{"@type":"ListItem","position":31,"name":"Louisville Hiking Club"},{"@type":"ListItem","position":32,"name":"Derby City Swing"},{"@type":"ListItem","position":33,"name":"Louisville Country Dancers"},{"@type":"ListItem","position":34,"name":"Louisville Improvisors"},{"@type":"ListItem","position":35,"name":"Turners Circus"},{"@type":"ListItem","position":36,"name":"Columbia Gym"},{"@type":"ListItem","position":37,"name":"Louisville Chess Club"},{"@type":"ListItem","position":38,"name":"Louisville Fencing Center"},{"@type":"ListItem","position":39,"name":"Louisville TKO Boxing"},{"@type":"ListItem","position":40,"name":"American Printing House for the Blind"},{"@type":"ListItem","position":41,"name":"Waverly Hills Sanatorium"},{"@type":"ListItem","position":42,"name":"Metro Health Harm Reduction"},{"@type":"ListItem","position":43,"name":"Neighborhood Associations"},{"@type":"ListItem","position":44,"name":"YPAL (Young Professionals Association)"}]}</script>
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Sports, Clubs & Activities · The Louisville Wiki","description":"Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games. 41 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/sports-clubs-and-activities/","numberOfItems":41,"itemListElement":[{"@type":"ListItem","position":1,"name":"Bellarmine Knights"},{"@type":"ListItem","position":2,"name":"Louisville Bats"},{"@type":"ListItem","position":3,"name":"Louisville Cardinals Baseball"},{"@type":"ListItem","position":4,"name":"Louisville Cardinals Basketball"},{"@type":"ListItem","position":5,"name":"Louisville Cardinals Football"},{"@type":"ListItem","position":6,"name":"Louisville Cardinals Hockey"},{"@type":"ListItem","position":7,"name":"Louisville Cardinals Volleyball"},{"@type":"ListItem","position":8,"name":"Louisville Cardinals Women's Basketball"},{"@type":"ListItem","position":9,"name":"Louisville City FC"},{"@type":"ListItem","position":10,"name":"Louisville Kings (UFL)"},{"@type":"ListItem","position":11,"name":"Racing Louisville FC"},{"@type":"ListItem","position":12,"name":"Derby City Run Club"},{"@type":"ListItem","position":13,"name":"Iroquois Hill Runners"},{"@type":"ListItem","position":14,"name":"Louisville APA Poolplayers Association"},{"@type":"ListItem","position":15,"name":"Louisville Darts"},{"@type":"ListItem","position":16,"name":"Louisville Hardcourt Bike Polo"},{"@type":"ListItem","position":17,"name":"Louisville Race Club"},{"@type":"ListItem","position":18,"name":"Louisville Roller Derby"},{"@type":"ListItem","position":19,"name":"Louisville Rowing Club"},{"@type":"ListItem","position":20,"name":"LXC Sports"},{"@type":"ListItem","position":21,"name":"Falls City Community Bikeworks"},{"@type":"ListItem","position":22,"name":"Louisville Tool Library"},{"@type":"ListItem","position":23,"name":"LVL1 Hackerspace"},{"@type":"ListItem","position":24,"name":"Payne Street Pottery"},{"@type":"ListItem","position":25,"name":"Louisville Board Gamers"},{"@type":"ListItem","position":26,"name":"Zanzabar Pinball League"},{"@type":"ListItem","position":27,"name":"Beckham Bird Club"},{"@type":"ListItem","position":28,"name":"Louisville Grotto"},{"@type":"ListItem","position":29,"name":"Louisville Grows"},{"@type":"ListItem","position":30,"name":"Louisville Hiking Club"},{"@type":"ListItem","position":31,"name":"Derby City Swing"},{"@type":"ListItem","position":32,"name":"Louisville Country Dancers"},{"@type":"ListItem","position":33,"name":"Louisville Improvisors"},{"@type":"ListItem","position":34,"name":"Turners Circus"},{"@type":"ListItem","position":35,"name":"Columbia Gym"},{"@type":"ListItem","position":36,"name":"Louisville Chess Club"},{"@type":"ListItem","position":37,"name":"Louisville Fencing Center"},{"@type":"ListItem","position":38,"name":"Louisville TKO Boxing"},{"@type":"ListItem","position":39,"name":"Metro Health Harm Reduction"},{"@type":"ListItem","position":40,"name":"Neighborhood Associations"},{"@type":"ListItem","position":41,"name":"YPAL (Young Professionals Association)"}]}</script>
 </head>
 
 <body>
@@ -62,7 +63,7 @@
 
         <div class="hero-overlay">
             <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
-                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
                     <span class="t-lou">Louisville</span>
                     <span class="t-wiki">Wiki</span>
                 </a>
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -91,19 +93,18 @@
         </div>
     </header>
 
-    <nav class="topnav" aria-label="Main">
-        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
-        <a href="list/dining-directory/" data-tab="dining">Dining</a>
-        <a href="lists/" data-tab="lists">Lists</a>
-        <a href="near/" data-tab="near">Near me</a>
-        <a href="decide/" data-tab="decide">Decide for me</a>
-        <a href="play/" data-tab="play">Play</a>
-        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
-    </nav>
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
-        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li aria-current="page">Sports, Clubs &amp; Activities</li></ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">🎳 44 entries · updated Oct 31, 2026</p><h1 class="riso-title">Sports, Clubs &amp; Activities</h1><p class="riso-desc">Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games.</p></div></header><h2 class="group-title">Teams to Watch</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#bellarmine-knights"><b>Bellarmine Knights</b></a> · Knights Hall <small>Highlands</small></li><li><a href="list/sports-clubs-and-activities/#churchill-downs"><b>Churchill Downs</b></a> · Spring and fall racing meets, plus Derby Day <small>South End</small></li><li><a href="list/sports-clubs-and-activities/#louisville-bats"><b>Louisville Bats</b></a> · Louisville Slugger Field <small>NuLu</small></li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-baseball"><b>Louisville Cardinals Baseball</b></a> · Jim Patterson Stadium <small>South End</small></li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-basketball"><b>Louisville Cardinals Basketball</b></a> · KFC Yum! <small>Downtown</small></li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-football"><b>Louisville Cardinals Football</b></a> · L&amp;N Stadium <small>South End</small></li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-hockey"><b>Louisville Cardinals Hockey</b></a> · Iceland Sports Complex <small>East End</small></li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-volleyball"><b>Louisville Cardinals Volleyball</b></a> · L&amp;N Federal Credit Union Arena. <small>Old Louisville</small></li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-womens-basketball"><b>Louisville Cardinals Women&#39;s Basketball</b></a> · KFC Yum! <small>Downtown</small></li><li><a href="list/sports-clubs-and-activities/#louisville-city-fc"><b>Louisville City FC</b></a> · Lynn Family Stadium <small>NuLu</small></li><li><a href="list/sports-clubs-and-activities/#louisville-kings-ufl"><b>Louisville Kings (UFL)</b></a> · Lynn Family Stadium. <small>NuLu</small></li><li><a href="list/sports-clubs-and-activities/#racing-louisville-fc"><b>Racing Louisville FC</b></a> · Lynn Family Stadium <small>NuLu</small></li></ul><h2 class="group-title">Active &amp; Sports Leagues</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#derby-city-run-club"><b>Derby City Run Club</b></a> · Meets at local breweries for runs.</li><li><a href="list/sports-clubs-and-activities/#iroquois-hill-runners"><b>Iroquois Hill Runners</b></a> · Long-running club behind many local races.</li><li><a href="list/sports-clubs-and-activities/#louisville-apa-poolplayers-association"><b>Louisville APA Poolplayers Association</b></a> · The local chapter for amateur pool leagues, playing out of various dive bars and halls.</li><li><a href="list/sports-clubs-and-activities/#louisville-darts"><b>Louisville Darts</b></a> · Competitive and casual dart leagues around town.</li><li><a href="list/sports-clubs-and-activities/#louisville-hardcourt-bike-polo"><b>Louisville Hardcourt Bike Polo</b></a> · Shelby Park. <small>Shelby Park</small></li><li><a href="list/sports-clubs-and-activities/#louisville-race-club"><b>Louisville Race Club</b></a> · Free, no-pressure social 5K on the first and third Saturdays of the month.</li><li><a href="list/sports-clubs-and-activities/#louisville-roller-derby"><b>Louisville Roller Derby</b></a> · Flat-track roller derby (formerly Derby City Roller Girls), 20 seasons strong.</li><li><a href="list/sports-clubs-and-activities/#louisville-rowing-club"><b>Louisville Rowing Club</b></a> · Learn-to-row classes and crews on the Ohio.</li><li><a href="list/sports-clubs-and-activities/#lxc-sports"><b>LXC Sports</b></a> · The massive mainstream option.</li></ul><h2 class="group-title">The DIY &amp; Maker Scene</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#falls-city-community-bikeworks"><b>Falls City Community Bikeworks</b></a> · A DIY shop where you learn to fix your own bike using their tools and knowledge. <small>Paristown</small></li><li><a href="list/sports-clubs-and-activities/#louisville-tool-library"><b>Louisville Tool Library</b></a> · Borrow a power drill or a ladder like you borrow a book. <small>Shelby Park</small></li><li><a href="list/sports-clubs-and-activities/#lvl1-hackerspace"><b>LVL1 Hackerspace</b></a> · A 24/7 community lab for geeks, engineers, and artists. <small>Butchertown</small></li><li><a href="list/sports-clubs-and-activities/#payne-street-pottery"><b>Payne Street Pottery</b></a> · Classes and open studio time.</li></ul><h2 class="group-title">Games &amp; Nerd Culture</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#louisville-board-gamers"><b>Louisville Board Gamers</b></a> · A huge, welcoming group that meets at various libraries and game shops (Heroes, Through the Decades).</li><li><a href="list/sports-clubs-and-activities/#zanzabar-pinball-league"><b>Zanzabar Pinball League</b></a> · Competitive flipping at one of the best arcades in the region. <small>Germantown / Schnitzelburg</small></li></ul><h2 class="group-title">Nature &amp; Outdoors</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#beckham-bird-club"><b>Beckham Bird Club</b></a> · For birdwatchers.</li><li><a href="list/sports-clubs-and-activities/#louisville-grotto"><b>Louisville Grotto</b></a> · The local chapter of the National Speleological Society.</li><li><a href="list/sports-clubs-and-activities/#louisville-grows"><b>Louisville Grows</b></a> · Community gardening and tree planting.</li><li><a href="list/sports-clubs-and-activities/#louisville-hiking-club"><b>Louisville Hiking Club</b></a> · A very active group that organizes group hikes in Jefferson Memorial Forest and the Gorge.</li></ul><h2 class="group-title">Movement &amp; Arts</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#derby-city-swing"><b>Derby City Swing</b></a> · West Coast Swing dance weekend every January, with workshops and social dancing.</li><li><a href="list/sports-clubs-and-activities/#louisville-country-dancers"><b>Louisville Country Dancers</b></a> · Contra Dancing at various church halls.</li><li><a href="list/sports-clubs-and-activities/#louisville-improvisors"><b>Louisville Improvisors</b></a> · The city&#39;s long-running improv troupe, with shows and classes.</li><li><a href="list/sports-clubs-and-activities/#turners-circus"><b>Turners Circus</b></a> · Aerial silks, trapeze, and gymnastics. <small>River Road</small></li></ul><h2 class="group-title">Combat &amp; Competition</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#columbia-gym"><b>Columbia Gym</b></a> · Where 12-year-old Cassius Clay first learned to box. <small>Downtown</small></li><li><a href="list/sports-clubs-and-activities/#louisville-chess-club"><b>Louisville Chess Club</b></a> · Regular events, tournaments, and casual games.</li><li><a href="list/sports-clubs-and-activities/#louisville-fencing-center"><b>Louisville Fencing Center</b></a> · One of the strongest fencing programs in the region.</li><li><a href="list/sports-clubs-and-activities/#louisville-tko-boxing"><b>Louisville TKO Boxing</b></a> · Youth boxing nonprofit on E Breckinridge St. <small>Downtown</small></li></ul><h2 class="group-title">The Strange &amp; Obscure</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#american-printing-house-for-the-blind"><b>American Printing House for the Blind</b></a> · Factory tours of a world-class braille publisher in Clifton, plus the new Dot Experience museum (Oct 2026). <small>Clifton</small></li><li><a href="list/sports-clubs-and-activities/#waverly-hills-sanatorium"><b>Waverly Hills Sanatorium</b></a> · The massive, decaying epicenter of Louisville ghost lore.</li></ul><h2 class="group-title">Civic &amp; Professional</h2><ul class="rows"><li><a href="list/sports-clubs-and-activities/#metro-health-harm-reduction"><b>Metro Health Harm Reduction</b></a> · Community health, overdose prevention, and harm reduction resources. <small>Downtown</small></li><li><a href="list/sports-clubs-and-activities/#neighborhood-associations"><b>Neighborhood Associations</b></a> · Search for your specific &#39;hood (Clifton, Germantown, etc).</li><li><a href="list/sports-clubs-and-activities/#ypal-young-professionals-association"><b>YPAL (Young Professionals Association)</b></a> · The standard for networking if you are 20-40 and looking for social crossovers.</li></ul></div></main>
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Sports, Clubs &amp; Activities</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Sports, Clubs &amp; Activities</h1><div class="cat-sub"><span class="stamp ink">41 entries</span></div></header><p class="cat-desc">Teams to cheer for, then how to meet people in this town, from mainstream kickball to obscure street games.</p><h3 class="group-title">Teams to Watch</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#bellarmine-knights"><b>Bellarmine Knights</b></a> · Knights Hall</li><li><a href="list/sports-clubs-and-activities/#louisville-bats"><b>Louisville Bats</b></a> · Louisville Slugger Field</li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-baseball"><b>Louisville Cardinals Baseball</b></a> · Jim Patterson Stadium</li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-basketball"><b>Louisville Cardinals Basketball</b></a> · KFC Yum!</li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-football"><b>Louisville Cardinals Football</b></a> · L&amp;N Stadium</li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-hockey"><b>Louisville Cardinals Hockey</b></a> · Iceland Sports Complex</li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-volleyball"><b>Louisville Cardinals Volleyball</b></a> · L&amp;N Federal Credit Union Arena.</li><li><a href="list/sports-clubs-and-activities/#louisville-cardinals-womens-basketball"><b>Louisville Cardinals Women&#39;s Basketball</b></a> · KFC Yum!</li><li><a href="list/sports-clubs-and-activities/#louisville-city-fc"><b>Louisville City FC</b></a> · Lynn Family Stadium</li><li><a href="list/sports-clubs-and-activities/#louisville-kings-ufl"><b>Louisville Kings (UFL)</b></a> · Lynn Family Stadium.</li><li><a href="list/sports-clubs-and-activities/#racing-louisville-fc"><b>Racing Louisville FC</b></a> · Lynn Family Stadium</li></ul><h3 class="group-title">Active &amp; Sports Leagues</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#derby-city-run-club"><b>Derby City Run Club</b></a> · Meets at local breweries for runs.</li><li><a href="list/sports-clubs-and-activities/#iroquois-hill-runners"><b>Iroquois Hill Runners</b></a> · Long-running club behind many local races.</li><li><a href="list/sports-clubs-and-activities/#louisville-apa-poolplayers-association"><b>Louisville APA Poolplayers Association</b></a> · The local chapter for amateur pool leagues, playing out of various dive bars and halls.</li><li><a href="list/sports-clubs-and-activities/#louisville-darts"><b>Louisville Darts</b></a> · Competitive and casual dart leagues around town.</li><li><a href="list/sports-clubs-and-activities/#louisville-hardcourt-bike-polo"><b>Louisville Hardcourt Bike Polo</b></a> · Shelby Park. <small>Shelby Park</small></li><li><a href="list/sports-clubs-and-activities/#louisville-race-club"><b>Louisville Race Club</b></a> · Free, no-pressure social 5K on the first and third Saturdays of the month.</li><li><a href="list/sports-clubs-and-activities/#louisville-roller-derby"><b>Louisville Roller Derby</b></a> · Flat-track roller derby (formerly Derby City Roller Girls), 20 seasons strong.</li><li><a href="list/sports-clubs-and-activities/#louisville-rowing-club"><b>Louisville Rowing Club</b></a> · Learn-to-row classes and crews on the Ohio.</li><li><a href="list/sports-clubs-and-activities/#lxc-sports"><b>LXC Sports</b></a> · The massive mainstream option.</li></ul><h3 class="group-title">The DIY &amp; Maker Scene</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#falls-city-community-bikeworks"><b>Falls City Community Bikeworks</b></a> · A DIY shop where you learn to fix your own bike using their tools and knowledge.</li><li><a href="list/sports-clubs-and-activities/#louisville-tool-library"><b>Louisville Tool Library</b></a> · Borrow a power drill or a ladder like you borrow a book.</li><li><a href="list/sports-clubs-and-activities/#lvl1-hackerspace"><b>LVL1 Hackerspace</b></a> · A 24/7 community lab for geeks, engineers, and artists.</li><li><a href="list/sports-clubs-and-activities/#payne-street-pottery"><b>Payne Street Pottery</b></a> · Classes and open studio time.</li></ul><h3 class="group-title">Games &amp; Nerd Culture</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#louisville-board-gamers"><b>Louisville Board Gamers</b></a> · A big, welcoming group that meets at libraries and game shops around town, including Through the Decades on Hurstbourne.</li><li><a href="list/sports-clubs-and-activities/#zanzabar-pinball-league"><b>Zanzabar Pinball League</b></a> · Competitive flipping at one of the best arcades in the region.</li></ul><h3 class="group-title">Nature &amp; Outdoors</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#beckham-bird-club"><b>Beckham Bird Club</b></a> · For birdwatchers.</li><li><a href="list/sports-clubs-and-activities/#louisville-grotto"><b>Louisville Grotto</b></a> · The local chapter of the National Speleological Society.</li><li><a href="list/sports-clubs-and-activities/#louisville-grows"><b>Louisville Grows</b></a> · Community gardening and tree planting.</li><li><a href="list/sports-clubs-and-activities/#louisville-hiking-club"><b>Louisville Hiking Club</b></a> · A very active group that organizes group hikes in Jefferson Memorial Forest and the Gorge.</li></ul><h3 class="group-title">Movement &amp; Arts</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#derby-city-swing"><b>Derby City Swing</b></a> · West Coast Swing dance weekend every January, with workshops and social dancing.</li><li><a href="list/sports-clubs-and-activities/#louisville-country-dancers"><b>Louisville Country Dancers</b></a> · Contra Dancing at various church halls.</li><li><a href="list/sports-clubs-and-activities/#louisville-improvisors"><b>Louisville Improvisors</b></a> · The city&#39;s long-running improv troupe, with shows and classes.</li><li><a href="list/sports-clubs-and-activities/#turners-circus"><b>Turners Circus</b></a> · Aerial silks, trapeze, and gymnastics.</li></ul><h3 class="group-title">Combat &amp; Competition</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#columbia-gym"><b>Columbia Gym</b></a> · Where 12-year-old Cassius Clay first learned to box.</li><li><a href="list/sports-clubs-and-activities/#louisville-chess-club"><b>Louisville Chess Club</b></a> · Regular events, tournaments, and casual games.</li><li><a href="list/sports-clubs-and-activities/#louisville-fencing-center"><b>Louisville Fencing Center</b></a> · One of the strongest fencing programs in the region.</li><li><a href="list/sports-clubs-and-activities/#louisville-tko-boxing"><b>Louisville TKO Boxing</b></a> · Youth boxing nonprofit on E Breckinridge St.</li></ul><h3 class="group-title">Civic &amp; Professional</h3><ul class="entries"><li><a href="list/sports-clubs-and-activities/#metro-health-harm-reduction"><b>Metro Health Harm Reduction</b></a> · Community health, overdose prevention, and harm reduction resources.</li><li><a href="list/sports-clubs-and-activities/#neighborhood-associations"><b>Neighborhood Associations</b></a> · Search for your specific &#39;hood (Clifton, Germantown, etc).</li><li><a href="list/sports-clubs-and-activities/#ypal-young-professionals-association"><b>YPAL (Young Professionals Association)</b></a> · The standard for networking if you are 20-40 and looking for social crossovers.</li></ul></div></main>
     </div>
 
     <footer class="site-footer">
@@ -113,21 +114,33 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="lists/">⌂ every list</a>
-                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
 
     <!-- Bracket Selector -->
     <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
@@ -168,24 +181,45 @@
         </div>
     </div>
 
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
+        <div class="modal-box wide">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
             </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
         </div>
     </div>
 
-
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
 
     <!-- What high school did you go to? (egg) -->
     <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
@@ -204,6 +238,22 @@
         </div>
     </div>
 
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
 
     <!-- Bingo -->
     <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
@@ -227,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -247,6 +287,18 @@
             <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
             <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
             <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
         </div>
     </div>
 
@@ -266,6 +318,18 @@
         </div>
     </div>
 
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Boat race (3D, with a DOM fallback) -->
     <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
@@ -280,28 +344,9 @@
         </div>
     </div>
 
-    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
-    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box submit-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="submitTitle" class="modal-title">Send it in</h2>
-            <p class="modal-sub" id="submitSub"></p>
-            <div id="submitBody"></div>
-        </div>
-    </div>
-
-    <nav class="tabbar" aria-label="Main">
-        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
-        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
-        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
-        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
-        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
-    </nav>
-
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
 </body>
 
 </html>

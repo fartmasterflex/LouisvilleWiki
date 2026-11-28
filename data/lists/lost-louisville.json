@@ -5,9 +5,12 @@
     "#765ba7",
     "#82d8d5"
   ],
-  "description": "A museum of the places we still give directions by. Opening years first; the In Memoriam wall at the end holds places that closed while they were on the wiki.",
+  "description": "Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.",
   "type": "custom",
-  "sort": "year",
-  "updated": "2026-10-31",
-  "sections": []
+  "sort": "name",
+  "updated": "2026-11-28",
+  "sections": [
+    "All-Time Greats",
+    "Recently Closed (Last 5 Years)"
+  ]
 }

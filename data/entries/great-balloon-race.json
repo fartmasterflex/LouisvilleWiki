@@ -1,9 +1,10 @@
 {
   "name": "Great Balloon Race",
-  "tags": ["notable-annual-events", "derby"],
+  "tags": ["notable-annual-events"],
   "sections": {},
   "month": "April",
   "monthIndex": 4,
   "when": "The Saturday a week before the Derby, 7 AM from Bowman Field. BalloonFest glows run Thursday and Friday.",
-  "rule": "derby-7"
+  "rule": "derby-7",
+  "url": "https://discover.kdf.org/great-balloon-race/"
 }

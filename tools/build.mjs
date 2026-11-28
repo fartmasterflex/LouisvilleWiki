@@ -3,7 +3,6 @@
 //   library_data.js, js/coordinates.js   compiled from data/lists/*.json and data/entries/*.json
 //   list/<slug>/index.html               every list and gathered list
 //   hood/<slug>/index.html               every neighborhood
-//   lists/ decide/ near/ play/           the other pages
 //   404.html                             "nothing here", for any other address
 //   sitemap.xml, robots.txt, ads/index.json, reddit/*.md
 //
@@ -80,9 +79,9 @@ function take(cat, i) {
 const line = (cat, i, link = `list/${slugOf(cat)}/#${i.id}`) =>
     `<li><a href="${link}"><b>${esc(i.name)}</b></a>${take(cat, i) ? ` · ${esc(take(cat, i))}` : ''}${where(i) ? ` <small>${esc(where(i))}</small>` : ''}${i.closed ? ' <small>(closed)</small>' : ''}</li>`;
 const head = (crumb, kicker, title, desc) =>
-    `<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li>${crumb.map(([l, h]) => h ? `<li><a href="${h}">${esc(l)}</a></li>` : `<li aria-current="page">${esc(l)}</li>`).join('')}</ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">${kicker}</p><h1 class="riso-title">${esc(title)}</h1>${desc ? `<p class="riso-desc">${esc(desc)}</p>` : ''}</div></header>`;
-const wrap = (inner) => `<div class="view prerender">${inner}</div>`;
+    `<nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail">${crumb.map(([l, h]) => h ? ` / <a href="${h}">${esc(l)}</a>` : ` / ${esc(l)}`).join('')}</span></nav>
+<header class="cat-hero"><h1 class="cat-title">${esc(title)}</h1><div class="cat-sub"><span class="stamp ink">${kicker}</span></div></header>${desc ? `<p class="cat-desc">${esc(desc)}</p>` : ''}`;
+const wrap = (inner) => `<div class="view cat-page prerender">${inner}</div>`;
 const itemList = (name, desc, url, names) => ({ '@context': 'https://schema.org', '@type': 'ItemList', name: `${name} · The Louisville Wiki`, description: desc, url, numberOfItems: names.length,
     itemListElement: names.slice(0, 200).map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n })) });
 
@@ -93,19 +92,19 @@ for (const cat of orderedKeys) {
     const v = wikiData[cat];
     const slug = slugOf(cat);
     const path = `list/${slug}/`;
-    let body = '<ul class="rows">', cur = null;
+    let body = '<ul class="entries">', cur = null;
     for (const i of v.items) {
-        if (i.header) { body += `</ul><h2 class="group-title">${esc(i.header)}</h2><ul class="rows">`; continue; }
+        if (i.header) { body += `</ul><h3 class="group-title">${esc(i.header)}</h3><ul class="entries">`; continue; }
         if (i.name) body += line(cat, i);
     }
     body += '</ul>';
-    if (v.honorableMentions?.length) body += `<h2 class="group-title">Honorable Mentions</h2><ul class="rows">${v.honorableMentions.map(i => line(cat, i)).join('')}</ul>`;
-    body = body.replace(/<ul class="rows"><\/ul>/g, '');
-    const title = cat === 'Dining Directory' ? 'Dining database' : cat;
+    if (v.honorableMentions?.length) body += `<h3 class="group-title">Honorable Mentions</h3><ul class="entries">${v.honorableMentions.map(i => line(cat, i)).join('')}</ul>`;
+    body = body.replace(/<ul class="entries"><\/ul>/g, '');
+    const title = cat;
     const desc = cat === 'Dining Directory'
-        ? `${countOf(cat)} Louisville restaurants you can filter by featured dish (${DISH_CATEGORIES.slice(0, 6).map(d => d.name).join(', ')}…), price, neighborhood and cuisine, and compare side by side.`
+        ? `${countOf(cat)} Louisville restaurants you can filter by featured dish (${DISH_CATEGORIES.slice(0, 6).map(d => d.name).join(', ')}…), price, neighborhood and cuisine, all on a map.`
         : `${v.description || ''} ${countOf(cat)} entries.`.trim();
-    const url = page(path, { title, desc, body: wrap(head([['Lists', 'lists/'], [title]], `${emojiOf(cat)} ${countOf(cat)} entries${v.updated ? ` · updated ${esc(prettyDate(v.updated))}` : ''}`, title, v.description) + body),
+    const url = page(path, { title, desc, body: wrap(head([[title]], `${countOf(cat)} entries`, title, v.description) + body),
         ld: itemList(title, desc, SITE + path, realItems(cat).map(i => i.name)) });
     sitemap.push({ loc: url, lastmod: v.updated || today });
 }
@@ -116,9 +115,9 @@ for (const id of Object.keys(PRESETS).filter(id => !PRESETS[id].hood)) {
     const sections = presetSections(id);
     const n = presetCount(id);
     const path = `list/${id}/`;
-    const body = sections.map(s => `<h2 class="group-title"><a href="list/${slugOf(s.cat)}/">${esc(emojiOf(s.cat))} ${esc(s.cat)}</a></h2><ul class="rows">${s.entries.map(e => line(e.cat, e.item)).join('')}</ul>`).join('');
+    const body = sections.map(s => `<h3 class="group-title"><a href="list/${slugOf(s.cat)}/">${esc(emojiOf(s.cat))} ${esc(s.cat)}</a></h3><ul class="entries">${s.entries.map(e => line(e.cat, e.item)).join('')}</ul>`).join('');
     const desc = `${p.desc} ${n} entries.`;
-    const url = page(path, { title: p.title, desc, body: wrap(head([['Lists', 'lists/'], [p.title]], `${p.emoji} ${n} entries from ${sections.length} lists`, p.title, p.desc) + body),
+    const url = page(path, { title: p.title, desc, body: wrap(head([[p.title]], `${n} entries`, p.title, p.desc) + body),
         ld: itemList(p.title, desc, SITE + path, sections.flatMap(s => s.entries.map(e => e.item.name))) });
     sitemap.push({ loc: url, lastmod: today });
 }
@@ -131,9 +130,9 @@ for (const area of hoods) {
     const sections = presetSections(id);
     const n = presetCount(id);
     const path = `hood/${slug}/`;
-    const body = sections.map(s => `<h2 class="group-title">${esc(emojiOf(s.cat))} ${esc(s.cat)}</h2><ul class="rows">${s.entries.map(e => line(e.cat, e.item, `hood/${slug}/#${e.item.id}`)).join('')}</ul>`).join('');
-    const desc = `Where to eat, drink and go in ${area}, Louisville: ${n} spots, with a map and a short walk.`;
-    const url = page(path, { title: area, desc, body: wrap(head([['Lists', 'lists/'], ['Neighborhoods', 'list/neighborhoods/'], [area]], `📍 ${n} spots`, area, '') + body),
+    const body = sections.map(s => `<h3 class="group-title">${esc(emojiOf(s.cat))} ${esc(s.cat)}</h3><ul class="entries">${s.entries.map(e => line(e.cat, e.item, `hood/${slug}/#${e.item.id}`)).join('')}</ul>`).join('');
+    const desc = `Where to eat, drink and go in ${area}, Louisville: ${n} spots, on a map.`;
+    const url = page(path, { title: area, desc, body: wrap(head([['Neighborhoods', 'list/neighborhoods/'], [area]], `${n} entries`, area, '') + body),
         ld: itemList(area, desc, SITE + path, sections.flatMap(s => s.entries.map(e => e.item.name))) });
     sitemap.push({ loc: url, lastmod: today });
     // the old address (list/hood-<slug>/) moves here
@@ -144,32 +143,11 @@ for (const d of fs.readdirSync(new URL('list/', ROOT))) {
     if (/^hood-/.test(d) && !hoods.some(a => 'hood-' + slugify(a) === d)) fs.rmSync(new URL(`list/${d}/`, ROOT), { recursive: true });
 }
 
-// Every list
-const allLists = [
-    ...orderedKeys.map(k => ({ t: k, h: `list/${slugOf(k)}/`, n: countOf(k), e: emojiOf(k) })),
-    ...Object.keys(PRESETS).filter(id => !PRESETS[id].hood).map(id => ({ t: PRESETS[id].title, h: `list/${id}/`, n: presetCount(id), e: PRESETS[id].emoji })),
-].sort((a, b) => a.t.replace(/^the\s+/i, '').localeCompare(b.t.replace(/^the\s+/i, '')));
-const indexBody = wrap(head([['Every list']], `${totalCount} entries`, 'Every list', 'Everything on the wiki, A to Z.') +
-    `<ol class="index-list">${allLists.map(x => `<li><a href="${x.h}">${x.e} ${esc(x.t)} <small>${x.n}</small></a></li>`).join('')}</ol>
-<h2 class="group-title">By neighborhood</h2><ul class="rows">${hoods.map(a => `<li><a href="hood/${slugify(a)}/">${esc(a)}</a> <small>${presetCount('hood-' + slugify(a))}</small></li>`).join('')}</ul>`);
-const indexDesc = 'Every list on the Louisville Wiki: restaurants, bars, parks, history, oddities, events and neighborhoods in Louisville, KY.';
-sitemap.push({ loc: page('lists/', { title: 'Every list', desc: indexDesc, body: indexBody }), lastmod: today });
 // the old index address
-write('list/index.html', `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Every list · The Louisville Wiki</title><link rel="canonical" href="${SITE}lists/"><meta http-equiv="refresh" content="0; url=../lists/"></head><body><a href="../lists/">Every list is here.</a></body></html>\n`);
-
-// The app pages
-const APP = {
-    'decide/': ['Decide for me', 'Can’t pick? Spin for dinner, a night out or a walk anywhere in Louisville.'],
-    'near/': ['Near me', 'The closest restaurants, bars, parks and oddities to wherever you are in Louisville.'],
-    'play/': ['Play', 'The Louisville Wiki toybox: Bracket of the Month, Bingo, the Vault and the community notice board.'],
-};
-for (const [path, [title, desc]] of Object.entries(APP)) {
-    const url = page(path, { title, desc, body: wrap(head([[title]], '', title, desc) + '<noscript><p>This page needs JavaScript. <a href="lists/">Every list</a> works without it.</p></noscript>') });
-    sitemap.push({ loc: url, lastmod: today });
-}
+write('list/index.html', `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>The Louisville Wiki</title><link rel="canonical" href="${SITE}"><meta http-equiv="refresh" content="0; url=../"></head><body><a href="../">The index is here.</a></body></html>\n`);
 
 // 404: any address. Its base is absolute, since it can show up at any depth.
-page('404.html', { title: 'Nothing here', desc: 'That page moved, closed, or never existed.', base: new URL(SITE).pathname, noindex: true, body: wrap(head([['Not here']], '', 'Nothing here', 'That page moved, closed, or never existed.') + `<p><a href="./">Home</a> · <a href="lists/">Every list</a></p>`) });
+page('404.html', { title: 'Nothing here', desc: 'That page moved, closed, or never existed.', base: new URL(SITE).pathname, noindex: true, body: wrap(head([['Not here']], 'not here', 'Nothing here', 'That page moved, closed, or never existed.') + `<p><a href="./">Home</a></p>`) });
 
 // sitemap + robots
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>

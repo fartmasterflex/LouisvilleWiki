@@ -1,10 +1,9 @@
 {
   "name": "Cinemark Mall St. Matthews",
-  "tags": ["music-stage-and-screen", "indoor", "sober"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
-    "music-stage-and-screen": "Movie Theaters & Drive-Ins"
+    "music-stage-and-screen": "Movies: Multiplexes"
   },
   "coords": [38.24806, -85.62457],
-  "coordsSource": "OSM: Cinemark Mall St. Matthews and XD;Cinemark St. Matthews, 5000, Shelbyville Road, Louisville,",
-  "note": "Multiplex at the Mall St. Matthews."
+  "coordsSource": "OSM: Cinemark Mall St. Matthews and XD;Cinemark St. Matthews, 5000, Shelbyville Road, Louisville,"
 }

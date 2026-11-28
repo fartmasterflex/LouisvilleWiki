@@ -1,10 +1,10 @@
 {
   "name": "AHOY Children's Museum",
-  "tags": ["museums-and-galleries", "indoor", "kids"],
+  "tags": ["museums-and-galleries"],
   "sections": {
     "museums-and-galleries": "The Heavy Hitters"
   },
-  "note": "Portland. Children's museum on the Portland Museum campus; first phase due late 2026.",
+  "note": "Portland (2308 Portland Ave). A children's museum on the Portland Museum campus, opening in early 2027.",
   "coords": [38.26934, -85.78647],
   "coordsSource": "same spot as Portland Museum"
 }

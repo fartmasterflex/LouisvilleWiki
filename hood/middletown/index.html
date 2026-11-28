@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <base href="../../">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Where to eat, drink and go in Middletown, Louisville: 8 spots, with a map and a short walk.">
+    <meta name="description" content="Where to eat, drink and go in Middletown, Louisville: 4 spots, on a map.">
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#141414">
     <link rel="manifest" href="manifest.json">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="The Louisville Wiki">
     <meta property="og:title" content="Middletown · The Louisville Wiki">
-    <meta property="og:description" content="Where to eat, drink and go in Middletown, Louisville: 8 spots, with a map and a short walk.">
+    <meta property="og:description" content="Where to eat, drink and go in Middletown, Louisville: 4 spots, on a map.">
     <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/hood/middletown/">
     <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,8 +49,8 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-26a">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Middletown · The Louisville Wiki","description":"Where to eat, drink and go in Middletown, Louisville: 8 spots, with a map and a short walk.","url":"https://fartmasterflex.github.io/LouisvilleWiki/hood/middletown/","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"name":"Clay Oven"},{"@type":"ListItem","position":2,"name":"Highland Fish Market"},{"@type":"ListItem","position":3,"name":"Peru Peruvian"},{"@type":"ListItem","position":4,"name":"VinBun"},{"@type":"ListItem","position":5,"name":"Middletown Cycling"},{"@type":"ListItem","position":6,"name":"N+1 Bikes"},{"@type":"ListItem","position":7,"name":"Middletown"},{"@type":"ListItem","position":8,"name":"Xscape Blankenbaker 14"}]}</script>
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Middletown · The Louisville Wiki","description":"Where to eat, drink and go in Middletown, Louisville: 4 spots, on a map.","url":"https://fartmasterflex.github.io/LouisvilleWiki/hood/middletown/","numberOfItems":4,"itemListElement":[{"@type":"ListItem","position":1,"name":"Clay Oven"},{"@type":"ListItem","position":2,"name":"Highland Fish Market"},{"@type":"ListItem","position":3,"name":"Peru Peruvian"},{"@type":"ListItem","position":4,"name":"VinBun"}]}</script>
 </head>
 
 <body>
@@ -62,7 +63,7 @@
 
         <div class="hero-overlay">
             <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
-                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
                     <span class="t-lou">Louisville</span>
                     <span class="t-wiki">Wiki</span>
                 </a>
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -91,19 +93,18 @@
         </div>
     </header>
 
-    <nav class="topnav" aria-label="Main">
-        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
-        <a href="list/dining-directory/" data-tab="dining">Dining</a>
-        <a href="lists/" data-tab="lists">Lists</a>
-        <a href="near/" data-tab="near">Near me</a>
-        <a href="decide/" data-tab="decide">Decide for me</a>
-        <a href="play/" data-tab="play">Play</a>
-        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
-    </nav>
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
-        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li><a href="list/neighborhoods/">Neighborhoods</a></li><li aria-current="page">Middletown</li></ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">📍 8 spots</p><h1 class="riso-title">Middletown</h1></div></header><h2 class="group-title">🍽️ Dining Directory</h2><ul class="rows"><li><a href="hood/middletown/#clay-oven"><b>Clay Oven</b></a> · Get the Butter Chicken &amp; Naan <small>Middletown</small></li><li><a href="hood/middletown/#highland-fish-market"><b>Highland Fish Market</b></a> · Get the Fresh Fish &amp; Crab Cakes <small>Middletown</small></li><li><a href="hood/middletown/#peru-peruvian"><b>Peru Peruvian</b></a> · Get the Lomo saltado &amp; pan con chicharron; live music on weekends <small>Middletown</small></li><li><a href="hood/middletown/#vinbun"><b>VinBun</b></a> · Get the Beef Pho &amp; Banh Mi <small>Middletown</small></li></ul><h2 class="group-title">🚴 Active Louisville</h2><ul class="rows"><li><a href="hood/middletown/#middletown-cycling"><b>Middletown Cycling</b></a> · Bike shop out in Middletown: sales and service. <small>Middletown</small></li><li><a href="hood/middletown/#n-1-bikes"><b>N+1 Bikes</b></a> · Bike shop out in Middletown. <small>Middletown</small></li></ul><h2 class="group-title">📚 Books, Libraries &amp; Schools</h2><ul class="rows"><li><a href="hood/middletown/#middletown"><b>Middletown</b></a> · Louisville Free Public Library branch in Middletown. <small>Middletown</small></li></ul><h2 class="group-title">🎸 Music, Stage &amp; Screen</h2><ul class="rows"><li><a href="hood/middletown/#xscape-blankenbaker-14"><b>Xscape Blankenbaker 14</b></a> · Multiplex in Middletown. <small>Middletown</small></li></ul></div></main>
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / <a href="list/neighborhoods/">Neighborhoods</a> / Middletown</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Middletown</h1><div class="cat-sub"><span class="stamp ink">4 entries</span></div></header><h3 class="group-title">🍽️ Dining Directory</h3><ul class="entries"><li><a href="hood/middletown/#clay-oven"><b>Clay Oven</b></a> · Get the Butter Chicken &amp; Naan <small>Middletown</small></li><li><a href="hood/middletown/#highland-fish-market"><b>Highland Fish Market</b></a> · Get the Fresh Fish &amp; Crab Cakes <small>Middletown</small></li><li><a href="hood/middletown/#peru-peruvian"><b>Peru Peruvian</b></a> · Get the Lomo saltado &amp; pan con chicharron; live music on weekends <small>Middletown</small></li><li><a href="hood/middletown/#vinbun"><b>VinBun</b></a> · Get the Beef Pho &amp; Banh Mi <small>Middletown</small></li></ul></div></main>
     </div>
 
     <footer class="site-footer">
@@ -113,21 +114,33 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="lists/">⌂ every list</a>
-                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
 
     <!-- Bracket Selector -->
     <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
@@ -168,24 +181,45 @@
         </div>
     </div>
 
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
+        <div class="modal-box wide">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
             </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
         </div>
     </div>
 
-
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
 
     <!-- What high school did you go to? (egg) -->
     <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
@@ -204,6 +238,22 @@
         </div>
     </div>
 
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
 
     <!-- Bingo -->
     <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
@@ -227,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -247,6 +287,18 @@
             <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
             <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
             <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
         </div>
     </div>
 
@@ -266,6 +318,18 @@
         </div>
     </div>
 
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Boat race (3D, with a DOM fallback) -->
     <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
@@ -280,28 +344,9 @@
         </div>
     </div>
 
-    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
-    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box submit-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="submitTitle" class="modal-title">Send it in</h2>
-            <p class="modal-sub" id="submitSub"></p>
-            <div id="submitBody"></div>
-        </div>
-    </div>
-
-    <nav class="tabbar" aria-label="Main">
-        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
-        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
-        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
-        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
-        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
-    </nav>
-
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
 </body>
 
 </html>

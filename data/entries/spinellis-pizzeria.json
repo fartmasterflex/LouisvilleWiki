@@ -12,5 +12,8 @@
   "url": "",
   "note": "Baxter Ave & S 4th St. NY-style slices until about 5 AM; St. Matthews keeps shorter hours.",
   "coords": [38.2457, -85.72862],
-  "coordsSource": "addr: 614 BAXTER AVE, LOUISVILLE, KY, 40204"
+  "coordsSource": "addr: 614 BAXTER AVE, LOUISVILLE, KY, 40204",
+  "notes": {
+    "dining-directory": ""
+  }
 }

@@ -1,403 +1,651 @@
 // --- js/ui.js ---
-// The pages: home, a list, a gathered list, the index of every list.
-// (Dining, neighborhoods, Decide, Near me and Play have their own modules.)
-import { LOST, wikiData, orderedKeys, ANNUAL_EVENTS, NO_MAP, MONTHS, slugOf, keyOfSlug, emojiOf, colorsOf, realItems, countOf, totalCount, hoodOf, prettyDate, nextRuleDate, shortDate, activeSeasons, hoodPresets, eventMonth, PRESETS, presetSections, presetCount, AREAS, categoryKeys, FEATURES, practical } from './data.js';
+// Home + category rendering, dining table, been-there stamps, surprise picks.
+import { wikiData, orderedKeys, PINNED, ANNUAL_EVENTS, COMPANIONS, HIDDEN_LISTS, NO_MAP, MONTHS, slugOf, emojiOf, realItems, countOf, totalCount, areaOf, eventsInMonth, randomEntry, categoryKeys } from './data.js';
+import { eventMonth, AREAS, FEATURES, featuresOf, practical, alsoIn, linkKind, LINK_LABEL, prettyDate, nextRuleDate, shortDate, activeSeasons, hoodPresets, LOST } from './data.js';
+// Namespace import: if GitHub Pages serves a cached data.js from before quick lists, this degrades instead of blanking the page
+import * as dataNs from './data.js';
+const PRESETS = dataNs.PRESETS || {};
+const presetSections = (id) => dataNs.presetSections?.(id) || [];
+const presetCount = (id) => dataNs.presetCount?.(id) || 0;
+// Lists shown inside a parent list's page (a cached older data.js stores a single name, not an array)
+const companionsOf = (key) => [].concat(COMPANIONS[key] || []).filter(k => wikiData[k]);
 import { state, isBeen, toggleBeen, beenCount } from './state.js';
-import { escapeHtml as esc, prefersReducedMotion, slugify } from './utils.js';
+import { gSearch, escapeHtml as esc, openModal, prefersReducedMotion, rand, store, $, slugify } from './utils.js';
 import { foundCount, SECRETS } from './secrets.js';
 import { sfx } from './audio.js';
 import { href } from './router.js';
-import { rowHTML, toggleRow, takeOf, placeOf, entryHref, findById } from './entries.js';
 import { mountListMap } from './listmap.js';
-import { DISH_CATEGORIES } from './dishes.js';
 
-export const content = () => document.getElementById('content-area');
+const content = () => document.getElementById('content-area');
+// Real page addresses: list/<slug>/, list/<slug>/#<entry id>, hood/<slug>/
+const catHref = (key, x) => href.list(slugOf(key), typeof x === 'number' ? wikiData[key]?.items[x]?.id : x);
+export const presetHref = (id) => PRESETS[id]?.hood ? href.hood(slugify(PRESETS[id].hood)) : href.list(id);
 
 // ---------------------------------------------------------------
-// THEME (day / night). Night is also nightlife mode: the home page leads with what's open late.
+// THEME
 // ---------------------------------------------------------------
 export function currentTheme() {
     return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
 }
+
 export function setTheme(theme, persist = true) {
     document.documentElement.setAttribute('data-theme', theme);
-    if (persist) { try { localStorage.setItem('wikiTheme', theme); } catch (e) { /* private mode */ } }
+    if (persist) localStorageRaw('wikiTheme', theme);
     const icon = document.getElementById('themeToggleBtn');
     if (icon) icon.textContent = theme === 'light' ? '🌙' : '☀️';
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = theme === 'dark' ? '#080b16' : '#141414';
+    if (meta) meta.content = theme === 'dark' ? '#11110f' : '#141414';
     window.dispatchEvent(new CustomEvent('wiki:theme', { detail: theme }));
 }
-export function toggleTheme() { setTheme(currentTheme() === 'light' ? 'dark' : 'light'); }
-export function initTheme() { setTheme(currentTheme(), false); }
 
-// ---------------------------------------------------------------
-// SHARED BITS
-// ---------------------------------------------------------------
-// Breadcrumbs: [[label, href], …, [current]]
-export function crumbs(trail) {
-    return `<nav class="crumbs" aria-label="Breadcrumb"><ol>${[['Home', href.home()], ...trail].map(([label, h], i, a) =>
-        i === a.length - 1 ? `<li aria-current="page">${esc(label)}</li>` : `<li><a href="${h}">${esc(label)}</a></li>`).join('')}</ol></nav>`;
+// The pre-paint script in index.html reads the raw string, not JSON
+function localStorageRaw(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } }
+
+export function toggleTheme() {
+    setTheme(currentTheme() === 'light' ? 'dark' : 'light');
 }
 
-// The riso-printed page header: two inks, a little off register, halftone behind
-export function risoHead({ emoji, title, kicker = '', desc = '', colors = ['#e5484d', '#0078bf'], actions = '' }) {
-    return `
-    <header class="riso" style="--ink1:${colors[0]};--ink2:${colors[1]}">
-        <div class="riso-art" aria-hidden="true"><span class="riso-e e1">${emoji}</span><span class="riso-e e2">${emoji}</span><i class="riso-dots"></i></div>
-        <div class="riso-text">
-            ${kicker ? `<p class="kicker">${kicker}</p>` : ''}
-            <h1 class="riso-title" data-text="${esc(title)}">${esc(title)}</h1>
-            ${desc ? `<p class="riso-desc">${esc(desc)}</p>` : ''}
-            ${actions ? `<div class="page-actions">${actions}</div>` : ''}
-        </div>
-    </header>`;
-}
-
-const listActions = (slug, { map = false, kind = 'list' } = {}) => `
-    <a class="chip" href="${href.page('decide')}?from=${encodeURIComponent(slug)}">🎲 Pick one for me</a>
-    ${map ? `<button type="button" class="chip only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
-    <button type="button" class="chip" data-action="poster" data-kind="${kind}" data-slug="${esc(slug)}">🖨️ Poster</button>
-    <button type="button" class="chip" data-action="share">🔗 Share</button>
-    <button type="button" class="chip" data-action="submit" data-kind="new" data-list="${esc(slug)}">＋ Suggest a place</button>`;
-
-// Day-seeded randomness: the same picks all day, new ones tomorrow
-function seeded(seedStr) {
-    let h = 2166136261;
-    for (const c of seedStr) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); }
-    let a = h >>> 0;
-    return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
-}
-const today = () => { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
-let shuffleN = 0;
-
-// Entries from some lists (optionally some sections), open ones only: [{ cat, item }]
-function pool(cats, okSection = () => true) {
-    const out = [];
-    for (const cat of cats) {
-        let sec = '';
-        for (const item of wikiData[cat]?.items || []) {
-            if (item.header) { sec = item.header; continue; }
-            if (item.name && !item.closed && okSection(sec, item)) out.push({ cat, item });
-        }
-    }
-    return out;
-}
-const pickFrom = (arr, rnd, n = 1) => { const a = [...arr], out = []; while (a.length && out.length < n) out.push(a.splice(Math.floor(rnd() * a.length), 1)[0]); return out; };
-
-function pickCard(label, p) {
-    if (!p) return '';
-    const { cat, item } = p;
-    return `
-    <a class="pick" href="${entryHref(cat, item)}" style="--ink1:${colorsOf(cat)[0]};--ink2:${colorsOf(cat)[1]}">
-        <span class="pick-label">${esc(label)}</span>
-        <span class="pick-emoji" aria-hidden="true">${emojiOf(cat)}</span>
-        <span class="pick-name">${esc(item.name)}</span>
-        <span class="pick-take">${esc(takeOf(cat, item))}</span>
-        <span class="pick-where">${esc(placeOf(item))}</span>
-    </a>`;
+export function initTheme() {
+    setTheme(currentTheme(), false);
 }
 
 // ---------------------------------------------------------------
-// HOME — one box, today, three picks; then this week, this season, the directory
+// HOME
 // ---------------------------------------------------------------
 export function renderHome() {
     state.currentCategory = '';
-    const night = currentTheme() === 'dark';
-    const now = new Date();
-    const hour = now.getHours();
-    const rnd = seeded(today() + ':' + (night ? 'n' : 'd') + ':' + shuffleN);
+    const month = new Date().getMonth() + 1;
+    const months = [month, month % 12 + 1].map(m => ({ m, events: eventsInMonth(m) }));
+    const evHref = (e) => catHref(ANNUAL_EVENTS, wikiData[ANNUAL_EVENTS].items.indexOf(e));
 
-    // three picks
-    const eat = pickFrom(pool(['Dining Directory']), rnd)[0];
-    const doIt = pickFrom(pool(night
-        ? ['Music, Stage & Screen', 'Weird & Wonderful']
-        : ['Attractions & Outings', 'Parks', 'Weird & Wonderful', 'Museums & Galleries', 'Active Louisville'], (s, i) => !/golf|bike shop/i.test(s) && i.name !== 'Pope Lick Trestle'), rnd)[0];
-    const drink = pickFrom(hour < 11 && !night ? pool(['Coffee']) : pool(['Bars & Late Night', 'Breweries & Distilleries'], (s) => !/24\/7|food|diner/i.test(s)), rnd)[0];
-    const late = night ? pickFrom(pool(categoryKeys).filter(p => p.item.late || p.item.hours === '24/7'), rnd, 6) : [];
+    const card = (key, i, featured = false) => {
+        const data = wikiData[key];
+        const n = countOf(key);
+        const been = beenCount(key, data.items);
+        return `
+        <a class="cat-card ${featured ? 'featured' : ''}" href="${catHref(key)}" style="--i:${i}" data-tilt>
+            ${featured ? '<span class="star-badge">★</span>' : ''}
+            <span class="cc-count">${n} ${n === 1 ? 'ENTRY' : 'ENTRIES'}</span>
+            <span class="cc-emoji" aria-hidden="true">${emojiOf(key)}</span>
+            <span class="cc-name">${esc(key)}</span>
+            <span class="cc-desc">${esc(data.description || '')}</span>
+            ${been ? `<span class="cc-been"><span>been ${been}</span><span class="meter"><i style="width:${Math.round(been / n * 100)}%"></i></span></span>` : ''}
+        </a>`;
+    };
 
-    // this week and next: events with a computed date in the next 14 days
-    const soon = realItems(ANNUAL_EVENTS).map(e => ({ e, d: e.rule && nextRuleDate(e.rule) })).filter(x => x.d && x.d - now < 14 * 864e5).sort((a, b) => a.d - b.d);
-    const thisMonth = realItems(ANNUAL_EVENTS).filter(e => !e.rule && eventMonth(e) === now.getMonth() + 1);
-    const seasons = activeSeasons();
-    const dateLine = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
-    const evIdx = (e) => href.list(slugOf(ANNUAL_EVENTS), e.id);
+    // Gathered lists (Free Louisville) ride in the grid like any other list
+    const presetCard = (id, i) => {
+        const p = PRESETS[id], n = presetCount(id);
+        return `
+        <a class="cat-card" href="${presetHref(id)}" style="--i:${i}" data-tilt>
+            <span class="cc-count">${n} ${n === 1 ? 'ENTRY' : 'ENTRIES'}</span>
+            <span class="cc-emoji" aria-hidden="true">${p.emoji}</span>
+            <span class="cc-name">${esc(p.title)}</span>
+            <span class="cc-desc">${esc(p.desc)}</span>
+        </a>`;
+    };
 
-    const todayBits = [
-        soon[0] && `<a href="${evIdx(soon[0].e)}">${esc(soon[0].e.name)}</a> ${sameDay(soon[0].d, now) ? 'is today' : `is ${esc(shortDate(soon[0].d))}`}`,
-        seasons[0] && `it's <a href="${href.list(seasons[0])}">${esc(PRESETS[seasons[0]].title)}</a> season`,
-    ].filter(Boolean);
-
-    const lists = orderedKeys.filter(k => !PRESETS[k]);
-    const gathered = Object.keys(PRESETS).filter(id => PRESETS[id].grid);
-    const hoods = hoodPresets(3);
-    const dishTop = DISH_CATEGORIES.map(d => ({ ...d, n: realItems('Dining Directory').filter(i => i.dishCategory === d.name).length })).filter(d => d.n).sort((a, b) => b.n - a.n).slice(0, 10);
-
-    const lateSection = late.length ? `
-        <section class="band late-band" aria-labelledby="lateH">
-            <h2 id="lateH" class="band-title">Open late tonight</h2>
-            <ul class="rows compact">${late.map((p, i) => rowHTML(p.cat, p.item, { i, showList: true })).join('')}</ul>
-            <a class="more" href="${href.list(slugOf('Bars & Late Night'))}">Everything open late →</a>
-        </section>` : '';
+    // the pinned four lead the page in their own row of bigger cards
+    const featured = PINNED.filter(k => wikiData[k]);
+    // companions (Neighborhoods, Lost Louisville, …) live inside their parent's page only
+    const companions = Object.keys(COMPANIONS).flatMap(companionsOf);
+    const lists = [
+        ...orderedKeys.filter(k => !featured.includes(k) && k !== ANNUAL_EVENTS && !companions.includes(k) && !HIDDEN_LISTS.has(k)).map(k => ({ name: k, html: (i) => card(k, i) })),
+        ...Object.keys(PRESETS).filter(id => PRESETS[id].grid).map(id => ({ name: PRESETS[id].title, html: (i) => presetCard(id, i) })),
+    ].sort((a, b) => a.name.localeCompare(b.name));
 
     content().innerHTML = `
     <div class="view home">
-        <section class="ask" id="searchZone" aria-label="Search the wiki">
-            <label class="searchbar">
-                <span class="glass" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5 22 22"/></svg></span>
-                <input id="globalSearch" type="search" placeholder="Search ${Math.floor(totalCount / 100) * 100}+ places: hot chicken, patio, free, Germantown…" autocomplete="off" spellcheck="false"
-                    role="combobox" aria-expanded="false" aria-controls="searchResults" aria-label="Search the wiki">
-                <span class="kbd" aria-hidden="true">/</span>
-            </label>
-            <div id="searchResults" class="search-results" role="listbox" hidden></div>
-            <p class="today"><span class="today-date">${esc(dateLine)}</span>${todayBits.length ? ` · ${todayBits.join(' · ')}` : ''}</p>
-        </section>
-
-        ${night ? lateSection : ''}
-
-        <section class="band" aria-labelledby="picksH">
-            <div class="band-head"><h2 id="picksH" class="band-title">${night ? 'Tonight' : 'Today'}, three ideas</h2><button type="button" class="chip" data-action="reshuffle">↻ others</button></div>
-            <div class="picks">
-                ${pickCard('Eat', eat)}
-                ${pickCard(night ? 'Go out' : 'Do', doIt)}
-                ${pickCard(hour < 11 && !night ? 'Coffee' : 'Drink', drink)}
+        <section class="search-zone" id="searchZone">
+            <div class="search-row">
+                <label class="searchbar">
+                    <span class="glass" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5 22 22"/></svg>
+                    </span>
+                    <input id="globalSearch" type="search" placeholder="Search ${totalCount}+ spots, bars, parks, dates…" autocomplete="off" spellcheck="false"
+                        role="combobox" aria-expanded="false" aria-controls="searchResults" aria-label="Search the wiki">
+                    <span class="kbd" aria-hidden="true">press /</span>
+                </label>
+                <button type="button" class="surprise-btn" data-action="surprise"><span class="die">🎲</span> Surprise Me</button>
             </div>
-            <a class="more" href="${href.page('decide')}">Can't decide? Let the lever pick →</a>
+            <div id="searchResults" class="search-results" role="listbox" hidden></div>
         </section>
 
-        <section class="band" aria-labelledby="soonH">
-            <h2 id="soonH" class="band-title">Coming up</h2>
-            ${soon.length || thisMonth.length ? `<ul class="soon">
-                ${soon.map(({ e, d }) => `<li><a href="${evIdx(e)}"><time>${esc(shortDate(d))}</time><b>${esc(e.name)}</b>${e.free ? ' <span class="badge free">FREE</span>' : ''}</a></li>`).join('')}
-                ${thisMonth.map(e => `<li><a href="${evIdx(e)}"><time>${esc(MONTHS[now.getMonth() + 1])}</time><b>${esc(e.name)}</b>${e.free ? ' <span class="badge free">FREE</span>' : ''}</a></li>`).join('')}
-            </ul>` : `<p class="muted">Quiet couple of weeks. <a href="${href.list(slugOf(ANNUAL_EVENTS))}">See the whole year →</a></p>`}
-            ${seasons.length ? `<div class="seasons">${seasons.map(id => `<a class="season" href="${href.list(id)}" style="--ink1:${PRESETS[id].colors[0]};--ink2:${PRESETS[id].colors[1]}"><span aria-hidden="true">${PRESETS[id].emoji}</span><span><small>IN SEASON</small><b>${esc(PRESETS[id].title)}</b><small>${presetCount(id)} spots →</small></span></a>`).join('')}</div>` : ''}
-            <a class="more" href="${href.list(slugOf(ANNUAL_EVENTS))}">The whole year, month by month →</a>
-        </section>
-
-        ${night ? '' : lateSection}
-
-        <section class="band" aria-labelledby="dirH">
-            <h2 id="dirH" class="band-title">The directory</h2>
-            <a class="db-banner" href="${href.list(slugOf('Dining Directory'))}" style="--ink1:${colorsOf('Dining Directory')[0]};--ink2:${colorsOf('Dining Directory')[1]}">
-                <span class="db-kicker">THE DINING DATABASE · ${countOf('Dining Directory')} RESTAURANTS</span>
-                <span class="db-title">What are you hungry for?</span>
-                <span class="db-dishes">${dishTop.map(d => `<span><span aria-hidden="true">${d.emoji}</span> ${esc(d.name)}</span>`).join('')}</span>
-                <span class="db-cta">Filter, sort and compare →</span>
+        ${wikiData[ANNUAL_EVENTS] ? `
+        <section class="month-strip" aria-label="Happening this month and next">
+            <div class="month-rows">
+                ${months.map(({ m, events }) => `
+                <div class="month-row">
+                    <div class="month-label"><small>HAPPENING IN</small><strong>${MONTHS[m]}</strong></div>
+                    <div class="month-items">
+                        ${events.length ? events.map(e => { const d = e.rule && nextRuleDate(e.rule); const soon = d && d - Date.now() < 70 * 864e5; return `<a href="${e.link ? esc(e.link) : evHref(e)}"${e.link ? ' target="_blank" rel="noopener" class="ext"' : ''}>${esc(e.name)}${e.link ? ' ↗' : ''}${soon ? `<small class="md">${esc(shortDate(d))}</small>` : ''}</a>`; }).join('') : '<span class="month-none">Nothing on the calendar yet.</span>'}
+                    </div>
+                </div>`).join('')}
+            </div>
+            <a class="annual-btn" href="${catHref(ANNUAL_EVENTS)}">
+                <span class="ab-emoji" aria-hidden="true">${emojiOf(ANNUAL_EVENTS)}</span>
+                <span class="ab-name">Annual Events</span>
+                <span class="ab-desc">The whole year, month by month →</span>
             </a>
-            ${indexHTML(lists, gathered, hoods)}
-        </section>
-    </div>`;
-}
+        </section>` : ''}
 
-const sameDay = (a, b) => a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
 
-export function reshuffle() { shuffleN++; renderHome(); window.dispatchEvent(new Event('wiki:rendered')); }
+        <div class="divider"></div>
 
-// The A–Z index, like the back of a book
-function indexHTML(lists, gathered, hoods) {
-    const letterOf = (t) => t.replace(/^the\s+/i, '').charAt(0).toUpperCase();
-    const all = [
-        ...lists.map(k => ({ t: k, h: href.list(slugOf(k)), n: countOf(k), e: emojiOf(k), c: colorsOf(k)[0] })),
-        ...gathered.map(id => ({ t: PRESETS[id].title, h: href.list(id), n: presetCount(id), e: PRESETS[id].emoji, c: PRESETS[id].colors[0], g: true })),
-    ].sort((a, b) => a.t.replace(/^the\s+/i, '').localeCompare(b.t.replace(/^the\s+/i, '')));
-    let last = '';
-    return `
-    <div class="index">
-        <ol class="index-list">
-            ${all.map(x => { const L = letterOf(x.t); const head = L !== last ? (last = L, `<li class="index-letter" aria-hidden="true">${L}</li>`) : ''; return `${head}<li><a href="${x.h}" style="--ink1:${x.c}"><span class="ix-e" aria-hidden="true">${x.e}</span><span class="ix-t">${esc(x.t)}</span><span class="ix-dots" aria-hidden="true"></span><span class="ix-n">${x.n}</span></a></li>`; }).join('')}
-        </ol>
-        <div class="index-hoods">
-            <h3>By neighborhood</h3>
-            <p>${hoods.map(id => `<a href="${href.hood(slugify(PRESETS[id].hood))}">${esc(PRESETS[id].hood)} <small>${presetCount(id)}</small></a>`).join('')}</p>
+        <div class="section-head">
+            <h2 class="section-title">The <span class="hl">Directory</span></h2>
         </div>
+        <div class="featured-grid">${featured.map((k, i) => card(k, i, true)).join('')}</div>
+        <div class="divider"></div>
+
+        <div class="section-head">
+            <h2 class="section-title">Generators <span class="hl">&amp; Tools</span></h2>
+            <span class="scrawl">for when you can't decide</span>
+        </div>
+        <div class="tool-grid">
+            <button type="button" class="tool-card" data-action="tool" data-tool="bracket" style="--i:0">
+                <span class="tc-badge">SWEET 16</span>
+                <span class="tc-emoji">🏆</span>
+                <span class="tc-name">Bracket Maker</span>
+                <span class="tc-desc">Pick 16 favorites from any list. Fight to the death. Save the carnage as an image.</span>
+                <span class="tc-cta">START A BRACKET →</span>
+            </button>
+            <button type="button" class="tool-card" data-action="tool" data-tool="crawl" style="--i:1">
+                <span class="tc-badge">MAPPED</span>
+                <span class="tc-emoji">🍻</span>
+                <span class="tc-name">Bar Crawl</span>
+                <span class="tc-desc">Three bars, all within a 2-mile walk, plotted on a map. Actually walkable.</span>
+                <span class="tc-cta">PLOT A ROUTE →</span>
+            </button>
+            <button type="button" class="tool-card" data-action="tool" data-tool="slot" style="--i:2">
+                <span class="tc-badge">3D</span>
+                <span class="tc-emoji">🎰</span>
+                <span class="tc-name">Night Out Slot</span>
+                <span class="tc-desc">Activity, dinner, late-night. Pull the lever and let the reels decide.</span>
+                <span class="tc-cta">PULL THE LEVER →</span>
+            </button>
+            <button type="button" class="tool-card" data-action="tool" data-tool="bingo" style="--i:3">
+                <span class="tc-badge">SAVES</span>
+                <span class="tc-emoji">🃏</span>
+                <span class="tc-name">Louisville Bingo</span>
+                <span class="tc-desc">Only-in-Louisville moments. Your card remembers you. Five in a row wins.</span>
+                <span class="tc-cta">GET A CARD →</span>
+            </button>
+            <button type="button" class="tool-card" data-action="tool" data-tool="walk" style="--i:4">
+                <span class="tc-badge">ON FOOT</span>
+                <span class="tc-emoji">🏛️</span>
+                <span class="tc-name">History Walk</span>
+                <span class="tc-desc">Four old landmarks and local oddities, one stroll under 2 miles, with the stories on the way.</span>
+                <span class="tc-cta">TAKE A WALK →</span>
+            </button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="section-head">
+            <h2 class="section-title">Every <span class="hl">List</span></h2>
+            <span class="scrawl">all ${lists.length} of them, A to Z</span>
+        </div>
+        <div class="cat-grid">${lists.map((r, i) => r.html(i + 4)).join('')}</div>
+
     </div>`;
+
+    bindTilt();
 }
 
-export function renderIndex() {
-    state.currentCategory = '';
-    const lists = orderedKeys.filter(k => !PRESETS[k]);
-    const gathered = Object.keys(PRESETS).filter(id => PRESETS[id].grid || PRESETS[id].season);
-    content().innerHTML = `
-    <div class="view index-page">
-        ${crumbs([['Every list']])}
-        ${risoHead({ emoji: '⚜️', title: 'Every list', kicker: `${totalCount} entries · ${lists.length} lists · ${gathered.length} gathered lists`, desc: 'Everything on the wiki, A to Z. Gathered lists pull from every list by tag; neighborhoods pull by where things are.', colors: ['#141414', '#e5484d'] })}
-        ${indexHTML(lists, gathered, hoodPresets(1))}
-    </div>`;
+// Pointer-driven card tilt
+function bindTilt() {
+    if (prefersReducedMotion() || window.matchMedia('(hover: none)').matches) return;
+    document.querySelectorAll('[data-tilt]').forEach(card => {
+        card.addEventListener('pointermove', (e) => {
+            const r = card.getBoundingClientRect();
+            const x = (e.clientX - r.left) / r.width - .5;
+            const y = (e.clientY - r.top) / r.height - .5;
+            card.style.setProperty('--ry', `${(x * 14).toFixed(2)}deg`);
+            card.style.setProperty('--rx', `${(-y * 12).toFixed(2)}deg`);
+        });
+        card.addEventListener('pointerleave', () => {
+            card.style.setProperty('--rx', '0deg');
+            card.style.setProperty('--ry', '0deg');
+        });
+    });
 }
 
 // ---------------------------------------------------------------
-// A LIST
+// CATEGORY
 // ---------------------------------------------------------------
-export function renderList(key, entryId = null) {
+export function renderCategory(key, focusIdx = null, { afterHero = false } = {}) {
     const data = wikiData[key];
+    if (!data) return renderHome();
+    if (state.currentCategory !== key) {
+        state.filters = emptyFilters();
+    }
     state.currentCategory = key;
-    const slug = slugOf(key);
+
     const n = countOf(key);
     const been = beenCount(key, data.items);
-    const isEvents = data.type === 'events';
-    const isTimeline = key === 'Louisville History Timeline';
-    const mappable = !NO_MAP.has(key) && key !== 'Day Trips' || key === 'Lost Louisville';
+    const navKeys = orderedKeys.filter(k => !HIDDEN_LISTS.has(k) || k === key);
+    const i = navKeys.indexOf(key);
+    const prev = navKeys[(i - 1 + navKeys.length) % navKeys.length];
+    const next = navKeys[(i + 1) % navKeys.length];
 
-    // rows, grouped
-    let i = 0, rank = 0, body = '';
-    if (isEvents) {
-        const byMonth = {};
-        data.items.forEach(item => { if (item.name) (byMonth[eventMonth(item)] ||= []).push(item); });
-        const nowM = new Date().getMonth() + 1;
-        const months = Object.keys(byMonth).map(Number).sort((a, b) => ((a - nowM + 13) % 13) - ((b - nowM + 13) % 13));
-        body = months.map(m => `<section class="group" data-group><h2 class="group-title" id="m-${m}">${MONTHS[m] || 'Sometime'}${m === nowM ? ' <small>this month</small>' : ''}</h2><ul class="rows">${byMonth[m].map(item => rowHTML(key, item, { i: i++ })).join('')}</ul></section>`).join('');
-    } else {
-        const groups = [];
-        let cur = { title: '', items: [] };
-        data.items.forEach(item => {
-            if (item.header) { if (cur.items.length || cur.title) groups.push(cur); cur = { title: item.header, items: [] }; return; }
-            if (item.name) cur.items.push(item);
-        });
-        groups.push(cur);
-        if (data.honorableMentions?.length) groups.push({ title: 'Honorable Mentions', items: data.honorableMentions, hm: true });
-        body = groups.filter(g => g.items.length).map(g => `
-            <section class="group" data-group>
-                ${g.title ? `<h2 class="group-title" id="s-${slugify(g.title)}">${esc(g.title)}</h2>` : ''}
-                <ul class="rows ${isTimeline ? 'timeline' : ''} ${key === LOST ? 'museum' : ''}">${g.items.map(item => rowHTML(key, item, { i: i++, rank: data.type === 'ranked' && !g.hm ? ++rank : null })).join('')}</ul>
-            </section>`).join('');
-    }
-    const sections = data.items.filter(x => x.header).map(x => x.header);
-    const hoodsHere = [...new Set(realItems(key).map(hoodOf).filter(h => h && h !== 'Multiple Locations'))].sort((a, b) => AREAS.indexOf(a) - AREAS.indexOf(b));
-    const tagsHere = FEATURES.filter(f => realItems(key).some(it => practical(key, it)[f.key]));
-    const hasFree = realItems(key).some(it => it.free);
+    let body = '';
+    if (data.type === 'ranked') body = renderRanked(key, data);
+    else if (data.type === 'alpha') body = renderAlpha(key, data);
+    else if (data.type === 'events') body = renderEvents(key, data);
+    else if (key === 'Louisville History Timeline') body = renderTimeline(key, data);
+    else if (key === LOST) body = renderSplit(key, data);
+    else body = renderSections(key, data, key === 'Neighborhoods' ? 'hood-grid' : '');
+    if (data.callout) body = calloutHTML(data.callout) + body;
+    if (key === 'Neighborhoods') body = hoodChips() + body;
+    const subs = companionsOf(key);
+    const parent = Object.keys(COMPANIONS).find(k => companionsOf(k).includes(key));
+    const banner = (href, emoji, title, line) => `<a class="companion-banner" href="${href}"><span class="cb-emoji" aria-hidden="true">${emoji}</span><span><b>${esc(title)}</b><small>${esc(line)}</small></span></a>`;
+    if (subs.length) body = `<div class="companion-row">${subs.map(s => banner(catHref(s), emojiOf(s), s, (dataNs.COMPANION_NOTES?.[s] || (n => `${n} entries →`))(countOf(s)))).join('')}</div>` + body;
+    if (parent && wikiData[parent]) body = `<div class="companion-row">${banner(catHref(parent), emojiOf(parent), `Part of ${parent}`, `← Back to ${parent}`)}</div>` + body;
 
     content().innerHTML = `
-    <div class="view list-page" style="--ink1:${colorsOf(key)[0]};--ink2:${colorsOf(key)[1]}">
-        ${crumbs([['Lists', href.page('lists')], [key]])}
-        ${risoHead({
-            emoji: emojiOf(key), title: key, colors: colorsOf(key), desc: data.description,
-            kicker: `${n} ${isEvents ? 'events' : 'entries'}${data.updated ? ` · updated ${esc(prettyDate(data.updated))}` : ''}${!isEvents && !isTimeline ? ` · <span id="beenLine">been to ${been}</span>` : ''}`,
-            actions: listActions(slug, { map: mappable }) + (key === LOST ? `<button type="button" class="chip" data-action="submit" data-kind="memory">🕰️ Share a memory</button>` : ''),
-        })}
-        ${key === LOST ? `<p class="museum-sign">Admission free · Nothing here is open · Tap a placard for the story, and add yours</p>` : ''}
-        ${key === 'Neighborhoods' ? hoodChips() : ''}
-        <div class="list-tools" role="search">
-            <input type="search" class="text-input" id="listFilter" placeholder="Filter ${esc(key)}…" aria-label="Filter this list" autocomplete="off">
-            ${hoodsHere.length > 2 ? `<select id="hoodFilter" class="select" aria-label="Neighborhood"><option value="">Anywhere</option>${hoodsHere.map(h => `<option>${esc(h)}</option>`).join('')}</select>` : ''}
-            ${hasFree ? `<button type="button" class="chip toggle" data-action="tagfilter" data-tag="free" aria-pressed="false">FREE</button>` : ''}
-            ${tagsHere.map(f => `<button type="button" class="chip toggle" data-action="tagfilter" data-tag="${f.key}" aria-pressed="false"><span aria-hidden="true">${f.icon}</span> ${esc(f.label)}</button>`).join('')}
-            ${sections.length > 2 ? `<nav class="jumps" aria-label="Sections">${sections.map(s => `<a href="#s-${slugify(s)}">${esc(s)}</a>`).join('')}</nav>` : ''}
-        </div>
-        <div class="split ${mappable ? 'has-map' : ''}">
-            <div class="split-list">${body}<p class="empty-note" id="emptyNote" hidden>Nothing matches. Loosen up a little.</p></div>
-            ${mappable ? `<aside class="split-map" aria-label="Map"><div id="listMap" class="map-frame"></div><p class="map-status" id="mapStatus"></p></aside>` : ''}
-        </div>
-        ${pager(key)}
+    <div class="view cat-page">
+        <nav class="crumbs" aria-label="Breadcrumb">
+            <a class="back-btn" href="${href.home()}">← INDEX</a>
+            <span class="crumb-trail">/ ${esc(key)}</span>
+            <span class="crumb-actions">
+                ${mapEntries(key).length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
+                <button type="button" class="btn-map" data-action="pick-cat">🎲 Pick One</button>
+                <button type="button" class="btn-map" data-action="share" title="Share a link to this list">🔗 Share</button>
+                <button type="button" class="btn-map" data-action="submit" data-kind="new" data-list="${slugOf(key)}">＋ Suggest</button>
+            </span>
+        </nav>
+
+        <header class="cat-hero">
+            <div class="ch-emoji" aria-hidden="true">${emojiOf(key)}</div>
+            <h2 class="cat-title">${esc(key)}</h2>
+            <div class="cat-sub">
+                <span class="stamp ink">${n} entries</span>
+                <span class="stamp">${esc(typeLabel(data.type, key))}</span>
+                ${data.updated ? `<span class="stamp updated" title="Last time this list changed">updated ${esc(prettyDate(data.updated))}</span>` : ''}
+            </div>
+        </header>
+        <p class="cat-desc">${esc(data.description || '')}</p>
+        ${data.type !== 'events' && key !== 'Louisville History Timeline' ? `
+        <div class="been-meter">
+            <span>BEEN THERE: <b id="beenNum">${been}</b>/${n}</span>
+            <span class="meter"><i id="beenBar" style="width:${n ? Math.round(been / n * 100) : 0}%"></i></span>
+        </div>` : ''}
+
+        ${withMap(key, body)}
+
+        <nav class="pager" aria-label="More categories">
+            <a class="prev" href="${catHref(prev)}"><small>← PREVIOUS</small><strong>${emojiOf(prev)} ${esc(prev)}</strong></a>
+            <a class="home chip-btn" href="${href.home()}">⌂ index</a>
+            <a class="next" href="${catHref(next)}"><small>NEXT →</small><strong>${esc(next)} ${emojiOf(next)}</strong></a>
+        </nav>
     </div>`;
 
-    if (mappable) mountListMap(document.getElementById('listMap'), realItems(key).map(item => ({ cat: key, item })));
-    bindListFilter(key);
-    if (entryId) focusEntry(entryId);
+    mountMap(mapEntries(key));
+    if (focusIdx !== null) focusEntry(focusIdx, afterHero);
 }
 
-function pager(key) {
-    const keys = orderedKeys;
-    const i = keys.indexOf(key);
-    const prev = keys[(i - 1 + keys.length) % keys.length], next = keys[(i + 1) % keys.length];
-    return `<nav class="pager" aria-label="More lists">
-        <a class="prev" href="${href.list(slugOf(prev))}"><small>← previous</small><b>${emojiOf(prev)} ${esc(prev)}</b></a>
-        <a class="next" href="${href.list(slugOf(next))}"><small>next →</small><b>${esc(next)} ${emojiOf(next)}</b></a>
-    </nav>`;
-}
-
-export function hoodChips(title = 'Everything in one neighborhood') {
-    const ids = hoodPresets(3);
-    return `<nav class="hood-chips" aria-label="${esc(title)}"><span class="label">${esc(title)}</span>${ids.map(id =>
-        `<a class="chip" href="${href.hood(slugify(PRESETS[id].hood))}">${esc(PRESETS[id].hood)} <small>${presetCount(id)}</small></a>`).join('')}</nav>`;
-}
-
-// Text, neighborhood and tag filters on a list page: hide rows, empty groups and map pins
-function bindListFilter(key) {
-    const text = document.getElementById('listFilter');
-    const hood = document.getElementById('hoodFilter');
-    const apply = () => {
-        const q = (text?.value || '').trim().toLowerCase();
-        const h = hood?.value || '';
-        const tags = [...document.querySelectorAll('[data-action="tagfilter"][aria-pressed="true"]')].map(b => b.dataset.tag);
-        const shown = new Set();
-        document.querySelectorAll('.split-list .row').forEach(row => {
-            const item = findById(row.dataset.id).find(x => x.cat === row.dataset.cat)?.item || null;
-            if (!item) return;
-            const hay = [item.name, item.note, item.dish, item.cuisine, item.location, hoodOf(item), item.when, item.year].join(' ').toLowerCase();
-            const p = practical(key, item);
-            const ok = (!q || hay.includes(q)) && (!h || hoodOf(item) === h) && tags.every(t => t === 'free' ? item.free : p[t]);
-            row.hidden = !ok;
-            if (ok) shown.add(item.id);
-        });
-        document.querySelectorAll('.split-list [data-group]').forEach(g => { g.hidden = !g.querySelector('.row:not([hidden])'); });
-        document.getElementById('emptyNote').hidden = shown.size > 0;
-        window.dispatchEvent(new CustomEvent('wiki:visible', { detail: shown }));
-    };
-    text?.addEventListener('input', apply);
-    hood?.addEventListener('change', apply);
-    document.querySelectorAll('[data-action="tagfilter"]').forEach(b => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); apply(); }));
-}
-
-// Open one entry and bring it into view
-export function focusEntry(id) {
-    const row = document.getElementById(id);
-    if (!row || !row.classList.contains('row')) return;
-    toggleRow(row, true);
+// Scroll to one entry and flash it. When arriving from home the hero is still shrinking; wait so we land in the right spot
+export function focusEntry(id, afterHero = false) {
     setTimeout(() => {
-        row.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
-        row.classList.add('flash');
-        setTimeout(() => row.classList.remove('flash'), 1600);
-    }, 60);
+        const el = id && document.getElementById(id);
+        if (!el) return;
+        el.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
+        el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+    }, afterHero && !prefersReducedMotion() ? 850 : 40);
 }
 
 // ---------------------------------------------------------------
-// A GATHERED LIST (Free Louisville, Rainy Day, Derby Season…)
+// LIST + MAP side by side (the map follows along on wide screens; on phones it opens with the Map button)
 // ---------------------------------------------------------------
-export function renderPreset(id, entryId = null) {
+const pinned = (item) => Array.isArray(item.ll) && !item.closed;
+export function mapEntries(key) {
+    if (NO_MAP.has(key) || !wikiData[key]) return [];
+    return realItems(key).filter(pinned).map(item => ({ cat: key, item }));
+}
+export function withMap(key, body, entries = mapEntries(key)) {
+    if (!entries.length) return `<div class="cat-body">${body}</div>`;
+    return `<div class="split has-map"><div class="cat-body split-list">${body}</div><aside class="split-map" aria-label="Map"><div id="listMap" class="map-frame"></div><p class="map-status" id="mapStatus"></p></aside></div>`;
+}
+export function mountMap(entries) {
+    const el = document.getElementById('listMap');
+    if (el) mountListMap(el, entries);
+}
+
+// "Everything in Germantown" links: one gathered list per neighborhood
+export function hoodChips(title = 'Everything in one neighborhood', skip = null) {
+    const ids = hoodPresets(3).filter(id => id !== skip);
+    if (!ids.length) return '';
+    return `<nav class="hood-chips" aria-label="${esc(title)}"><span class="filter-label">${esc(title)}</span>${ids.map(id =>
+        `<a class="filter-chip" href="${presetHref(id)}">${esc(PRESETS[id].hood)} <small>${presetCount(id)}</small></a>`).join('')}</nav>`;
+}
+
+function typeLabel(type, key) {
+    if (key === 'Louisville History Timeline') return 'timeline';
+    return { table: 'sortable table', ranked: 'ranked by age', alpha: 'a → z', events: 'calendar', custom: 'curated list' }[type] || 'list';
+}
+
+const freeTag = (item) => item.free ? '<span class="free-tag" title="Free to get in">FREE</span>' : '';
+
+// Practical badges (patio, cash only, 24/7…), pooled from every list the place is on
+function featureBadges(cat, item) {
+    const p = practical(cat, item);
+    const feats = featuresOf(p).map(f => `<span class="feat" title="${esc(f.label)}${f.partial ? ' (partial)' : ''}"><span aria-hidden="true">${f.icon}</span><span class="sr-only">${esc(f.label)}</span></span>`).join('');
+    const hours = p.hours ? `<span class="hours-tag">${esc(p.hours)}</span>` : '';
+    return feats || hours ? `<span class="feats">${hours}${feats}</span>` : '';
+}
+
+// "Also on: 🍺 Bars & Late Night" links to the same place on other lists
+function alsoChips(cat, item) {
+    const others = alsoIn(cat, item.name);
+    if (!others.length) return '';
+    return `<span class="also">also on ${others.map(o => `<a href="${catHref(o.cat, o.idx)}">${emojiOf(o.cat)} ${esc(o.cat)}</a>`).join('')}</span>`;
+}
+
+// A then/now photo pair with a drag handle (Lost Louisville). Fields: then: { src, year, credit }, now: { src, credit }
+function beforeAfter(item) {
+    if (!item.then?.src || !item.now?.src) return '';
+    const t = item.then, n = item.now;
+    return `
+    <figure class="ba" style="--pos:50%">
+        <div class="ba-frame">
+            <img class="ba-now" src="${esc(n.src)}" alt="${esc(item.name)} today" loading="lazy">
+            <div class="ba-then"><img src="${esc(t.src)}" alt="${esc(item.name)}${t.year ? ' in ' + esc(t.year) : ''}" loading="lazy"></div>
+            <span class="ba-label then">${esc(t.year || 'then')}</span><span class="ba-label now">now</span>
+            <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="Slide between then and now for ${esc(item.name)}">
+        </div>
+        <figcaption>${[t.credit && 'Then: ' + esc(t.credit), n.credit && 'Now: ' + esc(n.credit)].filter(Boolean).join(' · ')}</figcaption>
+    </figure>`;
+}
+
+// The place's own site (or menu / Facebook / Instagram) when it has one, else a Google search
+function siteBtn(item) {
+    return item.url
+        ? `<a class="btn-site" href="${esc(item.url)}" target="_blank" rel="noopener">${LINK_LABEL[linkKind(item.url)]} ↗</a>`
+        : `<a class="btn-site" href="${gSearch(item.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(item.name)} Louisville">Google ↗</a>`;
+}
+
+export function entryHTML(cat, item, idx, { rank = null, extraClass = '', i = 0 } = {}) {
+    const been = isBeen(cat, item.name);
+    const meta = [item.year ? `(${esc(item.year)})` : '', item.month ? `(${esc(item.month)})` : ''].join('');
+    return `
+    <li class="entry ${been ? 'is-been' : ''} ${extraClass}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(cat)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
+        <div class="entry-main">
+            ${rank !== null ? `<span class="rank">#${rank}</span>` : ''}
+            <a class="entry-name" href="${gSearch(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>
+            ${meta ? `<span class="entry-meta">${meta}</span>` : ''}${freeTag(item)}${featureBadges(cat, item)}
+            ${item.note ? `<p class="entry-note">${esc(item.note)}</p>` : ''}
+            ${item.from && wikiData[item.from] ? `<p class="entry-note"><a href="${catHref(item.from)}">${emojiOf(item.from)} ${esc(item.from)} →</a></p>` : ''}
+            ${beforeAfter(item)}
+            ${alsoChips(cat, item)}
+        </div>
+        <div class="entry-actions">
+            ${siteBtn(item)}
+            <button type="button" class="been-btn" data-action="been" aria-pressed="${been}" title="Been there?" aria-label="Mark ${esc(item.name)} as been there">✓</button>
+        </div>
+        <span class="been-stamp" aria-hidden="true">BEEN THERE</span>
+    </li>`;
+}
+
+function renderSections(key, data, extraGridClass) {
+    let html = `<ul class="entries ${extraGridClass}">`;
+    let i = 0;
+    data.items.forEach((item, idx) => {
+        if (item.header) { html += `<li class="entry-header"><h3>${esc(item.header)}</h3></li>`; return; }
+        if (!item.name) return;
+        html += entryHTML(key, item, idx, { i: i++ });
+    });
+    return html + '</ul>';
+}
+
+// Two lists side by side, one per section (Lost Louisville: the greats | the recent losses)
+function renderSplit(key, data) {
+    const groups = [];
+    data.items.forEach((item, idx) => {
+        if (item.header) { groups.push({ header: item.header, rows: [] }); return; }
+        if (!item.name) return;
+        if (!groups.length) groups.push({ header: '', rows: [] });
+        groups[groups.length - 1].rows.push({ item, idx });
+    });
+    let i = 0;
+    return `<div class="split-lists">${groups.filter(g => g.rows.length).map(g => `
+        <section class="split-col">
+            ${g.header ? `<h3 class="split-title">${esc(g.header)} <small>${g.rows.length}</small></h3>` : ''}
+            <ul class="entries">${g.rows.map(r => entryHTML(key, r.item, r.idx, { i: i++ })).join('')}</ul>
+        </section>`).join('')}</div>`;
+}
+
+// A big link at the top of a list (the Fish Frynder on Church Picnics & Fish Fries)
+function calloutHTML(c) {
+    return `<a class="list-callout" href="${esc(c.url)}" target="_blank" rel="noopener">
+        <span class="lc-emoji" aria-hidden="true">${esc(c.emoji || '👉')}</span>
+        <span class="lc-text"><b>${esc(c.title)}</b><small>${esc(c.text || '')}</small></span>
+        <span class="lc-go">${esc(c.label || 'Open')} ↗</span>
+    </a>`;
+}
+
+function renderAlpha(key, data) {
+    const items = data.items.map((item, idx) => ({ item, idx })).filter(x => x.item.name && !x.item.header)
+        .sort((a, b) => a.item.name.localeCompare(b.item.name));
+    const letterOf = (name) => { const c = name.replace(/^the\s+/i, '').charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : '#'; };
+    const groups = {};
+    items.forEach(x => { (groups[letterOf(x.item.name)] ||= []).push(x); });
+    const letters = Object.keys(groups).sort();
+    const useBar = items.length > 14;
+
+    let html = '';
+    if (useBar) {
+        html += `<nav class="alpha-bar" aria-label="Jump to letter">${'#ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L =>
+            groups[L] ? `<a href="#" data-action="jump" data-target="L-${L}">${L}</a>` : `<span>${L}</span>`).join('')}</nav>`;
+    }
+    // long lists get letter headers; short ones stay a tight grid with a letter tab on the first entry
+    const useHeads = items.length > 40;
+    html += '<ul class="entries">';
+    let i = 0;
+    letters.forEach(L => {
+        if (useHeads) html += `<li class="letter-head" id="L-${L}">${L}</li>`;
+        groups[L].forEach((x, j) => {
+            let h = entryHTML(key, x.item, x.idx, { i: i++ });
+            if (!useHeads && useBar && j === 0) h = h.replace('<li class="entry', `<li data-letter="${L}" class="entry`).replace('<div class="entry-main">', `<span class="letter-badge" id="L-${L}">${L}</span><div class="entry-main">`);
+            html += h;
+        });
+    });
+    return html + '</ul>';
+}
+
+function renderRanked(key, data) {
+    const nowYear = new Date().getFullYear();
+    const row = (item, idx, rank, i) => {
+        const age = parseInt(item.year, 10) ? nowYear - parseInt(item.year, 10) : null;
+        const been = isBeen(key, item.name);
+        return `
+        <li class="entry ${been ? 'is-been' : ''}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(key)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
+            <div class="yr">${esc(item.year || '—')}</div>
+            <div class="entry-main">
+                ${rank ? `<span class="rank">#${rank}</span>` : ''}
+                <a class="entry-name" href="${gSearch(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>${freeTag(item)}${featureBadges(key, item)}
+                ${item.note ? `<p class="entry-note">${esc(item.note)}</p>` : ''}
+                ${age !== null ? `<span class="age">${age} years & counting</span>` : ''}
+                ${typeof idx === 'number' ? alsoChips(key, item) : ''}
+            </div>
+            <div class="entry-actions">
+                ${siteBtn(item)}
+                <button type="button" class="been-btn" data-action="been" aria-pressed="${been}" title="Been there?" aria-label="Mark ${esc(item.name)} as been there">✓</button>
+            </div>
+            <span class="been-stamp" aria-hidden="true">BEEN THERE</span>
+        </li>`;
+    };
+    let html = '<ul class="entries single ranked">';
+    let rank = 0;
+    data.items.forEach((item, idx) => {
+        if (item.header) { html += `<li class="entry-header"><h3>${esc(item.header)}</h3></li>`; return; }
+        rank++;
+        html += row(item, idx, rank, rank);
+    });
+    html += '</ul>';
+    if (data.honorableMentions?.length) {
+        html += `<div class="honorable"><ul class="entries single ranked">
+            <li class="entry-header"><h3>Honorable Mentions</h3></li>
+            ${data.honorableMentions.map((item, j) => row(item, `hm${j}`, null, j)).join('')}
+        </ul></div>`;
+    }
+    return html;
+}
+
+function renderEvents(key, data) {
+    const now = new Date().getMonth() + 1;
+    const byMonth = {};
+    data.items.forEach((item, idx) => {
+        if (!item.name) return;
+        (byMonth[eventMonth(item)] ||= []).push({ item, idx });
+    });
+    const months = Object.keys(byMonth).map(Number).sort((a, b) => a - b);
+    return `<div class="months">${months.map(m => `
+        <section class="month-card ${m === now ? 'now' : ''}">
+            ${m === now ? '<span class="now-note">you are here ↓</span>' : ''}
+            <h3>${MONTHS[m] || 'Sometime'} <small>${byMonth[m].length} EVENT${byMonth[m].length > 1 ? 'S' : ''}</small></h3>
+            <ul>${byMonth[m].map(({ item, idx }) => `
+                <li id="${esc(item.id || '')}" class="entry-lite">
+                    <span class="ev-main">
+                        <a href="${gSearch(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>${freeTag(item)}
+                        ${item.rule ? `<span class="ev-date" title="Next one">${esc(shortDate(nextRuleDate(item.rule)))}</span>` : ''}
+                        ${item.when ? `<small class="ev-when">${esc(item.when)}</small>` : ''}
+                    </span>
+                    <a class="btn-site" href="${esc(item.url || gSearch(item.name))}" target="_blank" rel="noopener" aria-label="${esc(item.name)} ${item.url ? 'website' : 'on Google'}">↗</a>
+                </li>`).join('')}
+            </ul>
+        </section>`).join('')}
+    </div>`;
+}
+
+function renderTimeline(key, data) {
+    let html = '<ol class="timeline">';
+    let side = 0;
+    let i = 0;
+    data.items.forEach((item, idx) => {
+        if (item.header) { html += `<li class="tl-era"><span>${esc(item.header)}</span></li>`; side = 0; return; }
+        html += `
+        <li class="tl-item ${side++ % 2 ? 'right' : 'left'}" id="${esc(item.id || '')}" style="--i:${Math.min(i++, 40)}">
+            <div class="tl-card">
+                <div class="tl-year">${esc(item.name)}</div>
+                ${item.note ? `<p>${esc(item.note)}</p>` : ''}
+            </div>
+        </li>`;
+    });
+    return html + '</ol>';
+}
+
+// ---------------------------------------------------------------
+// GATHERED LISTS  (#/p/<id>) — entries pulled from across the wiki
+// ---------------------------------------------------------------
+export function renderPreset(id, focusId = null) {
     const p = PRESETS[id];
+    if (!p) return renderHome();
     state.currentCategory = '';
     const sections = presetSections(id);
     const n = sections.reduce((s, x) => s + x.entries.length, 0);
     let i = 0;
-    const body = sections.map(s => `
-        <section class="group" data-group>
-            <h2 class="group-title"><a href="${href.list(slugOf(s.cat))}">${emojiOf(s.cat)} ${esc(s.header)}</a></h2>
-            <ul class="rows">${s.entries.map(e => rowHTML(e.cat, e.item, { i: i++ })).join('')}</ul>
-        </section>`).join('');
-    const inSeason = p.season?.(new Date());
+    const list = sections.map(s => `
+        <li class="entry-header"><h3><a href="${catHref(s.cat)}">${emojiOf(s.cat)} ${esc(s.header)} →</a></h3></li>
+        ${s.entries.map(e => entryHTML(e.cat, e.item, e.idx, { i: i++ })).join('')}`).join('');
+
     content().innerHTML = `
-    <div class="view list-page" style="--ink1:${p.colors[0]};--ink2:${p.colors[1]}">
-        ${crumbs([['Lists', href.page('lists')], [p.title]])}
-        ${risoHead({ emoji: p.emoji, title: p.title, colors: p.colors, desc: p.desc, kicker: `${n} entries from ${sections.length} lists${p.season ? ` · ${inSeason ? 'in season now' : 'seasonal'}` : ''}`, actions: listActions(id, { map: true, kind: 'gathered' }) })}
-        <div class="list-tools" role="search">
-            <input type="search" class="text-input" id="listFilter" placeholder="Filter ${esc(p.title)}…" aria-label="Filter this list" autocomplete="off">
-        </div>
-        <div class="split has-map">
-            <div class="split-list">${body || '<p class="muted">Nothing here yet. Know a place? Suggest it.</p>'}<p class="empty-note" id="emptyNote" hidden>Nothing matches.</p></div>
-            <aside class="split-map" aria-label="Map"><div id="listMap" class="map-frame"></div><p class="map-status" id="mapStatus"></p></aside>
-        </div>
+    <div class="view cat-page">
+        <nav class="crumbs" aria-label="Breadcrumb">
+            <a class="back-btn" href="${href.home()}">← INDEX</a>
+            <span class="crumb-trail">/ ${esc(p.title)}</span>
+            <span class="crumb-actions">
+                ${presetMapEntries(sections).length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
+                <button type="button" class="btn-map" data-action="share" title="Share a link to this list">🔗 Share</button>
+            </span>
+        </nav>
+
+        <header class="cat-hero">
+            <div class="ch-emoji" aria-hidden="true">${p.emoji}</div>
+            <h2 class="cat-title">${esc(p.title)}</h2>
+            <div class="cat-sub">
+                <span class="stamp ink">${n} entries</span>
+                <span class="stamp">from ${sections.length} lists</span>
+                ${p.season ? `<span class="stamp updated">${p.season(new Date()) ? 'in season now' : 'seasonal'}</span>` : ''}
+            </div>
+        </header>
+        <p class="cat-desc">${esc(p.desc)}</p>
+        ${p.hood ? hoodChips('Other neighborhoods') : ''}
+
+        ${withMap(null, `<ul class="entries">${list}</ul>`, presetMapEntries(sections))}
     </div>`;
-    mountListMap(document.getElementById('listMap'), sections.flatMap(s => s.entries.map(e => ({ cat: e.cat, item: e.item }))));
-    bindListFilter('');
-    if (entryId) focusEntry(entryId);
+    mountMap(presetMapEntries(sections));
+    if (focusId) focusEntry(focusId);
 }
+const presetMapEntries = (sections) => sections.flatMap(s => NO_MAP.has(s.cat) ? [] : s.entries.filter(e => pinned(e.item)).map(e => ({ cat: e.cat, item: e.item })));
+
+const emptyFilters = () => ({ cuisine: [], price: [], area: [], feature: [], text: '' });
+
+// The Dining database lives in dining.js; it tells us what its filters leave, for "Pick for me"
+let diningPool = null;
+export function setDiningPool(fn) { diningPool = fn; }
 
 // ---------------------------------------------------------------
 // BEEN THERE
 // ---------------------------------------------------------------
 export function onBeenClick(btn) {
-    const row = btn.closest('.row');
-    if (!row) return;
-    const { cat, name } = row.dataset;
+    const entry = btn.closest('.entry');
+    if (!entry) return;
+    const { cat, name } = entry.dataset;
     const on = toggleBeen(cat, name);
-    document.querySelectorAll(`.row[data-cat="${CSS.escape(cat)}"][data-name="${CSS.escape(name)}"]`).forEach(r => {
-        r.classList.toggle('is-been', on);
-        r.querySelector('.been-btn')?.setAttribute('aria-pressed', on);
-    });
-    if (on) { row.classList.remove('just-stamped'); void row.offsetWidth; row.classList.add('just-stamped'); sfx.stamp(); }
-    const line = document.getElementById('beenLine');
-    if (line && wikiData[cat]) line.textContent = `been to ${beenCount(cat, wikiData[cat].items)}`;
+    entry.classList.toggle('is-been', on);
+    btn.setAttribute('aria-pressed', on);
+    if (on) {
+        entry.classList.remove('just-stamped');
+        void entry.offsetWidth;
+        entry.classList.add('just-stamped');
+        sfx.stamp();
+    }
+    const n = countOf(cat);
+    const b = beenCount(cat, wikiData[cat].items);
+    const num = document.getElementById('beenNum');
+    const bar = document.getElementById('beenBar');
+    if (num) num.textContent = b;
+    if (bar) bar.style.width = `${Math.round(b / n * 100)}%`;
 }
 
-export { keyOfSlug, foundCount, SECRETS };
+// ---------------------------------------------------------------
+// SURPRISE / PICK
+// ---------------------------------------------------------------
+let lastPickSource = null;
+
+export function surprisePick(cat = null) {
+    lastPickSource = cat;
+    let entry;
+    if (cat === 'Dining Directory') {
+        const pool = diningPool?.() || [];
+        const item = pool.length ? rand(pool) : rand(realItems(cat));
+        entry = { cat, idx: wikiData[cat].items.indexOf(item), item };
+    } else if (cat) {
+        const items = wikiData[cat].items.map((item, idx) => ({ item, idx })).filter(x => x.item.name && !x.item.header);
+        const pick = rand(items);
+        entry = { cat, idx: pick.idx, item: pick.item };
+    } else {
+        entry = randomEntry();
+    }
+    const { item } = entry;
+    const sub = item.note || item.dish || [item.cuisine, item.location].filter(Boolean).join(' · ') || (item.year ? `Est. ${item.year}` : '') || (item.month ? `Every ${item.month}` : '');
+    document.getElementById('pickBody').innerHTML = `
+        <div class="pick-emoji">${emojiOf(entry.cat)}</div>
+        <div class="pick-cat">${esc(entry.cat)}</div>
+        <div class="pick-name">${esc(item.name)}</div>
+        ${sub ? `<div class="pick-note">${esc(sub)}</div>` : ''}
+        <div class="pick-links">
+            <a class="btn-map" href="${gSearch(item.name)}" target="_blank" rel="noopener">Google it</a>
+            ${item.url ? `<a class="btn-map" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(LINK_LABEL[linkKind(item.url)])} ↗</a>` : ''}
+            ${entry.cat !== 'Louisville History Timeline' ? `<a class="btn-map" href="${catHref(entry.cat, entry.idx)}" data-close>Find in wiki →</a>` : ''}
+        </div>`;
+    sfx.pop();
+    openModal('pickModal');
+}
+
+export function pickAgain() { surprisePick(lastPickSource); }
+
+
+export { catHref, $ };

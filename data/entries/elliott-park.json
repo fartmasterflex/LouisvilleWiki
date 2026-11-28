@@ -1,10 +1,9 @@
 {
   "name": "Elliott Park",
-  "tags": ["parks", "free", "open-mondays"],
+  "tags": ["parks", "free"],
   "sections": {
     "parks": "Olmsted Parks"
   },
   "coords": [38.25155, -85.79878],
-  "coordsSource": "OSM: Elliott Square Park, Louisville, Kentucky",
-  "note": "Small Olmsted-firm park in the West End."
+  "coordsSource": "OSM: Elliott Square Park, Louisville, Kentucky"
 }

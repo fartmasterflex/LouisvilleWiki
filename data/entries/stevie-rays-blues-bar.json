@@ -1,10 +1,9 @@
 {
   "name": "Stevie Ray's Blues Bar",
-  "tags": ["music-stage-and-screen", "indoor"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
     "music-stage-and-screen": "Music Venues"
   },
   "coords": [38.25577, -85.74927],
-  "coordsSource": "addr: 230 E MAIN ST, LOUISVILLE, KY, 40202",
-  "note": "Downtown blues bar with live music most nights."
+  "coordsSource": "addr: 230 E MAIN ST, LOUISVILLE, KY, 40202"
 }

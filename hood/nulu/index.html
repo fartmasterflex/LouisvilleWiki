@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <base href="../../">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Where to eat, drink and go in NuLu, Louisville: 42 spots, with a map and a short walk.">
+    <meta name="description" content="Where to eat, drink and go in NuLu, Louisville: 18 spots, on a map.">
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#141414">
     <link rel="manifest" href="manifest.json">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="The Louisville Wiki">
     <meta property="og:title" content="NuLu · The Louisville Wiki">
-    <meta property="og:description" content="Where to eat, drink and go in NuLu, Louisville: 42 spots, with a map and a short walk.">
+    <meta property="og:description" content="Where to eat, drink and go in NuLu, Louisville: 18 spots, on a map.">
     <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/hood/nulu/">
     <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,8 +49,8 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-26a">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"NuLu · The Louisville Wiki","description":"Where to eat, drink and go in NuLu, Louisville: 42 spots, with a map and a short walk.","url":"https://fartmasterflex.github.io/LouisvilleWiki/hood/nulu/","numberOfItems":42,"itemListElement":[{"@type":"ListItem","position":1,"name":"Bar Genevieve"},{"@type":"ListItem","position":2,"name":"Bar Vetti"},{"@type":"ListItem","position":3,"name":"Biscuit Belly"},{"@type":"ListItem","position":4,"name":"Cold Smoke Bagels"},{"@type":"ListItem","position":5,"name":"Emmy Squared"},{"@type":"ListItem","position":6,"name":"Feast BBQ"},{"@type":"ListItem","position":7,"name":"Garage Bar"},{"@type":"ListItem","position":8,"name":"Grind Burger Kitchen"},{"@type":"ListItem","position":9,"name":"Lou Lou on Market"},{"@type":"ListItem","position":10,"name":"Mashup Food Hall"},{"@type":"ListItem","position":11,"name":"Mayan Cafe"},{"@type":"ListItem","position":12,"name":"MeeshMeesh"},{"@type":"ListItem","position":13,"name":"Pasta Garage"},{"@type":"ListItem","position":14,"name":"Royals Hot Chicken"},{"@type":"ListItem","position":15,"name":"Thomas Edison House"},{"@type":"ListItem","position":16,"name":"Big Four Bridge"},{"@type":"ListItem","position":17,"name":"Climb NuLu"},{"@type":"ListItem","position":18,"name":"David Armstrong Extreme Park"},{"@type":"ListItem","position":19,"name":"Waterfront Park"},{"@type":"ListItem","position":20,"name":"Galaxie"},{"@type":"ListItem","position":21,"name":"High Horse"},{"@type":"ListItem","position":22,"name":"Jimmy Can't Dance"},{"@type":"ListItem","position":23,"name":"Angel's Envy Distillery"},{"@type":"ListItem","position":24,"name":"Chicken Cock Tasting Room"},{"@type":"ListItem","position":25,"name":"Prova Spirits"},{"@type":"ListItem","position":26,"name":"Rabbit Hole Distillery"},{"@type":"ListItem","position":27,"name":"Akasha Brewing Company"},{"@type":"ListItem","position":28,"name":"Gravely Brewing"},{"@type":"ListItem","position":29,"name":"Greenside Pizzeria by Gravely"},{"@type":"ListItem","position":30,"name":"TEN20"},{"@type":"ListItem","position":31,"name":"West Sixth Nulu"},{"@type":"ListItem","position":32,"name":"Please & Thank You"},{"@type":"ListItem","position":33,"name":"Quills Coffee"},{"@type":"ListItem","position":34,"name":"Phoenix Hill/NuLu Farmers Market"},{"@type":"ListItem","position":35,"name":"Toast on Market"},{"@type":"ListItem","position":36,"name":"Garner Narrative"},{"@type":"ListItem","position":37,"name":"Revelry Boutique Gallery"},{"@type":"ListItem","position":38,"name":"Louisville Antique Market"},{"@type":"ListItem","position":39,"name":"Louisville Bats"},{"@type":"ListItem","position":40,"name":"Louisville City FC"},{"@type":"ListItem","position":41,"name":"Louisville Kings (UFL)"},{"@type":"ListItem","position":42,"name":"Racing Louisville FC"}]}</script>
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"NuLu · The Louisville Wiki","description":"Where to eat, drink and go in NuLu, Louisville: 18 spots, on a map.","url":"https://fartmasterflex.github.io/LouisvilleWiki/hood/nulu/","numberOfItems":18,"itemListElement":[{"@type":"ListItem","position":1,"name":"Bar Genevieve"},{"@type":"ListItem","position":2,"name":"Bar Vetti"},{"@type":"ListItem","position":3,"name":"Biscuit Belly"},{"@type":"ListItem","position":4,"name":"Cold Smoke Bagels"},{"@type":"ListItem","position":5,"name":"Empanadas Alchemy"},{"@type":"ListItem","position":6,"name":"Feast BBQ"},{"@type":"ListItem","position":7,"name":"Garage Bar"},{"@type":"ListItem","position":8,"name":"Grind Burger Kitchen"},{"@type":"ListItem","position":9,"name":"La Bodeguita de Mima"},{"@type":"ListItem","position":10,"name":"Lou Lou on Market"},{"@type":"ListItem","position":11,"name":"Mayan Cafe"},{"@type":"ListItem","position":12,"name":"MeeshMeesh"},{"@type":"ListItem","position":13,"name":"Pasta Garage"},{"@type":"ListItem","position":14,"name":"Royals Hot Chicken"},{"@type":"ListItem","position":15,"name":"Rabbit Hole Distillery"},{"@type":"ListItem","position":16,"name":"Chicken Cock Tasting Room"},{"@type":"ListItem","position":17,"name":"Mashup Food Hall"},{"@type":"ListItem","position":18,"name":"Muth's Candies"}]}</script>
 </head>
 
 <body>
@@ -62,7 +63,7 @@
 
         <div class="hero-overlay">
             <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
-                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
                     <span class="t-lou">Louisville</span>
                     <span class="t-wiki">Wiki</span>
                 </a>
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -91,19 +93,18 @@
         </div>
     </header>
 
-    <nav class="topnav" aria-label="Main">
-        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
-        <a href="list/dining-directory/" data-tab="dining">Dining</a>
-        <a href="lists/" data-tab="lists">Lists</a>
-        <a href="near/" data-tab="near">Near me</a>
-        <a href="decide/" data-tab="decide">Decide for me</a>
-        <a href="play/" data-tab="play">Play</a>
-        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
-    </nav>
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
-        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li><a href="list/neighborhoods/">Neighborhoods</a></li><li aria-current="page">NuLu</li></ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">📍 42 spots</p><h1 class="riso-title">NuLu</h1></div></header><h2 class="group-title">🍽️ Dining Directory</h2><ul class="rows"><li><a href="hood/nulu/#bar-genevieve"><b>Bar Genevieve</b></a> · Get the Smashburger &amp; Rooftop Cocktails <small>NuLu</small></li><li><a href="hood/nulu/#bar-vetti"><b>Bar Vetti</b></a> · Get the Pizza &amp; Pasta <small>NuLu</small></li><li><a href="hood/nulu/#biscuit-belly"><b>Biscuit Belly</b></a> · Get the The Rockwell (Fried Chicken Biscuit) <small>NuLu</small></li><li><a href="hood/nulu/#cold-smoke-bagels"><b>Cold Smoke Bagels</b></a> · Get the Lox Bagel &amp; Egg Sandwich <small>NuLu</small></li><li><a href="hood/nulu/#emmy-squared"><b>Emmy Squared</b></a> · Get the Detroit Style Pizza <small>NuLu</small></li><li><a href="hood/nulu/#feast-bbq"><b>Feast BBQ</b></a> · Get the Brisket &amp; Tater Tots <small>NuLu</small></li><li><a href="hood/nulu/#garage-bar"><b>Garage Bar</b></a> · Get the Wood-fired Pizza &amp; Country Ham <small>NuLu</small></li><li><a href="hood/nulu/#grind-burger-kitchen"><b>Grind Burger Kitchen</b></a> · Get the B&amp;B Burger &amp; Veggie Burger <small>NuLu</small></li><li><a href="hood/nulu/#lou-lou-on-market"><b>Lou Lou on Market</b></a> · Get the Cajun/Creole Fusion <small>NuLu</small></li><li><a href="hood/nulu/#mashup-food-hall"><b>Mashup Food Hall</b></a> · Get the Variety (Bagels Burgers Tacos) <small>NuLu</small></li><li><a href="hood/nulu/#mayan-cafe"><b>Mayan Cafe</b></a> · Get the Tok-sel Lima Beans &amp; Cochinita Pibil <small>NuLu</small></li><li><a href="hood/nulu/#meeshmeesh"><b>MeeshMeesh</b></a> · Get the Levantine Cuisine <small>NuLu</small></li><li><a href="hood/nulu/#pasta-garage"><b>Pasta Garage</b></a> · Get the Fresh Pasta &amp; Ragu Bolognese <small>NuLu</small></li><li><a href="hood/nulu/#royals-hot-chicken"><b>Royals Hot Chicken</b></a> · Get the Nashville Hot Chicken <small>NuLu</small></li></ul><h2 class="group-title">🏛️ Oldest Landmarks</h2><ul class="rows"><li><a href="hood/nulu/#thomas-edison-house"><b>Thomas Edison House</b></a> · Butchertown shotgun where Edison boarded in 1866 <small>NuLu</small></li><li><a href="hood/nulu/#big-four-bridge"><b>Big Four Bridge</b></a> · The pedestrian bridge connecting Louisville to Indiana. <small>NuLu</small></li></ul><h2 class="group-title">🚴 Active Louisville</h2><ul class="rows"><li><a href="hood/nulu/#climb-nulu"><b>Climb NuLu</b></a> · Bouldering gym right in the middle of the NuLu neighborhood. <small>NuLu</small></li><li><a href="hood/nulu/#david-armstrong-extreme-park"><b>David Armstrong Extreme Park</b></a> · 40,000 sq ft concrete skate park, open 6 AM to 11 PM daily. <small>NuLu</small></li></ul><h2 class="group-title">🎡 Attractions &amp; Outings</h2><ul class="rows"><li><a href="hood/nulu/#waterfront-park"><b>Waterfront Park</b></a> · 85 riverfront acres downtown. <small>NuLu</small></li></ul><h2 class="group-title">🍺 Bars &amp; Late Night</h2><ul class="rows"><li><a href="hood/nulu/#galaxie"><b>Galaxie</b></a> · NuLu bar. <small>NuLu</small></li><li><a href="hood/nulu/#high-horse"><b>High Horse</b></a> · NuLu cocktail bar. <small>NuLu</small></li><li><a href="hood/nulu/#jimmy-cant-dance"><b>Jimmy Can&#39;t Dance</b></a> · Underground cocktail and jazz bar on Main Street. <small>NuLu</small></li></ul><h2 class="group-title">🥃 Breweries &amp; Distilleries</h2><ul class="rows"><li><a href="hood/nulu/#angels-envy-distillery"><b>Angel&#39;s Envy Distillery</b></a> · East Main, by Slugger Field. <small>NuLu</small></li><li><a href="hood/nulu/#chicken-cock-tasting-room"><b>Chicken Cock Tasting Room</b></a> · NuLu (821 E Market). <small>NuLu</small></li><li><a href="hood/nulu/#prova-spirits"><b>Prova Spirits</b></a> · Phoenix Hill nano-distillery (opened 2025). <small>NuLu</small></li><li><a href="hood/nulu/#rabbit-hole-distillery"><b>Rabbit Hole Distillery</b></a> · NuLu. <small>NuLu</small></li><li><a href="hood/nulu/#akasha-brewing-company"><b>Akasha Brewing Company</b></a> · Craft brewery and taproom. <small>NuLu</small></li><li><a href="hood/nulu/#gravely-brewing"><b>Gravely Brewing</b></a> · Brewery and taproom on Baxter Avenue. <small>NuLu</small></li><li><a href="hood/nulu/#greenside-pizzeria-by-gravely"><b>Greenside Pizzeria by Gravely</b></a> · E Main at Campbell. <small>NuLu</small></li><li><a href="hood/nulu/#ten20"><b>TEN20</b></a> · NuLu brewery and taproom on East Main. <small>NuLu</small></li><li><a href="hood/nulu/#west-sixth-nulu"><b>West Sixth Nulu</b></a> · Lexington’s West Sixth Brewing, with a taproom in NuLu. <small>NuLu</small></li></ul><h2 class="group-title">☕ Coffee</h2><ul class="rows"><li><a href="hood/nulu/#please-and-thank-you"><b>Please &amp; Thank You</b></a> · NuLu (Market &amp; Shelby) and Frankfort Ave. <small>NuLu</small></li><li><a href="hood/nulu/#quills-coffee"><b>Quills Coffee</b></a> · Local roaster. <small>NuLu</small></li></ul><h2 class="group-title">🧺 Groceries &amp; Markets</h2><ul class="rows"><li><a href="hood/nulu/#phoenix-hill-nulu-farmers-market"><b>Phoenix Hill/NuLu Farmers Market</b></a> · 1007 E. <small>NuLu</small></li></ul><h2 class="group-title">🕯️ Lost Louisville</h2><ul class="rows"><li><a href="hood/nulu/#toast-on-market"><b>Toast on Market</b></a> · Known for lemon souffle pancakes. <small>NuLu</small> <small>(closed)</small></li></ul><h2 class="group-title">🖼️ Museums &amp; Galleries</h2><ul class="rows"><li><a href="hood/nulu/#garner-narrative"><b>Garner Narrative</b></a> · Intimate gallery in NuLu with a focus on contemporary, provocative pieces. <small>NuLu</small></li><li><a href="hood/nulu/#revelry-boutique-gallery"><b>Revelry Boutique Gallery</b></a> · NuLu spot championing hyper-local artists. <small>NuLu</small></li></ul><h2 class="group-title">🛍️ Shops &amp; Digging</h2><ul class="rows"><li><a href="hood/nulu/#louisville-antique-market"><b>Louisville Antique Market</b></a> · 845 E Jefferson. <small>NuLu</small></li></ul><h2 class="group-title">🎳 Sports, Clubs &amp; Activities</h2><ul class="rows"><li><a href="hood/nulu/#louisville-bats"><b>Louisville Bats</b></a> · Louisville Slugger Field <small>NuLu</small></li><li><a href="hood/nulu/#louisville-city-fc"><b>Louisville City FC</b></a> · Lynn Family Stadium <small>NuLu</small></li><li><a href="hood/nulu/#louisville-kings-ufl"><b>Louisville Kings (UFL)</b></a> · Lynn Family Stadium. <small>NuLu</small></li><li><a href="hood/nulu/#racing-louisville-fc"><b>Racing Louisville FC</b></a> · Lynn Family Stadium <small>NuLu</small></li></ul></div></main>
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / <a href="list/neighborhoods/">Neighborhoods</a> / NuLu</span></nav>
+<header class="cat-hero"><h1 class="cat-title">NuLu</h1><div class="cat-sub"><span class="stamp ink">18 entries</span></div></header><h3 class="group-title">🍽️ Dining Directory</h3><ul class="entries"><li><a href="hood/nulu/#bar-genevieve"><b>Bar Genevieve</b></a> · Get the Smashburger &amp; Rooftop Cocktails <small>NuLu</small></li><li><a href="hood/nulu/#bar-vetti"><b>Bar Vetti</b></a> · Get the Pizza &amp; Pasta <small>NuLu</small></li><li><a href="hood/nulu/#biscuit-belly"><b>Biscuit Belly</b></a> · Get the The Rockwell (Fried Chicken Biscuit) <small>NuLu</small></li><li><a href="hood/nulu/#cold-smoke-bagels"><b>Cold Smoke Bagels</b></a> · Get the Lox Bagel &amp; Egg Sandwich <small>NuLu</small></li><li><a href="hood/nulu/#empanadas-alchemy"><b>Empanadas Alchemy</b></a> · Get the Brisket Empanadas <small>NuLu</small></li><li><a href="hood/nulu/#feast-bbq"><b>Feast BBQ</b></a> · Get the Brisket &amp; Tater Tots <small>NuLu</small></li><li><a href="hood/nulu/#garage-bar"><b>Garage Bar</b></a> · Get the Wood-fired Pizza &amp; Country Ham <small>NuLu</small></li><li><a href="hood/nulu/#grind-burger-kitchen"><b>Grind Burger Kitchen</b></a> · Get the B&amp;B Burger &amp; Veggie Burger <small>NuLu</small></li><li><a href="hood/nulu/#la-bodeguita-de-mima"><b>La Bodeguita de Mima</b></a> · Get the Ropa Vieja &amp; Cubanos <small>NuLu</small></li><li><a href="hood/nulu/#lou-lou-on-market"><b>Lou Lou on Market</b></a> · Get the Cajun/Creole Fusion <small>NuLu</small></li><li><a href="hood/nulu/#mayan-cafe"><b>Mayan Cafe</b></a> · Get the Tok-sel Lima Beans &amp; Cochinita Pibil <small>NuLu</small></li><li><a href="hood/nulu/#meeshmeesh"><b>MeeshMeesh</b></a> · Get the Levantine Cuisine <small>NuLu</small></li><li><a href="hood/nulu/#pasta-garage"><b>Pasta Garage</b></a> · Get the Fresh Pasta &amp; Ragu Bolognese <small>NuLu</small></li><li><a href="hood/nulu/#royals-hot-chicken"><b>Royals Hot Chicken</b></a> · Get the Nashville Hot Chicken <small>NuLu</small></li></ul><h3 class="group-title">🥃 Breweries &amp; Distilleries</h3><ul class="entries"><li><a href="hood/nulu/#rabbit-hole-distillery"><b>Rabbit Hole Distillery</b></a> · NuLu. <small>NuLu</small></li><li><a href="hood/nulu/#chicken-cock-tasting-room"><b>Chicken Cock Tasting Room</b></a> · NuLu (821 E Market). <small>NuLu</small></li></ul><h3 class="group-title">🧺 Groceries &amp; Markets</h3><ul class="entries"><li><a href="hood/nulu/#mashup-food-hall"><b>Mashup Food Hall</b></a> · NuLu (750 E Jefferson). <small>NuLu</small></li></ul><h3 class="group-title">🎁 Made in Louisville</h3><ul class="entries"><li><a href="hood/nulu/#muths-candies"><b>Muth&#39;s Candies</b></a> · NuLu (630 E Market). <small>NuLu</small></li></ul></div></main>
     </div>
 
     <footer class="site-footer">
@@ -113,21 +114,33 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="lists/">⌂ every list</a>
-                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
 
     <!-- Bracket Selector -->
     <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
@@ -168,24 +181,45 @@
         </div>
     </div>
 
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
+        <div class="modal-box wide">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
             </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
         </div>
     </div>
 
-
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
 
     <!-- What high school did you go to? (egg) -->
     <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
@@ -204,6 +238,22 @@
         </div>
     </div>
 
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
 
     <!-- Bingo -->
     <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
@@ -227,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -247,6 +287,18 @@
             <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
             <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
             <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
         </div>
     </div>
 
@@ -266,6 +318,18 @@
         </div>
     </div>
 
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Boat race (3D, with a DOM fallback) -->
     <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
@@ -280,28 +344,9 @@
         </div>
     </div>
 
-    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
-    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box submit-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="submitTitle" class="modal-title">Send it in</h2>
-            <p class="modal-sub" id="submitSub"></p>
-            <div id="submitBody"></div>
-        </div>
-    </div>
-
-    <nav class="tabbar" aria-label="Main">
-        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
-        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
-        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
-        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
-        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
-    </nav>
-
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
 </body>
 
 </html>

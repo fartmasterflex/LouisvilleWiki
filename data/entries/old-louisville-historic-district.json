@@ -1,9 +1,9 @@
 {
   "name": "Old Louisville Historic District",
-  "tags": ["oldest-landmarks", "free", "cheap-date", "guests"],
+  "tags": ["oldest-landmarks", "free"],
   "sections": {},
-  "year": "1880",
-  "note": "Built mostly 1880-1910 around the Southern Exposition. Largest collection of Victorian homes in the US",
+  "year": "1870s",
+  "note": "Built mostly 1870s to 1910s, sparked by the 1883 to 1887 Southern Exposition. About 48 blocks, the largest Victorian-era historic district in the US.",
   "coords": [38.23045, -85.76284],
   "coordsSource": "OSM: Central Park, 1340, Louisville, Kentucky, 40208"
 }

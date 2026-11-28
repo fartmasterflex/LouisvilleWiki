@@ -1,10 +1,9 @@
 {
   "name": "Waverly Park",
-  "tags": ["parks", "free", "open-mondays"],
+  "tags": ["parks", "free"],
   "sections": {
     "parks": "Other Notable Parks"
   },
   "coords": [38.13082, -85.82688],
-  "coordsSource": "OSM: Waverly Park, Waverly Hills, Louisville, Kentucky",
-  "note": "Southwest park with a lake, trails and a public golf course."
+  "coordsSource": "OSM: Waverly Park, Waverly Hills, Louisville, Kentucky"
 }

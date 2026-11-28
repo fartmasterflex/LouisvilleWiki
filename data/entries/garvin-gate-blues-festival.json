@@ -4,5 +4,7 @@
   "sections": {},
   "month": "October",
   "monthIndex": 10,
-  "when": "A weekend in October at Garvin Gate in Old Louisville."
+  "when": "The second weekend of October, Friday night and Saturday, at Garvin Place and Oak St in Old Louisville. Free.",
+  "url": "https://garvingatebluesfestival.com/",
+  "rule": "nth-sat:10:2"
 }

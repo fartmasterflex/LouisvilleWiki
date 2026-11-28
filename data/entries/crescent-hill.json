@@ -1,10 +1,9 @@
 {
   "name": "Crescent Hill",
-  "tags": ["books-libraries-and-schools", "free", "indoor", "kids"],
+  "tags": ["books-libraries-and-schools", "free"],
   "sections": {
     "books-libraries-and-schools": "Libraries"
   },
   "coords": [38.25449, -85.69116],
-  "coordsSource": "OSM: Crescent Hill Branch Library Louisville Free Public Library, 2762, Frankfort Avenue, Metro Council Distri",
-  "note": "Louisville Free Public Library branch on Frankfort Ave, in a 1908 Carnegie building."
+  "coordsSource": "OSM: Crescent Hill Branch Library Louisville Free Public Library, 2762, Frankfort Avenue, Metro Council Distri"
 }

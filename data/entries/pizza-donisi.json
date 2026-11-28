@@ -12,5 +12,8 @@
   "url": "https://pizzadonisi.com",
   "note": "Old Louisville. Slices until 2 AM (1 AM Wed & Thu), right next to Mag Bar.",
   "coords": [38.22896, -85.75817],
-  "coordsSource": "OSM: Pizza Donisi, South 2nd Street, Louisville, Kentucky, 40208"
+  "coordsSource": "OSM: Pizza Donisi, South 2nd Street, Louisville, Kentucky, 40208",
+  "notes": {
+    "dining-directory": ""
+  }
 }

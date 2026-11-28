@@ -1,9 +1,10 @@
 {
   "name": "Steamboat Race",
-  "tags": ["notable-annual-events", "free", "derby"],
+  "tags": ["notable-annual-events", "free"],
   "sections": {},
   "month": "May",
   "monthIndex": 5,
   "when": "The Wednesday of Derby week, Belle of Louisville vs. the Mary M. Miller.",
-  "rule": "derby-3"
+  "rule": "derby-3",
+  "url": "https://discover.kdf.org/"
 }

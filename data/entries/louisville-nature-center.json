@@ -1,10 +1,9 @@
 {
   "name": "Louisville Nature Center",
-  "tags": ["parks", "kids", "open-mondays"],
+  "tags": ["parks"],
   "sections": {
     "parks": "Hidden Gems"
   },
   "coords": [38.2097, -85.71111],
-  "coordsSource": "OSM: Louisville Nature Center, 3745, Illinois Avenue, Louisville-Jefferson County, Louisville, Ke",
-  "note": "Nature center next to Beargrass Creek State Nature Preserve: trails, a bird blind, programs for kids."
+  "coordsSource": "OSM: Louisville Nature Center, 3745, Illinois Avenue, Louisville-Jefferson County, Louisville, Ke"
 }

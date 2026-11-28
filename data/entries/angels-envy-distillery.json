@@ -1,8 +1,8 @@
 {
   "name": "Angel's Envy Distillery",
-  "tags": ["breweries-and-distilleries", "accessible", "bourbon"],
+  "tags": ["breweries-and-distilleries"],
   "sections": {
-    "breweries-and-distilleries": "Craft Distilleries"
+    "breweries-and-distilleries": "Distilleries: The Big Houses"
   },
   "note": "East Main, by Slugger Field. Finished in port wine casks. One of the most popular distilleries in the city.",
   "coords": [38.25481, -85.74373],

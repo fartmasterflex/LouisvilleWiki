@@ -1,10 +1,10 @@
 {
   "name": "Leatherhead",
-  "tags": ["shops-and-digging", "indoor"],
+  "tags": ["made-in-louisville"],
   "sections": {
-    "shops-and-digging": "Made Here"
+    "made-in-louisville": "Pottery, Goods & Gifts"
   },
   "coords": [38.23068, -85.70414],
   "coordsSource": "OSM: LeatherHead, 1601, Bardstown Road, Bonnycastle Neighborhood, Highlands, Louisville, Kentucky",
-  "note": "Handmade leather bags and goods."
+  "note": "Handmade leather bags, belts and wallets built to last for years."
 }

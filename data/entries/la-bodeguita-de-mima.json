@@ -1,0 +1,14 @@
+{
+  "name": "La Bodeguita de Mima",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Ropa Vieja & Cubanos",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$",
+  "url": "https://www.labodeguitademima.com/",
+  "coords": [38.2526, -85.7395],
+  "coordsSource": "approx: 725 E Market St",
+  "note": "Cuban kitchen and rum bar dressed like old Havana."
+}

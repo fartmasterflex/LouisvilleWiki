@@ -8,9 +8,10 @@
   "description": "Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.",
   "type": "custom",
   "sort": "name",
-  "updated": "2026-11-16",
+  "updated": "2026-11-28",
   "sections": [
-    "Craft Distilleries",
+    "Distilleries: The Big Houses",
+    "Distilleries: Craft & Indie",
     "Craft Breweries"
   ]
 }

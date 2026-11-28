@@ -1,10 +1,9 @@
 {
   "name": "Guestroom Records",
-  "tags": ["shops-and-digging", "indoor", "cheap-date"],
+  "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Records & Music"
   },
   "coords": [38.25657, -85.71635],
-  "coordsSource": "OSM: Guestroom Records, Frankfort Avenue, Clifton, Metro Council District 9, Louisville, Kentucky",
-  "note": "Record store on Frankfort Ave: new vinyl, used crates, in-store shows."
+  "coordsSource": "OSM: Guestroom Records, Frankfort Avenue, Clifton, Metro Council District 9, Louisville, Kentucky"
 }

@@ -4,8 +4,8 @@ const noop=()=>{}; const el=new Proxy(noop,{get:(t,p)=>p===Symbol.toPrimitive?()
 const R = new URL('../', import.meta.url).href;
 const D = await import(R + 'js/data.js');
 const { wikiData, orderedKeys, slugOf, emojiOf, COMPANIONS, ANNUAL_EVENTS, PINNED, countOf, totalCount, presetCount, MONTHS } = D;
-const { SITE } = await import(new URL('../js/config.js', import.meta.url));
-const link = k => `${SITE}list/${slugOf(k)}/`;
+const SITE = 'https://fartmasterflex.github.io/LouisvilleWiki/';
+const link = k => `${SITE}#/c/${slugOf(k)}`;
 const esc = s => String(s ?? '').replace(/([*_~^\[\]|])/g, '\$1').trim();
 const realUrl = u => u && !/google\.com\/maps/.test(u) ? u : null;
 const nm = (i) => { const u = realUrl(i.url); return u ? `**[${esc(i.name)}](${u.replace(/\)/g,'%29')})**` : `**${esc(i.name)}**`; };
@@ -64,7 +64,7 @@ const head = `# ⚜ The Louisville Wiki
 
 **${totalCount} Louisville places, events, legends and local knowledge in ${order.length} lists.** The full interactive version lives at **[${SITE.replace('https://','').replace(/\/$/,'')}](${SITE})**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
-🆓 = free to get into ( [see every free thing](${SITE}list/free/), ${presetCount('free')} entries ). Linked names go to the place's own site.
+🆓 = free to get into ( [see every free thing](${SITE}#/p/free), ${presetCount('free')} entries ). Linked names go to the place's own site.
 
 ---
 
@@ -85,7 +85,7 @@ ${toc}
 ---
 `;
 const wiki = head + '\n' + order.map(section).join('\n---\n\n') +
-  `\n---\n\n*Something closed, moved or missing? Post it here or with the site's [Suggest form](${SITE}). Everything is checked before it's added.*\n`;
+  `\n---\n\n*Something closed, moved or missing? Post it here or on the site's [Community Board](${SITE}). Everything is checked before it's added.*\n`;
 fs.writeFileSync(new URL('wiki.md', import.meta.url), wiki.replace(/\r/g, ''));
 
 // sidebar (old reddit limit 10,240 chars; new reddit text widget ~10,000)
@@ -103,7 +103,7 @@ ${order.filter(k => PINNED.includes(k)).map(k => `* ${emojiOf(k)} [${k}](${link(
 **Every List**
 
 ${order.filter(k => !PINNED.includes(k)).map(k => `* ${emojiOf(k)} [${k}](${link(k)}) (${countOf(k)})`).join('\n')}
-* 🆓 [Free Louisville](${SITE}list/free/) (${presetCount('free')})
+* 🆓 [Free Louisville](${SITE}#/p/free) (${presetCount('free')})
 
 **Can't decide?**
 
@@ -112,7 +112,7 @@ ${order.filter(k => !PINNED.includes(k)).map(k => `* ${emojiOf(k)} [${k}](${link
 **Need it fast**
 
 * 🌙 [Bars & Late Night](${link('Bars & Late Night')}): what's open after 2 AM
-* 🗣️ [Eats & Lingo](${link('Eats & Lingo')}): Hot Browns, Modjeskas, "the Watterson"
+* 🎁 [Made in Louisville](${link('Made in Louisville')}): gifts made here, from Modjeskas to Derby-Pie
 * 📅 [Annual Events](${link(ANNUAL_EVENTS)}): what's on this month
 
 *Spot something closed or wrong? Post it and it gets fixed.*

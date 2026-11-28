@@ -1,17 +1,6 @@
 {
   "name": "Waterfront Park",
-  "tags": [
-    "attractions-and-outings",
-    "free",
-    "parks",
-    "derby",
-    "kids",
-    "accessible",
-    "sober",
-    "cheap-date",
-    "open-mondays",
-    "guests"
-  ],
+  "tags": ["attractions-and-outings", "free", "parks"],
   "sections": {
     "attractions-and-outings": "Icons & Green Spaces",
     "parks": "Other Notable Parks"

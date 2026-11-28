@@ -1,11 +1,14 @@
 {
   "name": "Louisville Stoneware",
-  "tags": ["museums-and-galleries", "shops-and-digging", "indoor"],
+  "tags": ["museums-and-galleries", "made-in-louisville"],
   "sections": {
     "museums-and-galleries": "Independent Galleries & Niche Museums",
-    "shops-and-digging": "Made Here"
+    "made-in-louisville": "Pottery, Goods & Gifts"
   },
   "note": "Paristown. Watch the pottery get made and paint your own piece.",
   "coords": [38.24305, -85.73467],
-  "coordsSource": "addr: 731 BRENT ST, LOUISVILLE, KY, 40204"
+  "coordsSource": "addr: 731 BRENT ST, LOUISVILLE, KY, 40204",
+  "notes": {
+    "made-in-louisville": "Paristown. Hand-painted stoneware made here since 1815. Grab a mug or a pie plate."
+  }
 }

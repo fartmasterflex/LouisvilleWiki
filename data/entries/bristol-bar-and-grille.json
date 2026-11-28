@@ -14,5 +14,8 @@
     "oldest-restaurants": "The Bristol Bar & Grille"
   },
   "coords": [38.25081, -85.57896],
-  "coordsSource": "addr: 300 N Hurstbourne Pkwy, Louisville, KY 40222"
+  "coordsSource": "addr: 300 N Hurstbourne Pkwy, Louisville, KY 40222",
+  "notes": {
+    "dining-directory": ""
+  }
 }

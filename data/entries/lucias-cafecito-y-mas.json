@@ -13,5 +13,8 @@
   "url": "",
   "note": "Cherokee Triangle (1433 Bardstown Rd). Cafecito and empanadas, open since early 2026.",
   "coords": [38.23275, -85.71056],
-  "coordsSource": "addr: 1433 BARDSTOWN RD, LOUISVILLE, KY, 40204"
+  "coordsSource": "addr: 1433 BARDSTOWN RD, LOUISVILLE, KY, 40204",
+  "notes": {
+    "dining-directory": ""
+  }
 }

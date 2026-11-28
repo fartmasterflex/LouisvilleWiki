@@ -1,10 +1,9 @@
 {
   "name": "Southwest Regional",
-  "tags": ["books-libraries-and-schools", "free", "indoor", "kids"],
+  "tags": ["books-libraries-and-schools", "free"],
   "sections": {
     "books-libraries-and-schools": "Libraries"
   },
   "coords": [38.11428, -85.85903],
-  "coordsSource": "OSM: Southwest Regional Library, 9725, Dixie Highway, Johnsontown, Louisville, Kentucky, 40272, U",
-  "note": "One of the big regional branches of the Louisville Free Public Library."
+  "coordsSource": "OSM: Southwest Regional Library, 9725, Dixie Highway, Johnsontown, Louisville, Kentucky, 40272, U"
 }

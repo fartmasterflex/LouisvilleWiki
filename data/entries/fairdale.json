@@ -1,10 +1,9 @@
 {
   "name": "Fairdale",
-  "tags": ["books-libraries-and-schools", "free", "indoor", "kids"],
+  "tags": ["books-libraries-and-schools", "free"],
   "sections": {
     "books-libraries-and-schools": "Libraries"
   },
   "coords": [38.10622, -85.76054],
-  "coordsSource": "OSM: Fairdale Library, 10620, West Manslick Road, Fairdale, Louisville, Kentucky, 40118, United S",
-  "note": "Louisville Free Public Library branch in Fairdale."
+  "coordsSource": "OSM: Fairdale Library, 10620, West Manslick Road, Fairdale, Louisville, Kentucky, 40118, United S"
 }

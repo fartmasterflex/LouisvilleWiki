@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <base href="../../">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="A museum of the places we still give directions by. Opening years first; the In Memoriam wall at the end holds places that closed while they were on the wiki. 19 entries.">
+    <meta name="description" content="Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we&#39;ve lost in the last five years. 56 entries.">
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#141414">
     <link rel="manifest" href="manifest.json">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="The Louisville Wiki">
     <meta property="og:title" content="Lost Louisville · The Louisville Wiki">
-    <meta property="og:description" content="A museum of the places we still give directions by. Opening years first; the In Memoriam wall at the end holds places that closed while they were on the wiki. 19 entries.">
+    <meta property="og:description" content="Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we&#39;ve lost in the last five years. 56 entries.">
     <meta property="og:url" content="https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/">
     <meta property="og:image" content="https://fartmasterflex.github.io/LouisvilleWiki/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -29,6 +29,7 @@
                 var t = localStorage.getItem('wikiTheme');
                 if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
                 document.documentElement.setAttribute('data-theme', t);
+                if (localStorage.getItem('wikiSkin') === 'true') document.documentElement.setAttribute('data-skin', 'wiki');
             } catch (e) { }
         })();
     </script>
@@ -48,8 +49,8 @@
     }
     </script>
 
-    <link rel="stylesheet" href="style.css?v=2026-11-26a">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Lost Louisville · The Louisville Wiki","description":"A museum of the places we still give directions by. Opening years first; the In Memoriam wall at the end holds places that closed while they were on the wiki. 19 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/","numberOfItems":19,"itemListElement":[{"@type":"ListItem","position":1,"name":"Mazzoni's"},{"@type":"ListItem","position":2,"name":"Fontaine Ferry Park"},{"@type":"ListItem","position":3,"name":"Kaelin's"},{"@type":"ListItem","position":4,"name":"Kentucky Colonels"},{"@type":"ListItem","position":5,"name":"The Toy Tiger"},{"@type":"ListItem","position":6,"name":"Phoenix Hill Tavern"},{"@type":"ListItem","position":7,"name":"ear X-tacy"},{"@type":"ListItem","position":8,"name":"Deitrich's"},{"@type":"ListItem","position":9,"name":"Casa Grisanti"},{"@type":"ListItem","position":10,"name":"Lynn's Paradise Cafe"},{"@type":"ListItem","position":11,"name":"Baxter Avenue Theatres"},{"@type":"ListItem","position":12,"name":"Rauch Planetarium"},{"@type":"ListItem","position":13,"name":"Anoosh Bistro"},{"@type":"ListItem","position":14,"name":"Come Back Inn"},{"@type":"ListItem","position":15,"name":"Tha Drippin Crab"},{"@type":"ListItem","position":16,"name":"Toast on Market"},{"@type":"ListItem","position":17,"name":"The Back Door"},{"@type":"ListItem","position":18,"name":"Shippingport Brewing"},{"@type":"ListItem","position":19,"name":"Derby City Antique Mall"}]}</script>
+    <link rel="stylesheet" href="style.css?v=2026-11-28a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Lost Louisville · The Louisville Wiki","description":"Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years. 56 entries.","url":"https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/","numberOfItems":56,"itemListElement":[{"@type":"ListItem","position":1,"name":"Bacon's"},{"@type":"ListItem","position":2,"name":"Blue Boar Cafeterias"},{"@type":"ListItem","position":3,"name":"Bourbon Stock Yards"},{"@type":"ListItem","position":4,"name":"Byck's"},{"@type":"ListItem","position":5,"name":"Cafe Metro"},{"@type":"ListItem","position":6,"name":"Casa Grisanti"},{"@type":"ListItem","position":7,"name":"The Chick Inn"},{"@type":"ListItem","position":8,"name":"The Colonnade"},{"@type":"ListItem","position":9,"name":"Deitrich's"},{"@type":"ListItem","position":10,"name":"ear X-tacy"},{"@type":"ListItem","position":11,"name":"Ferd Grisanti's"},{"@type":"ListItem","position":12,"name":"Fontaine Ferry Park"},{"@type":"ListItem","position":13,"name":"Hasenour's"},{"@type":"ListItem","position":14,"name":"Joe Ley Antiques"},{"@type":"ListItem","position":15,"name":"Kaelin's"},{"@type":"ListItem","position":16,"name":"Kaufman-Straus"},{"@type":"ListItem","position":17,"name":"Kentucky Colonels"},{"@type":"ListItem","position":18,"name":"Kunz's The Dutchman"},{"@type":"ListItem","position":19,"name":"Louisville Gardens (Jefferson County Armory)"},{"@type":"ListItem","position":20,"name":"Lynn's Paradise Cafe"},{"@type":"ListItem","position":21,"name":"Mazzoni's"},{"@type":"ListItem","position":22,"name":"Phoenix Hill Tavern"},{"@type":"ListItem","position":23,"name":"Rialto Theatre"},{"@type":"ListItem","position":24,"name":"Stewart's Dry Goods"},{"@type":"ListItem","position":25,"name":"The Toy Tiger"},{"@type":"ListItem","position":26,"name":"Vogue Theater"},{"@type":"ListItem","position":27,"name":"Angio's"},{"@type":"ListItem","position":28,"name":"Annie May's Sweet Cafe"},{"@type":"ListItem","position":29,"name":"Anoosh Bistro"},{"@type":"ListItem","position":30,"name":"The Back Door"},{"@type":"ListItem","position":31,"name":"Baxter Avenue Theatres"},{"@type":"ListItem","position":32,"name":"Bluegrass Brewing Co."},{"@type":"ListItem","position":33,"name":"Bristol Bar & Grille (Highlands original)"},{"@type":"ListItem","position":34,"name":"The Caravan"},{"@type":"ListItem","position":35,"name":"Come Back Inn"},{"@type":"ListItem","position":36,"name":"Cottage Inn"},{"@type":"ListItem","position":37,"name":"Decca"},{"@type":"ListItem","position":38,"name":"Electric Ladyland"},{"@type":"ListItem","position":39,"name":"Funmi's Cafe"},{"@type":"ListItem","position":40,"name":"Hi-Five Doughnuts"},{"@type":"ListItem","position":41,"name":"Highland Coffee"},{"@type":"ListItem","position":42,"name":"Hill Street Fish Fry"},{"@type":"ListItem","position":43,"name":"Jake & Elwood's"},{"@type":"ListItem","position":44,"name":"Manhattan Grill"},{"@type":"ListItem","position":45,"name":"Nami"},{"@type":"ListItem","position":46,"name":"NoraeBar"},{"@type":"ListItem","position":47,"name":"Oddbird Bakery"},{"@type":"ListItem","position":48,"name":"Old Louisville Coffee Co-op"},{"@type":"ListItem","position":49,"name":"Rauch Planetarium"},{"@type":"ListItem","position":50,"name":"Shippingport Brewing"},{"@type":"ListItem","position":51,"name":"ShopBar"},{"@type":"ListItem","position":52,"name":"Silver Dollar"},{"@type":"ListItem","position":53,"name":"Sweet Surrender Dessert Cafe"},{"@type":"ListItem","position":54,"name":"Tha Drippin Crab"},{"@type":"ListItem","position":55,"name":"Toast on Market"},{"@type":"ListItem","position":56,"name":"ValuMarket (Mid City Mall)"}]}</script>
 </head>
 
 <body>
@@ -62,7 +63,7 @@
 
         <div class="hero-overlay">
             <h1 id="wikiTitle" class="wiki-title" data-text="Louisville Wiki">
-                <a href="./" class="title-link" aria-label="The Louisville Wiki — home">
+                <a href="#/" class="title-link" aria-label="The Louisville Wiki — home">
                     <span class="t-lou">Louisville</span>
                     <span class="t-wiki">Wiki</span>
                 </a>
@@ -75,6 +76,7 @@
                 <span id="neon-switch-dot"></span>
             </button>
             <button type="button" id="themeToggleBtn" class="round-btn" title="Day / Night" aria-label="Toggle dark mode">🌙</button>
+            <button type="button" class="wiki-btn" data-action="wiki-mode" title="Text-only wiki view" aria-pressed="false">wiki</button>
         </div>
 
         <div class="hero-hint" id="heroHint">✦ the city is clickable ✦</div>
@@ -91,19 +93,18 @@
         </div>
     </header>
 
-    <nav class="topnav" aria-label="Main">
-        <a class="tn-brand" href="./" data-tab="home">⚜ <span>Louisville Wiki</span></a>
-        <a href="list/dining-directory/" data-tab="dining">Dining</a>
-        <a href="lists/" data-tab="lists">Lists</a>
-        <a href="near/" data-tab="near">Near me</a>
-        <a href="decide/" data-tab="decide">Decide for me</a>
-        <a href="play/" data-tab="play">Play</a>
-        <button type="button" class="tn-submit" data-action="submit" data-kind="new">＋ Suggest</button>
-    </nav>
+    <!-- Wiki mode's top bar (js/wikimode.js); hidden in the normal site -->
+    <div class="wk-bar" id="wikiBar">
+        <a class="wk-brand" href="./">Louisville Wiki</a>
+        <span class="wk-bar-actions">
+            <button type="button" data-action="wk-theme">dark / light</button>
+            <button type="button" data-action="wiki-mode" aria-pressed="true">exit wiki view</button>
+        </span>
+    </div>
 
     <div id="app">
-        <main id="content-area" tabindex="-1"><div class="view prerender"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><a href="lists/">Lists</a></li><li aria-current="page">Lost Louisville</li></ol></nav>
-<header class="riso"><div class="riso-text"><p class="kicker">🕯️ 19 entries · updated Oct 31, 2026</p><h1 class="riso-title">Lost Louisville</h1><p class="riso-desc">A museum of the places we still give directions by. Opening years first; the In Memoriam wall at the end holds places that closed while they were on the wiki.</p></div></header><ul class="rows"><li><a href="list/lost-louisville/#mazzonis"><b>Mazzoni&#39;s</b></a> · Started at Third and Market, handing out a free rolled oyster with every beer.</li><li><a href="list/lost-louisville/#fontaine-ferry-park"><b>Fontaine Ferry Park</b></a> · A riverside amusement park in the West End with 50+ rides, a pool and a skating rink.</li><li><a href="list/lost-louisville/#kaelins"><b>Kaelin&#39;s</b></a> · The Newburg Road restaurant that claimed the first cheeseburger.</li><li><a href="list/lost-louisville/#kentucky-colonels"><b>Kentucky Colonels</b></a> · Louisville&#39;s ABA basketball team.</li><li><a href="list/lost-louisville/#the-toy-tiger"><b>The Toy Tiger</b></a> · Rock club at Bardstown Rd and Goldsmith Ln, with touring acts like GWAR and Queens of the Stone Age, wild contests and that neon sign.</li><li><a href="list/lost-louisville/#phoenix-hill-tavern"><b>Phoenix Hill Tavern</b></a> · The sprawling Baxter Ave music club.</li><li><a href="list/lost-louisville/#ear-x-tacy"><b>ear X-tacy</b></a> · The Bardstown Road record store that defined Louisville music for 25 years.</li><li><a href="list/lost-louisville/#deitrichs"><b>Deitrich&#39;s</b></a> · Brasserie Deitrich&#39;s filled the old Crescent Theatre on Frankfort Ave (locals joked about dinner at the blue movies).</li><li><a href="list/lost-louisville/#casa-grisanti"><b>Casa Grisanti</b></a> · The Grisanti family&#39;s white-tablecloth Italian room.</li><li><a href="list/lost-louisville/#lynns-paradise-cafe"><b>Lynn&#39;s Paradise Cafe</b></a> · The kitschy Barret Ave brunch spot with the giant coffee pot out front and the Ugly Lamp Contest at the State Fair.</li><li><a href="list/lost-louisville/#baxter-avenue-theatres"><b>Baxter Avenue Theatres</b></a> · The Highlands&#39; indie and midnight-movie house.</li><li><a href="list/lost-louisville/#rauch-planetarium"><b>Rauch Planetarium</b></a> · UofL&#39;s dome went dark in 2020 and never reopened.</li></ul><h2 class="group-title">In Memoriam</h2><ul class="rows"><li><a href="list/lost-louisville/#anoosh-bistro"><b>Anoosh Bistro</b></a> · Known for salmon &amp; vegetarian options. <small>East End</small> <small>(closed)</small></li><li><a href="list/lost-louisville/#come-back-inn"><b>Come Back Inn</b></a> · Known for italian-american classics. <small>Germantown / Schnitzelburg</small> <small>(closed)</small></li><li><a href="list/lost-louisville/#tha-drippin-crab"><b>Tha Drippin Crab</b></a> · Russell (1219 W Jefferson). <small>West End</small> <small>(closed)</small></li><li><a href="list/lost-louisville/#toast-on-market"><b>Toast on Market</b></a> · Known for lemon souffle pancakes. <small>NuLu</small> <small>(closed)</small></li><li><a href="list/lost-louisville/#the-back-door"><b>The Back Door</b></a> · Mid City Mall. <small>(closed)</small></li><li><a href="list/lost-louisville/#shippingport-brewing"><b>Shippingport Brewing</b></a> · Portland (1221 W Main). <small>Portland</small> <small>(closed)</small></li><li><a href="list/lost-louisville/#derby-city-antique-mall"><b>Derby City Antique Mall</b></a> · 30,000 sq ft of booths. <small>(closed)</small></li></ul></div></main>
+        <main id="content-area" tabindex="-1"><div class="view cat-page prerender"><nav class="crumbs" aria-label="Breadcrumb"><a class="back-btn" href="./">← INDEX</a><span class="crumb-trail"> / Lost Louisville</span></nav>
+<header class="cat-hero"><h1 class="cat-title">Lost Louisville</h1><div class="cat-sub"><span class="stamp ink">56 entries</span></div></header><p class="cat-desc">Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we&#39;ve lost in the last five years.</p><h3 class="group-title">All-Time Greats</h3><ul class="entries"><li><a href="list/lost-louisville/#bacons"><b>Bacon&#39;s</b></a> · Kentucky&#39;s oldest department store, a Louisville name for over 150 years.</li><li><a href="list/lost-louisville/#blue-boar-cafeterias"><b>Blue Boar Cafeterias</b></a> · The cafeteria chain where Louisville families went for Sunday lunch for more than 70 years.</li><li><a href="list/lost-louisville/#bourbon-stock-yards"><b>Bourbon Stock Yards</b></a> · One of the oldest stockyards in the country and the reason Butchertown got its name.</li><li><a href="list/lost-louisville/#bycks"><b>Byck&#39;s</b></a> · A locally owned fashion store that started as a shoe shop and became a go-to for stylish clothes.</li><li><a href="list/lost-louisville/#cafe-metro"><b>Cafe Metro</b></a> · A French-leaning Highlands restaurant, sister to Uptown Cafe, that people remember for its food and desserts.</li><li><a href="list/lost-louisville/#casa-grisanti"><b>Casa Grisanti</b></a> · The Grisanti family&#39;s white-tablecloth Italian room.</li><li><a href="list/lost-louisville/#the-chick-inn"><b>The Chick Inn</b></a> · A fried chicken place with a gravel lot where families kept a Sunday dinner tradition for over 30 years.</li><li><a href="list/lost-louisville/#the-colonnade"><b>The Colonnade</b></a> · A downtown cafeteria that fed office workers for about 80 years and was remembered for its meatloaf.</li><li><a href="list/lost-louisville/#deitrichs"><b>Deitrich&#39;s</b></a> · Brasserie Deitrich&#39;s filled the old Crescent Theatre on Frankfort Ave (locals joked about dinner at the blue movies).</li><li><a href="list/lost-louisville/#ear-x-tacy"><b>ear X-tacy</b></a> · The Bardstown Road record store that defined Louisville music for 25 years.</li><li><a href="list/lost-louisville/#ferd-grisantis"><b>Ferd Grisanti&#39;s</b></a> · A family Italian restaurant out in J-town, and the last of the Grisanti family&#39;s Louisville restaurants to close.</li><li><a href="list/lost-louisville/#fontaine-ferry-park"><b>Fontaine Ferry Park</b></a> · A riverside amusement park in the West End with 50+ rides, a pool and a skating rink.</li><li><a href="list/lost-louisville/#hasenours"><b>Hasenour&#39;s</b></a> · An old-school supper club known for steaks, chops, lobster tails and cocktails, and still one of the most-missed restaurants in town.</li><li><a href="list/lost-louisville/#joe-ley-antiques"><b>Joe Ley Antiques</b></a> · A giant, quirky antiques shop spread over three floors of an old schoolhouse, said to be the second-largest individually owned antique shop in the country.</li><li><a href="list/lost-louisville/#kaelins"><b>Kaelin&#39;s</b></a> · The Newburg Road restaurant that claimed the first cheeseburger.</li><li><a href="list/lost-louisville/#kaufman-straus"><b>Kaufman-Straus</b></a> · A downtown department store for nearly a century.</li><li><a href="list/lost-louisville/#kentucky-colonels"><b>Kentucky Colonels</b></a> · Louisville&#39;s ABA basketball team.</li><li><a href="list/lost-louisville/#kunzs-the-dutchman"><b>Kunz&#39;s The Dutchman</b></a> · A downtown landmark for Louisville-style German food, run by a family whose business went back to an 1890s liquor store.</li><li><a href="list/lost-louisville/#louisville-gardens-jefferson-county-armory"><b>Louisville Gardens (Jefferson County Armory)</b></a> · A Beaux Arts armory turned arena that hosted concerts, wrestling, boxing and big events for a century.</li><li><a href="list/lost-louisville/#lynns-paradise-cafe"><b>Lynn&#39;s Paradise Cafe</b></a> · The kitschy Barret Ave brunch spot with the giant coffee pot out front and the Ugly Lamp Contest at the State Fair.</li><li><a href="list/lost-louisville/#mazzonis"><b>Mazzoni&#39;s</b></a> · Started at Third and Market, handing out a free rolled oyster with every beer.</li><li><a href="list/lost-louisville/#phoenix-hill-tavern"><b>Phoenix Hill Tavern</b></a> · The sprawling Baxter Ave music club.</li><li><a href="list/lost-louisville/#rialto-theatre"><b>Rialto Theatre</b></a> · A grand downtown movie palace on Fourth Street.</li><li><a href="list/lost-louisville/#stewarts-dry-goods"><b>Stewart&#39;s Dry Goods</b></a> · Downtown&#39;s grand department store, where people shopped for holidays and lunched in the tearoom.</li><li><a href="list/lost-louisville/#the-toy-tiger"><b>The Toy Tiger</b></a> · Rock club at Bardstown Rd and Goldsmith Ln, with touring acts like GWAR and Queens of the Stone Age, wild contests and that neon sign.</li><li><a href="list/lost-louisville/#vogue-theater"><b>Vogue Theater</b></a> · St.</li></ul><h3 class="group-title">Recently Closed (Last 5 Years)</h3><ul class="entries"><li><a href="list/lost-louisville/#angios"><b>Angio&#39;s</b></a> · The pizza and Italian spot closed in January 2023.</li><li><a href="list/lost-louisville/#annie-mays-sweet-cafe"><b>Annie May&#39;s Sweet Cafe</b></a> · Frankfort Ave&#39;s allergen-free bakery closed in January 2024 after 13 years.</li><li><a href="list/lost-louisville/#anoosh-bistro"><b>Anoosh Bistro</b></a> · Known for salmon &amp; vegetarian options.</li><li><a href="list/lost-louisville/#the-back-door"><b>The Back Door</b></a> · Bardstown Rd dive famous for wings and stiff pours.</li><li><a href="list/lost-louisville/#baxter-avenue-theatres"><b>Baxter Avenue Theatres</b></a> · The Highlands&#39; indie and midnight-movie house.</li><li><a href="list/lost-louisville/#bluegrass-brewing-co"><b>Bluegrass Brewing Co.</b></a> · One of the city&#39;s first brewpubs.</li><li><a href="list/lost-louisville/#bristol-bar-and-grille-highlands-original"><b>Bristol Bar &amp; Grille (Highlands original)</b></a> · The Bardstown Rd original closed in March 2026 after nearly 50 years.</li><li><a href="list/lost-louisville/#the-caravan"><b>The Caravan</b></a> · Louisville&#39;s oldest comedy club, at the Mid City Mall, closed in 2026 after nearly 40 years as the mall heads for redevelopment.</li><li><a href="list/lost-louisville/#come-back-inn"><b>Come Back Inn</b></a> · Known for italian-american classics.</li><li><a href="list/lost-louisville/#cottage-inn"><b>Cottage Inn</b></a> · The Eastern Parkway plate-lunch diner closed for good in May 2025 after 96 years.</li><li><a href="list/lost-louisville/#decca"><b>Decca</b></a> · NuLu&#39;s wood-fired restaurant and cellar bar closed in September 2022 after 10 years.</li><li><a href="list/lost-louisville/#electric-ladyland"><b>Electric Ladyland</b></a> · The Bardstown Rd head shop and vinyl store closed after 48 years.</li><li><a href="list/lost-louisville/#funmis-cafe"><b>Funmi&#39;s Cafe</b></a> · Thirteen years of Nigerian and Caribbean cooking at Gardiner Lane, until November 2023.</li><li><a href="list/lost-louisville/#hi-five-doughnuts"><b>Hi-Five Doughnuts</b></a> · The food truck turned doughnut shop on Harvard Dr closed in April 2025.</li><li><a href="list/lost-louisville/#highland-coffee"><b>Highland Coffee</b></a> · The Bardstown Rd coffeehouse closed in 2021.</li><li><a href="list/lost-louisville/#hill-street-fish-fry"><b>Hill Street Fish Fry</b></a> · The South Louisville fish sandwich stop closed in May 2023 after 31 years.</li><li><a href="list/lost-louisville/#jake-and-elwoods"><b>Jake &amp; Elwood&#39;s</b></a> · Frankfort Ave&#39;s sports bar and wing spot closed in June 2023.</li><li><a href="list/lost-louisville/#manhattan-grill"><b>Manhattan Grill</b></a> · The downtown diner on Muhammad Ali Blvd closed in November 2023 after 26 years.</li><li><a href="list/lost-louisville/#nami"><b>Nami</b></a> · Edward Lee&#39;s Korean steakhouse on E Main closed Nov.</li><li><a href="list/lost-louisville/#noraebar"><b>NoraeBar</b></a> · NuLu&#39;s karaoke bar sang its last night on Oct.</li><li><a href="list/lost-louisville/#oddbird-bakery"><b>Oddbird Bakery</b></a> · The Bardstown Rd bakery closed April 13, 2025.</li><li><a href="list/lost-louisville/#old-louisville-coffee-co-op"><b>Old Louisville Coffee Co-op</b></a> · The worker-owned shop on W Ormsby Ave poured its last cup on March 22, 2026.</li><li><a href="list/lost-louisville/#rauch-planetarium"><b>Rauch Planetarium</b></a> · UofL&#39;s dome went dark in 2020 and never reopened.</li><li><a href="list/lost-louisville/#shippingport-brewing"><b>Shippingport Brewing</b></a> · Portland (1221 W Main). <small>Portland</small></li><li><a href="list/lost-louisville/#shopbar"><b>ShopBar</b></a> · Germantown&#39;s bar on Barret Ave closed June 30, 2025.</li><li><a href="list/lost-louisville/#silver-dollar"><b>Silver Dollar</b></a> · Frankfort Ave&#39;s honky-tonk whiskey bar in an old firehouse.</li><li><a href="list/lost-louisville/#sweet-surrender-dessert-cafe"><b>Sweet Surrender Dessert Cafe</b></a> · Frankfort Ave&#39;s cake and dessert cafe closed in December 2022 after 35 years.</li><li><a href="list/lost-louisville/#tha-drippin-crab"><b>Tha Drippin Crab</b></a> · Russell (1219 W Jefferson).</li><li><a href="list/lost-louisville/#toast-on-market"><b>Toast on Market</b></a> · Known for lemon souffle pancakes.</li><li><a href="list/lost-louisville/#valumarket-mid-city-mall"><b>ValuMarket (Mid City Mall)</b></a> · The Highlands grocery closed in June 2026 after 21 years.</li></ul></div></main>
     </div>
 
     <footer class="site-footer">
@@ -113,21 +114,33 @@
         </svg>
         <div class="footer-inner">
             <div class="footer-row">
-                <button type="button" id="weirdBtn" class="weird-btn">keep Louisville weird, pls</button>
+                <button type="button" id="weirdBtn" class="weird-btn">Keep Louisville Weird</button>
                 <button type="button" id="secretBoat" class="secret-boat" title="???" aria-label="???">🚢</button>
             </div>
             <div class="footer-row small">
                 <button type="button" id="stickerBookBtn" class="chip-btn">🔒 secrets <span id="secretCount">0/20</span></button>
                 <button type="button" id="soundBtn" class="chip-btn" aria-pressed="true">🔊 sound on</button>
                 <button type="button" id="liteBtn" class="chip-btn" aria-pressed="false" title="Lighter 3D skyline for slow phones and low battery">⚡ lite 3D: off</button>
-                <a class="chip-btn" href="lists/">⌂ every list</a>
-                <button type="button" class="chip-btn" data-action="submit" data-kind="other">✉️ contact</button>
+                <a class="chip-btn" href="./">⌂ index</a>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="new">＋ suggest a place</button>
+                <button type="button" class="chip-btn" data-action="submit" data-kind="notice">＋ billboard submission</button>
             </div>
+            <p class="footer-contact">Questions, corrections or ideas? Email <a href="mailto:thefartmasterflex@gmail.com">thefartmasterflex@gmail.com</a></p>
         </div>
     </footer>
 
     <!-- ============ MODALS ============ -->
 
+    <!-- Send something in: new places and billboard notices (js/submit.js) -->
+    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box submit-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="submitTitle" class="modal-title">Send it in</h2>
+            <p class="modal-sub" id="submitSub"></p>
+            <div id="submitBody"></div>
+        </div>
+    </div>
 
     <!-- Bracket Selector -->
     <div id="selectorModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="selectorTitle" hidden>
@@ -168,24 +181,45 @@
         </div>
     </div>
 
-    <!-- Bracket of the Month (community vote) -->
-    <div id="monthlyModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="monthlyTitle" hidden>
+    <!-- Bar Crawl -->
+    <div id="crawlModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="crawlTitle" hidden>
         <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box monthly-box">
+        <div class="modal-box wide">
             <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="monthlyTitle" class="modal-title">🏆 Bracket of the Month</h2>
-            <p class="modal-sub">Everybody gets the same 16. Pick your winners, post your vote code in the thread, and the board decides who advances. One vote per GitHub account per round.</p>
-            <div id="monthlyMeta" class="mb-meta"></div>
-            <div id="monthlyRounds" class="mb-rounds"></div>
-            <div id="monthlyVote" class="modal-actions" hidden>
-                <label for="monthlyCode" class="field-label">Your vote code:</label>
-                <input id="monthlyCode" class="mb-code" readonly>
-                <button type="button" class="btn-tool" id="monthlyCopy">Copy code &amp; open the thread →</button>
+            <h2 id="crawlTitle" class="modal-title">🍻 Bar Crawl</h2>
+            <p class="modal-sub">3 bars, one walk. Never more than 2 miles on foot.</p>
+            <div class="crawl-ticket">
+                <div class="crawl-ticket-label">NEIGHBORHOOD</div>
+                <div id="crawlNeighborhood" class="crawl-hood">---</div>
+                <ol id="crawlBars" class="crawl-bars">
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                    <li class="crawl-bar">---</li>
+                </ol>
+                <div class="crawl-ticket-foot" id="crawlFoot">ADMIT ONE · NO REFUNDS · HYDRATE</div>
             </div>
+            <div id="crawlMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="crawlAgainBtn">Generate New Route ↻</button>
         </div>
     </div>
 
-
+    <!-- History Walk -->
+    <div id="walkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="walkTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="walkTitle" class="modal-title">🏛️ History Walk</h2>
+            <p class="modal-sub">Four stops of old Louisville and weird Louisville. Under 2 miles on foot.</p>
+            <div class="crawl-ticket walk-ticket">
+                <div class="crawl-ticket-label">START IN</div>
+                <div id="walkArea" class="crawl-hood">---</div>
+                <ol id="walkStops" class="walk-stops"></ol>
+                <div class="crawl-ticket-foot" id="walkFoot">WEAR GOOD SHOES</div>
+            </div>
+            <div id="walkMap" class="map-frame crawl-map"></div>
+            <button type="button" class="btn-tool" id="walkAgainBtn">Generate New Walk ↻</button>
+        </div>
+    </div>
 
     <!-- What high school did you go to? (egg) -->
     <div id="hsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hsTitle" hidden>
@@ -204,6 +238,22 @@
         </div>
     </div>
 
+    <!-- Night Out Slot -->
+    <div id="slotModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="slotTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box wide slot-box-modal">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <h2 id="slotTitle" class="modal-title">🎰 Perfect Night Out</h2>
+            <p class="modal-sub">Pull the lever. Let fate book your evening.</p>
+            <div id="slotStage" class="slot-stage"></div>
+            <div class="slot-container" id="slotReadout">
+                <div class="slot-box"><span class="slot-label">THE ACTIVITY</span><span id="slot1">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE DINNER</span><span id="slot2">???</span></div>
+                <div class="slot-box"><span class="slot-label">THE LATE NIGHT</span><span id="slot3">???</span></div>
+            </div>
+            <button type="button" class="btn-tool" id="spinBtn">Pull Lever</button>
+        </div>
+    </div>
 
     <!-- Bingo -->
     <div id="bingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bingoTitle" hidden>
@@ -227,16 +277,6 @@
         </div>
     </div>
 
-    <!-- Community Board (giscus is injected on first open) -->
-    <div id="giscusModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="giscusTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box large scroll-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="giscusTitle" class="modal-title">💬 Community Board</h2>
-            <p class="modal-sub" id="giscusSub">Post your vote code here. Requires a GitHub account.</p>
-            <div id="giscusMount" class="giscus-mount"><div class="loading-dots">loading the board</div></div>
-        </div>
-    </div>
 
     <!-- Hidden Gems -->
     <div id="hiddenGemsModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="gemsTitle" hidden>
@@ -247,6 +287,18 @@
             <h2 id="gemsTitle" class="modal-title">💎 Hidden Gems</h2>
             <p class="modal-sub marker-note">Ten spots most locals have never been to. Keep it between us.</p>
             <ul id="hiddenGemsList" class="gems-list"></ul>
+        </div>
+    </div>
+
+    <!-- Eats & Lingo: opens when you catch the cardinal -->
+    <div id="lingoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lingoTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box scroll-box gems-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">YOU CAUGHT THE CARDINAL</div>
+            <h2 id="lingoTitle" class="modal-title">🐦 Eats &amp; Lingo</h2>
+            <p class="modal-sub marker-note">The foods and phrases that only make sense here.</p>
+            <div id="lingoBody"></div>
         </div>
     </div>
 
@@ -266,6 +318,18 @@
         </div>
     </div>
 
+    <!-- Surprise Pick -->
+    <div id="pickModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pickTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box pick-box">
+            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+            <div class="pick-kicker">FATE HAS SPOKEN</div>
+            <div id="pickBody" class="pick-body"></div>
+            <div class="modal-actions">
+                <button type="button" class="btn-tool" id="pickAgainBtn">🎲 Roll Again</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Boat race (3D, with a DOM fallback) -->
     <div id="raceModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="raceTitle" hidden>
@@ -280,28 +344,9 @@
         </div>
     </div>
 
-    <!-- Send something in: tips, fixes, new places, billboard notices (js/submit.js) -->
-    <div id="submitModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" hidden>
-        <div class="modal-backdrop" data-close></div>
-        <div class="modal-box wide scroll-box submit-box">
-            <button type="button" class="modal-close" data-close aria-label="Close">×</button>
-            <h2 id="submitTitle" class="modal-title">Send it in</h2>
-            <p class="modal-sub" id="submitSub"></p>
-            <div id="submitBody"></div>
-        </div>
-    </div>
-
-    <nav class="tabbar" aria-label="Main">
-        <a href="./" data-tab="home" data-search><span aria-hidden="true">🔎</span>Search</a>
-        <a href="near/" data-tab="near"><span aria-hidden="true">📍</span>Near me</a>
-        <a href="decide/" data-tab="decide"><span aria-hidden="true">🎲</span>Decide</a>
-        <a href="lists/" data-tab="lists"><span aria-hidden="true">☰</span>Lists</a>
-        <a href="play/" data-tab="play"><span aria-hidden="true">🎡</span>Play</a>
-    </nav>
-
     <div id="toasts" class="toasts" aria-live="polite"></div>
 
-    <script type="module" src="js/main.js?v=2026-11-26a"></script>
+    <script type="module" src="js/main.js?v=2026-11-28a"></script>
 </body>
 
 </html>

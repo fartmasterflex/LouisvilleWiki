@@ -1,10 +1,9 @@
 {
   "name": "Cinemark Preston Crossings",
-  "tags": ["music-stage-and-screen", "indoor", "sober"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
-    "music-stage-and-screen": "Movie Theaters & Drive-Ins"
+    "music-stage-and-screen": "Movies: Multiplexes"
   },
   "coords": [38.10833, -85.67176],
-  "coordsSource": "OSM: Cinemark Preston Crossings 16, 9700, Preston Crossing Boulevard, Louisville, Kentucky, 40229",
-  "note": "Multiplex at Preston Crossings in Okolona."
+  "coordsSource": "OSM: Cinemark Preston Crossings 16, 9700, Preston Crossing Boulevard, Louisville, Kentucky, 40229"
 }

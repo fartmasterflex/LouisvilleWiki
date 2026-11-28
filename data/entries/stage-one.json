@@ -1,10 +1,9 @@
 {
   "name": "Stage One",
-  "tags": ["music-stage-and-screen", "indoor", "kids", "sober"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
     "music-stage-and-screen": "The Stage: Theatre, Dance, Opera & Comedy"
   },
   "coords": [38.25686, -85.75824],
-  "coordsSource": "performs at the Kentucky Center, 501 W Main St",
-  "note": "Professional theater for kids and families."
+  "coordsSource": "performs at the Kentucky Center, 501 W Main St"
 }

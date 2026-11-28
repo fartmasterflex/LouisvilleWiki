@@ -1,6 +1,6 @@
 {
   "name": "Cunningham's Creekside",
-  "tags": ["dining-directory", "oldest-restaurants"],
+  "tags": ["dining-directory", "oldest-restaurants", "patio"],
   "sections": {
     "oldest-restaurants": "Honorable Mentions"
   },
@@ -13,5 +13,8 @@
   "year": "1870",
   "note": "Heir to the 1870 Cunningham's downtown; this Harrods Creek spot opened in 2006",
   "coords": [38.32849, -85.63635],
-  "coordsSource": "OSM: Cunningham's Creekside, River Road, Gulthrie Beach, Goose Creek, Louisville, Kentucky, 40059"
+  "coordsSource": "OSM: Cunningham's Creekside, River Road, Gulthrie Beach, Goose Creek, Louisville, Kentucky, 40059",
+  "notes": {
+    "dining-directory": ""
+  }
 }

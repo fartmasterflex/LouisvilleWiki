@@ -1,8 +1,8 @@
 {
   "name": "Prova Spirits",
-  "tags": ["breweries-and-distilleries", "bourbon"],
+  "tags": ["breweries-and-distilleries"],
   "sections": {
-    "breweries-and-distilleries": "Craft Distilleries"
+    "breweries-and-distilleries": "Distilleries: Craft & Indie"
   },
   "note": "Phoenix Hill nano-distillery (opened 2025).",
   "coords": [38.25039, -85.7357],

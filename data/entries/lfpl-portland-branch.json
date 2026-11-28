@@ -1,0 +1,10 @@
+{
+  "name": "LFPL Portland Branch",
+  "tags": ["books-libraries-and-schools", "free"],
+  "sections": {
+    "books-libraries-and-schools": "Libraries"
+  },
+  "note": "Portland (3305 Northwestern Pkwy). The neighborhood's public library branch.",
+  "coords": [38.2722, -85.8005],
+  "coordsSource": "approx: 3305 Northwestern Pkwy"
+}

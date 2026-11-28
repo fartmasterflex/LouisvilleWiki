@@ -1,10 +1,9 @@
 {
   "name": "Western",
-  "tags": ["books-libraries-and-schools", "free", "indoor", "kids"],
+  "tags": ["books-libraries-and-schools", "free"],
   "sections": {
     "books-libraries-and-schools": "Libraries"
   },
   "coords": [38.24982, -85.76809],
-  "coordsSource": "OSM: Western Branch Library Louisville Free Public Library, 604, West Chestnut Street, Russell, Louisville, Je",
-  "note": "The Western Branch, opened in 1905 as the first public library in the country run by and for Black residents."
+  "coordsSource": "OSM: Western Branch Library Louisville Free Public Library, 604, West Chestnut Street, Russell, Louisville, Je"
 }

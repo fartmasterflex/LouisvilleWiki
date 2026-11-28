@@ -1,8 +1,8 @@
 {
   "name": "Old Forester Distillery",
-  "tags": ["breweries-and-distilleries", "accessible", "bourbon"],
+  "tags": ["breweries-and-distilleries"],
   "sections": {
-    "breweries-and-distilleries": "Craft Distilleries"
+    "breweries-and-distilleries": "Distilleries: The Big Houses"
   },
   "note": "Whiskey Row. America's first bottled bourbon (1870). Beautiful multi-floor tour experience.",
   "coords": [38.25658, -85.75245],

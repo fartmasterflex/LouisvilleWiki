@@ -1,11 +1,10 @@
 {
   "name": "Holy Family Fish Fry",
-  "tags": ["church-picnics-and-fish-fries", "lent"],
+  "tags": ["church-picnics-and-fish-fries"],
   "sections": {
     "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
   },
   "location": "Poplar Level Rd",
   "coords": [38.20249, -85.71063],
-  "coordsSource": "same spot as Holy Family Picnic",
-  "note": "Lenten Friday fish fry at Holy Family parish."
+  "coordsSource": "same spot as Holy Family Picnic"
 }

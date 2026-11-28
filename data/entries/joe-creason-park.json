@@ -1,11 +1,15 @@
 {
   "name": "Joe Creason Park",
-  "tags": ["weird-and-wonderful", "free", "winter"],
+  "tags": ["weird-and-wonderful", "free", "parks"],
   "sections": {
-    "weird-and-wonderful": "Snow Day Sledding Hills"
+    "weird-and-wonderful": "Snow Day Sledding Hills",
+    "parks": "Hidden Gems"
   },
   "location": "Trevilian Way",
   "note": "Across from the Zoo. Some sledders swear it beats Dog Hill.",
   "coords": [38.2103, -85.70325],
-  "coordsSource": "addr: 1297 TREVILIAN WAY, LOUISVILLE, KY, 40213"
+  "coordsSource": "addr: 1297 TREVILIAN WAY, LOUISVILLE, KY, 40213",
+  "notes": {
+    "parks": "Next to the Zoo. Wooded trails, a dog park and the Louisville Tennis Center."
+  }
 }

@@ -1,9 +1,10 @@
 {
   "name": "Work the Metal",
-  "tags": ["shops-and-digging", "indoor"],
+  "tags": ["made-in-louisville"],
   "sections": {
-    "shops-and-digging": "Made Here"
+    "made-in-louisville": "Pottery, Goods & Gifts"
   },
   "coords": [38.25556, -85.72911],
-  "coordsSource": "addr: 1201B STORY AVE (Butchertown Market), LOUISVILLE, KY, 40206"
+  "coordsSource": "addr: 1201B STORY AVE (Butchertown Market), LOUISVILLE, KY, 40206",
+  "note": "A gift shop packed with local and handmade jewelry and goods."
 }

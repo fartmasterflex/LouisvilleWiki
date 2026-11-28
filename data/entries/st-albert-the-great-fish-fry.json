@@ -1,11 +1,10 @@
 {
   "name": "St. Albert the Great Fish Fry",
-  "tags": ["church-picnics-and-fish-fries", "lent"],
+  "tags": ["church-picnics-and-fish-fries"],
   "sections": {
     "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
   },
   "location": "Girard Dr",
   "coords": [38.27121, -85.62161],
-  "coordsSource": "same spot as St. Albert the Great Picnic",
-  "note": "Lenten Friday fish fry at St. Albert the Great."
+  "coordsSource": "same spot as St. Albert the Great Picnic"
 }

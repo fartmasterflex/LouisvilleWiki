@@ -1,10 +1,9 @@
 {
   "name": "Bingham Park",
-  "tags": ["parks", "free", "open-mondays"],
+  "tags": ["parks", "free"],
   "sections": {
     "parks": "Olmsted Parks"
   },
   "coords": [38.2583, -85.70987],
-  "coordsSource": "OSM: Bingham Park, Clifton, Metro Council District 9, Louisville, Kentucky",
-  "note": "Small Olmsted-firm park in Clifton."
+  "coordsSource": "OSM: Bingham Park, Clifton, Metro Council District 9, Louisville, Kentucky"
 }

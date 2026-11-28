@@ -22,19 +22,14 @@ let src;
 try { src = W.loadSource(); }
 catch (e) { console.error(`✖ a file in data/ is not valid JSON:\n${e.message}`); process.exit(1); }
 {
-    const listSlugs = new Set(Object.keys(src.lists).filter(s => src.lists[s].type !== 'gathered'));
-    const gatheredTags = new Set(Object.values(src.lists).filter(l => l.type === 'gathered').map(l => l.tag));
-    const LIST_TYPES = new Set(['table', 'ranked', 'alpha', 'events', 'custom', 'gathered']);
-    const SEASON = /^(\d\d-\d\d|derby|easter)([+-]\d+)?\.\.(\d\d-\d\d|derby|easter)([+-]\d+)?$/;
+    const listSlugs = new Set(Object.keys(src.lists));
+    const LIST_TYPES = new Set(['table', 'ranked', 'alpha', 'events', 'custom']);
     for (const [slug, L] of Object.entries(src.lists)) {
         const at = `data/lists/${slug}.json`;
         for (const f of ['title', 'emoji', 'description', 'type']) if (!L[f]) err(at, `missing "${f}"`);
         if (!LIST_TYPES.has(L.type)) err(at, `unknown type "${L.type}"`);
         if (!Array.isArray(L.colors) || L.colors.length !== 2 || !L.colors.every(c => /^#[0-9a-f]{6}$/i.test(c))) err(at, 'colors should be two hex inks, like ["#ff48b0", "#00838a"]');
-        if (L.type === 'gathered') {
-            if (!L.tag) err(at, 'a gathered list needs a "tag"');
-            if (L.season && !SEASON.test(L.season)) err(at, `season "${L.season}" should look like "10-01..11-02" or "derby-24..derby"`);
-        } else if (!['name', 'year', 'order'].includes(L.sort)) err(at, `sort should be "name", "year" or "order"`);
+        if (!['name', 'year', 'order'].includes(L.sort)) err(at, `sort should be "name", "year" or "order"`);
         if (L.parent && !listSlugs.has(L.parent)) err(at, `parent "${L.parent}" isn't a list`);
     }
     const DISH = new Set(W.DISH_CATEGORIES.map(d => d.name));
@@ -45,7 +40,7 @@ catch (e) { console.error(`✖ a file in data/ is not valid JSON:\n${e.message}`
         const tags = e.tags || [];
         const onLists = tags.filter(t => listSlugs.has(t));
         if (!onLists.length) err(at, `isn't on any list (add a list's slug to "tags": ${[...listSlugs].slice(0, 3).join(', ')}…)`);
-        for (const t of tags) if (!listSlugs.has(t) && !W.ATTRIBUTE_TAGS[t] && !gatheredTags.has(t)) err(at, `unknown tag "${t}" (lists: data/lists/*.json; others: ATTRIBUTE_TAGS in tools/lib/wiki.mjs)`);
+        for (const t of tags) if (!listSlugs.has(t) && !W.ATTRIBUTE_TAGS[t]) err(at, `unknown tag "${t}" (lists: data/lists/*.json; others: ATTRIBUTE_TAGS in tools/lib/wiki.mjs)`);
         if (new Set(tags).size !== tags.length) err(at, 'a tag is listed twice');
         for (const [l, s] of Object.entries(e.sections || {})) {
             if (!onLists.includes(l)) err(at, `has a section for "${l}" but isn't tagged with it`);
@@ -170,7 +165,7 @@ const pinned = dining.filter(i => manualCoords[i.name]).length;
 if (pinned < dining.length) warn('Dining map', `${dining.length - pinned} of ${dining.length} restaurants have no saved coordinates (run node tools/geocode.mjs on your computer)`);
 
 // ---------------------------------------------------------------
-// Billboard ads and the monthly bracket
+// Billboard ads
 // ---------------------------------------------------------------
 const adFiles = fs.readdirSync(new URL('ads/', ROOT)).filter(f => /^\d+\.(png|jpe?g|webp|gif)$/i.test(f)).sort((a, b) => parseInt(a) - parseInt(b));
 const nums = adFiles.map(f => parseInt(f));
@@ -179,15 +174,6 @@ try {
     const idx = JSON.parse(fs.readFileSync(new URL('ads/index.json', ROOT), 'utf8'));
     if (JSON.stringify(idx.ads) !== JSON.stringify(adFiles)) warn('ads/index.json', 'out of date (run node tools/build.mjs)');
 } catch { warn('ads/index.json', 'missing (run node tools/build.mjs)'); }
-
-const bdir = new URL('data/bracket/', ROOT);
-if (fs.existsSync(bdir)) for (const f of fs.readdirSync(bdir).filter(f => f.endsWith('.json'))) {
-    try {
-        const b = JSON.parse(fs.readFileSync(new URL(f, bdir), 'utf8'));
-        if (b.seeds?.length !== 16 || new Set(b.seeds).size !== 16) err(`data/bracket/${f}`, 'needs 16 different seeds');
-        for (const [r, len] of [['R1', 8], ['R2', 4], ['R3', 2], ['R4', 1]]) if (b.results?.[r] && !new RegExp(`^[AB]{${len}}$`).test(b.results[r])) err(`data/bracket/${f}`, `${r} result should be ${len} A/B letters`);
-    } catch (e) { err(`data/bracket/${f}`, 'is not valid JSON'); }
-}
 
 // ---------------------------------------------------------------
 // "updated" dates that didn't move with the content (local runs with git)

@@ -1,11 +1,15 @@
 {
   "name": "Muth's Candies",
-  "tags": ["oldest-restaurants", "guests"],
+  "tags": ["oldest-restaurants", "made-in-louisville"],
   "sections": {
-    "oldest-restaurants": "Honorable Mentions"
+    "oldest-restaurants": "Honorable Mentions",
+    "made-in-louisville": "Sweets & Snacks"
   },
   "year": "1921",
   "note": "Home of the Modjeska; still family-run",
   "coords": [38.25321, -85.74079],
-  "coordsSource": "OSM: Muth's Candies, East Market Street, Louisville, Kentucky, 40202"
+  "coordsSource": "OSM: Muth's Candies, East Market Street, Louisville, Kentucky, 40202",
+  "notes": {
+    "made-in-louisville": "NuLu (630 E Market). Candy makers since 1921 and the home of the Modjeska, caramel wrapped around marshmallow."
+  }
 }

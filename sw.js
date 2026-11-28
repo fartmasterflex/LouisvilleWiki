@@ -10,11 +10,8 @@
 // served CACHE-FIRST.
 //
 // Bump VERSION to drop every old cache on the next visit.
-const VERSION = '2026-11-26a';
+const VERSION = '2026-11-28a';
 const CACHE = `louwiki-${VERSION}`;
-
-// Same month rule as monthKey() in js/monthly-core.js (the visitor's local time)
-const monthKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
 
 // The shell: enough to open the wiki, browse every list and search with no signal.
 // Not precached: the three.js bundle and js/three/* (about 700 KB; the flat skyline
@@ -29,15 +26,11 @@ const SHELL = [
     './icon-192.png',
     './icon-512.png',
     './ads/index.json',
-    './data/notices.json',
-    './lists/', './decide/', './near/', './play/', './list/dining-directory/',
+    './data/notices.json', './list/dining-directory/',
     './js/main.js', './js/ui.js', './js/data.js', './js/utils.js', './js/state.js', './js/search.js',
-    './js/router.js', './js/entries.js', './js/config.js', './js/dishes.js', './js/listmap.js',
-    './js/dining.js', './js/hood.js', './js/decide.js', './js/near.js', './js/play.js', './js/submit.js',
-    './js/poster.js', './js/notices.js',
-    './js/bracket.js', './js/bingo.js', './js/map.js',
+    './js/router.js', './js/config.js', './js/wikimode.js', './js/dishes.js', './js/listmap.js', './js/dining.js', './js/hood.js', './js/submit.js', './js/notices.js',
+    './js/bracket.js', './js/crawl.js', './js/walk.js', './js/slot.js', './js/bingo.js', './js/map.js',
     './js/easter_eggs.js', './js/secrets.js', './js/audio.js', './js/ads.js', './js/coordinates.js',
-    './js/monthly.js', './js/monthly-core.js',
     './vendor/fonts/fonts.css',
     './vendor/fonts/archivo-black-latin-400-normal.woff2',
     './vendor/fonts/permanent-marker-latin-400-normal.woff2',
@@ -52,7 +45,7 @@ self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(CACHE)
             // one missing file must not stop the worker from installing
-            .then(c => Promise.all([...SHELL, `./data/bracket/${monthKey()}.json`].map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { }))))
+            .then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { }))))
             .then(() => self.skipWaiting())
     );
 });

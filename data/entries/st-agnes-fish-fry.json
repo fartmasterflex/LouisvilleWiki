@@ -1,11 +1,10 @@
 {
   "name": "St. Agnes Fish Fry",
-  "tags": ["church-picnics-and-fish-fries", "lent"],
+  "tags": ["church-picnics-and-fish-fries"],
   "sections": {
     "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
   },
   "location": "Newburg Rd",
   "coords": [38.22098, -85.71024],
-  "coordsSource": "same spot as St. Agnes Picnic",
-  "note": "Lenten Friday fish fry at St. Agnes on Newburg Road."
+  "coordsSource": "same spot as St. Agnes Picnic"
 }

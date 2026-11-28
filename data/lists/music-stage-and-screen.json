@@ -8,10 +8,11 @@
   "description": "Live music, theatre, dance and comedy, plus the movie houses and drive-ins.",
   "type": "custom",
   "sort": "name",
-  "updated": "2026-10-31",
+  "updated": "2026-11-28",
   "sections": [
     "Music Venues",
     "The Stage: Theatre, Dance, Opera & Comedy",
-    "Movie Theaters & Drive-Ins"
+    "Movies: Local Screens & Drive-Ins",
+    "Movies: Multiplexes"
   ]
 }

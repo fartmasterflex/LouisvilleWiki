@@ -1,7 +1,9 @@
 {
   "name": "Mazzoni's",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "All-Time Greats"
+  },
   "year": "1884–c.2010",
   "note": "Started at Third and Market, handing out a free rolled oyster with every beer. The family's last restaurant closed around 2010."
 }

@@ -1,6 +1,6 @@
 {
   "name": "Old Spaghetti Factory",
-  "tags": ["dining-directory", "oldest-restaurants"],
+  "tags": ["dining-directory", "kids"],
   "sections": {},
   "area": "Downtown",
   "cuisine": "Italian",
@@ -14,5 +14,8 @@
     "oldest-restaurants": "The Old Spaghetti Factory"
   },
   "coords": [38.25531, -85.75487],
-  "coordsSource": "OSM: The Old Spaghetti Factory, 235, West Market Street, Louisville"
+  "coordsSource": "OSM: The Old Spaghetti Factory, 235, West Market Street, Louisville",
+  "notes": {
+    "dining-directory": ""
+  }
 }

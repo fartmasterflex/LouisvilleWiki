@@ -1,10 +1,9 @@
 {
   "name": "Paristown Hall",
-  "tags": ["music-stage-and-screen", "indoor", "accessible", "sober"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
     "music-stage-and-screen": "Music Venues"
   },
   "coords": [38.24266, -85.73498],
-  "coordsSource": "OSM: Old Foresters Paristown Hall, 724, Accessibility Ramp, Louisville, Kentucky, 40204, United S",
-  "note": "Concert hall in Paristown."
+  "coordsSource": "OSM: Old Foresters Paristown Hall, 724, Accessibility Ramp, Louisville, Kentucky, 40204, United S"
 }

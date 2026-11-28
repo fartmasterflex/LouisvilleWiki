@@ -1,10 +1,9 @@
 {
   "name": "Headliners",
-  "tags": ["music-stage-and-screen", "indoor", "sober"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
     "music-stage-and-screen": "Music Venues"
   },
   "coords": [38.25055, -85.72078],
-  "coordsSource": "addr: 1386 LEXINGTON RD, LOUISVILLE, KY, 40204",
-  "note": "Long-running rock club in Irish Hill: local and touring bands, close to the stage."
+  "coordsSource": "addr: 1386 LEXINGTON RD, LOUISVILLE, KY, 40204"
 }

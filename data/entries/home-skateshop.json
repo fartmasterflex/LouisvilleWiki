@@ -1,10 +1,9 @@
 {
   "name": "Home Skateshop",
-  "tags": ["shops-and-digging", "indoor"],
+  "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Odds & Ends"
   },
   "coords": [38.23389, -85.71264],
-  "coordsSource": "addr: 1363 BARDSTOWN RD, LOUISVILLE, KY, 40204",
-  "note": "Local skate shop on Bardstown Road."
+  "coordsSource": "addr: 1363 BARDSTOWN RD, LOUISVILLE, KY, 40204"
 }

@@ -5,5 +5,6 @@
   "month": "July",
   "monthIndex": 7,
   "when": "The last Monday in July at George Hauck Way (Goss & Hoertz). Players must be 45 or older.",
-  "rule": "last-mon:7"
+  "rule": "last-mon:7",
+  "url": "https://louisvilleky.gov/"
 }

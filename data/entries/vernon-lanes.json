@@ -1,6 +1,6 @@
 {
   "name": "Vernon Lanes",
-  "tags": ["dining-directory", "oldest-landmarks", "attractions-and-outings", "indoor", "kids", "sober"],
+  "tags": ["dining-directory", "oldest-landmarks", "attractions-and-outings", "kids"],
   "sections": {
     "attractions-and-outings": "Entertainment & Oddities"
   },
@@ -13,7 +13,8 @@
   "year": "1918",
   "note": "Bowling since c. 1918 in an 1870s building. Oldest bowling alley in Kentucky",
   "notes": {
-    "attractions-and-outings": "Oldest bowling alley in KY (bowling here since about 1918). Reopened in 2022: great food, historic lanes."
+    "attractions-and-outings": "Oldest bowling alley in KY (bowling here since about 1918). Reopened in 2022: great food, historic lanes.",
+    "dining-directory": ""
   },
   "coords": [38.25905, -85.72234],
   "coordsSource": "OSM: Vernon Lanes, 1575, Story Avenue, Clifton, Louisville, Kentucky, 40206"

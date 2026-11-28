@@ -1,11 +1,10 @@
 {
   "name": "21c Museum Hotel",
-  "tags": ["museums-and-galleries", "indoor", "cheap-date", "open-mondays"],
+  "tags": ["museums-and-galleries"],
   "sections": {
     "museums-and-galleries": "Independent Galleries & Niche Museums"
   },
   "note": "A free, 24/7 contemporary art museum disguised as a boutique hotel.",
   "coords": [38.2568, -85.76186],
-  "coordsSource": "OSM: 21c Museum Hotel, 700, West Main Street, Louisville, Kentucky, 40202",
-  "tips": ["The galleries are free and open around the clock. Look for the red penguins."]
+  "coordsSource": "OSM: 21c Museum Hotel, 700, West Main Street, Louisville, Kentucky, 40202"
 }

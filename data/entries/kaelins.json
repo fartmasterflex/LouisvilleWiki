@@ -1,7 +1,9 @@
 {
   "name": "Kaelin's",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "All-Time Greats"
+  },
   "year": "1934–2009",
   "note": "The Newburg Road restaurant that claimed the first cheeseburger. The building now serves burgers as 80/20 at Kaelin's."
 }

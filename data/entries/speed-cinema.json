@@ -1,10 +1,11 @@
 {
   "name": "Speed Cinema",
-  "tags": ["music-stage-and-screen", "indoor", "sober", "cheap-date"],
+  "tags": ["music-stage-and-screen"],
   "sections": {
-    "music-stage-and-screen": "Movie Theaters & Drive-Ins"
+    "music-stage-and-screen": "Movies: Local Screens & Drive-Ins"
   },
-  "note": "Indie/Art films at Speed Museum",
+  "note": "The Speed Art Museum's theater for indie, foreign and classic films. With Baxter Avenue Theatres gone, it's the city's art house.",
   "coords": [38.21788, -85.76157],
-  "coordsSource": "addr: 2035 S 3RD ST, LOUISVILLE, KY, 40208"
+  "coordsSource": "addr: 2035 S 3RD ST, LOUISVILLE, KY, 40208",
+  "first": ["music-stage-and-screen"]
 }

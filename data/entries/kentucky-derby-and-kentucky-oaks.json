@@ -1,9 +1,10 @@
 {
   "name": "Kentucky Derby & Kentucky Oaks",
-  "tags": ["notable-annual-events", "derby"],
+  "tags": ["notable-annual-events"],
   "sections": {},
   "month": "May",
   "monthIndex": 5,
   "when": "Derby: the first Saturday in May. Oaks: the Friday before.",
-  "rule": "derby"
+  "rule": "derby",
+  "url": "https://www.kentuckyderby.com/"
 }

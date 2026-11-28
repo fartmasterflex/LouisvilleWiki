@@ -1,10 +1,9 @@
 {
   "name": "Chickasaw Park",
-  "tags": ["parks", "free", "open-mondays"],
+  "tags": ["parks", "free"],
   "sections": {
     "parks": "Olmsted Parks"
   },
   "coords": [38.24265, -85.8323],
-  "coordsSource": "OSM: Chickasaw Park, Shawnee, Louisville, Kentucky",
-  "note": "Olmsted-firm park on the river in the West End, with a lake and a lodge. Once the only city park open to Black residents."
+  "coordsSource": "OSM: Chickasaw Park, Shawnee, Louisville, Kentucky"
 }

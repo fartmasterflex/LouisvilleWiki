@@ -1,8 +1,9 @@
 {
   "name": "Church Picnic Season",
-  "tags": ["notable-annual-events", "free", "picnics"],
+  "tags": ["notable-annual-events", "free"],
   "sections": {},
   "month": "May-Sept",
   "monthIndex": 6,
-  "when": "Weekends from late May through the summer, one parish at a time. Each parish sets its own dates; see the Church Picnics & Fish Fries list."
+  "when": "Weekends from late May through the summer, one parish at a time. Each parish sets its own dates; see the Church Picnics & Fish Fries list.",
+  "url": "https://www.archlou.org/parishes/picnics-festivals/"
 }

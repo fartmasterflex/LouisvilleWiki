@@ -1,10 +1,9 @@
 {
   "name": "Jeffersontown",
-  "tags": ["books-libraries-and-schools", "free", "indoor", "kids"],
+  "tags": ["books-libraries-and-schools", "free"],
   "sections": {
     "books-libraries-and-schools": "Libraries"
   },
   "coords": [38.19786, -85.5618],
-  "coordsSource": "OSM: Jeffersontown Public Library, 10631;10635, Watterson Trail, Jeffersontown, Kentucky, 40299,",
-  "note": "Louisville Free Public Library branch in J-town."
+  "coordsSource": "OSM: Jeffersontown Public Library, 10631;10635, Watterson Trail, Jeffersontown, Kentucky, 40299,"
 }

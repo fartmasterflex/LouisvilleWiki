@@ -1,10 +1,10 @@
 {
   "name": "Hadley Pottery",
-  "tags": ["shops-and-digging", "indoor"],
+  "tags": ["made-in-louisville"],
   "sections": {
-    "shops-and-digging": "Made Here"
+    "made-in-louisville": "Pottery, Goods & Gifts"
   },
   "coords": [38.25845, -85.72218],
   "coordsSource": "addr: 1570 STORY AVE, LOUISVILLE, KY, 40206",
-  "note": "Hadley’s hand-painted blue-and-white pottery, made in Louisville since 1940."
+  "note": "Butchertown. Mary Alice Hadley's hand-painted blue pottery, a wedding and housewarming staple."
 }

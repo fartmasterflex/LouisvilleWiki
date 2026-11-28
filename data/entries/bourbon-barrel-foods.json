@@ -1,10 +1,10 @@
 {
   "name": "Bourbon Barrel Foods",
-  "tags": ["shops-and-digging", "indoor", "bourbon"],
+  "tags": ["made-in-louisville"],
   "sections": {
-    "shops-and-digging": "Made Here"
+    "made-in-louisville": "Pantry & Sauces"
   },
   "coords": [38.25556, -85.72911],
   "coordsSource": "same spot as Work the Metal",
-  "note": "Soy sauce brewed in bourbon barrels, smoked salts and sorghum, made in Butchertown."
+  "note": "Butchertown. Bourbon-barrel-aged soy sauce, smoked salts and Kentuckyaki. Their shop is the place for Louisville food gifts."
 }

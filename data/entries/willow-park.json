@@ -1,10 +1,9 @@
 {
   "name": "Willow Park",
-  "tags": ["parks", "free", "open-mondays"],
+  "tags": ["parks", "free"],
   "sections": {
     "parks": "Olmsted Parks"
   },
   "coords": [38.23633, -85.70957],
-  "coordsSource": "OSM: Willow Park, Highlands, Louisville, Kentucky",
-  "note": "A small Olmsted-firm park at the edge of Cherokee Park."
+  "coordsSource": "OSM: Willow Park, Highlands, Louisville, Kentucky"
 }

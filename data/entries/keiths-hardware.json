@@ -1,10 +1,9 @@
 {
   "name": "Keith's Hardware",
-  "tags": ["shops-and-digging", "indoor"],
+  "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Odds & Ends"
   },
   "coords": [38.23739, -85.71899],
-  "coordsSource": "addr: 1201 BARDSTOWN RD, LOUISVILLE, KY, 40204",
-  "note": "Old-school neighborhood hardware store in the Highlands."
+  "coordsSource": "addr: 1201 BARDSTOWN RD, LOUISVILLE, KY, 40204"
 }

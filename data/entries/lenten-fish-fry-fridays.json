@@ -1,9 +1,10 @@
 {
   "name": "Lenten Fish Fry Fridays",
-  "tags": ["notable-annual-events", "lent"],
+  "tags": ["notable-annual-events"],
   "sections": {},
   "month": "Feb-Apr",
   "monthIndex": 3,
   "when": "Fridays from Ash Wednesday to Easter.",
-  "rule": "lent"
+  "rule": "lent",
+  "url": "https://www.lpm.org/news/2026-02-20/order-up-here-is-the-2026-fish-frynder"
 }

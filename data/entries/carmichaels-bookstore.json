@@ -1,10 +1,9 @@
 {
   "name": "Carmichael's Bookstore",
-  "tags": ["books-libraries-and-schools", "indoor", "cheap-date", "guests"],
+  "tags": ["books-libraries-and-schools"],
   "sections": {
     "books-libraries-and-schools": "Bookstores"
   },
   "coords": [38.23557, -85.71548],
-  "coordsSource": "OSM: Carmichael's Bookstore, 1295, Bardstown Road, Highlands, Louisville, Kentucky, 40204, United",
-  "note": "Louisville’s beloved independent bookstore, on Bardstown Road and Frankfort Ave."
+  "coordsSource": "OSM: Carmichael's Bookstore, 1295, Bardstown Road, Highlands, Louisville, Kentucky, 40204, United"
 }

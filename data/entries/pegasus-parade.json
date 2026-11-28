@@ -1,9 +1,10 @@
 {
   "name": "Pegasus Parade",
-  "tags": ["notable-annual-events", "derby"],
+  "tags": ["notable-annual-events"],
   "sections": {},
-  "month": "May",
-  "monthIndex": 5,
-  "when": "The Sunday that opens Derby week, down Broadway. The festival's oldest event (1956).",
-  "rule": "derby-6"
+  "month": "April",
+  "monthIndex": 4,
+  "when": "The Sunday before Derby week, down Broadway. The festival's oldest event (1956).",
+  "rule": "derby-6",
+  "url": "https://discover.kdf.org/pegasusparade/"
 }

@@ -21,11 +21,11 @@ export const ATTRIBUTE_TAGS = {
     free: 'Free to get in', patio: 'Patio', dogs: 'Dog friendly', kids: 'Kid friendly', cash: 'Cash only', late: 'Open late',
     accessible: 'Wheelchair accessible', 'accessible-partial': 'Partly wheelchair accessible',
     indoor: 'Indoors (good on a rainy day)', sober: 'Fun without drinking', 'cheap-date': 'Cheap date', 'open-mondays': 'Open on Mondays',
-    bourbon: 'Bourbon', guests: 'Take out-of-town guests', derby: 'Derby season', spooky: 'Spooky', winter: 'Winter', lent: 'Lenten fish fry', picnics: 'Parish picnic',
+    bourbon: 'Bourbon', guests: 'Take out-of-town guests', newcomers: 'New to town', derby: 'Derby season', spooky: 'Spooky', winter: 'Winter', 'black-owned': 'Black-owned',
 };
 const BOOL_ATTRS = ['free', 'patio', 'dogs', 'kids', 'cash', 'late'];
 // Fields that only matter to the source files, not to the page
-const SOURCE_ONLY = new Set(['tags', 'sections', 'aka', 'notes', 'order', 'coords', 'coordsSource', 'area']);
+const SOURCE_ONLY = new Set(['tags', 'sections', 'aka', 'notes', 'order', 'coords', 'coordsSource', 'area', 'first']);
 
 export const readJson = (u) => JSON.parse(fs.readFileSync(u, 'utf8'));
 
@@ -55,17 +55,19 @@ export function listGroups(lists, entries, slug) {
         }
     }
     const nameOf = (m) => m.e.aka?.[slug] || m.e.name;
-    const cmp = L.sort === 'year' ? (a, b) => yearNum(a.e.year) - yearNum(b.e.year) || sortName(nameOf(a)).localeCompare(sortName(nameOf(b)))
+    // `first: ["<list slug>"]` floats an entry to the top of its section on that list
+    const pin = (m) => ([].concat(m.e.first || []).includes(slug) ? 0 : 1);
+    const cmp0 = L.sort === 'year' ? (a, b) => yearNum(a.e.year) - yearNum(b.e.year) || sortName(nameOf(a)).localeCompare(sortName(nameOf(b)))
         : L.sort === 'order' ? (a, b) => (a.e.order?.[slug] ?? 1e9) - (b.e.order?.[slug] ?? 1e9) || nameOf(a).localeCompare(nameOf(b))
         : (a, b) => sortName(nameOf(a)).localeCompare(sortName(nameOf(b)));
+    const cmp = (a, b) => pin(a) - pin(b) || cmp0(a, b);
     return [...groups].map(([section, items]) => ({ section, items: items.sort(cmp) })).filter(g => g.items.length);
 }
 
 // An entry as one list shows it (the shape library_data.js has always had)
-export function itemFor(slug, id, e, hood) {
+export function itemFor(slug, id, e) {
     const item = { name: e.aka?.[slug] || e.name, id };
     if (Array.isArray(e.coords)) item.ll = e.coords;
-    if (hood) item.hood = hood;
     for (const [k, v] of Object.entries(e)) if (!SOURCE_ONLY.has(k) && k !== 'name') item[k] = v;
     // Dining's location is always a neighborhood; other lists may say more ("Fern Creek, at the club")
     if (slug === 'dining-directory' ? e.area : e.location === undefined && e.area) item.location = e.area;
@@ -82,48 +84,24 @@ export function itemFor(slug, id, e, hood) {
     return item;
 }
 
-// The neighborhood an entry without one is probably in: whatever most of the nearest
-// restaurants (which all name theirs) say, if they're close enough to count.
-const milesBetween = (a, b) => {
-    const R = 3958.8, rad = Math.PI / 180, dLat = (b[0] - a[0]) * rad, dLng = (b[1] - a[1]) * rad;
-    const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * rad) * Math.cos(b[0] * rad) * Math.sin(dLng / 2) ** 2;
-    return 2 * R * Math.asin(Math.sqrt(h));
-};
-export function guessHoods(entries) {
-    const ref = Object.values(entries).filter(e => e.area && e.area !== 'Multiple Locations' && Array.isArray(e.coords));
-    const out = {};
-    for (const [id, e] of Object.entries(entries)) {
-        if (e.area || !Array.isArray(e.coords)) continue;
-        const near = ref.map(r => ({ a: r.area, d: milesBetween(e.coords, r.coords) })).sort((x, y) => x.d - y.d).slice(0, 7).filter(x => x.d < 1.6);
-        if (near.length < 2) continue;
-        const votes = {};
-        near.forEach(x => { votes[x.a] = (votes[x.a] || 0) + 1 / (x.d + .15); });
-        out[id] = Object.entries(votes).sort((a, b) => b[1] - a[1])[0][0];
-    }
-    return out;
-}
-
 // { "List Title": { description, type, updated, items: [{ header } | item], honorableMentions? } }
 export function compile({ lists, entries }) {
-    const hoods = guessHoods(entries);
     const wikiData = {};
     const meta = {};
-    const gathered = {};
     for (const [slug, L] of Object.entries(lists)) {
-        // gathered lists (Free Louisville, Rainy Day…) are everything with their tag, from every list
-        if (L.type === 'gathered') { gathered[slug] = { title: L.title, emoji: L.emoji, colors: L.colors, description: L.description, tag: L.tag, ...(L.season ? { season: L.season } : {}), ...(L.grid ? { grid: true } : {}) }; continue; }
         const items = [], hm = [];
         for (const g of listGroups(lists, entries, slug)) {
-            if (g.section === 'Honorable Mentions') { g.items.forEach(({ id, e }) => hm.push(itemFor(slug, id, e, hoods[id]))); continue; }
+            if (g.section === 'Honorable Mentions') { g.items.forEach(({ id, e }) => hm.push(itemFor(slug, id, e))); continue; }
             if (g.section) items.push({ header: g.section });
-            g.items.forEach(({ id, e }) => items.push(itemFor(slug, id, e, hoods[id])));
+            g.items.forEach(({ id, e }) => items.push(itemFor(slug, id, e)));
         }
         wikiData[L.title] = { description: L.description, type: L.type, updated: L.updated, items };
+        if (L.callout) wikiData[L.title].callout = L.callout;
         if (hm.length) wikiData[L.title].honorableMentions = hm;
         meta[L.title] = { slug, emoji: L.emoji, colors: L.colors, ...(L.parent ? { parent: L.parent } : {}), ...(L.intro ? { intro: L.intro } : {}), ...(L.hidden ? { hidden: true } : {}) };
     }
     // keep the order the lists have always had: pinned four, then A to Z
-    return { wikiData, meta, gathered };
+    return { wikiData, meta };
 }
 
 // { "Display Name": [lat, lng] | null } for every name an entry goes by
@@ -140,7 +118,7 @@ export function coordinates(entries) {
 const js = (v) => JSON.stringify(v);
 
 export function writeGenerated(src = loadSource()) {
-    const { wikiData, meta, gathered } = compile(src);
+    const { wikiData, meta } = compile(src);
     const order = ["Dining Directory", "Oldest Restaurants", "Oldest Landmarks", "Louisville History Timeline"];
     const keys = [...order.filter(k => wikiData[k]), ...Object.keys(wikiData).filter(k => !order.includes(k)).sort((a, b) => a.localeCompare(b))];
     let out = `// GENERATED by tools/build.mjs from data/lists/*.json and data/entries/*.json. Don't edit this file:
@@ -148,14 +126,13 @@ export function writeGenerated(src = loadSource()) {
 export const wikiData = {\n`;
     for (const k of keys) {
         const L = wikiData[k];
-        out += `    ${js(k)}: {\n        description: ${js(L.description)},\n        type: ${js(L.type)},\n        updated: ${js(L.updated)},\n        items: [\n`;
+        out += `    ${js(k)}: {\n        description: ${js(L.description)},\n        type: ${js(L.type)},\n        updated: ${js(L.updated)},\n${L.callout ? `        callout: ${js(L.callout)},\n` : ''}        items: [\n`;
         for (const item of L.items) out += `            ${js(item)},\n`;
         out += `        ],\n`;
         if (L.honorableMentions) out += `        honorableMentions: [\n${L.honorableMentions.map(i => `            ${js(i)},\n`).join('')}        ],\n`;
         out += `    },\n`;
     }
     out += `};\n\n// Per-list look: slug, emoji, the two riso inks, and where a list lives\nexport const listMeta = ${JSON.stringify(Object.fromEntries(keys.map(k => [k, meta[k]])), null, 1).replace(/\n\s*/g, ' ')};\n`;
-    out += `\n// Gathered lists: every entry with the tag, whatever list it's on. season = when the home page offers it\nexport const gatheredLists = ${JSON.stringify(gathered, null, 1).replace(/\n\s*/g, ' ')};\n`;
     fs.writeFileSync(new URL('library_data.js', ROOT), out);
 
     const coords = coordinates(src.entries);

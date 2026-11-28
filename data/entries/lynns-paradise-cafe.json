@@ -1,7 +1,9 @@
 {
   "name": "Lynn's Paradise Cafe",
   "tags": ["lost-louisville"],
-  "sections": {},
+  "sections": {
+    "lost-louisville": "All-Time Greats"
+  },
   "year": "1991–2013",
   "note": "The kitschy Barret Ave brunch spot with the giant coffee pot out front and the Ugly Lamp Contest at the State Fair."
 }
