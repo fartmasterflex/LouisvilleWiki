@@ -288,6 +288,7 @@ export const manualCoords = {
     "Hunter S. Thompson's Boyhood Home": [38.23976, -85.71073], // addr: 2437 RANSDELL AVE, LOUISVILLE, KY, 40204
     "Hurry for Curry": [38.23093, -85.70541], // addr: 1582 Bardstown Rd, Louisville, KY 40205
     "I love Tacos": [38.25265, -85.75393], // addr: 400 S 2nd St, Louisville, KY 40202
+    "Iceland Sports Complex": [38.183, -85.728], // approx: 1701 UPS Dr
     "Idlewild Butterfly Farm": [38.23516, -85.7397], // addr: 1100 LOGAN ST, LOUISVILLE, KY, 40204
     "Imanka": [38.24552, -85.76515], // addr: 737 S 8th St, Louisville, KY 40203
     "Impellizzeri's": [38.2336, -85.71211], // addr: 1381 Bardstown Rd, Louisville, KY 40204
@@ -431,6 +432,7 @@ export const manualCoords = {
     "Mammoth Cave National Park": [37.18702, -86.10128], // OSM: Mammoth Cave National Park Visitor Center, 1, Edmonson County, Kentucky, 42259
     "Marengo Cave": [38.37552, -86.3395], // OSM: Marengo Cave, 400, Crystal Palace, Marengo, Crawford County, Indiana, 47140, United States
     "Mark's Feed Store": [38.23149, -85.70854], // OSM: Mark's Feed Store, 1514, Bardstown Road, Bonnycastle Neighborhood, Highlands, Lo
+    "Martin's Bar-B-Que Joint": [38.29488, -85.55264], // addr: 3408 Indian Lake Dr, Louisville, KY 40241
     "Martini Italian Bistro": [38.30796, -85.57752], // OSM: Martini Italian Bistro, 4021, Summit Plaza Drive, Paddock Shops, Louisville
     "Mashup Food Hall": [38.25166, -85.73864], // OSM: Mashup Food Hall, 750, East Jefferson Street, Louisville
     "Matt Anthony's Record Shop": [38.25352, -85.70114], // addr: 2354 FRANKFORT AVE, LOUISVILLE, KY, 40206

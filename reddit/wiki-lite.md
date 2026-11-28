@@ -29,7 +29,7 @@
 
 ## 🍽️ Dining Directory
 
-*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (285) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
+*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (286) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
 
 | Neighborhood | Spots |
 |:--|:--|
@@ -54,7 +54,7 @@
 | **Buechel / Hikes Point** | Al Watan · Aljazzar Meats & Grill · Bellissimo · El Pastorcito · Jamaican Jerk Center · Jasmin Bakery European Bread · Kathmandu Kitchen · Las Gorditas · Momo House · Soupys · Syrian Grill · TOGO India · Turmeric Indian Bistro · Unice's Kitchen · Yummy Pollo |
 | **Taylorsville Rd** | Bearno's Pizza · Kingsley Meats · Le Relais · Queen of Sheba |
 | **St. Matthews** | Bourbon and Burgers · Burger Girl Diner · Coals Artisan Pizza · District 6 · Joella's Hot Chicken · Lori's Fish Market · Lotsa Pasta · Maira · Mojito in Havana · Momma's Mustard Pickles & BBQ · Nam Nam Cafe · Oriental House · Plehns Bakery · Ricky B's Club Cafe · Shawarma Shack · Silvio's Italian Restaurant · Taco Choza · The Fishery · W.W. Cousins · Wild Eggs · Zila Indian Kitchen |
-| **East End** | Born 2 Bagel · Brasserie Provence · Bristol Bar & Grille · Cask Southern Kitchen · Grassa Gramma · Heitzman Bakery · Jade Palace · La Rosita Sol · Martini Italian Bistro · Mesh · Osteria Italian Seafood · Selena's at Willow Lake Tavern · Shady Lane Cafe · Shalimar Indian Restaurant · Shreeji Indian Vegetarian Street Food · Take Thai · Tandoori Fusion · The Charcoal Restaurant · The Goose Eatery & Hangout · Yen Ching Chinese |
+| **East End** | Born 2 Bagel · Brasserie Provence · Bristol Bar & Grille · Cask Southern Kitchen · Grassa Gramma · Heitzman Bakery · Jade Palace · La Rosita Sol · Martin's Bar-B-Que Joint · Martini Italian Bistro · Mesh · Osteria Italian Seafood · Selena's at Willow Lake Tavern · Shady Lane Cafe · Shalimar Indian Restaurant · Shreeji Indian Vegetarian Street Food · Take Thai · Tandoori Fusion · The Charcoal Restaurant · The Goose Eatery & Hangout · Yen Ching Chinese |
 | **Middletown** | Clay Oven · Highland Fish Market · Peru Peruvian · VinBun |
 | **Jeffersontown** | Buds Tavern · Mussel & Burger Bar · Passtime Fish House · Recbar |
 | **Fern Creek** | Bahn Thai · Hungry Pelican · Pide Point |
@@ -293,7 +293,7 @@
 * **Climb NuLu** – Bouldering gym right in the middle of the NuLu neighborhood.
 * **David Armstrong Extreme Park** 🆓 – 40,000 sq ft concrete skate park, open 6 AM to 11 PM daily.
 * **GoodBounce Pickleball Yard** – Open-play and league pickleball with a bar attached.
-* **Iceland Sports Complex** – East End.
+* **Iceland Sports Complex** – Near the airport (1701 UPS Dr).
 * **Louisville Hardcourt Bike Polo** – Polo on fixed-gear bikes in Shelby Park.
 * **Rocksport** – Jeffersontown.
 * **Turners Circus** – Learn aerial silks, trapeze, and gymnastics at the historic Turners club.

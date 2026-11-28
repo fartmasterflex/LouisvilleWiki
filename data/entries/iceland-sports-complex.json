@@ -4,5 +4,7 @@
   "sections": {
     "active-louisville": "Adrenaline & Movement"
   },
-  "note": "East End. Ice rink and home of the Louisville Skating Academy: public skates, figure skating and hockey."
+  "note": "Near the airport (1701 UPS Dr). Ice rink and home of the Louisville Skating Academy: public skates, figure skating and hockey.",
+  "coords": [38.183, -85.728],
+  "coordsSource": "approx: 1701 UPS Dr"
 }

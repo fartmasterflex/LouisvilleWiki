@@ -1,6 +1,6 @@
 # ⚜ The Louisville Wiki
 
-**1129 Louisville places, events, legends and local knowledge in 25 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1130 Louisville places, events, legends and local knowledge in 25 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
 🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 130 entries ). Linked names go to the place's own site.
 
@@ -8,7 +8,7 @@
 
 ## Contents
 
-* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (285)
+* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (286)
 * 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants) (26)
 * 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (46)
 * ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (66)
@@ -48,7 +48,7 @@
 
 ## 🍽️ Dining Directory
 
-*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 285 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
+*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 286 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
 
 ### American (Casual & Burgers)
 
@@ -178,6 +178,7 @@
 * **[Feast BBQ](https://feastbbq.com)** (NuLu, $$) – Brisket & Tater Tots
 * **Frankfort Avenue Beer Depot** (Crescent Hill, $) – BBQ & Patio
 * **[Mark's Feed Store](https://marksfeedstore.com)** (Multiple Locations, $$) – Burgoo & Honey Wings
+* **[Martin's Bar-B-Que Joint](https://martinsbbqjoint.com)** (East End, $$) – Whole Hog BBQ
 * **[Momma's Mustard Pickles & BBQ](https://mommasbbq.com)** (St. Matthews, $$) – Smoked Wings & Fried Pickles
 * **Rubbies** (South End, $) – Smoked Wings & BBQ
 * **[Shack in the Back BBQ](https://www.shackinthebackbbq.com)** (South End, $$) – Baby Back Ribs & Smoked Turkey
@@ -697,7 +698,7 @@
 * **Climb NuLu** – Bouldering gym right in the middle of the NuLu neighborhood.
 * **David Armstrong Extreme Park** 🆓 – 40,000 sq ft concrete skate park, open 6 AM to 11 PM daily. Famous for its massive 24-foot full pipe.
 * **GoodBounce Pickleball Yard** – Open-play and league pickleball with a bar attached.
-* **Iceland Sports Complex** – East End. Ice rink and home of the Louisville Skating Academy: public skates, figure skating and hockey.
+* **Iceland Sports Complex** – Near the airport (1701 UPS Dr). Ice rink and home of the Louisville Skating Academy: public skates, figure skating and hockey.
 * **Louisville Hardcourt Bike Polo** – Polo on fixed-gear bikes in Shelby Park. No set schedule, so ask around or check their socials.
 * **Rocksport** – Jeffersontown. The city's only rope-climbing gym (top-rope and lead). Reopened in 2026 under new climber-owners.
 * **Turners Circus** – Learn aerial silks, trapeze, and gymnastics at the historic Turners club.
