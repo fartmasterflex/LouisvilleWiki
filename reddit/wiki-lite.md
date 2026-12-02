@@ -2,7 +2,7 @@
 
 **1,100+ Louisville spots, legends and dates, boiled down to one page.** The full site (search, maps, filters, a been-there tracker, generators and plenty of easter eggs) is at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**. Every heading below links to its full list.
 
-🆓 = free · $ to $$$$ = price · lists last updated Nov 28, 2026
+🆓 = free · $ to $$$$ = price · lists last updated Dec 1, 2026
 
 ---
 
