@@ -250,7 +250,6 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
             <a class="back-btn" href="${href.home()}">← INDEX</a>
             <span class="crumb-trail">/ ${esc(key)}</span>
             <span class="crumb-actions">
-                ${mapEntries(key).length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
                 <button type="button" class="btn-map" data-action="pick-cat">🎲 Pick One</button>
                 <button type="button" class="btn-map" data-action="share" title="Share a link to this list">🔗 Share</button>
                 <button type="button" class="btn-map" data-action="submit" data-kind="new" data-list="${slugOf(key)}">＋ Suggest</button>
@@ -297,16 +296,20 @@ export function focusEntry(id, afterHero = false) {
 }
 
 // ---------------------------------------------------------------
-// LIST + MAP side by side (the map follows along on wide screens; on phones it opens with the Map button)
+// LIST + MAP: the map is a banner across the top that stays put while the list scrolls under it
 // ---------------------------------------------------------------
 const pinned = (item) => Array.isArray(item.ll) && !item.closed;
 export function mapEntries(key) {
     if (NO_MAP.has(key) || !wikiData[key]) return [];
     return realItems(key).filter(pinned).map(item => ({ cat: key, item }));
 }
+export const mapBanner = () => {
+    const hidden = store.get('lwMapHidden', false);
+    return `<aside class="map-banner ${hidden ? 'is-hidden' : ''}" aria-label="Map"><div id="listMap" class="map-frame"></div><div class="map-bar"><p class="map-status" id="mapStatus"></p><button type="button" class="map-hide" data-action="toggle-map" aria-expanded="${!hidden}">${hidden ? '🗺️ show map' : '▴ hide map'}</button></div></aside>`;
+};
 export function withMap(key, body, entries = mapEntries(key)) {
     if (!entries.length) return `<div class="cat-body">${body}</div>`;
-    return `<div class="split has-map"><div class="cat-body split-list">${body}</div><aside class="split-map" aria-label="Map"><div id="listMap" class="map-frame"></div><p class="map-status" id="mapStatus"></p></aside></div>`;
+    return `<div class="split has-map">${mapBanner()}<div class="cat-body split-list">${body}</div></div>`;
 }
 export function mountMap(entries) {
     const el = document.getElementById('listMap');
@@ -359,33 +362,49 @@ function beforeAfter(item) {
     </figure>`;
 }
 
-// The place's own site (or menu / Facebook / Instagram) when it has one, else a Google search
-function siteBtn(item) {
-    return item.url
-        ? `<a class="btn-site" href="${esc(item.url)}" target="_blank" rel="noopener">${LINK_LABEL[linkKind(item.url)]} ↗</a>`
-        : `<a class="btn-site" href="${gSearch(item.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(item.name)} Louisville">Google ↗</a>`;
-}
+// The ▾ button that opens a row's details (only when there's something to open)
+const moreBtn = (item, has) => has
+    ? `<button type="button" class="more-btn" data-action="entry-more" aria-expanded="false" aria-label="Details for ${esc(item.name)}"><span aria-hidden="true">▾</span></button>`
+    : '<span class="more-btn is-empty" aria-hidden="true"></span>';
+const beenBtn = (item, been) => `<button type="button" class="been-btn" data-action="been" aria-pressed="${been}" title="Been there?" aria-label="Mark ${esc(item.name)} as been there">✓</button>`;
 
-export function entryHTML(cat, item, idx, { rank = null, extraClass = '', i = 0 } = {}) {
+// One list row: the name (a Google search for "<name> Louisville"), a few small tags, and a
+// ▾ that drops down the note, then/now photos and "also on" links
+export function entryHTML(cat, item, idx, { rank = null, extraClass = '', i = 0, lead = '', tail = '' } = {}) {
     const been = isBeen(cat, item.name);
     const meta = [item.year ? `(${esc(item.year)})` : '', item.month ? `(${esc(item.month)})` : ''].join('');
+    const details = [
+        item.note ? `<p class="entry-note">${esc(item.note)}</p>` : '',
+        item.from && wikiData[item.from] ? `<p class="entry-note"><a href="${catHref(item.from)}">${emojiOf(item.from)} ${esc(item.from)} →</a></p>` : '',
+        beforeAfter(item),
+        tail,
+        typeof idx === 'number' ? alsoChips(cat, item) : '',
+    ].join('').trim();
     return `
     <li class="entry ${been ? 'is-been' : ''} ${extraClass}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(cat)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
-        <div class="entry-main">
-            ${rank !== null ? `<span class="rank">#${rank}</span>` : ''}
-            <a class="entry-name" href="${gSearch(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>
-            ${meta ? `<span class="entry-meta">${meta}</span>` : ''}${freeTag(item)}${featureBadges(cat, item)}
-            ${item.note ? `<p class="entry-note">${esc(item.note)}</p>` : ''}
-            ${item.from && wikiData[item.from] ? `<p class="entry-note"><a href="${catHref(item.from)}">${emojiOf(item.from)} ${esc(item.from)} →</a></p>` : ''}
-            ${beforeAfter(item)}
-            ${alsoChips(cat, item)}
+        <div class="entry-line">
+            ${lead}
+            <div class="entry-main">
+                ${rank !== null ? `<span class="rank">#${rank}</span>` : ''}
+                <a class="entry-name" href="${gSearch(item.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(item.name)} Louisville">${esc(item.name)}</a>
+                ${meta ? `<span class="entry-meta">${meta}</span>` : ''}${freeTag(item)}${featureBadges(cat, item)}
+            </div>
+            <div class="entry-actions">${moreBtn(item, !!details)}${beenBtn(item, been)}</div>
         </div>
-        <div class="entry-actions">
-            ${siteBtn(item)}
-            <button type="button" class="been-btn" data-action="been" aria-pressed="${been}" title="Been there?" aria-label="Mark ${esc(item.name)} as been there">✓</button>
-        </div>
+        ${details ? `<div class="entry-more" hidden>${details}</div>` : ''}
         <span class="been-stamp" aria-hidden="true">BEEN THERE</span>
     </li>`;
+}
+
+// Open or close a row's drop-down
+export function toggleEntry(li, open = null) {
+    const more = li?.querySelector(':scope > .entry-more');
+    const btn = li?.querySelector(':scope > .entry-line .more-btn');
+    if (!more || !btn) return;
+    const on = open ?? more.hidden;
+    more.hidden = !on;
+    li.classList.toggle('open', on);
+    btn.setAttribute('aria-expanded', on);
 }
 
 function renderSections(key, data, extraGridClass) {
@@ -458,23 +477,11 @@ function renderRanked(key, data) {
     const nowYear = new Date().getFullYear();
     const row = (item, idx, rank, i) => {
         const age = parseInt(item.year, 10) ? nowYear - parseInt(item.year, 10) : null;
-        const been = isBeen(key, item.name);
-        return `
-        <li class="entry ${been ? 'is-been' : ''}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(key)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
-            <div class="yr">${esc(item.year || '—')}</div>
-            <div class="entry-main">
-                ${rank ? `<span class="rank">#${rank}</span>` : ''}
-                <a class="entry-name" href="${gSearch(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>${freeTag(item)}${featureBadges(key, item)}
-                ${item.note ? `<p class="entry-note">${esc(item.note)}</p>` : ''}
-                ${age !== null ? `<span class="age">${age} years & counting</span>` : ''}
-                ${typeof idx === 'number' ? alsoChips(key, item) : ''}
-            </div>
-            <div class="entry-actions">
-                ${siteBtn(item)}
-                <button type="button" class="been-btn" data-action="been" aria-pressed="${been}" title="Been there?" aria-label="Mark ${esc(item.name)} as been there">✓</button>
-            </div>
-            <span class="been-stamp" aria-hidden="true">BEEN THERE</span>
-        </li>`;
+        return entryHTML(key, { ...item, year: '' }, idx, {   // the year has its own column
+            rank: rank || null, i,
+            lead: `<div class="yr">${esc(item.year || '—')}</div>`,
+            tail: age !== null ? `<span class="age">${age} years & counting</span>` : '',
+        });
     };
     let html = '<ul class="entries single ranked">';
     let rank = 0;
@@ -512,7 +519,6 @@ function renderEvents(key, data) {
                         ${item.rule ? `<span class="ev-date" title="Next one">${esc(shortDate(nextRuleDate(item.rule)))}</span>` : ''}
                         ${item.when ? `<small class="ev-when">${esc(item.when)}</small>` : ''}
                     </span>
-                    <a class="btn-site" href="${esc(item.url || gSearch(item.name))}" target="_blank" rel="noopener" aria-label="${esc(item.name)} ${item.url ? 'website' : 'on Google'}">↗</a>
                 </li>`).join('')}
             </ul>
         </section>`).join('')}
@@ -556,7 +562,6 @@ export function renderPreset(id, focusId = null) {
             <a class="back-btn" href="${href.home()}">← INDEX</a>
             <span class="crumb-trail">/ ${esc(p.title)}</span>
             <span class="crumb-actions">
-                ${presetMapEntries(sections).length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
                 <button type="button" class="btn-map" data-action="share" title="Share a link to this list">🔗 Share</button>
             </span>
         </nav>
@@ -638,7 +643,6 @@ export function surprisePick(cat = null) {
         ${sub ? `<div class="pick-note">${esc(sub)}</div>` : ''}
         <div class="pick-links">
             <a class="btn-map" href="${gSearch(item.name)}" target="_blank" rel="noopener">Google it</a>
-            ${item.url ? `<a class="btn-map" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(LINK_LABEL[linkKind(item.url)])} ↗</a>` : ''}
             ${entry.cat !== 'Louisville History Timeline' ? `<a class="btn-map" href="${catHref(entry.cat, entry.idx)}" data-close>Find in wiki →</a>` : ''}
         </div>`;
     sfx.pop();

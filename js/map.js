@@ -201,7 +201,7 @@ export function listPin(label, { active = false } = {}) {
 }
 
 export function newMap(el) {
-    const map = L.map(el, { zoomControl: true, scrollWheelZoom: false }).setView(LOU, 12);
+    const map = L.map(el, { zoomControl: true, scrollWheelZoom: false, zoomSnap: 0.5 }).setView(LOU, 12);
     L.tileLayer(TILE_URL, TILE_OPTS).addTo(map);
     const paint = () => el.classList.toggle('map-dark', isDark());
     paint();

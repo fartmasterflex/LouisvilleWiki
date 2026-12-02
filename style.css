@@ -2474,25 +2474,42 @@ body.gonzo #app { animation: hue 2.4s linear infinite; }
 /* =================================================================
    LIST + MAP, DINING DATABASE, NEIGHBORHOODS, SUGGEST FORM (2026-11-27)
    ================================================================= */
-.only-narrow { display: none; }
-@media (max-width: 899px) { .only-narrow { display: inline-flex; } }
-
-/* a list beside its map */
 .split { margin-top: 30px; }
 .split .cat-body { margin-top: 0; }
-.split-map { display: none; }
-.map-frame { position: relative; z-index: 0; isolation: isolate; height: 100%; min-height: 320px; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--shadow); background: var(--paper-3); }
-.map-status { margin: 8px 0 0; font: 700 .7rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
-@media (min-width: 900px) {
-    .split.has-map { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 38%); gap: 26px; align-items: start; }
-    .split.has-map .split-map { display: block; position: sticky; top: 20px; height: calc(100svh - 60px); max-height: 760px; }
-    .split.has-map .split-map .map-frame { height: calc(100% - 26px); }
-    .split.has-map .entries { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.map-frame { position: relative; z-index: 0; isolation: isolate; height: 100%; min-height: 0; border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--shadow); background: var(--paper-3); }
+.map-status { margin: 0; font: 700 .7rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+
+/* the map banner: across the top of the list, stuck just under the breadcrumb bar while the list scrolls */
+.map-banner {
+    position: sticky;
+    top: var(--crumbs-h, 0px);
+    z-index: 35;
+    margin: 0 calc(-1 * var(--gutter)) 18px;
+    padding: 10px var(--gutter) 6px;
+    background: var(--paper);
+    border-bottom: 3px solid var(--ink);
 }
-@media (max-width: 899px) {
-    .split.map-open .split-map { display: block; margin-bottom: 22px; }
-    .split.map-open .map-frame { height: 56svh; }
+.map-banner .map-frame { height: clamp(190px, 30vh, 320px); box-shadow: 4px 4px 0 var(--shadow); }
+.map-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 30px; padding-top: 6px; }
+.map-hide { all: unset; cursor: pointer; font: 700 .7rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; padding: 6px 10px; border: 2px solid var(--ink); background: var(--paper-2); color: var(--ink); white-space: nowrap; }
+.map-hide:hover { background: var(--highlight); color: #111; }
+.map-hide:focus-visible { outline: 3px solid var(--highlight); }
+.map-banner.is-hidden { padding-top: 4px; }
+.map-banner.is-hidden .map-frame { display: none; }
+@media (max-width: 700px) {
+    /* phones: the breadcrumb bar scrolls away so the map gets the top of the screen */
+    .cat-page:has(.map-banner) .crumbs { position: static; }
+    .map-banner { top: 0; padding-top: 6px; margin-bottom: 14px; }
+    .map-banner .map-frame { height: clamp(140px, 24svh, 210px); border-width: 2px; box-shadow: none; }
+    .map-bar { min-height: 0; }
+    .map-hide { padding: 4px 8px; }
+    .map-bar { padding-top: 4px; }
 }
+/* the A-Z bar sticks under the banner, and a row we scroll to lands below both */
+.has-map .alpha-bar { top: calc(var(--crumbs-h, 0px) + var(--banner-h, 0px)); z-index: 30; }
+.has-map .entry, .has-map .letter-head, .has-map .letter-badge, .db .db-row { scroll-margin-top: calc(var(--crumbs-h, 0px) + var(--banner-h, 0px) + 12px); }
+@media (max-width: 700px) { .has-map .alpha-bar { position: static; } }
+
 .zine-pin.list-pin { width: 28px !important; height: 28px !important; position: relative; font-size: .95rem; box-shadow: 2px 2px 0 #111; animation: none; }
 .zine-pin.list-pin.active { background: var(--pink); transform: scale(1.25); z-index: 2; }
 .zine-pin .pin-n { position: absolute; top: -9px; right: -10px; min-width: 17px; height: 17px; padding: 0 3px; display: grid; place-items: center; background: #111; color: var(--highlight); border-radius: 9px; font: 700 .62rem/1 var(--f-mono); font-style: normal; }
@@ -2501,7 +2518,6 @@ body.gonzo #app { animation: hue 2.4s linear infinite; }
 
 /* ---------- DINING DATABASE ---------- */
 .db { margin-top: 26px; display: grid; gap: 16px; }
-.db-map .map-frame { height: clamp(260px, 38vh, 420px); }
 .db-dishes { display: flex; gap: 10px; overflow-x: auto; padding: 4px 6px 12px 2px; scroll-snap-type: x proximity; }
 .dish {
     flex: none; width: 104px; min-height: 104px; scroll-snap-align: start;
@@ -2722,3 +2738,84 @@ html[data-skin="wiki"] .footer-contact a { color: var(--wk-link); }
 [data-theme="dark"] .list-callout { background: var(--paper-2); color: var(--ink); border-color: var(--neon-lime); border-radius: 12px; box-shadow: 0 0 14px -2px rgba(217, 255, 58, .3), 5px 6px 0 rgba(0, 0, 0, .55); }
 [data-theme="dark"] .list-callout .lc-go { background: transparent; color: var(--ink); border-color: var(--neon-lime); }
 .lingo-head { margin: 18px 0 4px; font: 400 1.1rem/1 var(--f-display); text-transform: uppercase; }
+
+/* =================================================================
+   LIST ROWS (2026-12-01): one place per line, ▾ drops down the details
+   ================================================================= */
+.entries { display: block; border-top: 3px solid var(--ink); }
+.entries .entry-header { margin: 26px 0 10px; }
+.entries > .entry-header:first-child { margin-top: 14px; }
+.entry {
+    display: block;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+    box-shadow: none;
+    overflow: visible;
+}
+.entry:hover { transform: none; box-shadow: none; background: var(--paper-2); }
+.entry.open { background: var(--paper-2); }
+.entry-line { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 6px 6px 10px; cursor: pointer; }
+.entry-line .entry-main { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; }
+.entry-line .entry-name { font-size: .98rem; }
+.entry-line .entry-meta { margin-left: 0; }
+.entry-line .feats, .entry-line .free-tag { margin: 0; }
+.entry-actions { flex-direction: row; align-items: center; gap: 6px; }
+.entry-more { padding: 0 16px 14px 10px; cursor: auto; }
+.entry-more > :first-child { margin-top: 0; }
+.entry-more .entry-note { font-size: .88rem; max-width: 72ch; }
+.entry-more .also { display: block; margin-top: 8px; }
+.entry-more .ba { margin-top: 10px; max-width: 520px; }
+.more-btn {
+    all: unset; box-sizing: border-box; cursor: pointer; flex: none;
+    width: 32px; height: 32px; display: grid; place-items: center;
+    border: 2px solid var(--ink); background: var(--paper); color: var(--ink);
+    font: 700 .9rem/1 var(--f-mono);
+    transition: transform .2s var(--spring), background .15s;
+}
+.more-btn > span { transition: transform .2s; }
+.more-btn:hover { background: var(--highlight); color: #111; }
+.more-btn:focus-visible { outline: 3px solid var(--highlight); }
+.more-btn[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
+.more-btn[aria-expanded="true"] > span { transform: rotate(180deg); }
+.more-btn.is-empty { visibility: hidden; cursor: default; }
+.entry .been-btn { width: 30px; height: 30px; }
+.entry .been-stamp { left: auto; right: 90px; top: 24px; transform: translate(0, -50%) rotate(-6deg) scale(2); font-size: .8rem; }
+.entry.is-been .been-stamp { transform: translate(0, -50%) rotate(-6deg) scale(1); }
+.entry.is-been .entry-name { text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 2px; }
+.entry.flash { animation: rowFlash 1.8s ease 2; }
+@keyframes rowFlash { 0%, 100% { background: transparent; } 20%, 60% { background: var(--highlight); color: #111; } }
+/* letter tabs on short A-Z lists sit inline at the row's start */
+.entry .letter-badge { position: static; flex: none; margin-right: 2px; }
+.entry[data-letter] .entry-main { padding-left: 0; }
+/* oldest-first lists keep their year column */
+.ranked .entry-line .yr { flex: none; font-size: clamp(1.2rem, 2.4vw, 1.6rem); min-width: 2.9em; }
+.entry-more .age { margin-top: 6px; }
+/* two columns side by side (Lost Louisville) and neighborhoods stay rows too */
+.split-col .entries, .hood-grid { display: block; }
+.hood-grid .entry { flex-direction: initial; }
+.hood-grid .entry-actions { flex-direction: row; align-self: auto; justify-content: flex-start; }
+@media (max-width: 700px) {
+    .entry-line { padding-left: 4px; gap: 8px; }
+    .entry .been-stamp { display: none; }
+    .more-btn, .entry .been-btn { width: 36px; height: 36px; }
+}
+
+/* Dining: the name is a Google link; the ▾ opens the row */
+.db-table .td-name { white-space: normal; }
+.db-table .td-name .more-btn { display: inline-grid; width: 26px; height: 26px; margin-right: 8px; vertical-align: middle; font-size: .8rem; }
+.db-name { all: unset; cursor: pointer; font: 400 .95rem/1.15 var(--f-display); text-transform: uppercase; color: var(--ink); }
+.db-row { cursor: pointer; }
+@media (max-width: 640px) {
+    /* Dining on phones: rows, not cards. Name and price on the line, the dish under it; the rest is in the ▾ */
+    .db-table tr.db-row { padding: 8px 4px; margin: 0; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); box-shadow: none; background: transparent; row-gap: 0; }
+    .db-table tr.db-row.open { background: var(--paper-3); }
+    .db-table tr.db-row td.c-cat, .db-table tr.db-row td.c-cuisine, .db-table tr.db-row td.c-area { display: none; }
+    .db-table tr.db-row td.c-dish { font-size: .8rem; color: var(--ink-3); padding: 0 0 0 44px; }
+    .db-table tr.db-row td.c-dish::before { content: none; }
+    .db-table .td-name .more-btn { width: 34px; height: 34px; }
+    .db-table tr.db-more { display: block; margin: 0 0 6px; padding: 0; border: 0; box-shadow: none; }
+    .db-table tr.db-more td { display: block; }
+    .db-table tr.db-group { display: block; padding: 0; border: 0; box-shadow: none; background: transparent; margin: 14px 0 4px; }
+}

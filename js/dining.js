@@ -1,13 +1,13 @@
 // --- js/dining.js ---
 // The Dining Directory as a database: the map up top, then pick a featured dish,
 // narrow by price, neighborhood, cuisine and extras, and sort any column.
-// Click a name for its details. Filters live in the address (?dish=Pizza&price=$)
+// A name searches Google for it in Louisville; the ▾ (or a tap on the row) opens its details. Filters live in the address (?dish=Pizza&price=$)
 // so a filtered view can be shared.
-import { wikiData, slugOf, emojiOf, areaOf, AREAS, FEATURES, featuresOf, practical, alsoIn, linkKind, LINK_LABEL, countOf, prettyDate } from './data.js';
+import { wikiData, slugOf, emojiOf, areaOf, AREAS, FEATURES, featuresOf, practical, alsoIn, countOf, prettyDate } from './data.js';
 import { state } from './state.js';
 import { escapeHtml as esc, store, slugify, gSearch, prefersReducedMotion } from './utils.js';
 import { href } from './router.js';
-import { setDiningPool } from './ui.js';
+import { setDiningPool, mapBanner } from './ui.js';
 import { mountListMap } from './listmap.js';
 import { DISH_CATEGORIES, dishEmoji } from './dishes.js';
 
@@ -65,12 +65,6 @@ function tally(facet) {
     return out;
 }
 
-// The place's own site (menu, Facebook, Instagram) when it has one, else a Google search for it in Louisville
-const siteLink = (i) => i.url
-    ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(LINK_LABEL[linkKind(i.url)])} ↗</a>`
-    : `<a href="${gSearch(i.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(i.name)} Louisville">Google ↗</a>`;
-const mapsLink = (i) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(i.address ? `${i.address}, Louisville KY` : `${i.name} Louisville KY`)}`;
-
 function featureBadges(item) {
     const feats = featuresOf(practical(KEY, item)).map(ft => `<span class="feat" title="${esc(ft.label)}${ft.partial ? ' (partial)' : ''}"><span aria-hidden="true">${ft.icon}</span><span class="sr-only">${esc(ft.label)}</span></span>`).join('');
     return feats ? `<span class="feats">${feats}</span>` : '';
@@ -106,7 +100,7 @@ export function renderDining(entryId = null, { afterHero = false } = {}) {
         <p class="cat-desc">${esc(data.description || '')}</p>
 
         <div class="db">
-            <div class="db-map"><div id="listMap" class="map-frame"></div><p class="map-status" id="mapStatus"></p></div>
+            ${mapBanner()}
             <div class="db-dishes" id="dbDishes" role="group" aria-label="Featured dish"></div>
             <div class="db-bar">
                 <input type="search" id="dbText" class="text-input" placeholder="filter by name, dish, street…" aria-label="Search restaurants" value="${esc(f.q)}" autocomplete="off">
@@ -137,7 +131,7 @@ export function renderDining(entryId = null, { afterHero = false } = {}) {
         box.hidden = !box.hidden;
         e.currentTarget.setAttribute('aria-expanded', !box.hidden);
     });
-    mountListMap(document.getElementById('listMap'), items().filter(i => Array.isArray(i.ll)).map(item => ({ cat: KEY, item })), { always: true });
+    mountListMap(document.getElementById('listMap'), items().filter(i => Array.isArray(i.ll)).map(item => ({ cat: KEY, item })));
     update(false);
     if (entryId) {
         // a link to one restaurant: clear filters that would hide it
@@ -202,7 +196,7 @@ function rowHTML(i) {
     const area = areaOf(i.location);
     return `
     <tr class="db-row" id="${esc(id)}" data-id="${esc(id)}">
-        <td class="td-name"><button type="button" class="db-name" data-action="db-open" aria-expanded="false">${esc(i.name)}</button><span class="td-links">${siteLink(i)}</span>${featureBadges(i)}</td>
+        <td class="td-name"><button type="button" class="more-btn" data-action="db-open" aria-expanded="false" aria-label="Details for ${esc(i.name)}"><span aria-hidden="true">▾</span></button><a class="db-name" href="${gSearch(i.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(i.name)} Louisville">${esc(i.name)}</a>${featureBadges(i)}</td>
         <td class="c-dish" data-label="Dish">${esc(i.dish || '')}</td>
         <td class="c-cat" data-label="Category"><span class="cat-cell"><span aria-hidden="true">${dishEmoji(i.dishCategory)}</span> <span>${esc(i.dishCategory || '')}</span></span></td>
         <td class="c-cuisine" data-label="Cuisine"><span class="cuisine-tag">${esc(i.cuisine || '')}</span></td>
@@ -243,18 +237,13 @@ function detailsHTML(item) {
         ${item.dish ? `<p class="more-note">Get the <b>${esc(item.dish.replace(/^(the|a)\s+/i, ''))}</b>.</p>` : ''}
         ${item.note ? `<p class="more-note">${esc(item.note)}</p>` : ''}
         <div class="facts">${facts}${feats}</div>
-        <div class="more-links">
-            ${item.url ? `<a class="btn-map" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(LINK_LABEL[linkKind(item.url)])} ↗</a>` : ''}
-            <a class="btn-map" href="${gSearch(item.name)}" target="_blank" rel="noopener">Google ↗</a>
-            <a class="btn-map" href="${mapsLink(item)}" target="_blank" rel="noopener">Directions ↗</a>
-        </div>
         ${others.length ? `<p class="more-also">Also on ${others.map(o => `<a href="${href.list(slugOf(o.cat), wikiData[o.cat].items[o.idx]?.id)}">${emojiOf(o.cat)} ${esc(o.cat)}</a>`).join(' ')}</p>` : ''}`;
 }
 
 function openDetail(id, scroll = false, open = null) {
     const tr = document.getElementById(id);
     if (!tr || !tr.classList.contains('db-row')) return;
-    const btn = tr.querySelector('.db-name');
+    const btn = tr.querySelector('.more-btn');
     const next = tr.nextElementSibling;
     const isOpen = next?.classList.contains('db-more');
     if (isOpen && open !== true) { next.remove(); btn.setAttribute('aria-expanded', 'false'); tr.classList.remove('open'); return; }
@@ -285,6 +274,9 @@ document.addEventListener('click', (e) => {
     if (!document.querySelector('.dining')) return;
     const open = e.target.closest('[data-action="db-open"]');
     if (open) { openDetail(open.closest('tr').dataset.id); return; }
+    // a tap anywhere on a row (other than a link or button) opens it too
+    const row = e.target.closest('.db-row');
+    if (row && !e.target.closest('a, button') && !getSelection()?.toString()) { openDetail(row.dataset.id); return; }
     const b = e.target.closest('[data-db]');
     if (!b) return;
     const k = b.dataset.db, v = b.dataset.v;

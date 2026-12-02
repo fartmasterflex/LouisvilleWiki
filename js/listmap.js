@@ -1,15 +1,14 @@
 // --- js/listmap.js ---
-// The live map beside a list (desktop) or above it (phones, behind the Map button).
+// The live map in a banner across the top of a list; it stays put while the list scrolls.
 // It follows the list's filters, lights up the pin for the row you're on, and a pin
 // click opens its row.
 import { loadLeaflet, newMap, listPin } from './map.js';
 import { emojiOf } from './data.js';
-import { escapeHtml as esc } from './utils.js';
+import { escapeHtml as esc, store } from './utils.js';
 
 
 let map = null, layer = null, markers = new Map(), token = 0;
 
-const wide = () => window.matchMedia('(min-width: 900px)').matches;
 
 // entries: [{ cat, item }]
 export async function mountListMap(el, entries, { always = false } = {}) {
@@ -18,12 +17,13 @@ export async function mountListMap(el, entries, { always = false } = {}) {
     markers = new Map();
     lastVisible = null;
     if (!el) return;
+    watchBanner();
     const pinned = entries.filter(e => e.item.ll && !e.item.closed);
     const status = document.getElementById('mapStatus');
     if (status) status.textContent = `${pinned.length} of ${entries.length} on the map`;
-    if (!pinned.length) { el.closest('.split')?.classList.remove('has-map'); return; }
-    // phones: wait until someone asks for the map
-    if (!always && !wide() && !el.closest('.split')?.classList.contains('map-open')) {
+    if (!pinned.length) { el.closest('.split')?.classList.remove('has-map'); el.closest('.map-banner')?.remove(); return; }
+    // the banner is tucked away: wait until someone opens it
+    if (!always && el.closest('.map-banner')?.classList.contains('is-hidden')) {
         el.dataset.pending = '1';
         el._entries = entries;
         return;
@@ -59,12 +59,14 @@ export async function mountListMap(el, entries, { always = false } = {}) {
 }
 
 const spotIcon = (spot, active) => listPin(emojiOf(spot.items[0].cat) + (spot.items.length > 1 ? `<i class="pin-n">${spot.items.length}</i>` : ''), { active });
-// A pin was picked: the page decides what "open" means (Dining opens the row's details); by default, scroll to the card and flash it
+// A pin was picked: the page decides what "open" means (Dining opens the row's details); by default, open the row's drop-down, scroll to it and flash it
 function openRow(id) {
     const ev = new CustomEvent('wiki:pin', { detail: id, cancelable: true });
     if (!window.dispatchEvent(ev)) return;
     const row = document.getElementById(id);
     if (!row) return;
+    const more = row.querySelector(':scope > .entry-more');
+    if (more) { more.hidden = false; row.classList.add('open'); row.querySelector('.more-btn')?.setAttribute('aria-expanded', 'true'); }
     row.scrollIntoView({ behavior: 'smooth', block: 'center' });
     row.classList.remove('flash'); void row.offsetWidth; row.classList.add('flash');
 }
@@ -110,13 +112,32 @@ function light(id) {
 document.addEventListener('pointerover', (e) => { const r = e.target.closest?.('.split-list [data-id]'); if (r) light(r.dataset.id); });
 document.addEventListener('focusin', (e) => { const r = e.target.closest?.('.split-list [data-id]'); if (r) light(r.dataset.id); });
 
-// Phones: the Map button opens the map above the list
+// The banner's hide/show button (remembered across pages)
 export function toggleMapPanel() {
-    const split = document.querySelector('.split');
-    if (!split) return;
-    split.classList.toggle('map-open');
+    const banner = document.querySelector('.map-banner');
+    if (!banner) return;
+    const hidden = banner.classList.toggle('is-hidden');
+    store.set('lwMapHidden', hidden);
+    const btn = banner.querySelector('.map-hide');
+    if (btn) { btn.textContent = hidden ? '🗺️ show map' : '▴ hide map'; btn.setAttribute('aria-expanded', !hidden); }
     const el = document.getElementById('listMap');
-    if (el?.dataset.pending) { delete el.dataset.pending; mountListMap(el, el._entries); }
-    else setTimeout(() => map?.invalidateSize(), 150);
-    if (split.classList.contains('map-open')) el?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    if (!hidden && el?.dataset.pending) { delete el.dataset.pending; mountListMap(el, el._entries); }
+    else if (!hidden) setTimeout(() => { map?.invalidateSize(); fit(lastVisible); }, 60);
+}
+
+// Keep track of how tall the sticky bits are, so things that stick below them (the A-Z bar) and
+// rows we scroll to land below the banner instead of under it
+const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => {
+    const crumbs = document.querySelector('.crumbs');
+    const banner = document.querySelector('.map-banner');
+    const root = document.documentElement.style;
+    const top = crumbs && getComputedStyle(crumbs).position === 'sticky' ? crumbs.offsetHeight : 0;
+    root.setProperty('--crumbs-h', `${top}px`);
+    root.setProperty('--banner-h', `${banner ? banner.offsetHeight : 0}px`);
+}) : null;
+export function watchBanner() {
+    if (!ro) return;
+    ro.disconnect();
+    document.querySelectorAll('.crumbs, .map-banner').forEach(el => ro.observe(el));
+    ro.observe(document.documentElement);
 }

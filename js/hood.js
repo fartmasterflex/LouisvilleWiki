@@ -45,7 +45,6 @@ export function renderHood(slug, entryId = null) {
             <a class="back-btn" href="${href.home()}">← INDEX</a>
             <span class="crumb-trail">/ <a href="${href.list(slugOf('Neighborhoods'))}">Neighborhoods</a> / ${esc(area)}</span>
             <span class="crumb-actions">
-                ${pins.length ? `<button type="button" class="btn-map only-narrow" data-action="toggle-map">🗺️ Map</button>` : ''}
                 <button type="button" class="btn-map" data-action="share" title="Share a link to this neighborhood">🔗 Share</button>
                 <button type="button" class="btn-map" data-action="submit" data-kind="new">＋ Suggest</button>
             </span>

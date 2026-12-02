@@ -147,8 +147,14 @@ async function shareList() {
 // ---------------------------------------------------------------
 document.addEventListener('click', (e) => {
     const a = e.target.closest('[data-action]');
-    if (!a) return;
+    if (!a) {
+        // a tap anywhere on a list row (other than its name or a button) opens its drop-down
+        const line = e.target.closest('.entry-line');
+        if (line && !e.target.closest('a, button, input, label') && !getSelection()?.toString()) uiNs.toggleEntry?.(line.parentElement);
+        return;
+    }
     switch (a.dataset.action) {
+        case 'entry-more': uiNs.toggleEntry?.(a.closest('.entry')); break;
         case 'surprise': surprisePick(); break;
         case 'pick-cat': surprisePick(state.currentCategory); break;
         case 'toggle-map': toggleMapPanel(); break;

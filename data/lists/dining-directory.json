@@ -5,9 +5,9 @@
     "#e5484d",
     "#ffb511"
   ],
-  "description": "The big list. Sort it, filter it, map it. Click a name to Google it (photos, hours, reviews). The small button next to it goes to the restaurant's own site, menu, Facebook or Instagram when it has one.",
+  "description": "The big list. Sort it, filter it, map it. Click a name to Google it (photos, hours, reviews), or tap ▾ for the details.",
   "type": "table",
   "sort": "name",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "sections": []
 }

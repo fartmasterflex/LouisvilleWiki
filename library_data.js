@@ -2,9 +2,9 @@
 // change the JSON files and run `node tools/build.mjs` (GitHub does it on every push).
 export const wikiData = {
     "Dining Directory": {
-        description: "The big list. Sort it, filter it, map it. Click a name to Google it (photos, hours, reviews). The small button next to it goes to the restaurant's own site, menu, Facebook or Instagram when it has one.",
+        description: "The big list. Sort it, filter it, map it. Click a name to Google it (photos, hours, reviews), or tap ▾ for the details.",
         type: "table",
-        updated: "2026-11-28",
+        updated: "2026-12-01",
         items: [
             {"name":"610 Magnolia","id":"610-magnolia","ll":[38.22937,-85.7654],"cuisine":"American (Upscale & Contemporary)","dish":"Chef's Tasting Menu","dishCategory":"Date Night & Tasting Menus","price":"$$$$","url":"https://610magnolia.com","location":"Old Louisville"},
             {"name":"80/20 at Kaelin's","id":"80-20-at-kaelins","ll":[38.22292,-85.71059],"cuisine":"American (Casual & Burgers)","dish":"Burgers & Milkshakes","dishCategory":"Burgers","price":"$$","url":"https://8020atkaelins.com","location":"Highlands"},
@@ -838,7 +838,7 @@ export const wikiData = {
     "Eats & Lingo": {
         description: "The foods and phrases that only make sense here. Where to try each one, and what people mean when they say it.",
         type: "custom",
-        updated: "2026-11-26",
+        updated: "2026-11-28",
         items: [
             {"header":"Only-in-Louisville Eats"},
             {"name":"Benedictine","id":"lingo-benedictine","note":"A pale-green cucumber and cream cheese spread created by Louisville caterer Jennie Benedict around 1900. Look for it on sandwiches at delis, tea rooms and Derby parties."},

@@ -37,7 +37,7 @@ function itemLI(item, { cat = '', showCat = false, hideArea = false } = {}) {
     const feats = featuresOf(item).map(f => esc(f.label || f)).filter(Boolean);
     const when = [item.year, item.month].filter(Boolean).map(esc).join(', ');
     const note = item.note || (item.dish ? `Get the ${item.dish}.` : '');
-    return `<li id="${escapeHtml(item.id || '')}"><a class="wk-name" href="${g(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>${when ? ` (${when})` : ''}${item.closed ? ' <i>(closed)</i>' : ''}${note ? ` &ndash; ${esc(note)}` : ''}${bits.length || feats.length ? ` <span class="wk-meta">${[...bits, ...feats].join(' &middot; ')}</span>` : ''}${item.url ? ` <a class="wk-ext" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">[site]</a>` : ''}${showCat && cat ? ` <span class="wk-meta">(<a href="${href.list(slugOf(cat), item.id)}">${esc(cat)}</a>)</span>` : ''}</li>`;
+    return `<li id="${escapeHtml(item.id || '')}"><a class="wk-name" href="${g(item.name)}" target="_blank" rel="noopener">${esc(item.name)}</a>${when ? ` (${when})` : ''}${item.closed ? ' <i>(closed)</i>' : ''}${note ? ` &ndash; ${esc(note)}` : ''}${bits.length || feats.length ? ` <span class="wk-meta">${[...bits, ...feats].join(' &middot; ')}</span>` : ''}${showCat && cat ? ` <span class="wk-meta">(<a href="${href.list(slugOf(cat), item.id)}">${esc(cat)}</a>)</span>` : ''}</li>`;
 }
 
 function itemsBlock(key, items) {
@@ -119,7 +119,7 @@ function diningTable() {
     <table class="wk-table" id="wkDining">
         <thead><tr>${COLS.map(([k, t]) => `<th><button type="button" data-wk-sort="${k}">${t}${sortCol === k ? (sortDir > 0 ? ' &#9650;' : ' &#9660;') : ''}</button></th>`).join('')}</tr></thead>
         <tbody>${rows.map(i => `<tr id="${escapeHtml(i.id)}">
-            <td><a href="${g(i.name)}" target="_blank" rel="noopener">${esc(i.name)}</a>${i.url ? ` <a class="wk-ext" href="${escapeHtml(i.url)}" target="_blank" rel="noopener">[site]</a>` : ''}</td>
+            <td><a href="${g(i.name)}" target="_blank" rel="noopener">${esc(i.name)}</a></td>
             <td>${esc(i.dish || '')}</td><td>${esc(i.dishCategory || '')}</td><td>${esc(i.cuisine || '')}</td><td>${esc(i.price || '')}</td>
             <td>${i.location ? esc(i.location) : ''}</td></tr>`).join('')}</tbody>
     </table>`;
