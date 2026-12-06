@@ -55,7 +55,16 @@ export const RisoShader = {
             vec2 frag = vUv * uRes;
             vec4 src = texture2D(tDiffuse, vUv);
             vec3 col = toSRGB(src.rgb);
-            if (uAmount <= 0.0) { gl_FragColor = vec4(col, 1.0); return; }
+            if (uAmount <= 0.0) {
+                // storybook grade: a touch more colour, paper grain, soft light falling off toward the top corners
+                float lg = luma(col);
+                col = mix(vec3(lg), col, 1.08);
+                vec2 q = vUv - vec2(0.5, 0.35);
+                float vig = smoothstep(0.45, 1.05, length(q * vec2(1.0, 1.25))) * step(0.35, vUv.y);
+                col *= 1.0 - vig * mix(0.09, 0.18, uNight);
+                col += (hash(floor(frag * 0.5)) - 0.5) * 0.022;
+                gl_FragColor = vec4(clamp(col, 0.0, 1.0), 1.0); return;
+            }
             float clean = 1.0 - clamp(src.a, 0.0, 1.0);                 // alpha < 1 = print clean (billboard ads)
             vec2 off = vec2(1.4, -1.1) * (uDot / 6.0) / uRes;           // misregistration
             vec3 colB = toSRGB(texture2D(tDiffuse, vUv + off).rgb);

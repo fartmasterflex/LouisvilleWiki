@@ -3,6 +3,7 @@
 // Churchill Downs → Old Louisville → Germantown → Main Street → downtown → Big Four → Waterfront → Water Tower → Cave Hill.
 // Wider than the screen: it drifts side to side, and you can drag it. landmarks.js has most of the city.
 import * as THREE from 'three';
+import { toon } from './toon.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
@@ -11,7 +12,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { makeRisoPass, printClean } from './riso.js';
 import { ADS, loadAds, makeHouseAds, drawHouseAds } from '../ads.js';
 import { fleurGeometry, fleurOutline, batGeometry, beam, mergeBeams, makeSteamboat, softDotTexture, windowTextures, towerBox } from './shapes.js';
-import { buildCaricature, Kit } from './landmarks.js';
+import { buildCaricature, Kit, inkify, roundedBox } from './landmarks.js';
 
 function mulberry32(a) {
     return function () {
@@ -94,7 +95,23 @@ export function createHero({ canvas, container, night = false, neon = false, com
     const bite = new THREE.Mesh(new THREE.CircleGeometry(4.6, 40), new THREE.MeshBasicMaterial({ color: 0x06060e, transparent: true, opacity: 0, fog: false }));
     bite.position.copy(orbPos).add(new THREE.Vector3(2.2, 1.4, 0.2));
     scene.add(bite);
-    [sun, moon, bite].forEach(m => m.lookAt(0, 8, 40));
+    // storybook sun: a soft halo and a slow pinwheel of rays
+    const sunRays = new THREE.Group();
+    {
+        const R0 = 7.6, R1 = 11.5, n = 14;
+        const pos = [];
+        for (let i = 0; i < n; i++) {
+            const a = i / n * Math.PI * 2, w = .085, L = i % 2 ? R1 * .86 : R1;
+            pos.push(Math.cos(a - w) * R0, Math.sin(a - w) * R0, 0, Math.cos(a) * L, Math.sin(a) * L, 0, Math.cos(a + w) * R0, Math.sin(a + w) * R0, 0);
+        }
+        const rg = new THREE.BufferGeometry(); rg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+        sunRays.add(new THREE.Mesh(rg, new THREE.MeshBasicMaterial({ color: 0xf4ff6a, transparent: true, opacity: .75, fog: false, side: THREE.DoubleSide, depthWrite: false })));
+        const halo = new THREE.Mesh(new THREE.RingGeometry(6.5, 8.6, 48), new THREE.MeshBasicMaterial({ color: 0xf7ffb0, transparent: true, opacity: .55, fog: false, depthWrite: false }));
+        sunRays.add(halo);
+        sunRays.position.copy(orbPos).add(new THREE.Vector3(0, 0, -.3));
+        scene.add(sunRays);
+    }
+    [sun, moon, bite, sunRays].forEach(m => m.lookAt(0, 8, 40));
 
     // ---------------- STARS ----------------
     const starGeo = new THREE.BufferGeometry();
@@ -108,26 +125,50 @@ export function createHero({ canvas, container, night = false, neon = false, com
     scene.add(stars);
 
     // ---------------- GROUND + WATER ----------------
-    const groundMat = new THREE.MeshStandardMaterial({ color: C.groundD.clone(), flatShading: true, roughness: 1 });
+    const groundMat = toon({ color: C.groundD.clone(), flatShading: true, roughness: 1 });
     const ground = new THREE.Mesh(new THREE.BoxGeometry(520, 1, 140), groundMat);
     ground.position.set(0, -0.3, -76);
     scene.add(ground);
 
     const waterU = { uTime: { value: 0 } };
-    const waterMat = new THREE.MeshStandardMaterial({ color: C.waterD.clone(), flatShading: true, roughness: .32, metalness: .15 });
+    const waterMat = toon({ color: C.waterD.clone(), flatShading: true, roughness: .32, metalness: .15 });
     waterMat.onBeforeCompile = (sh) => {
         sh.uniforms.uTime = waterU.uTime;
-        sh.vertexShader = 'uniform float uTime;\n' + sh.vertexShader.replace('#include <begin_vertex>', `
+        sh.vertexShader = 'uniform float uTime;\nvarying vec3 vWp;\n' + sh.vertexShader.replace('#include <begin_vertex>', `
             vec3 transformed = vec3(position);
             vec4 wp0 = modelMatrix * vec4(position, 1.0);
-            transformed.y += sin(wp0.x * 0.33 + uTime * 1.1) * 0.13 + sin(wp0.z * 0.52 - uTime * 0.9) * 0.11 + sin((wp0.x + wp0.z) * 0.95 + uTime * 1.8) * 0.05;`);
+            transformed.y += sin(wp0.x * 0.33 + uTime * 1.1) * 0.13 + sin(wp0.z * 0.52 - uTime * 0.9) * 0.11 + sin((wp0.x + wp0.z) * 0.95 + uTime * 1.8) * 0.05;
+            vWp = wp0.xyz;`);
+        // painterly ripple dashes, a little lighter near the bank
+        sh.fragmentShader = 'uniform float uTime;\nvarying vec3 vWp;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+            float rr = sin(vWp.z * 2.1 + sin(vWp.x * 0.31 + uTime * 0.5) * 1.6) * sin(vWp.x * 0.72 - uTime * 0.35 + vWp.z * 0.4);
+            float dash = smoothstep(0.84, 0.93, rr);
+            float near = smoothstep(4.0, -6.0, vWp.z);
+            diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.12 + 0.035, near * 0.6);
+            diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.22 + 0.08, dash * 0.7);`);
     };
     const water = new THREE.Mesh(new THREE.PlaneGeometry(520, 110, 180, 44).rotateX(-Math.PI / 2), waterMat);
     water.position.set(0, 0, 48);
     scene.add(water);
+    // foam ribbon lapping the bank
+    const foamMat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: .8, depthWrite: false });
+    foamMat.onBeforeCompile = (sh) => {
+        sh.uniforms.uTime = waterU.uTime;
+        sh.vertexShader = 'uniform float uTime;\nvarying float vFx;\n' + sh.vertexShader.replace('#include <begin_vertex>', `
+            vec3 transformed = vec3(position);
+            vec4 wp0 = modelMatrix * vec4(position, 1.0);
+            transformed.y += sin(wp0.x * 0.33 + uTime * 1.1) * 0.13 + sin(wp0.z * 0.52 - uTime * 0.9) * 0.11 + 0.06;
+            transformed.z += sin(wp0.x * 0.5 + uTime * 1.3) * 0.12;
+            vFx = wp0.x;`);
+        sh.fragmentShader = 'uniform float uTime;\nvarying float vFx;\n' + sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+            diffuseColor.a *= 0.55 + 0.45 * smoothstep(-0.2, 0.6, sin(vFx * 1.7 + uTime * 0.8) + sin(vFx * 0.43 - uTime * 0.5));`);
+    };
+    const foam = new THREE.Mesh(new THREE.PlaneGeometry(520, .55, lite ? 130 : 400, 1).rotateX(-Math.PI / 2), foamMat);
+    foam.position.set(0, .16, -53.7);
+    water.add(foam);
 
     // A skipping stone + splash rings (click the river)
-    const stone = { m: new THREE.Mesh(new THREE.SphereGeometry(.22, 8, 6), new THREE.MeshStandardMaterial({ color: 0x8d8a84, roughness: .8, flatShading: true })), hops: null, i: 0, t: 0, n: 0 };
+    const stone = { m: new THREE.Mesh(new THREE.SphereGeometry(.22, 8, 6), toon({ color: 0x8d8a84, roughness: .8, flatShading: true })), hops: null, i: 0, t: 0, n: 0 };
     stone.m.scale.set(1, .45, 1);
     stone.m.visible = false;
     scene.add(stone.m);
@@ -185,7 +226,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
 
     // ---------------- BUILDINGS ----------------
     const tex = windowTextures();
-    const bMat = new THREE.MeshStandardMaterial({ map: tex.day, emissiveMap: tex.night, emissive: 0xffffff, emissiveIntensity: 0, flatShading: true, roughness: .9 });
+    const bMat = toon({ map: tex.day, emissiveMap: tex.night, emissive: 0xffffff, emissiveIntensity: 0, flatShading: true, roughness: .9 });
     const pinkMat = bMat.clone(); pinkMat.color = new THREE.Color(0xf0cfc4);
     const darkMat = bMat.clone(); darkMat.color = new THREE.Color(0x9aa0a6);
 
@@ -213,14 +254,14 @@ export function createHero({ canvas, container, night = false, neon = false, com
         }
         e.dispose();
     };
-    const addTower = (x, z, w, h, d, { mat = null, lift = 0.2, neon = true } = {}) => {
-        const g = towerBox(w, h, d);
+    const addTower = (x, z, w, h, d, { mat = null, lift = 0.2, neon = true, lean = 0, tint = 0xf6ead2, taper = .05 } = {}) => {
+        const g = towerBox(w, h, d, 11, 22, { lean, taper, tint });
         g.translate(x, lift + h / 2, z);
         occupied.push({ x, z, w, d });
         if (neon) addNeon(g, true);
         if (mat) { const m = new THREE.Mesh(g, mat); scene.add(m); cityParts.push(m); heroInk.inkOnly(g); return m; }
         towerGeos.push(g);
-        return null;
+        return lean * h;          // how far the top drifted, so crowns can follow
     };
     const addPart = (geo, mat, x, y, z) => {
         const m = new THREE.Mesh(geo, mat);
@@ -234,43 +275,54 @@ export function createHero({ canvas, container, night = false, neon = false, com
     };
 
     // Downtown, oversized (loosely, lovingly inaccurate). Everything else is in landmarks.js.
+    const crownMats = {};
+    const crownMat = (hex) => crownMats[hex] || (crownMats[hex] = toon({ color: hex }));
+    // aviation blinkers on the tall crowns (night only)
+    const blinkMat = new THREE.MeshBasicMaterial({ color: 0xff3b3b, toneMapped: false, transparent: true, opacity: 0, fog: false });
+    const blinkers = [];
+    const blinkAt = (x, y, z) => { const b = new THREE.Mesh(new THREE.SphereGeometry(.16, 10, 8), blinkMat); b.position.set(x, y, z); scene.add(b); blinkers.push(b); };
     const heroInk = new Kit({ ink: !lite, inkT: .13 });
     // Galt House, with the revolving restaurant on top
-    addTower(-1.8, -16.5, 4.2, 9, 3.2);
-    addPart(new THREE.CylinderGeometry(1.5, 1.5, 1.1, 16), darkMat, -1.8, 9.8, -16.5);
+    let dx = addTower(-1.8, -16.5, 4.2, 9, 3.2, { lean: -.018, tint: 0xf6e7cf });
+    addPart(new THREE.CylinderGeometry(1.5, 1.4, 1.1, 28), crownMat(0x7fa7c9), -1.8 + dx, 9.8, -16.5);
+    addPart(new THREE.SphereGeometry(1.1, 24, 10, 0, Math.PI * 2, 0, Math.PI / 2), crownMat(0xe8eef2), -1.8 + dx, 10.3, -16.5);
     // Omni
-    addTower(-1.4, -26, 3.2, 17, 3.2);
+    dx = addTower(-1.4, -26, 3.2, 17, 3.2, { lean: .012, tint: 0xd5e3f1 });
     const oPyr = new THREE.ConeGeometry(2.2, 2.8, 4); oPyr.rotateY(Math.PI / 4);
-    addPart(oPyr, darkMat, -1.4, 18.6, -26);
+    addPart(oPyr, crownMat(0x6f86a8), -1.4 + dx, 18.6, -26);
     // PNC Plaza
-    addTower(2.4, -20.5, 3.4, 17.5, 3.4);
-    addPart(new THREE.CylinderGeometry(.08, .08, 3.4, 4), darkMat, 2.4, 19.4, -20.5);
+    dx = addTower(2.4, -20.5, 3.4, 17.5, 3.4, { lean: -.01, tint: 0xd9ecdf });
+    addPart(new THREE.CylinderGeometry(.08, .12, 3.4, 8), crownMat(0x5d6476), 2.4 + dx, 19.4, -20.5);
+    blinkAt(2.4 + dx, 21.2, -20.5);
     // 400 West Market — the barrel-vault crown
-    addTower(6.2, -24, 3.8, 22, 3.8);
-    const vault = new THREE.CylinderGeometry(1.9, 1.9, 3.8, 18, 1, false, 0, Math.PI);
+    dx = addTower(6.2, -24, 3.8, 22, 3.8, { lean: .009, tint: 0xe4dbf2 });
+    const vault = new THREE.CylinderGeometry(1.9, 1.9, 3.8, 32, 1, false, 0, Math.PI);
     vault.rotateX(Math.PI / 2); vault.rotateZ(Math.PI / 2);
-    addPart(vault, darkMat, 6.2, 22.2, -24);
+    addPart(vault, crownMat(0x8f9fc4), 6.2 + dx, 22.2, -24);
+    blinkAt(6.2 + dx, 24.3, -24);
     // Humana Building — stepped pink granite, the star of the show
-    addTower(10, -19, 4.2, 14, 3.8, { mat: pinkMat });
-    addTower(10, -19, 3.4, 4, 3.1, { mat: pinkMat, lift: 14.2 });
-    addTower(10, -19, 2.5, 2.8, 2.4, { mat: pinkMat, lift: 18.2 });
+    addTower(10, -19, 4.2, 14, 3.8, { mat: pinkMat, taper: .03 });
+    addTower(10, -19, 3.4, 4, 3.1, { mat: pinkMat, lift: 14.2, taper: 0 });
+    addTower(10, -19, 2.5, 2.8, 2.4, { mat: pinkMat, lift: 18.2, taper: 0 });
     const hPyr = new THREE.ConeGeometry(1.7, 1.8, 4); hPyr.rotateY(Math.PI / 4);
-    addPart(hPyr, pinkMat, 10, 21.9, -19);
+    addPart(hPyr, crownMat(0xd99a8e), 10, 21.9, -19);
     // Meidinger Tower
-    addTower(14, -25, 3, 15.5, 3);
-    addTower(14, -25, 2.4, 1.4, 2.4, { lift: 15.7 });
+    dx = addTower(14, -25, 3, 15.5, 3, { lean: -.012, tint: 0xf8dcc8 });
+    addTower(14 + dx, -25, 2.4, 1.4, 2.4, { lift: 15.7, tint: 0xf3c9ae, taper: 0 });
+    blinkAt(14 + dx, 17.6, -25);
     // Slugger Museum's neighbours behind Main Street
-    addTower(-6.5, -21, 3.2, 8, 3);
-    addTower(16.5, -18, 2.8, 9, 2.8);
+    addTower(-6.5, -21, 3.2, 8, 3, { lean: .02, tint: 0xf7eec4 });
+    addTower(16.5, -18, 2.8, 9, 2.8, { lean: -.02, tint: 0xdde8f3 });
     occupied.push({ x: -6.6, z: -11.6, w: 2, d: 2 });          // the bat
     occupied.push({ x: 13.6, z: -9.6, w: 9, d: 5.6 });         // Yum! Center
-    const city = new THREE.Mesh(mergeGeometries(towerGeos), bMat);
+    const towerMat = bMat.clone(); towerMat.vertexColors = true;
+    const city = new THREE.Mesh(mergeGeometries(towerGeos), towerMat);
     towerGeos.forEach(g => { heroInk.inkOnly(g); g.dispose(); });
     scene.add(city);
     cityParts.push(city);
 
     // KFC Yum! Center — the silver shell by the river
-    const yumMat = new THREE.MeshStandardMaterial({ color: 0xcfd4d8, metalness: .55, roughness: .35, flatShading: true });
+    const yumMat = toon({ color: 0xcfd4d8, metalness: .55, roughness: .35, flatShading: true });
     const yum = new THREE.Mesh(new THREE.SphereGeometry(1, 22, 10, 0, Math.PI * 2, 0, Math.PI / 2), yumMat);
     yum.scale.set(4.4, 2, 2.8);
     yum.position.set(13.6, 0.2, -9.6);
@@ -322,9 +374,9 @@ export function createHero({ canvas, container, night = false, neon = false, com
     }
 
     // frame, catwalk, lamps
-    const bbDark = new THREE.MeshStandardMaterial({ color: 0x1b1b1b, roughness: .6, metalness: .35, flatShading: true });
-    const bbSteel = new THREE.MeshStandardMaterial({ color: 0x585e63, roughness: .55, metalness: .45, flatShading: true });
-    const lampMat = new THREE.MeshStandardMaterial({ color: 0x2a2a2a, emissive: 0xfff1c2, emissiveIntensity: .15 });
+    const bbDark = toon({ color: 0x1b1b1b, roughness: .6, metalness: .35, flatShading: true });
+    const bbSteel = toon({ color: 0x585e63, roughness: .55, metalness: .45, flatShading: true });
+    const lampMat = toon({ color: 0x2a2a2a, emissive: 0xfff1c2, emissiveIntensity: .15 });
     const bbBox = (w, h, d, x, y, z, mat) => {
         const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
         m.position.set(x, y, z);
@@ -433,7 +485,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
     const batGeo = batGeometry(14, 20);
     batGeo.rotateZ(Math.PI);
     batGeo.translate(0, 14, 0);
-    const bat = new THREE.Mesh(batGeo, new THREE.MeshStandardMaterial({ color: 0x9a6636, flatShading: true, roughness: .7 }));
+    const bat = new THREE.Mesh(batGeo, toon({ color: 0x9a6636, flatShading: true, roughness: .7 }));
     batPivot.add(bat);
     const batHit = new THREE.Mesh(new THREE.BoxGeometry(2.8, 14.5, 2.8), new THREE.MeshBasicMaterial({ visible: false }));
     batHit.position.y = 7.2;
@@ -443,7 +495,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
     batPivot.rotation.z = batRest;
     scene.add(batPivot);
     const batSwing = { t: -1 };
-    const ball = new THREE.Mesh(new THREE.SphereGeometry(.55, 12, 8), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0x333333 }));
+    const ball = new THREE.Mesh(new THREE.SphereGeometry(.55, 12, 8), toon({ color: 0xffffff, emissive: 0x333333 }));
     ball.visible = false;
     scene.add(ball);
     const ballV = new THREE.Vector3();
@@ -453,8 +505,9 @@ export function createHero({ canvas, container, night = false, neon = false, com
     bridge.position.set(63, 0, -7);
     bridge.rotation.y = .3;
     scene.add(bridge);
-    const steelMat = new THREE.MeshStandardMaterial({ color: C.steelD.clone(), flatShading: true, roughness: .6, metalness: .3 });
-    const pierMat = new THREE.MeshStandardMaterial({ color: 0xa9a293, flatShading: true });
+    const steelMat = toon({ color: C.steelD.clone(), flatShading: true, roughness: .6, metalness: .3 });
+    const pierMat = toon({ color: 0xc8b898 });
+    const pierCapMat = toon({ color: 0xa8957a });
     const SPANS = 6, SPAN = 7, DECK = 4.6, HALF = 1.05, PANELS = 8;
     const beams = [];
     const ledPts = [];
@@ -483,9 +536,15 @@ export function createHero({ canvas, container, night = false, neon = false, com
             const t = p / PANELS, z = z0 + t * SPAN, y = topY(t);
             beams.push(beam(new THREE.Vector3(-HALF, y, z), new THREE.Vector3(HALF, y, z), .05));
         }
-        const pier = new THREE.Mesh(new THREE.BoxGeometry(3.2, DECK + 1.2, 1.4), pierMat);
+        // stone piers: rounded, slightly flared at the waterline, with a darker cap
+        const pg = roundedBox(2.8, DECK + 1.2, 1.3, .45, lite ? 2 : 5);
+        { const p = pg.attributes.position; for (let v = 0; v < p.count; v++) { const t = (p.getY(v) + (DECK + 1.2) / 2) / (DECK + 1.2), f = 1 + (1 - t) * (1 - t) * .22; p.setX(v, p.getX(v) * f); p.setZ(v, p.getZ(v) * f); } pg.computeVertexNormals(); }
+        const pier = new THREE.Mesh(pg, pierMat);
         pier.position.set(0, (DECK - 1.2) / 2, z0);
         bridge.add(pier);
+        const cap = new THREE.Mesh(roundedBox(3.2, .35, 1.6, .14, lite ? 1 : 3), pierCapMat);
+        cap.position.set(0, DECK - .1, z0);
+        bridge.add(cap);
     }
     const truss = new THREE.Mesh(mergeBeams(beams), steelMat);
     bridge.add(truss);
@@ -503,9 +562,9 @@ export function createHero({ canvas, container, night = false, neon = false, com
 
     // ---------------- SIX MILE ISLAND ----------------
     // Moved downriver of the bridge so it stays on screen; the Belle turns around here, like the Great Steamboat Race
-    const islandSandMat = new THREE.MeshStandardMaterial({ color: 0xd8c9a0, flatShading: true, roughness: 1 });
-    const islandGrassMat = new THREE.MeshStandardMaterial({ color: 0x6f8f5a, flatShading: true, roughness: 1 });
-    const islandTreeMat = new THREE.MeshStandardMaterial({ color: 0x4d6b45, flatShading: true });
+    const islandSandMat = toon({ color: 0xd8c9a0, flatShading: true, roughness: 1 });
+    const islandGrassMat = toon({ color: 0x6f8f5a, flatShading: true, roughness: 1 });
+    const islandTreeMat = toon({ color: 0x4d6b45, flatShading: true });
     const island = new THREE.Group();
     island.position.set(59, 0, 3.8);
     const sand = new THREE.Mesh(new THREE.CylinderGeometry(1, 1.15, .5, 14), islandSandMat);
@@ -578,7 +637,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
     }
 
     // ---------------- FLEUR ----------------
-    const fleurMat = new THREE.MeshStandardMaterial({ color: 0xeaff00, emissive: 0x4a5200, metalness: .35, roughness: .35 });
+    const fleurMat = toon({ color: 0xeaff00, emissive: 0x4a5200, metalness: .35, roughness: .35 });
     const fleur = new THREE.Mesh(fleurGeometry(), fleurMat);
     fleur.scale.setScalar(.75);     // tiny now, and hidden: the weathervane on Cave Hill's clock tower
     const fleurHome = new THREE.Vector3(49, 8.75, -11.4);
@@ -595,8 +654,8 @@ export function createHero({ canvas, container, night = false, neon = false, com
     // ---------------- POPE LICK TRESTLE ----------------
     // Far east, behind Cave Hill (where it really is: out east, off Pope Lick Road)
     const PL_X = 78;
-    const hillMat = new THREE.MeshStandardMaterial({ color: 0xbfc7ae, flatShading: true });
-    const hillA = new THREE.Mesh(new THREE.IcosahedronGeometry(10, 1), hillMat);
+    const hillMat = toon({ color: 0xbfc7ae, flatShading: true });
+    const hillA = new THREE.Mesh(new THREE.SphereGeometry(10, lite ? 16 : 40, lite ? 8 : 20), hillMat);
     hillA.scale.set(1.15, 1.3, 1); hillA.position.set(PL_X - 13, -1, -68);
     const hillB = hillA.clone(); hillB.position.set(PL_X + 13, -2, -70); hillB.scale.set(1.1, 1.25, 1);
     scene.add(hillA, hillB);
@@ -624,16 +683,27 @@ export function createHero({ canvas, container, night = false, neon = false, com
     scene.add(eyesHit);
 
     // ---------------- CLOUDS ----------------
-    const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, flatShading: true, transparent: true, opacity: 1, roughness: 1 });
+    // puffy storybook clouds: merged soft blobs with a flat underside and an ink rim
+    const cloudMat = toon({ color: 0xffffff, emissive: 0x4a4a5a, transparent: true, opacity: 1 });
+    const cloudInk = new THREE.MeshBasicMaterial({ color: 0x8c8aa6, side: THREE.BackSide, transparent: true, opacity: .55, fog: false });
     const clouds = [];
     for (let i = 0; i < 7; i++) {
         const g = new THREE.Group();
-        const n = 4 + Math.floor(rnd() * 4);
+        const n = 4 + Math.floor(rnd() * 3), parts = [];
         for (let k = 0; k < n; k++) {
-            const m = new THREE.Mesh(new THREE.IcosahedronGeometry(1.4 + rnd() * 2.2, 0), cloudMat);
-            m.position.set(k * 2.2 - n, rnd() * 1.4, rnd() * 1.5);
-            g.add(m);
+            const mid = 1 - Math.abs(k - (n - 1) / 2) / n;
+            const r = (1.5 + rnd() * .9) * (.75 + mid * .7);
+            const b = new THREE.SphereGeometry(r, lite ? 10 : 22, lite ? 7 : 14);
+            const p = b.attributes.position;
+            for (let v = 0; v < p.count; v++) p.setY(v, Math.max(p.getY(v), -r * .25));
+            b.translate(k * 2.05 - n + rnd() * .3, r * .25 + mid * .5, rnd() * 1.2);
+            parts.push(b);
         }
+        const cg = mergeGeometries(parts); parts.forEach(b => b.dispose());
+        cg.computeVertexNormals();
+        g.add(new THREE.Mesh(cg, cloudMat));
+        if (!lite) { const rim = new THREE.Mesh(cg, cloudInk); rim.scale.setScalar(1.045); rim.position.y = -.05; g.add(rim); }
+        g.scale.setScalar(1.15);
         g.position.set(-90 + i * 30 + rnd() * 12, 26 + rnd() * 14, -80 - rnd() * 40);
         g.userData.speed = .5 + rnd() * .8;
         clouds.push(g);
@@ -666,6 +736,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
 
     // ---------------- THE CARICATURE (landmarks.js) ----------------
     const caric = buildCaricature({ scene, lite, rnd, puffTex, egg: (id, p) => on.egg?.(id, p), addNeon });
+    if (!lite) inkify(belle, caric.inkMat, .045);
     caric.goat.position.set(PL_X + 1.6, -.4, -61.5);
     caric.goat.scale.setScalar(1.3);
     eyes.position.set(PL_X + 1.6, 3.4, -60.8);
@@ -928,6 +999,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         groundMat.color.copy(C.groundD).lerp(C.groundN, N);
         hillMat.color.setHex(0xbfc7ae).lerp(C.groundN, N);
         caric.hillMat.color.setHex(0x9fb98a).lerp(C.groundN, N * .9);
+        caric.hillFarMat.color.setHex(0xb4cba6).lerp(C.groundN, N * .95);
         islandSandMat.color.setHex(0xd8c9a0).lerp(C.groundN, N * .45);
         islandGrassMat.color.setHex(0x6f8f5a).lerp(C.groundN, N * .35);
         islandTreeMat.color.setHex(0x4d6b45).lerp(C.groundN, N * .25);
@@ -944,15 +1016,21 @@ export function createHero({ canvas, container, night = false, neon = false, com
         bMat.emissive.setHex(0xffffff).lerp(col.setHex(0xffc46b), X * .55);
         pinkMat.emissive.copy(bMat.emissive);
         darkMat.emissive.copy(bMat.emissive);
+        towerMat.emissiveIntensity = win; towerMat.emissive.copy(bMat.emissive);
+        blinkMat.opacity = N * (reducedMotion ? .9 : (Math.sin(T * 3.2) > .55 ? 1 : .12));
         sun.material.opacity = 1 - S.night;
         moon.material.opacity = S.night;
         bite.material.opacity = S.night * .98;
         bite.material.color.copy(skyU.uTop.value).lerp(skyU.uHor.value, .35);
         sun.visible = sun.material.opacity > .01;
+        sunRays.visible = sun.visible;
+        sunRays.children.forEach((m, i) => { m.material.opacity = (i ? .55 : .75) * sun.material.opacity; });
+        if (!reducedMotion) sunRays.children[0].rotation.z = T * .05;
         moon.visible = bite.visible = moon.material.opacity > .01;
         stars.material.opacity = N * .95;
+        foamMat.opacity = lerp(.8, .28, N);
         stars.visible = N > .02;
-        cloudMat.opacity = 1 - N;
+        cloudMat.opacity = 1 - N; cloudInk.opacity = .55 * (1 - N);
         clouds.forEach(c => { c.visible = N < .98; });
         edges.material.opacity = X;
         edges.visible = X > .01;

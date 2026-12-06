@@ -1,6 +1,7 @@
 // --- js/three/shapes.js ---
 // Procedural Louisville props: fleur-de-lis, Slugger bat, the Belle, beams, textures.
 import * as THREE from 'three';
+import { toon } from './toon.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 // ---------------------------------------------------------------
@@ -137,7 +138,7 @@ export function mergeBeams(list) {
 export function makeSteamboat({ hull = 0xf4f1ea, trim = 0xd7263d, stack = 0x1a1a1a, wheel = 0xd7263d, scale = 1, name = 'belle' } = {}) {
     const g = new THREE.Group();
     g.name = name;
-    const mat = (c, extra = {}) => new THREE.MeshStandardMaterial({ color: c, flatShading: true, roughness: .75, ...extra });
+    const mat = (c, extra = {}) => toon({ color: c, flatShading: true, roughness: .75, ...extra });
     const white = mat(hull), red = mat(trim), black = mat(stack), wood = mat(0x6b4a2b);
 
     // Hull: side profile extruded across the beam
@@ -237,22 +238,28 @@ export function windowTextures() {
     day.height = night.height = H;
     const d = day.getContext('2d');
     const n = night.getContext('2d');
-    d.fillStyle = '#d8d3c7'; d.fillRect(0, 0, W, H);
+    d.fillStyle = '#ffffff'; d.fillRect(0, 0, W, H);
     n.fillStyle = '#000'; n.fillRect(0, 0, W, H);
     const cw = W / cols, rh = H / rows;
+    const rr = (ctx, x, y, w, h, r) => { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); ctx.fill(); };
     for (let r = 0; r < rows; r++) {
+        // floor band every few storeys
+        if (r % 4 === 0) { d.fillStyle = 'rgba(120,100,90,.16)'; d.fillRect(0, r * rh, W, rh * .1); }
         for (let c = 0; c < cols; c++) {
-            const x = c * cw + cw * .22, y = r * rh + rh * .25, w = cw * .56, h = rh * .5;
-            d.fillStyle = Math.random() < .15 ? '#6f6c66' : '#8f8b83';
-            d.fillRect(x, y, w, h);
+            const x = c * cw + cw * .2, y = r * rh + rh * .22, w = cw * .6, h = rh * .56;
+            d.fillStyle = 'rgba(255,255,255,.9)'; rr(d, x - 2, y - 2, w + 4, h + 5, 4);       // frame
+            d.fillStyle = Math.random() < .18 ? '#4f5f7d' : '#7f95b5';
+            rr(d, x, y, w, h, 3.5);
+            d.fillStyle = 'rgba(255,255,255,.55)'; d.fillRect(x + w * .18, y + h * .15, w * .14, h * .55);   // glint
+            d.fillStyle = 'rgba(70,60,70,.35)'; d.fillRect(x - 2, y + h + 1, w + 4, 2.5);                     // sill
             if (Math.random() < .34) {
                 n.fillStyle = Math.random() < .8 ? '#ffcf6b' : (Math.random() < .5 ? '#9fe8ff' : '#ffffff');
-                n.fillRect(x, y, w, h);
+                rr(n, x, y, w, h, 3.5);
             }
         }
     }
     // keep the top-left texel plain wall so roofs sample a flat color
-    d.fillStyle = '#d8d3c7'; d.fillRect(0, 0, 4, 4);
+    d.fillStyle = '#ffffff'; d.fillRect(0, 0, 4, 4);
     n.fillStyle = '#000'; n.fillRect(0, 0, 4, 4);
     const mk = (cv, srgb) => {
         const t = new THREE.CanvasTexture(cv);
@@ -264,19 +271,34 @@ export function windowTextures() {
     return { day: mk(day, true), night: mk(night, true) };
 }
 
-// Box with UVs scaled to world size, so a tiling facade texture keeps its scale
-export function towerBox(w, h, d, unitW = 8, unitH = 16) {
-    const g = new THREE.BoxGeometry(w, h, d);
-    const uv = g.attributes.uv;
-    // face order: +x, -x, +y, -y, +z, -z (4 verts each)
-    const dims = [[d, h], [d, h], null, null, [w, h], [w, h]];
-    for (let f = 0; f < 6; f++) {
-        for (let v = 0; v < 4; v++) {
-            const i = f * 4 + v;
-            if (!dims[f]) { uv.setXY(i, 0.004, 0.996); continue; }
-            uv.setXY(i, uv.getX(i) * dims[f][0] / unitW + (w * 0.37 % 1), uv.getY(i) * dims[f][1] / unitH);
-        }
+// Box with UVs scaled to world size, so a tiling facade texture keeps its scale.
+// Storybook bend: a gentle lean, a slight waist and a swell near the top, so towers feel hand-drawn.
+export function towerBox(w, h, d, unitW = 8, unitH = 16, { lean = 0, leanZ = 0, taper = 0, tint = null } = {}) {
+    const segs = Math.max(2, Math.round(h / 1.5));
+    const g = new THREE.BoxGeometry(w, h, d, 1, segs, 1).toNonIndexed();
+    const pos = g.attributes.position, nor = g.attributes.normal;
+    const uv = new Float32Array(pos.count * 2);
+    const off = (w * 0.37) % 1;
+    for (let i = 0; i < pos.count; i++) {
+        const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i);
+        const nx = Math.abs(nor.getX(i)), ny = Math.abs(nor.getY(i));
+        if (ny > .5) { uv[i * 2] = .004; uv[i * 2 + 1] = .996; }
+        else if (nx > .5) { uv[i * 2] = (z + d / 2) / unitW + off; uv[i * 2 + 1] = (y + h / 2) / unitH; }
+        else { uv[i * 2] = (x + w / 2) / unitW + off; uv[i * 2 + 1] = (y + h / 2) / unitH; }
+        const t = (y + h / 2) / h;                                  // 0 bottom .. 1 top
+        const sc = 1 - taper * t + Math.sin(t * Math.PI) * taper * .35;
+        const bend = Math.sin(t * Math.PI / 2);
+        pos.setXYZ(i, x * sc + lean * h * bend * bend, y, z * sc + leanZ * h * bend * bend);
     }
-    uv.needsUpdate = true;
+    g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+    g.computeVertexNormals();
+    if (tint) {
+        const c = new THREE.Color(tint), col = new Float32Array(pos.count * 3);
+        for (let i = 0; i < pos.count; i++) {
+            const t = (pos.getY(i) + h / 2) / h, ao = .82 + .18 * Math.min(1, t * 4 + .15);
+            col[i * 3] = c.r * ao; col[i * 3 + 1] = c.g * ao; col[i * 3 + 2] = c.b * ao;
+        }
+        g.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    }
     return g;
 }
