@@ -1,0 +1,10 @@
+{
+  "name": "Jock's Sports Bar & Grill",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Buechel / Hikes Point (3423 Breckenridge Ln). Open until 4 AM every day.",
+  "coords": [38.19973, -85.62387],
+  "coordsSource": "address: 3423 Breckenridge Ln (geocoded from the street address, Dec 2026)"
+}

@@ -8,6 +8,6 @@
   "dishCategory": "Burgers",
   "price": "$$",
   "url": "https://bourbon-burgers.com",
-  "coords": [38.25357, -85.65237],
-  "coordsSource": "addr: 117 St Matthews Ave, Louisville, KY 40207"
+  "coords": [38.26111, -85.65704],
+  "coordsSource": "address: 117 St Matthews Ave (geocoded from the street address, Dec 2026)"
 }

@@ -1,0 +1,10 @@
+{
+  "name": "R Place Pub",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "East End (9603 Whipps Mill Rd). Open until 4 AM every day.",
+  "coords": [38.26775, -85.5789],
+  "coordsSource": "address: 9603 Whipps Mill Rd (geocoded from the street address, Dec 2026)"
+}

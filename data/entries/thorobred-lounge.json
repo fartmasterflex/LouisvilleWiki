@@ -1,0 +1,10 @@
+{
+  "name": "Thorobred Lounge",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "South End (3634 7th Street Rd). Open until 4 AM Monday to Saturday.",
+  "coords": [38.19841, -85.79792],
+  "coordsSource": "address: 3634 7th Street Rd (geocoded from the street address, Dec 2026)"
+}

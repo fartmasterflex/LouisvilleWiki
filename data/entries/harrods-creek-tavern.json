@@ -1,0 +1,10 @@
+{
+  "name": "Harrods Creek Tavern",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "River Road (6313 River Rd). Bar and grill until 2 AM, 3 AM Friday and Saturday.",
+  "coords": [38.32802, -85.63577],
+  "coordsSource": "address: 6313 River Rd, Prospect (geocoded from the street address, Dec 2026)"
+}

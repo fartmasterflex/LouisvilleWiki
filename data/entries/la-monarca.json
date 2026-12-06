@@ -1,0 +1,10 @@
+{
+  "name": "La Monarca Bar & Grill",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Fern Creek (5404 Bardstown Rd). Until 2 AM, 4 AM Friday to Sunday.",
+  "coords": [38.16703, -85.60233],
+  "coordsSource": "address: 5404 Bardstown Rd (geocoded from the street address, Dec 2026)"
+}

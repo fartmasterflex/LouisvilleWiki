@@ -1,0 +1,10 @@
+{
+  "name": "The Hub",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Highlands (1133 Bardstown Rd). Weekend late-night spot, 10 PM to 4 AM Friday and Saturday.",
+  "coords": [38.23775, -85.71966],
+  "coordsSource": "address: 1133 Bardstown Rd (geocoded from the street address, Dec 2026)"
+}

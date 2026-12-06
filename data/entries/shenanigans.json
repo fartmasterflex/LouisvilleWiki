@@ -1,8 +1,9 @@
 {
   "name": "Shenanigans",
-  "tags": ["dining-directory", "bars", "late"],
+  "tags": ["dining-directory", "bars", "late-night-eats", "late"],
   "sections": {
-    "bars": "Bars"
+    "bars": "4 AM Bars (Some or All Nights)",
+    "late-night-eats": "Open Past 1 AM"
   },
   "area": "Highlands",
   "cuisine": "Pub & Bar",
@@ -11,5 +12,9 @@
   "price": "$",
   "url": "",
   "coords": [38.22719, -85.7083],
-  "coordsSource": "OSM: Shenanigans Bar & Grill, 1611, Norris Place, Highlands, Louisville, Kentucky, 40205, United"
+  "coordsSource": "OSM: Shenanigans Bar & Grill, 1611, Norris Place, Highlands, Louisville, Kentucky, 40205, United",
+  "notes": {
+    "late-night-eats": "Highlands (1611 Norris Pl). Irish pub and grill, open until 4 AM Thursday to Saturday, 2 AM most other nights.",
+    "bars": "Highlands (1611 Norris Pl). Irish pub and grill, open until 4 AM Thursday to Saturday, 2 AM most other nights."
+  }
 }

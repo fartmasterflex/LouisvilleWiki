@@ -8,6 +8,6 @@
   "dishCategory": "Middle Eastern & Mediterranean",
   "price": "$",
   "url": "https://aljazzarmeatsandgrill.com",
-  "coords": [38.18839, -85.64],
-  "coordsSource": "addr: 4213 Bardstown Rd, Louisville, KY 40218"
+  "coords": [38.1888, -85.64001],
+  "coordsSource": "address: 4213 Bardstown Rd (geocoded from the street address, Dec 2026)"
 }

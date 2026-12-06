@@ -1,0 +1,10 @@
+{
+  "name": "Shawarma Guys",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Okolona (5401 Indian Oaks Cir). Shawarma until 2 AM every day.",
+  "coords": [38.17085, -85.68765],
+  "coordsSource": "address: 5401 Indian Oaks Cir (geocoded from the street address, Dec 2026)"
+}

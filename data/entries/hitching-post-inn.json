@@ -1,0 +1,10 @@
+{
+  "name": "Hitching Post Inn",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Fern Creek (7314 Fegenbush Ln). Open until 4 AM Monday to Saturday.",
+  "coords": [38.14329, -85.6244],
+  "coordsSource": "address: 7314 Fegenbush Ln (geocoded from the street address, Dec 2026)"
+}

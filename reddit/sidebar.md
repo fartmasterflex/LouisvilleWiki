@@ -2,7 +2,7 @@
 
 **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**
 
-1123 places, events and legends in 26 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
+1169 places, events and legends in 26 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
 
 **The Directory**
 
@@ -17,7 +17,7 @@
 * 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (56)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (46)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (68)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
 * 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
 * 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
@@ -25,7 +25,7 @@
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
 * 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (38)
-* 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (9)
+* 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (33)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (21)
 * 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (10)
 * 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (28)

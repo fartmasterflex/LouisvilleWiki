@@ -5,6 +5,6 @@
     "groceries-and-markets": "Grocers & Specialty Markets"
   },
   "note": "European",
-  "coords": [38.19669, -85.65554],
-  "coordsSource": "addr: 3821 BARDSTOWN RD, LOUISVILLE, KY, 40218"
+  "coords": [38.19609, -85.65391],
+  "coordsSource": "address: 3821 Bardstown Rd (geocoded from the street address, Dec 2026)"
 }

@@ -1,10 +1,10 @@
 {
   "name": "Big Bar",
-  "tags": ["bars", "late"],
+  "tags": ["late", "bars"],
   "sections": {
-    "bars": "4 AM Bars (Some or All Nights)"
+    "bars": "Bars"
   },
-  "note": "Highlands. Tiny, chandeliered gay bar, open until about 3:30 AM.",
+  "note": "Highlands. Tiny, chandeliered gay bar, open until 3:30 AM every night.",
   "coords": [38.23689, -85.71836],
   "coordsSource": "addr: 1202 BARDSTOWN RD, LOUISVILLE, KY, 40204"
 }

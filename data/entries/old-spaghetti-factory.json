@@ -13,8 +13,8 @@
   "aka": {
     "oldest-restaurants": "The Old Spaghetti Factory"
   },
-  "coords": [38.25531, -85.75487],
-  "coordsSource": "OSM: The Old Spaghetti Factory, 235, West Market Street, Louisville",
+  "coords": [38.25498, -85.75404],
+  "coordsSource": "address: 235 West Market Street (geocoded from the street address, Dec 2026)",
   "notes": {
     "dining-directory": ""
   }

@@ -1,0 +1,10 @@
+{
+  "name": "Double Deuce Sports Bar & Grill",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "West End (2529 W Broadway). Until 4 AM Friday and Saturday.",
+  "coords": [38.24946, -85.79368],
+  "coordsSource": "address: 2529 W Broadway (geocoded from the street address, Dec 2026)"
+}

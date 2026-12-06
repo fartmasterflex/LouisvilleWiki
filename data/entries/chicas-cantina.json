@@ -1,0 +1,10 @@
+{
+  "name": "Chica's Cantina",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Butchertown (1015 E Main St). Until 2 AM Friday and Saturday.",
+  "coords": [38.25415, -85.73335],
+  "coordsSource": "address: 1015 E Main St (geocoded from the street address, Dec 2026)"
+}

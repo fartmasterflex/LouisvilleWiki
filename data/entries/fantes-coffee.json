@@ -5,6 +5,6 @@
     "coffee": "Roasters and Cafe"
   },
   "note": "Grinstead Dr, near Irish Hill. A cozy coffeehouse that roasts in house; owner Leo Fante has been in coffee since 1978. Drinks come with a tiny cookie.",
-  "coords": [38.24868, -85.69574],
-  "coordsSource": "addr: 2501 GRINSTEAD DR, LOUISVILLE, KY, 40206"
+  "coords": [38.24444, -85.70407],
+  "coordsSource": "address: 2501 Grinstead Drive (geocoded from the street address, Dec 2026)"
 }

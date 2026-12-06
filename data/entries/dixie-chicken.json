@@ -1,0 +1,10 @@
+{
+  "name": "Dixie Chicken",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Shively (3947 Dixie Hwy). Fried chicken around the clock Wednesday to Saturday.",
+  "coords": [38.19384, -85.80682],
+  "coordsSource": "address: 3947 Dixie Hwy (geocoded from the street address, Dec 2026)"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "The Lyndon Station Bar & Grill",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "East End (813 Lyndon Ln). Bar and grill, 11 AM to 4 AM every day.",
+  "coords": [38.26291, -85.60769],
+  "coordsSource": "address: 813 Lyndon Ln (geocoded from the street address, Dec 2026)"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Atomic",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Highlands (1125 Bardstown Rd). Late-night club, until 3 AM Friday and 4 AM Saturday.",
+  "coords": [38.23794, -85.72],
+  "coordsSource": "address: 1125 Bardstown Rd (geocoded from the street address, Dec 2026)"
+}

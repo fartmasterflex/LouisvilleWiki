@@ -5,6 +5,6 @@
     "groceries-and-markets": "Grocers & Specialty Markets"
   },
   "note": "Middle Eastern grocery with halal meat",
-  "coords": [38.2806, -85.59162],
-  "coordsSource": "addr: 8730 WESTPORT RD, LOUISVILLE, KY, 40242"
+  "coords": [38.28082, -85.58959],
+  "coordsSource": "address: 8730 Westport Rd (geocoded from the street address, Dec 2026)"
 }

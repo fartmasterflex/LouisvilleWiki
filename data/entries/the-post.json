@@ -8,6 +8,6 @@
   "dishCategory": "Pizza",
   "price": "$$",
   "url": "https://thepostlouisville.com",
-  "coords": [38.22768, -85.73539],
-  "coordsSource": "OSM: The Post, 1045, Goss Avenue, Germantown, Louisville"
+  "coords": [38.22767, -85.73602],
+  "coordsSource": "address: 1045 Goss Avenue (geocoded from the street address, Dec 2026)"
 }

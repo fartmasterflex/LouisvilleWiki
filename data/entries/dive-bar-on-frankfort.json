@@ -1,9 +1,10 @@
 {
   "name": "Dive Bar on Frankfort",
-  "tags": ["bars"],
+  "tags": ["bars", "late"],
   "sections": {
-    "bars": "Bars"
+    "bars": "4 AM Bars (Some or All Nights)"
   },
   "coords": [38.25367, -85.70463],
-  "coordsSource": "OSM: dive bar on Frankfort, 2235, Frankfort Avenue, Clifton, Metro Council District 9, Louisville"
+  "coordsSource": "OSM: dive bar on Frankfort, 2235, Frankfort Avenue, Clifton, Metro Council District 9, Louisville",
+  "note": "Clifton (Frankfort Ave). Until 4 AM Friday and Saturday, 2 AM most other nights."
 }

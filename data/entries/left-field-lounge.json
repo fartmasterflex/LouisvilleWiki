@@ -1,9 +1,10 @@
 {
   "name": "Left Field Lounge",
-  "tags": ["bars"],
+  "tags": ["bars", "late"],
   "sections": {
-    "bars": "Bars"
+    "bars": "4 AM Bars (Some or All Nights)"
   },
   "coords": [38.22405, -85.69131],
-  "coordsSource": "addr: 2282 BARDSTOWN RD, LOUISVILLE, KY, 40205"
+  "coordsSource": "addr: 2282 BARDSTOWN RD, LOUISVILLE, KY, 40205",
+  "note": "Highlands (2282 Bardstown Rd). Sports dive, 2 PM to 4 AM every day."
 }

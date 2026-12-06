@@ -1,0 +1,10 @@
+{
+  "name": "Holly's Pour House",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Okolona (907 Ulrich Ave). Until 4 AM on Fridays, 2 AM most other nights.",
+  "coords": [38.15838, -85.70771],
+  "coordsSource": "address: 907 Ulrich Ave (geocoded from the street address, Dec 2026)"
+}

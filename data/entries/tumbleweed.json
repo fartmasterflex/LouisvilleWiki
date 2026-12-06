@@ -8,6 +8,6 @@
   "dishCategory": "Tacos & Mexican",
   "price": "$$",
   "url": "https://tumbleweedrestaurants.com",
-  "coords": [38.11516, -85.86012],
-  "coordsSource": "OSM: Tumbleweed, 9701, Dixie Highway, Johnsontown, Louisville"
+  "coords": [38.11546, -85.86055],
+  "coordsSource": "address: 9701 Dixie Highway (geocoded from the street address, Dec 2026)"
 }

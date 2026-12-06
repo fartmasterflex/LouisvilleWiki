@@ -1,7 +1,9 @@
 {
   "name": "I love Tacos",
-  "tags": ["dining-directory"],
-  "sections": {},
+  "tags": ["dining-directory", "late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
   "area": "Multiple Locations",
   "cuisine": "Mexican Latin & Caribbean",
   "dish": "Birria Tacos",
@@ -9,5 +11,8 @@
   "price": "$",
   "url": "https://ilovetacoslouisville.com",
   "coords": [38.25265, -85.75393],
-  "coordsSource": "addr: 400 S 2nd St, Louisville, KY 40202"
+  "coordsSource": "addr: 400 S 2nd St, Louisville, KY 40202",
+  "notes": {
+    "late-night-eats": "Jeffersontown (9909 Taylorsville Rd). Tacos until 1 AM Friday and Saturday."
+  }
 }

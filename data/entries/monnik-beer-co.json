@@ -4,8 +4,8 @@
   "sections": {
     "breweries-and-distilleries": "Craft Breweries"
   },
-  "coords": [38.22256, -85.73938],
-  "coordsSource": "OSM: Monnik Beer Company, 1036, East Burnett Avenue, Germantown, Louisville",
+  "coords": [38.22325, -85.73998],
+  "coordsSource": "address: 1036 E Burnett Ave (geocoded from the street address, Dec 2026)",
   "area": "Germantown / Schnitzelburg",
   "cuisine": "Pub & Bar",
   "dish": "Craft Beer & Fries",

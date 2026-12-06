@@ -5,6 +5,6 @@
     "groceries-and-markets": "Farmers Markets: Saturday Staples"
   },
   "note": "Factory Lane. Tuesdays and Saturdays, plus a winter Saturday market.",
-  "coords": [38.28782, -85.50867],
-  "coordsSource": "addr: 13060 FACTORY LN, LOUISVILLE, KY, 40245"
+  "coords": [38.28704, -85.50819],
+  "coordsSource": "address: 13060 Factory Ln (geocoded from the street address, Dec 2026)"
 }

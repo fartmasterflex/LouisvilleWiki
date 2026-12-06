@@ -8,7 +8,7 @@
   "dishCategory": "Noodles, Pho & Ramen",
   "price": "$$",
   "url": "",
-  "coords": [38.2287, -85.7078],
-  "coordsSource": "approx: 1700 Bardstown Rd",
+  "coords": [38.23, -85.70371],
+  "coordsSource": "address: 1700 Bardstown Road (geocoded from the street address, Dec 2026)",
   "note": "In the old Wild Ginger space on Bardstown Rd."
 }

@@ -8,6 +8,6 @@
   "dishCategory": "Pasta & Italian",
   "price": "$$",
   "url": "https://martinilouisville.com",
-  "coords": [38.30796, -85.57752],
-  "coordsSource": "OSM: Martini Italian Bistro, 4021, Summit Plaza Drive, Paddock Shops, Louisville"
+  "coords": [38.3086, -85.57835],
+  "coordsSource": "address: 4021 Summit Plaza Drive (geocoded from the street address, Dec 2026)"
 }

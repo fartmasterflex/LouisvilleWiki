@@ -1,0 +1,10 @@
+{
+  "name": "Derby City Pizza Co.",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Shively (5603 Greenwood Rd). Pizza until 1 AM Friday and Saturday.",
+  "coords": [38.14441, -85.85949],
+  "coordsSource": "address: 5603 Greenwood Rd (geocoded from the street address, Dec 2026)"
+}

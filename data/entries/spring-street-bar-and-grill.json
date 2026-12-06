@@ -1,8 +1,9 @@
 {
   "name": "Spring Street Bar and Grill",
-  "tags": ["dining-directory", "bars", "late"],
+  "tags": ["dining-directory", "late", "bars", "late-night-eats"],
   "sections": {
-    "bars": "4 AM Bars (Some or All Nights)"
+    "bars": "4 AM Bars (Some or All Nights)",
+    "late-night-eats": "Open Past 1 AM"
   },
   "area": "Irish Hill",
   "cuisine": "Pub & Bar",
@@ -10,12 +11,12 @@
   "dishCategory": "Wings",
   "price": "$$",
   "url": "",
-  "note": "Irish Hill. Wings and chili cheese fries until 2 AM; the bar runs to 4.",
+  "note": "Irish Hill. Bar and grill, 11 AM to 4 AM every day.",
   "aka": {
     "bars": "Spring Street Bar"
   },
-  "coords": [38.25614, -85.72316],
-  "coordsSource": "addr: 300 N Spring St, Louisville, KY 40206",
+  "coords": [38.25149, -85.71888],
+  "coordsSource": "address: 300 South Spring Street (geocoded from the street address, Dec 2026)",
   "notes": {
     "dining-directory": ""
   }

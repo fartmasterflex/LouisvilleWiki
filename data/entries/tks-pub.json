@@ -1,0 +1,10 @@
+{
+  "name": "TK's Pub",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Fern Creek (5442 Delmaria Way). Open until 4 AM every day.",
+  "coords": [38.16927, -85.6077],
+  "coordsSource": "address: 5442 Delmaria Way (geocoded from the street address, Dec 2026)"
+}

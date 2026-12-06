@@ -1,8 +1,9 @@
 {
   "name": "Recbar",
-  "tags": ["dining-directory", "attractions-and-outings"],
+  "tags": ["dining-directory", "attractions-and-outings", "late-night-eats", "late"],
   "sections": {
-    "attractions-and-outings": "Entertainment & Oddities"
+    "attractions-and-outings": "Entertainment & Oddities",
+    "late-night-eats": "Open Past 1 AM"
   },
   "area": "Jeffersontown",
   "cuisine": "Pub & Bar",
@@ -11,8 +12,8 @@
   "price": "$$",
   "url": "https://recbarlouisville.com",
   "note": "Jeffersontown. Massive arcade bar with 130+ vintage cabinets and pinball machines.",
-  "coords": [38.19584, -85.56605],
-  "coordsSource": "OSM: RecBar, Jefferson Street, Jeffersontown, Kentucky, 40299",
+  "coords": [38.19551, -85.56665],
+  "coordsSource": "address: 10301 Taylorsville Road, Jeffersontown (geocoded from the street address, Dec 2026)",
   "notes": {
     "dining-directory": ""
   }

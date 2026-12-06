@@ -5,6 +5,6 @@
     "coffee": "Cafe"
   },
   "note": "Downtown (718 W Main, Museum Row). Started in a converted bread truck in 2014 and has roasted on Main St since 2018.",
-  "coords": [38.25714, -85.76185],
-  "coordsSource": "addr: 718 W MAIN ST, LOUISVILLE, KY, 40202"
+  "coords": [38.25689, -85.76246],
+  "coordsSource": "address: 718 West Main Street (geocoded from the street address, Dec 2026)"
 }

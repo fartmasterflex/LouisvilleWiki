@@ -9,6 +9,6 @@
   "dishCategory": "Sweets, Bakeries & Bagels",
   "price": "$",
   "url": "",
-  "coords": [38.1795, -85.78375],
-  "coordsSource": "addr: 1314 Bluegrass Ave, Louisville, KY 40215"
+  "coords": [38.17921, -85.78455],
+  "coordsSource": "address: 1314 Bluegrass Ave (geocoded from the street address, Dec 2026)"
 }

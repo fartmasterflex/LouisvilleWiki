@@ -1,6 +1,6 @@
 {
   "name": "Pizza Donisi",
-  "tags": ["dining-directory", "late-night-eats", "late"],
+  "tags": ["dining-directory", "late", "late-night-eats"],
   "sections": {
     "late-night-eats": "Open Past 1 AM"
   },
@@ -10,7 +10,7 @@
   "dishCategory": "Pizza",
   "price": "$",
   "url": "https://pizzadonisi.com",
-  "note": "Old Louisville. Slices until 2 AM (1 AM Wed & Thu), right next to Mag Bar.",
+  "note": "Old Louisville (1396 S 2nd St). Slices until 2 AM (1 AM Thursdays), right next to Mag Bar.",
   "coords": [38.22896, -85.75817],
   "coordsSource": "OSM: Pizza Donisi, South 2nd Street, Louisville, Kentucky, 40208",
   "notes": {

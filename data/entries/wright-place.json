@@ -1,0 +1,10 @@
+{
+  "name": "The Wright Place",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "West End (501 N 33rd St). Until 4 AM Friday and Saturday.",
+  "coords": [38.27271, -85.80061],
+  "coordsSource": "address: 501 N 33rd St (geocoded from the street address, Dec 2026)"
+}

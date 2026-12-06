@@ -10,8 +10,8 @@
   "dishCategory": "Steaks & Chops",
   "price": "$",
   "url": "https://www.franksmeatandproduce.com/deli-menu",
-  "coords": [38.19878, -85.73241],
-  "coordsSource": "addr: 3342 PRESTON HWY, LOUISVILLE, KY, 40213",
+  "coords": [38.19839, -85.73238],
+  "coordsSource": "address: 3342 Preston Hwy (geocoded from the street address, Dec 2026)",
   "year": "1979",
   "aka": {
     "oldest-restaurants": "Frank's Meat and Produce"

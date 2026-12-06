@@ -8,6 +8,6 @@
   "dishCategory": "Sweets, Bakeries & Bagels",
   "price": "$",
   "url": "https://paynestreetbakehouse.com",
-  "coords": [38.25185, -85.71877],
-  "coordsSource": "OSM: Payne Street Bakehouse, 225, South Spring Street, Clifton"
+  "coords": [38.25228, -85.71938],
+  "coordsSource": "address: 225 South Spring Street (geocoded from the street address, Dec 2026)"
 }

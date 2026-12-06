@@ -1,0 +1,10 @@
+{
+  "name": "The Fox Den",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "St. Matthews (3814 Frankfort Ave). Billiards, bites and brews; until 4 AM Thursday to Sunday.",
+  "coords": [38.25295, -85.65694],
+  "coordsSource": "address: 3814 Frankfort Ave (geocoded from the street address, Dec 2026)"
+}

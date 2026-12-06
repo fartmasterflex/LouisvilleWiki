@@ -1,6 +1,6 @@
 # ⚜ The Louisville Wiki: the short version
 
-**1,100+ Louisville spots, legends and dates, boiled down to one page.** The full site (search, maps, filters, a been-there tracker, generators and plenty of easter eggs) is at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**. Every heading below links to its full list.
+**1,150+ Louisville spots, legends and dates, boiled down to one page.** The full site (search, maps, filters, a been-there tracker, generators and plenty of easter eggs) is at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**. Every heading below links to its full list.
 
 🆓 = free · $ to $$$$ = price · lists last updated Dec 6, 2026
 
@@ -370,20 +370,20 @@
 
 ## 🍺 Bars
 
-*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* **[Full list (46) →](https://fartmasterflex.github.io/LouisvilleWiki/list/bars/)**
+*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* **[Full list (68) →](https://fartmasterflex.github.io/LouisvilleWiki/list/bars/)**
 
 **Bars**
 
 * **21st in Germantown**
-* **Air Devils Inn** – Roadhouse by Bowman Field
 * **Bambi Bar**
 * **Bar Vetti**
 * **Barret Bar**
+* **Big Bar** – Highlands.
 * **Big Rock Bar & Brew**
 * **Bud's Tavern**
 * **Canary Club**
+* **Chill Bar Highlands** – Highlands (Bardstown Rd).
 * **Clifton Tavern**
-* **Dive Bar on Frankfort**
 * **Flanagan's Ale House**
 * **Four Pegs**
 * **Frankfort Ave Beer Depot** – Beer store and bar in one: a long cooler wall and taps to try before you buy.
@@ -394,15 +394,12 @@
 * **Holy Grale**
 * **Irish Rover**
 * **Jimmy Can't Dance**
-* **Kaiju**
 * **Kern's Korner** – 1978
-* **Left Field Lounge**
 * **Mellwood Tavern** – Claims to be the longest continually running tavern in town
 * **Merle's Whiskey Kitchen**
 * **The Merryweather**
 * **Molly Malone's**
 * **O'Shea's Irish Pub**
-* **Shenanigans**
 * **Sidebar at Whiskey Row**
 * **Stooges**
 * **Voilà** – Downtown (425 W Chestnut).
@@ -410,18 +407,43 @@
 
 **4 AM Bars (Some or All Nights)**
 
-* **Big Bar** – Highlands.
-* **Chill Bar Highlands** – Bardstown Rd.
+* **29th Street Bar** – West End (2829 W Market St).
+* **Air Devils Inn** – Roadhouse by Bowman Field (Taylorsville Rd).
+* **Atomic** – Highlands (1125 Bardstown Rd).
+* **Corner Tavern** – South End (5207 Mount Washington Rd).
 * **The Deuce** – Preston Hwy.
-* **Hideaway Saloon** – Highlands.
+* **Dive Bar on Frankfort** – Clifton (Frankfort Ave).
+* **Double Deuce Sports Bar & Grill** – West End (2529 W Broadway).
+* **The Fox Den** – St.
+* **The Grüv Sports Bar & Lounge** – Downtown (434 W Market St).
+* **Habana Blues** – Preston Hwy (6112).
+* **Hideaway Saloon** – Highlands (1607 Bardstown Rd).
+* **Highlands Tap Room** – Highlands (1058 Bardstown Rd).
+* **Hitching Post Inn** – Fern Creek (7314 Fegenbush Ln).
+* **Holly's Pour House** – Okolona (907 Ulrich Ave).
+* **The House Lounge & Grill** – Old Louisville (1148 Garvin Pl).
+* **The Hub** – Highlands (1133 Bardstown Rd).
+* **Jock's Sports Bar & Grill** – Buechel / Hikes Point (3423 Breckenridge Ln).
 * **Joe's Older Than Dirt** – Lyndon.
+* **Kaiju** – Germantown (1004 E Oak St).
+* **Left Field Lounge** – Highlands (2282 Bardstown Rd).
+* **The Lyndon Station Bar & Grill** – East End (813 Lyndon Ln).
 * **Mag Bar** – Old Louisville.
+* **Maple Inn** – Jeffersontown (9416 Taylorsville Rd).
+* **MG's Prime Time** – South End (7017 Global Dr).
 * **Nachbar** – Germantown.
+* **New View Bar & Grill** – Okolona (7601 Outer Loop).
 * **The Outlook Inn** – Highlands.
 * **The Pearl** – Germantown.
+* **R Place Pub** – East End (9603 Whipps Mill Rd).
 * **Seidenfaden's** – Germantown.
+* **Shenanigans** – Highlands (1611 Norris Pl).
 * **Spring Street Bar** – Irish Hill.
-* **Third Street Dive** – Downtown.
+* **Taj** – NuLu (811 E Market St).
+* **Third Street Dive** – Downtown (442 S 3rd St).
+* **Thorobred Lounge** – South End (3634 7th Street Rd).
+* **TK's Pub** – Fern Creek (5442 Delmaria Way).
+* **The Wright Place** – West End (501 N 33rd St).
 * **Zanzabar** – Schnitzelburg.
 
 ---
@@ -748,22 +770,46 @@
 
 ## 🌙 Late Night Eats
 
-*Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours change, so check before you drive.* **[Full list (9) →](https://fartmasterflex.github.io/LouisvilleWiki/list/late-night-eats/)**
+*Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours change, so check before you drive.* **[Full list (33) →](https://fartmasterflex.github.io/LouisvilleWiki/list/late-night-eats/)**
 
 **Open 24/7**
 
 * **Burger Boy Diner** – Old Louisville.
-* **Burger Girl Diner** – Frankfort Ave.
-* **High Foods** – Fegenbush Ln.
+* **Burger Girl Diner** – Frankfort Ave (3334).
+* **Jeff's Donuts** – Five shops (New Dutchmans Pkwy, Hurstbourne Pkwy, Springhurst, Fern Creek and Jeffersonville), all…
 * **Waffle House** – Bardstown Rd & Crittenden Drive are late-night cultural experiences.
 
 **Open Past 1 AM**
 
-* **Highlands Tap Room** – Bardstown Rd.
-* **Pizza Donisi** – Old Louisville.
-* **The Service Station** – Old Louisville (E Burnett).
-* **Spinelli's Pizzeria** – Baxter Ave & S 4th St.
-* **Wavy Kitchen** – S 3rd St by UofL.
+* **Addis Abeba** – Buechel / Hikes Point (4750 Bardstown Rd).
+* **Beargrass Creek Tavern** – Clifton (1715 Mellwood Ave).
+* **Chica's Cantina** – Butchertown (1015 E Main St).
+* **Derby City Pizza Co.** – Shively (5603 Greenwood Rd).
+* **Dixie Chicken** – Shively (3947 Dixie Hwy).
+* **El Sazón Oaxaqueño** – Buechel / Hikes Point (4527 Bardstown Rd).
+* **Emilio's Taqueria** – South End (9218 Blue Lick Rd).
+* **Goodfellas Pizzeria** – Highlands (642 Baxter Ave).
+* **Harrods Creek Tavern** – River Road (6313 River Rd).
+* **Hauck's Corner** – Germantown (1000 Goss Ave).
+* **Highlands Tap Room** – Highlands (1058 Bardstown Rd).
+* **I love Tacos** – Jeffersontown (9909 Taylorsville Rd).
+* **La Casa Mexicana** – Preston Hwy (5211).
+* **La Monarca Bar & Grill** – Fern Creek (5404 Bardstown Rd).
+* **Lorenzo's Corner Pizza & Pub** – East End (4111 Murphy Ln).
+* **Mercurio's Music & Restobar** – Buechel / Hikes Point (2931 Richland Ave).
+* **MG's Prime Time** – South End (7017 Global Dr).
+* **MoonDog** – Butchertown (1019 E Main St).
+* **Pizza Donisi** – Old Louisville (1396 S 2nd St).
+* **Pizza Jones** – St.
+* **Recbar** – Jeffersontown.
+* **Rubbies** – South End (6905 Southside Dr).
+* **Saints Pizza Pub & SkyBar** – St.
+* **Shawarma Guys** – Okolona (5401 Indian Oaks Cir).
+* **Shenanigans** – Highlands (1611 Norris Pl).
+* **Spinelli's Pizzeria** – Baxter Ave and downtown (574 S 4th St).
+* **Spring Street Bar and Grill** – Irish Hill.
+* **Taco Flash** – Jeffersonville, IN (2402 Allison Ln).
+* **Tacos El Chavo** – Okolona (7800 Preston Hwy).
 
 ---
 
@@ -877,7 +923,7 @@
 * **Camp Spaceman**
 * **Headliners**
 * **Iroquois Amphitheater** – Outdoor concerts in a hollow of Iroquois Park.
-* **Kaiju**
+* **Kaiju** – Germantown (1004 E Oak St).
 * **KFC Yum! Center**
 * **Louisville Palace Theatre**
 * **Mag Bar** – Old Louisville.
@@ -886,7 +932,7 @@
 * **Portal**
 * **Stevie Ray's Blues Bar**
 * **Surface Noise** – Intimate experimental shows at the record shop
-* **Third Street Dive** – Downtown.
+* **Third Street Dive** – Downtown (442 S 3rd St).
 * **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
 * **Zanzabar** – Schnitzelburg.
 
@@ -1168,7 +1214,7 @@
 
 ## 📍 Everything in one neighborhood
 
-[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (58) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (29) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (24) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (22) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (21) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (20) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (18) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (17) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (15) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (10) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (9) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (8) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8)
+[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (64) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (30) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (25) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (25) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (24) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (21) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (19) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (19) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (19) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (12) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (10) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (9) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8) · [Okolona](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-okolona/) (8) · [Jeffersontown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-jeffersontown/) (8) · [Fern Creek](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-fern-creek/) (8)
 
 ## 🎲 On the site, not on this page
 

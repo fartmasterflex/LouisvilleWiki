@@ -1,0 +1,10 @@
+{
+  "name": "The House Lounge & Grill",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Old Louisville (1148 Garvin Pl). Until 4 AM Friday and Saturday, 2 AM most other nights.",
+  "coords": [38.23571, -85.76196],
+  "coordsSource": "address: 1148 Garvin Pl (geocoded from the street address, Dec 2026)"
+}

@@ -8,6 +8,6 @@
   "dishCategory": "Sweets, Bakeries & Bagels",
   "price": "$",
   "url": "https://born2bagel.com",
-  "coords": [38.24168, -85.54618],
-  "coordsSource": "addr: 231 Blankenbaker Pkwy, Louisville, KY 40243"
+  "coords": [38.24353, -85.54702],
+  "coordsSource": "address: 231 Blankenbaker Pkwy (geocoded from the street address, Dec 2026)"
 }

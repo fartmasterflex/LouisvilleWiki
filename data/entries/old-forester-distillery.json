@@ -5,6 +5,6 @@
     "breweries-and-distilleries": "Distilleries: The Big Houses"
   },
   "note": "Whiskey Row. America's first bottled bourbon (1870). Beautiful multi-floor tour experience.",
-  "coords": [38.25658, -85.75245],
-  "coordsSource": "OSM: Old Forester Distillery, 119, West Main Street, Louisville, Kentucky, 40202"
+  "coords": [38.25617, -85.75194],
+  "coordsSource": "address: 119 West Main Street (geocoded from the street address, Dec 2026)"
 }

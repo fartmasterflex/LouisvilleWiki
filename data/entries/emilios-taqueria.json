@@ -1,0 +1,10 @@
+{
+  "name": "Emilio's Taqueria",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "South End (9218 Blue Lick Rd). Until 3 AM Thursday to Sunday.",
+  "coords": [38.11603, -85.68957],
+  "coordsSource": "address: 9218 Blue Lick Rd (geocoded from the street address, Dec 2026)"
+}

@@ -8,6 +8,6 @@
   "dishCategory": "Hot Chicken & Fried Chicken",
   "price": "$$",
   "url": "https://royalshotchicken.com",
-  "coords": [38.25293, -85.73862],
-  "coordsSource": "OSM: Royals Hot Chicken, 736, East Market Street, Louisville"
+  "coords": [38.25326, -85.73929],
+  "coordsSource": "address: 736 East Market Street (geocoded from the street address, Dec 2026)"
 }

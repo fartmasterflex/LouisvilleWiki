@@ -1,6 +1,6 @@
 # ⚜ The Louisville Wiki
 
-**1123 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1169 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
 🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 111 entries ). Linked names go to the place's own site.
 
@@ -16,7 +16,7 @@
 * 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (56)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (46)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (68)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
 * 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
 * 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
@@ -24,7 +24,7 @@
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
 * 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (38)
-* 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (9)
+* 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (33)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (21)
 * 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (10)
 * 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (28)
@@ -392,7 +392,7 @@
 2. **1923** – **English Grill at the Brown Hotel**
 3. **1925** – **[Mike Linnig's](https://mikelinnigsrestaurant.com)**
 4. **1933** – **[Jack Fry's](https://jackfrys.com)** – Jack Fry closed it in 1972; revived under his name in 1987
-5. **1937** – **Joe's Older Than Dirt** – Lyndon roadhouse; closed in 2015, back with its original owner since
+5. **1937** – **Joe's Older Than Dirt** – Lyndon (8131 New La Grange Rd). Since 1937, open 11 AM to 4 AM every day.
 6. **1939** – **[Granville Pub](https://www.facebook.com/GranvillePub)**
 7. **1944** – **[Check's Cafe](https://www.checkscafe.com)** – Schnitzelburg corner institution
 8. **1947** – **[Dizzy Whizz](https://dizzywhizz.com)**
@@ -426,7 +426,7 @@
 * 1921 – **Muth's Candies** – Home of the Modjeska; still family-run
 * 1921 – **Seidenfaden's** – Germantown corner bar
 * 1922 – **[Plehn's Bakery](https://plehns.com)**
-* 1934 – **Air Devils Inn** – Roadhouse by Bowman Field
+* 1934 – **Air Devils Inn** – Roadhouse by Bowman Field (Taylorsville Rd). Open until 4 AM Wednesday to Saturday, midnight other nights.
 * 1974 – **The Outlook Inn** – Highlands dive
 
 ---
@@ -776,20 +776,20 @@
 
 ## 🍺 Bars
 
-*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 46 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
+*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 68 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
 
 ### Bars
 
 * **21st in Germantown**
-* **Air Devils Inn** – 1934 – Roadhouse by Bowman Field
 * **[Bambi Bar](https://www.facebook.com/TheBambiBar)** – *Highlands*
 * **[Bar Vetti](https://barvetti.com)** – *NuLu*
 * **[Barret Bar](https://www.facebook.com/barretbar/)** – *Highlands*
+* **Big Bar** – Highlands. Tiny, chandeliered gay bar, open until 3:30 AM every night.
 * **Big Rock Bar & Brew**
 * **Bud's Tavern** – *Jeffersontown*
 * **Canary Club**
+* **Chill Bar Highlands** – Highlands (Bardstown Rd). Open until 2 AM, 2:30 on Friday and Saturday.
 * **Clifton Tavern** – *Clifton*
-* **Dive Bar on Frankfort**
 * **[Flanagan's Ale House](https://flanagansalehouse.com)** – *Highlands*
 * **[Four Pegs](https://fourpegs.com)** – *Germantown / Schnitzelburg*
 * **Frankfort Ave Beer Depot** – *Crescent Hill* – Beer store and bar in one: a long cooler wall and taps to try before you buy.
@@ -800,15 +800,12 @@
 * **Holy Grale** – *Highlands*
 * **[Irish Rover](https://www.theirishroverky.com)** – *Clifton*
 * **Jimmy Can't Dance**
-* **Kaiju**
 * **[Kern's Korner](https://www.facebook.com/Kernskorner)** – *Highlands* – 1978
-* **Left Field Lounge**
 * **[Mellwood Tavern](https://themellwoodtavern.com)** – *Clifton* – 1885 – Claims to be the longest continually running tavern in town
 * **[Merle's Whiskey Kitchen](https://merleswhiskeykitchen.com)** – *Downtown*
 * **The Merryweather**
 * **Molly Malone's** – *Highlands*
 * **[O'Shea's Irish Pub](https://osheaslouisville.com)** – *Highlands*
-* **Shenanigans** – *Highlands*
 * **Sidebar at Whiskey Row** – *Downtown*
 * **Stooges**
 * **Voilà** – Downtown (425 W Chestnut). A cocktail bar that opened in October 2026; the espresso martini is on draft.
@@ -816,18 +813,43 @@
 
 ### 4 AM Bars (Some or All Nights)
 
-* **Big Bar** – Highlands. Tiny, chandeliered gay bar, open until about 3:30 AM.
-* **Chill Bar Highlands** – Bardstown Rd. Big patio, open until about 3:30 AM.
+* **29th Street Bar** – West End (2829 W Market St). Until 3 AM Friday and Saturday and 4 AM on Sunday nights.
+* **Air Devils Inn** – 1934 – Roadhouse by Bowman Field (Taylorsville Rd). Open until 4 AM Wednesday to Saturday, midnight other nights.
+* **Atomic** – Highlands (1125 Bardstown Rd). Late-night club, until 3 AM Friday and 4 AM Saturday.
+* **Corner Tavern** – South End (5207 Mount Washington Rd). Neighborhood tavern, open until 4 AM every day.
 * **The Deuce** – Preston Hwy. No-frills dive, open until 4 AM Tue to Sat.
-* **Hideaway Saloon** – Highlands. Video games, cheap drinks, upstairs view.
+* **Dive Bar on Frankfort** – Clifton (Frankfort Ave). Until 4 AM Friday and Saturday, 2 AM most other nights.
+* **Double Deuce Sports Bar & Grill** – West End (2529 W Broadway). Until 4 AM Friday and Saturday.
+* **The Fox Den** – St. Matthews (3814 Frankfort Ave). Billiards, bites and brews; until 4 AM Thursday to Sunday.
+* **The Grüv Sports Bar & Lounge** – Downtown (434 W Market St). Until 4 AM Thursday to Saturday.
+* **Habana Blues** – Preston Hwy (6112). Latin nightclub, Saturdays 10 PM to 4 AM.
+* **Hideaway Saloon** – Highlands (1607 Bardstown Rd). Video games, cheap drinks, upstairs view. 7 PM to 4 AM every night.
+* **Highlands Tap Room** – Highlands (1058 Bardstown Rd). Bar and grill, 11 AM to 4 AM every day.
+* **Hitching Post Inn** – Fern Creek (7314 Fegenbush Ln). Open until 4 AM Monday to Saturday.
+* **Holly's Pour House** – Okolona (907 Ulrich Ave). Until 4 AM on Fridays, 2 AM most other nights.
+* **The House Lounge & Grill** – Old Louisville (1148 Garvin Pl). Until 4 AM Friday and Saturday, 2 AM most other nights.
+* **The Hub** – Highlands (1133 Bardstown Rd). Weekend late-night spot, 10 PM to 4 AM Friday and Saturday.
+* **Jock's Sports Bar & Grill** – Buechel / Hikes Point (3423 Breckenridge Ln). Open until 4 AM every day.
 * **Joe's Older Than Dirt** – 1937 – Lyndon. Since 1937, open until 4 AM every day; kitchen until midnight.
+* **Kaiju** – Germantown (1004 E Oak St). Bar and venue, 4 PM to 4 AM every day.
+* **Left Field Lounge** – Highlands (2282 Bardstown Rd). Sports dive, 2 PM to 4 AM every day.
+* **The Lyndon Station Bar & Grill** – East End (813 Lyndon Ln). Bar and grill, 11 AM to 4 AM every day.
 * **Mag Bar** – Old Louisville. Cheap beer, punk rock, malört, and a 4 AM last call every night.
+* **Maple Inn** – Jeffersontown (9416 Taylorsville Rd). Open until 4 AM every day.
+* **MG's Prime Time** – South End (7017 Global Dr). Bar, grill and event center; until 2 AM, 4 AM Thursday to Saturday.
 * **Nachbar** – Germantown. Dark, friendly, great jukebox. 3 PM to 4 AM daily.
+* **New View Bar & Grill** – Okolona (7601 Outer Loop). Open until 4 AM every day.
 * **The Outlook Inn** – 1974 – Highlands. A classic, gritty stop. 4 AM on Fri & Sat, 2 AM other nights.
 * **The Pearl** – Germantown. Drink wheel, jukebox, weekend DJs. 4 PM to 4 AM daily.
+* **R Place Pub** – East End (9603 Whipps Mill Rd). Open until 4 AM every day.
 * **Seidenfaden's** – 1921 – Germantown. Classic neighborhood dive. 4 AM on Fri & Sat.
-* **Spring Street Bar** – *Irish Hill* – Irish Hill. Wings and chili cheese fries until 2 AM; the bar runs to 4.
-* **Third Street Dive** – Downtown. Punk-rock dive with shows most nights.
+* **Shenanigans** – *Highlands* – Highlands (1611 Norris Pl). Irish pub and grill, open until 4 AM Thursday to Saturday, 2 AM most other nights.
+* **Spring Street Bar** – *Irish Hill* – Irish Hill. Bar and grill, 11 AM to 4 AM every day.
+* **Taj** – NuLu (811 E Market St). Open until 4 AM every day.
+* **Third Street Dive** – Downtown (442 S 3rd St). Punk-rock dive with shows most nights, open until 4 AM Wednesday to Saturday.
+* **Thorobred Lounge** – South End (3634 7th Street Rd). Open until 4 AM Monday to Saturday.
+* **TK's Pub** – Fern Creek (5442 Delmaria Way). Open until 4 AM every day.
+* **The Wright Place** – West End (501 N 33rd St). Until 4 AM Friday and Saturday.
 * **Zanzabar** – Schnitzelburg. Pinball and live music until 4 AM Fri & Sat, 2 AM other nights.
 
 ---
@@ -1154,22 +1176,46 @@
 
 ## 🌙 Late Night Eats
 
-*Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours change, so check before you drive.* · 9 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats)
+*Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours change, so check before you drive.* · 33 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats)
 
 ### Open 24/7
 
 * **[Burger Boy Diner](https://burgerboydiner.com)** – *Old Louisville* – 1980 – Old Louisville. The undisputed king of 24/7 diner food.
-* **[Burger Girl Diner](https://burgergirl.com)** – *St. Matthews* – Frankfort Ave. The sister diner to Burger Boy, also open around the clock.
-* **High Foods** – Fegenbush Ln. Smash burgers, wings and breakfast, 24 hours a day.
+* **[Burger Girl Diner](https://burgergirl.com)** – *St. Matthews* – Frankfort Ave (3334). The sister diner to Burger Boy, open around the clock.
+* **Jeff's Donuts** – Five shops (New Dutchmans Pkwy, Hurstbourne Pkwy, Springhurst, Fern Creek and Jeffersonville), all open 24 hours.
 * **Waffle House** – Bardstown Rd & Crittenden Drive are late-night cultural experiences.
 
 ### Open Past 1 AM
 
-* **Highlands Tap Room** – Bardstown Rd. Bar grill serving 11 AM to 4 AM, every day.
-* **[Pizza Donisi](https://pizzadonisi.com)** – *Old Louisville* – Old Louisville. Slices until 2 AM (1 AM Wed & Thu), right next to Mag Bar.
-* **The Service Station** – Old Louisville (E Burnett). Southern comfort food in an old gas station, until 4 AM Fri & Sat.
-* **Spinelli's Pizzeria** – *Multiple Locations* – Baxter Ave & S 4th St. NY-style slices until about 5 AM; St. Matthews keeps shorter hours.
-* **Wavy Kitchen** – S 3rd St by UofL. Open until 2:30 AM most nights.
+* **Addis Abeba** – Buechel / Hikes Point (4750 Bardstown Rd). Ethiopian bar and restaurant, until 2 AM and 4 AM Friday and Saturday. Closed Tuesdays.
+* **Beargrass Creek Tavern** – Clifton (1715 Mellwood Ave). Pub food until 1 AM Thursday and 1:30 Friday and Saturday.
+* **Chica's Cantina** – Butchertown (1015 E Main St). Until 2 AM Friday and Saturday.
+* **Derby City Pizza Co.** – Shively (5603 Greenwood Rd). Pizza until 1 AM Friday and Saturday.
+* **Dixie Chicken** – Shively (3947 Dixie Hwy). Fried chicken around the clock Wednesday to Saturday.
+* **El Sazón Oaxaqueño** – Buechel / Hikes Point (4527 Bardstown Rd). Oaxacan food, 3 PM to 1 AM every day.
+* **Emilio's Taqueria** – South End (9218 Blue Lick Rd). Until 3 AM Thursday to Sunday.
+* **Goodfellas Pizzeria** – Highlands (642 Baxter Ave). Slices until 2 AM Friday and Saturday, midnight other nights.
+* **Harrods Creek Tavern** – River Road (6313 River Rd). Bar and grill until 2 AM, 3 AM Friday and Saturday.
+* **[Hauck's Corner](https://hauckscorner.com)** – *Germantown / Schnitzelburg* – Germantown (1000 Goss Ave). Smashburgers at the bar until 2 AM every day.
+* **Highlands Tap Room** – Highlands (1058 Bardstown Rd). Bar and grill, 11 AM to 4 AM every day.
+* **[I love Tacos](https://ilovetacoslouisville.com)** – *Multiple Locations* – Jeffersontown (9909 Taylorsville Rd). Tacos until 1 AM Friday and Saturday.
+* **La Casa Mexicana** – Preston Hwy (5211). Mexican kitchen open until 4 AM Wednesday to Sunday.
+* **La Monarca Bar & Grill** – Fern Creek (5404 Bardstown Rd). Until 2 AM, 4 AM Friday to Sunday.
+* **Lorenzo's Corner Pizza & Pub** – East End (4111 Murphy Ln). Pizza and a bar, 11 AM to 4 AM every day.
+* **Mercurio's Music & Restobar** – Buechel / Hikes Point (2931 Richland Ave). Until 2 AM Friday and Saturday.
+* **MG's Prime Time** – South End (7017 Global Dr). Bar, grill and event center; until 2 AM, 4 AM Thursday to Saturday.
+* **MoonDog** – Butchertown (1019 E Main St). Dinner runs until 1 AM Monday to Saturday.
+* **[Pizza Donisi](https://pizzadonisi.com)** – *Old Louisville* – Old Louisville (1396 S 2nd St). Slices until 2 AM (1 AM Thursdays), right next to Mag Bar.
+* **Pizza Jones** – St. Matthews (126 Breckenridge Ln). Pizza until 2 AM Friday and Saturday.
+* **[Recbar](https://recbarlouisville.com)** – *Jeffersontown* – Jeffersontown. Massive arcade bar with 130+ vintage cabinets and pinball machines.
+* **Rubbies** – *South End* – South End (6905 Southside Dr). Wings and BBQ until 1 AM Friday and Saturday.
+* **Saints Pizza Pub & SkyBar** – St. Matthews (131 Breckenridge Ln). Pizza until 2 AM Friday and Saturday.
+* **Shawarma Guys** – Okolona (5401 Indian Oaks Cir). Shawarma until 2 AM every day.
+* **Shenanigans** – *Highlands* – Highlands (1611 Norris Pl). Irish pub and grill, open until 4 AM Thursday to Saturday, 2 AM most other nights.
+* **Spinelli's Pizzeria** – *Multiple Locations* – Baxter Ave and downtown (574 S 4th St). NY-style slices, 11 AM to 5 AM every day.
+* **Spring Street Bar and Grill** – *Irish Hill* – Irish Hill. Bar and grill, 11 AM to 4 AM every day.
+* **Taco Flash** – Jeffersonville, IN (2402 Allison Ln). Until 2 AM Thursday and Friday.
+* **Tacos El Chavo** – Okolona (7800 Preston Hwy). Tacos until 2 AM Friday and 3 AM Saturday.
 
 ---
 
@@ -1283,7 +1329,7 @@
 * **Camp Spaceman**
 * **Headliners**
 * **Iroquois Amphitheater** – Outdoor concerts in a hollow of Iroquois Park.
-* **Kaiju**
+* **Kaiju** – Germantown (1004 E Oak St). Bar and venue, 4 PM to 4 AM every day.
 * **KFC Yum! Center**
 * **Louisville Palace Theatre**
 * **Mag Bar** – Old Louisville. A small punk and garage room with shows and DJ nights most weeks.
@@ -1292,7 +1338,7 @@
 * **Portal**
 * **Stevie Ray's Blues Bar**
 * **Surface Noise** – Intimate experimental shows at the record shop
-* **Third Street Dive** – Downtown. Punk-rock dive with shows most nights.
+* **Third Street Dive** – Downtown (442 S 3rd St). Punk-rock dive with shows most nights, open until 4 AM Wednesday to Saturday.
 * **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
 * **Zanzabar** – Schnitzelburg. Pinball and live music until 4 AM Fri & Sat, 2 AM other nights.
 

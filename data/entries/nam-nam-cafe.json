@@ -8,6 +8,6 @@
   "dishCategory": "Noodles, Pho & Ramen",
   "price": "$$",
   "url": "https://namnamcafe.com",
-  "coords": [38.25186, -85.6576],
-  "coordsSource": "OSM: Nam Nam Cafe, 318, Wallace Avenue, Breckenridge Villa, Broad Fields"
+  "coords": [38.25223, -85.6575],
+  "coordsSource": "address: 318 Wallace Avenue (geocoded from the street address, Dec 2026)"
 }

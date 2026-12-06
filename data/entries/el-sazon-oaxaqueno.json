@@ -1,0 +1,10 @@
+{
+  "name": "El Sazón Oaxaqueño",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Buechel / Hikes Point (4527 Bardstown Rd). Oaxacan food, 3 PM to 1 AM every day.",
+  "coords": [38.18182, -85.62782],
+  "coordsSource": "address: 4527 Bardstown Rd (geocoded from the street address, Dec 2026)"
+}

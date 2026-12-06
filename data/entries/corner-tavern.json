@@ -1,0 +1,10 @@
+{
+  "name": "Corner Tavern",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "South End (5207 Mount Washington Rd). Neighborhood tavern, open until 4 AM every day.",
+  "coords": [38.09272, -85.66734],
+  "coordsSource": "address: 5207 Mount Washington Rd (geocoded from the street address, Dec 2026)"
+}

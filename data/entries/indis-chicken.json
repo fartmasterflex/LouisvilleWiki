@@ -8,6 +8,6 @@
   "dishCategory": "Hot Chicken & Fried Chicken",
   "price": "$",
   "url": "https://indischicken.com",
-  "coords": [38.17452, -85.76739],
-  "coordsSource": "addr: 5009 S 3rd St, Louisville, KY 40214"
+  "coords": [38.17398, -85.76714],
+  "coordsSource": "address: 5011 South 3rd Street (geocoded from the street address, Dec 2026)"
 }

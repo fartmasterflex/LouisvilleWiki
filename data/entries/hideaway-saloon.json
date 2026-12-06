@@ -1,10 +1,10 @@
 {
   "name": "Hideaway Saloon",
-  "tags": ["bars", "late"],
+  "tags": ["late", "bars"],
   "sections": {
     "bars": "4 AM Bars (Some or All Nights)"
   },
-  "note": "Highlands. Video games, cheap drinks, upstairs view.",
+  "note": "Highlands (1607 Bardstown Rd). Video games, cheap drinks, upstairs view. 7 PM to 4 AM every night.",
   "coords": [38.23057, -85.70397],
   "coordsSource": "OSM: Hideaway Saloon, Bardstown Road, Bonnycastle Neighborhood, Highlands, Louisville, Kentucky,"
 }

@@ -1,0 +1,10 @@
+{
+  "name": "Beargrass Creek Tavern",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Clifton (1715 Mellwood Ave). Pub food until 1 AM Thursday and 1:30 Friday and Saturday.",
+  "coords": [38.25839, -85.71882],
+  "coordsSource": "address: 1715 Mellwood Ave (geocoded from the street address, Dec 2026)"
+}

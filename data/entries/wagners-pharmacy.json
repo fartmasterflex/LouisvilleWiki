@@ -9,6 +9,6 @@
   "price": "$",
   "url": "https://wagnerspharmacy.com",
   "year": "1922",
-  "coords": [38.20451, -85.76531],
-  "coordsSource": "OSM: Wagner's Pharmacy, 3113, South 4th Street, Louisville, Kentucky, 40214"
+  "coords": [38.205, -85.76551],
+  "coordsSource": "address: 3113 South 4th Street (geocoded from the street address, Dec 2026)"
 }

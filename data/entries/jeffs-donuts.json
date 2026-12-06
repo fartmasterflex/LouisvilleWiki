@@ -1,0 +1,11 @@
+{
+  "name": "Jeff's Donuts",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open 24/7"
+  },
+  "hours": "24/7",
+  "note": "Five shops (New Dutchmans Pkwy, Hurstbourne Pkwy, Springhurst, Fern Creek and Jeffersonville), all open 24 hours.",
+  "coords": [38.21767, -85.58653],
+  "coordsSource": "address: 1985 S Hurstbourne Pkwy (geocoded from the street address, Dec 2026)"
+}

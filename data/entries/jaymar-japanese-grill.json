@@ -9,6 +9,6 @@
   "dishCategory": "Sushi & Japanese",
   "price": "$$",
   "url": "",
-  "coords": [38.22661, -85.73662],
-  "coordsSource": "addr: 1039 Ash St, Louisville, KY 40217"
+  "coords": [38.22627, -85.73568],
+  "coordsSource": "address: 1039 Ash Street (geocoded from the street address, Dec 2026)"
 }

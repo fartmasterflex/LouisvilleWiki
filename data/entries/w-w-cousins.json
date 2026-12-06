@@ -8,6 +8,6 @@
   "dishCategory": "Burgers",
   "price": "$",
   "url": "https://wwcousins.com",
-  "coords": [38.23486, -85.6399],
-  "coordsSource": "OSM: W.W.Cousins, 900, Dupont Road, Springlee, St. Matthews"
+  "coords": [38.2349, -85.64071],
+  "coordsSource": "address: 900 Dupont Road (geocoded from the street address, Dec 2026)"
 }

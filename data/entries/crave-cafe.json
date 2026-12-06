@@ -8,6 +8,6 @@
   "dishCategory": "Sandwiches & Deli",
   "price": "$",
   "url": "",
-  "coords": [38.25334, -85.7043],
-  "coordsSource": "addr: 2250 Frankfort Ave, Louisville, KY 40206"
+  "coords": [38.25323, -85.70375],
+  "coordsSource": "address: 2250 Frankfort Ave (geocoded from the street address, Dec 2026)"
 }

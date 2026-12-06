@@ -1,7 +1,9 @@
 {
   "name": "Rubbies",
-  "tags": ["dining-directory"],
-  "sections": {},
+  "tags": ["dining-directory", "late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
   "area": "South End",
   "cuisine": "Barbecue",
   "dish": "Smoked Wings & BBQ",
@@ -9,5 +11,8 @@
   "price": "$",
   "url": "",
   "coords": [38.15725, -85.76458],
-  "coordsSource": "addr: 6905 Southside Dr, Louisville, KY 40214"
+  "coordsSource": "addr: 6905 Southside Dr, Louisville, KY 40214",
+  "notes": {
+    "late-night-eats": "South End (6905 Southside Dr). Wings and BBQ until 1 AM Friday and Saturday."
+  }
 }

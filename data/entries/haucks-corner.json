@@ -1,7 +1,9 @@
 {
   "name": "Hauck's Corner",
-  "tags": ["dining-directory"],
-  "sections": {},
+  "tags": ["dining-directory", "late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
   "area": "Germantown / Schnitzelburg",
   "cuisine": "American (Casual & Burgers)",
   "dish": "Smashburgers",
@@ -9,5 +11,8 @@
   "price": "$",
   "url": "https://hauckscorner.com",
   "coords": [38.22764, -85.73642],
-  "coordsSource": "OSM: Hauck's Corner, 1000, Goss Avenue, Germantown, Louisville"
+  "coordsSource": "OSM: Hauck's Corner, 1000, Goss Avenue, Germantown, Louisville",
+  "notes": {
+    "late-night-eats": "Germantown (1000 Goss Ave). Smashburgers at the bar until 2 AM every day."
+  }
 }

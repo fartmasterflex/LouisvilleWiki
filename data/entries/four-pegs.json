@@ -10,6 +10,6 @@
   "dishCategory": "Wings",
   "price": "$$",
   "url": "https://fourpegs.com",
-  "coords": [38.22761, -85.73592],
-  "coordsSource": "addr: 1053 GOSS AVE, LOUISVILLE, KY, 40217"
+  "coords": [38.22739, -85.73524],
+  "coordsSource": "address: 1053 Goss Avenue (geocoded from the street address, Dec 2026)"
 }

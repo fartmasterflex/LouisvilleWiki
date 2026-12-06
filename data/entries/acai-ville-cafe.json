@@ -8,6 +8,6 @@
   "dishCategory": "Sweets, Bakeries & Bagels",
   "price": "$",
   "url": "",
-  "coords": [38.25604, -85.80128],
-  "coordsSource": "addr: 3029 W Muhammad Ali Blvd, Louisville, KY 40212"
+  "coords": [38.25773, -85.80158],
+  "coordsSource": "address: 3029 W Muhammad Ali Blvd (geocoded from the street address, Dec 2026)"
 }

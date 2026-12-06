@@ -1,0 +1,10 @@
+{
+  "name": "Taj",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "NuLu (811 E Market St). Open until 4 AM every day.",
+  "coords": [38.25321, -85.73776],
+  "coordsSource": "address: 811 E Market St (geocoded from the street address, Dec 2026)"
+}

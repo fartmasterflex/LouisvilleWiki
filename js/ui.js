@@ -563,6 +563,10 @@ function mountTimeline() {
             const r = tl.getBoundingClientRect();
             const p = Math.min(1, Math.max(0, (innerHeight * 0.7 - r.top) / r.height));
             tl.style.setProperty('--tl-progress', p.toFixed(4));
+            // A fast scroll or a jump can skip past items without the observer firing.
+            tl.querySelectorAll('.tl-item:not(.in), .tl-era:not(.in)').forEach(el => {
+                if (el.getBoundingClientRect().top < 0) { el.classList.add('in'); tlObserver.unobserve(el); }
+            });
         });
     };
     window.addEventListener('scroll', tlScroll, { passive: true });

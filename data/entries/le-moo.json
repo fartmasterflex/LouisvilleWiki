@@ -8,6 +8,6 @@
   "dishCategory": "Steaks & Chops",
   "price": "$$$",
   "url": "https://lemoorestaurant.com/dinner-menu/",
-  "coords": [38.24517, -85.70331],
-  "coordsSource": "OSM: Le Moo, 2300, Lexington Road"
+  "coords": [38.24546, -85.7038],
+  "coordsSource": "address: 2300 Lexington Road (geocoded from the street address, Dec 2026)"
 }

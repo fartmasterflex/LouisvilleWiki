@@ -8,6 +8,6 @@
   "dishCategory": "Pasta & Italian",
   "price": "$$",
   "url": "https://persorestaurant.com",
-  "coords": [38.23363, -85.74158],
-  "coordsSource": "OSM: Perso, 741, East Oak Street, Germantown, Louisville"
+  "coords": [38.23375, -85.74258],
+  "coordsSource": "address: 741 East Oak Street (geocoded from the street address, Dec 2026)"
 }

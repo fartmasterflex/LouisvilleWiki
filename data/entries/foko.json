@@ -8,6 +8,6 @@
   "dishCategory": "Tacos & Mexican",
   "price": "$",
   "url": "",
-  "coords": [38.23617, -85.73938],
-  "coordsSource": "addr: 1001 Logan St, Louisville, KY 40204"
+  "coords": [38.23655, -85.73902],
+  "coordsSource": "address: 991 Logan Street (geocoded from the street address, Dec 2026)"
 }

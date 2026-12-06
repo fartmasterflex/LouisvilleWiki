@@ -1,0 +1,10 @@
+{
+  "name": "Tacos El Chavo",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Okolona (7800 Preston Hwy). Tacos until 2 AM Friday and 3 AM Saturday.",
+  "coords": [38.13922, -85.68728],
+  "coordsSource": "address: 7800 Preston Hwy (geocoded from the street address, Dec 2026)"
+}

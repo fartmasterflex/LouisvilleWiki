@@ -4,6 +4,6 @@
   "sections": {
     "active-louisville": "Bike Shops"
   },
-  "coords": [38.25265, -85.6545],
-  "coordsSource": "addr: 3928 SHELBYVILLE RD, LOUISVILLE, KY, 40207"
+  "coords": [38.25265, -85.65401],
+  "coordsSource": "address: 3928 Shelbyville Rd (geocoded from the street address, Dec 2026)"
 }

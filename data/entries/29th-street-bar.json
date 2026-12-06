@@ -1,0 +1,10 @@
+{
+  "name": "29th Street Bar",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "West End (2829 W Market St). Until 3 AM Friday and Saturday and 4 AM on Sunday nights.",
+  "coords": [38.26002, -85.79804],
+  "coordsSource": "address: 2829 W Market St (geocoded from the street address, Dec 2026)"
+}

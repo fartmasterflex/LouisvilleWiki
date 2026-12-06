@@ -10,6 +10,6 @@
   "dishCategory": "Pasta & Italian",
   "price": "$$",
   "url": "https://barvetti.com",
-  "coords": [38.2534, -85.73947],
-  "coordsSource": "addr: 727 E MARKET ST, LOUISVILLE, KY, 40202"
+  "coords": [38.25351, -85.73848],
+  "coordsSource": "address: 727 East Market Street (geocoded from the street address, Dec 2026)"
 }

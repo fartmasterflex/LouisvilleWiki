@@ -8,7 +8,7 @@
   "dishCategory": "Pasta & Italian",
   "price": "$$$",
   "url": "https://www.vincenzositalianrestaurant.com",
-  "coords": [38.25562, -85.75869],
-  "coordsSource": "OSM: Vincenzo's Italian Restaurant, 150, South 5th Street, Louisville",
+  "coords": [38.25609, -85.75837],
+  "coordsSource": "address: 150 South 5th Street (geocoded from the street address, Dec 2026)",
   "note": "Downtown (150 S 5th St). Agostino and Vincenzo Gabriele's fine-dining room, open since 1986. It closes for good on Dec 31, 2026, after 40 years."
 }

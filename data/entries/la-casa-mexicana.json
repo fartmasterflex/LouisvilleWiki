@@ -1,0 +1,10 @@
+{
+  "name": "La Casa Mexicana",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Preston Hwy (5211). Mexican kitchen open until 4 AM Wednesday to Sunday.",
+  "coords": [38.17322, -85.71114],
+  "coordsSource": "address: 5211 Preston Hwy (geocoded from the street address, Dec 2026)"
+}

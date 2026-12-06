@@ -1,0 +1,10 @@
+{
+  "name": "Addis Abeba",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Buechel / Hikes Point (4750 Bardstown Rd). Ethiopian bar and restaurant, until 2 AM and 4 AM Friday and Saturday. Closed Tuesdays.",
+  "coords": [38.17961, -85.62412],
+  "coordsSource": "address: 4750 Bardstown Rd (geocoded from the street address, Dec 2026)"
+}

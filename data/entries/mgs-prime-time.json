@@ -1,0 +1,11 @@
+{
+  "name": "MG's Prime Time",
+  "tags": ["bars", "late-night-eats", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)",
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "South End (7017 Global Dr). Bar, grill and event center; until 2 AM, 4 AM Thursday to Saturday.",
+  "coords": [38.13963, -85.88791],
+  "coordsSource": "address: 7017 Global Dr (geocoded from the street address, Dec 2026)"
+}

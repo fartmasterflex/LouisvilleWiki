@@ -1,0 +1,10 @@
+{
+  "name": "Lorenzo's Corner Pizza & Pub",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "East End (4111 Murphy Ln). Pizza and a bar, 11 AM to 4 AM every day.",
+  "coords": [38.30329, -85.53336],
+  "coordsSource": "address: 4111 Murphy Ln (geocoded from the street address, Dec 2026)"
+}

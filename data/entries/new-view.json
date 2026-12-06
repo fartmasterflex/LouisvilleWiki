@@ -1,0 +1,10 @@
+{
+  "name": "New View Bar & Grill",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Okolona (7601 Outer Loop). Open until 4 AM every day.",
+  "coords": [38.13759, -85.61937],
+  "coordsSource": "address: 7601 Outer Loop (geocoded from the street address, Dec 2026)"
+}

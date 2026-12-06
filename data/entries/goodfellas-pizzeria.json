@@ -1,0 +1,10 @@
+{
+  "name": "Goodfellas Pizzeria",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Highlands (642 Baxter Ave). Slices until 2 AM Friday and Saturday, midnight other nights.",
+  "coords": [38.24479, -85.72791],
+  "coordsSource": "address: 642 Baxter Ave (geocoded from the street address, Dec 2026)"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Maple Inn",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Jeffersontown (9416 Taylorsville Rd). Open until 4 AM every day.",
+  "coords": [38.20696, -85.5824],
+  "coordsSource": "address: 9416 Taylorsville Rd, Jeffersontown (geocoded from the street address, Dec 2026)"
+}

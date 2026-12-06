@@ -1,0 +1,10 @@
+{
+  "name": "Taco Flash",
+  "tags": ["late-night-eats", "late"],
+  "sections": {
+    "late-night-eats": "Open Past 1 AM"
+  },
+  "note": "Jeffersonville, IN (2402 Allison Ln). Until 2 AM Thursday and Friday.",
+  "coords": [38.31829, -85.70874],
+  "coordsSource": "address: 2402 Allison Ln, Jeffersonville IN (geocoded from the street address, Dec 2026)"
+}

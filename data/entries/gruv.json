@@ -1,0 +1,10 @@
+{
+  "name": "The Grüv Sports Bar & Lounge",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Downtown (434 W Market St). Until 4 AM Thursday to Saturday.",
+  "coords": [38.25524, -85.75739],
+  "coordsSource": "address: 434 W Market St (geocoded from the street address, Dec 2026)"
+}

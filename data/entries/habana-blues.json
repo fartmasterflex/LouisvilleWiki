@@ -1,0 +1,10 @@
+{
+  "name": "Habana Blues",
+  "tags": ["bars", "late"],
+  "sections": {
+    "bars": "4 AM Bars (Some or All Nights)"
+  },
+  "note": "Preston Hwy (6112). Latin nightclub, Saturdays 10 PM to 4 AM.",
+  "coords": [38.16212, -85.70007],
+  "coordsSource": "address: 6112 Preston Hwy (geocoded from the street address, Dec 2026)"
+}
