@@ -9,5 +9,6 @@
   "price": "$$",
   "url": "",
   "coords": [38.23184, -85.70862],
-  "coordsSource": "OSM: koko+rAe, 1511, Bardstown Road, Highlands, Louisville"
+  "coordsSource": "OSM: koko+rAe, 1511, Bardstown Road, Highlands, Louisville",
+  "closed": true
 }

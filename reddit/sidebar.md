@@ -14,10 +14,10 @@
 **Every List**
 
 * 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods) (36)
-* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (56)
+* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (63)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (68)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (66)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
 * 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
 * 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)

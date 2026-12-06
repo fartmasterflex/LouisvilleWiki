@@ -9,5 +9,6 @@
   "price": "$",
   "url": "",
   "coords": [38.25364, -85.78075],
-  "coordsSource": "addr: 1800 W Muhammad Ali Blvd, Louisville, KY 40203"
+  "coordsSource": "addr: 1800 W Muhammad Ali Blvd, Louisville, KY 40203",
+  "closed": true
 }

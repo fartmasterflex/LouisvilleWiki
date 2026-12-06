@@ -10,5 +10,6 @@
   "price": "$",
   "url": "",
   "coords": [38.19171, -85.64613],
-  "coordsSource": "addr: 4109 Bardstown Rd, Louisville, KY 40218"
+  "coordsSource": "addr: 4109 Bardstown Rd, Louisville, KY 40218",
+  "closed": true
 }

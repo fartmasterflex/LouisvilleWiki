@@ -8,7 +8,7 @@
   "dishCategory": "Seafood & Fish",
   "price": "$$",
   "url": "",
-  "closed": "2023",
+  "closed": true,
   "note": "Russell (1219 W Jefferson). Darnell 'SuperChef' Ferguson's West End seafood house.",
   "coords": [38.25543, -85.77103],
   "coordsSource": "address: 1219 W Jefferson St (geocoded from the street address, Dec 2026)"

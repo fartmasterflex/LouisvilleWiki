@@ -8,15 +8,15 @@
 
 ## Contents
 
-* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (286)
+* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (281)
 * 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants) (26)
 * 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (46)
 * ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (59)
 * 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods) (36)
-* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (56)
+* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (63)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (68)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (66)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
 * 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
 * 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
@@ -49,7 +49,7 @@
 
 ## 🍽️ Dining Directory
 
-*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 286 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
+*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 281 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
 
 ### American (Casual & Burgers)
 
@@ -232,7 +232,6 @@
 * **Shiraz Grill** (Multiple Locations, $$) – Kabobs & Basmati Rice
 * **[Syrian Grill](https://www.facebook.com/SyrianGrillAbuAbdu)** (Buechel / Hikes Point, $) – Chicken Shawarma
 * **The Charcoal Restaurant** (East End, $) – Middle Eastern Chicken
-* **TOGO India** (Buechel / Hikes Point, $) – Curry counter in the back of an Indian market
 * **Turmeric Indian Bistro** (Buechel / Hikes Point, $$) – South Indian including gongura curry; lunch buffet
 * **Unice's Kitchen** (Buechel / Hikes Point, $) – Liberian & West African
 * **Zila Indian Kitchen** (St. Matthews, $$) – Fast-casual Indian: biryani & naan 'Naanos'
@@ -256,13 +255,11 @@
 * **[Silvio's Italian Restaurant](https://silviositalianrestaurant.com)** (St. Matthews, $$) – Lasagna
 * **[The Black Italian](https://theblackitalian.com)** (Highlands, $$) – Creamy Garlic Formaggio Pasta
 * **Tuscany Italian** (South End, $$) – Baked Pasta Trio & Meatball Sub
-* **[Vincenzo's](https://www.vincenzositalianrestaurant.com)** (Downtown, $$$) – Fine Italian Dining
 * **[Volare Italian Ristorante](https://volare-restaurant.com)** (Clifton, $$$) – Sea Bass & Homemade Pastas
 
 ### Mexican Latin & Caribbean
 
 * **[Agave & Rye](https://agaveandrye.com)** (Highlands, $$) – The 'Swipe Right' Taco
-* **Caribbean Cafe** (South End, $) – Oxtails & Jerk Chicken
 * **[Con Huevos](https://conhuevos.com)** (Crescent Hill, $$) – Huevos Rancheros & Tres Leches
 * **[El Molcajete](https://elmolcajetelouisville.com)** (South End, $$) – Molcajete Dish
 * **El Mundo** (Highlands, $$) – Fish Tacos & Margaritas
@@ -273,7 +270,6 @@
 * **[Havana Rumba](https://www.havanarumbaonline.com)** (Highlands, $$) – Masas de Puerco & Mojitos
 * **[I love Tacos](https://ilovetacoslouisville.com)** (Multiple Locations, $) – Birria Tacos
 * **[Jamaican Jerk Center](https://www.facebook.com/JamaicanJerkCenter)** (Buechel / Hikes Point, $$) – Jerk Chicken & Oxtails
-* **koko + rae** (Highlands, $$) – Jerk Chicken Bowl & Oxtail
 * **[La Bodeguita de Mima](https://www.labodeguitademima.com/)** (NuLu, $$) – Ropa Vieja & Cubanos
 * **[La Chiquita Bakery](https://www.facebook.com/LaChiquitaBakeryLouisville)** (South End, $) – Cuban Sandwich & Tres Leches
 * **La Guanaquita 2** (Smoketown, $) – Salvadoran & Honduran pupusas (600 E Broadway)
@@ -369,7 +365,6 @@
 * **[Lucretia's Kitchen](https://lucretiaskitchen.com)** (Old Louisville, $) – Soul Food
 * **[Porch Kitchen & Bar](https://porchlouisville.com)** (Downtown, $$) – Southern Comfort Food & Fried Chicken
 * **[Shirley Mae's Cafe](https://shirleymaescafe.com)** (Smoketown, $) – Soul Food (Ribs & Wings)
-* **Sweet Peaches** (West End, $) – Soul food on W Muhammad Ali Blvd
 * **[The Eagle](https://eaglerestaurant.com)** (Highlands, $$) – Fried Chicken & Spoonbread
 
 ### Steakhouse
@@ -606,7 +601,7 @@
 
 ## 🕯️ Lost Louisville
 
-*Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.* · 56 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville)
+*Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.* · 63 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville)
 
 ### All-Time Greats
 
@@ -639,6 +634,7 @@
 
 ### Recently Closed (Last 5 Years)
 
+* **21st in Germantown** – closed – It was on Bars.
 * **Angio's** – closed 2023 – The pizza and Italian spot closed in January 2023.
 * **Annie May's Sweet Cafe** – 2011–2024 – Frankfort Ave's allergen-free bakery closed in January 2024 after 13 years.
 * **Anoosh Bistro** – closed 2026 – Known for salmon & vegetarian options. It was on Dining Directory.
@@ -647,6 +643,7 @@
 * **Bluegrass Brewing Co.** – about 33 years – One of the city's first brewpubs. Its closing ended a 33-year run.
 * **Bristol Bar & Grille (Highlands original)** – 1977–2026 – The Bardstown Rd original closed in March 2026 after nearly 50 years. The Hurstbourne Bristol carries on, green chili wontons and all.
 * **The Caravan** – late 1980s–2026 – Louisville's oldest comedy club, at the Mid City Mall, closed in 2026 after nearly 40 years as the mall heads for redevelopment.
+* **Caribbean Cafe** – closed – Known for oxtails & jerk chicken. It was on Dining Directory.
 * **Come Back Inn** – closed 2023 – Known for italian-american classics. It was on Dining Directory.
 * **Cottage Inn** – 1929–2025 – The Eastern Parkway plate-lunch diner closed for good in May 2025 after 96 years. Parkway Diner now cooks in the old building.
 * **Decca** – 2012–2022 – NuLu's wood-fired restaurant and cellar bar closed in September 2022 after 10 years.
@@ -656,6 +653,7 @@
 * **Highland Coffee** – closed 2021 – The Bardstown Rd coffeehouse closed in 2021.
 * **Hill Street Fish Fry** – 1992–2023 – The South Louisville fish sandwich stop closed in May 2023 after 31 years.
 * **Jake & Elwood's** – closed 2023 – Frankfort Ave's sports bar and wing spot closed in June 2023.
+* **koko + rae** – closed – Known for jerk chicken bowl & oxtail. It was on Dining Directory.
 * **Manhattan Grill** – 1997–2023 – The downtown diner on Muhammad Ali Blvd closed in November 2023 after 26 years.
 * **Nami** – 2021–2025 – Edward Lee's Korean steakhouse on E Main closed Nov. 26, 2025.
 * **NoraeBar** – closed 2025 – NuLu's karaoke bar sang its last night on Oct. 19, 2025, after the building sold.
@@ -665,10 +663,14 @@
 * **Shippingport Brewing** – closed 2026 – Portland (1221 W Main). Home of the Sally Forth Taproom. It was on Breweries & Distilleries.
 * **ShopBar** – closed 2025 – Germantown's bar on Barret Ave closed June 30, 2025.
 * **Silver Dollar** – 2011–2025 – Frankfort Ave's honky-tonk whiskey bar in an old firehouse. Last call was Nov. 15, 2025.
+* **Stooges** – closed – It was on Bars.
+* **Sweet Peaches** – closed – Known for soul food on w muhammad ali blvd. It was on Dining Directory.
 * **Sweet Surrender Dessert Cafe** – 1987–2022 – Frankfort Ave's cake and dessert cafe closed in December 2022 after 35 years. Bae's Baekery took over the space.
-* **Tha Drippin Crab** – closed 2023 – Russell (1219 W Jefferson). Darnell 'SuperChef' Ferguson's West End seafood house. It was on Dining Directory.
+* **Tha Drippin Crab** – closed – Russell (1219 W Jefferson). Darnell 'SuperChef' Ferguson's West End seafood house. It was on Dining Directory.
 * **Toast on Market** – closed 2026 – Known for lemon souffle pancakes. It was on Dining Directory.
+* **TOGO India** – closed – Known for curry counter in the back of an indian market. It was on Dining Directory.
 * **ValuMarket (Mid City Mall)** – 2005–2026 – The Highlands grocery closed in June 2026 after 21 years.
+* **Vincenzo's** – closed 2026 – Downtown (150 S 5th St). Agostino and Vincenzo Gabriele's fine-dining room, open since 1986. It closes for good on Dec 31, 2026, after 40 years. It was on Dining Directory.
 
 ---
 
@@ -776,11 +778,10 @@
 
 ## 🍺 Bars
 
-*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 68 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
+*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 66 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
 
 ### Bars
 
-* **21st in Germantown**
 * **[Bambi Bar](https://www.facebook.com/TheBambiBar)** – *Highlands*
 * **[Bar Vetti](https://barvetti.com)** – *NuLu*
 * **[Barret Bar](https://www.facebook.com/barretbar/)** – *Highlands*
@@ -807,7 +808,6 @@
 * **Molly Malone's** – *Highlands*
 * **[O'Shea's Irish Pub](https://osheaslouisville.com)** – *Highlands*
 * **Sidebar at Whiskey Row** – *Downtown*
-* **Stooges**
 * **Voilà** – Downtown (425 W Chestnut). A cocktail bar that opened in October 2026; the espresso martini is on draft.
 * **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
 

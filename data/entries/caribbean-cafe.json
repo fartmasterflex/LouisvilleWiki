@@ -9,5 +9,6 @@
   "price": "$",
   "url": "",
   "coords": [38.18188, -85.76739],
-  "coordsSource": "OSM: Caribbean Cafe, 317, West Woodlawn Avenue, Beechmont, Louisville"
+  "coordsSource": "OSM: Caribbean Cafe, 317, West Woodlawn Avenue, Beechmont, Louisville",
+  "closed": true
 }
