@@ -94,7 +94,6 @@ export function renderDining(entryId = null, { afterHero = false } = {}) {
             <div class="cat-sub">
                 <span class="stamp ink">${n} entries</span>
                 <span class="stamp">${DISH_CATEGORIES.length} dish categories</span>
-                ${data.updated ? `<span class="stamp updated" title="Last time this list changed">updated ${esc(prettyDate(data.updated))}</span>` : ''}
             </div>
         </header>
         <p class="cat-desc">${esc(data.description || '')}</p>

@@ -1,6 +1,6 @@
 // --- js/main.js ---
 // Main entry: router, global event wiring, 3D hero boot.
-import { initTheme, toggleTheme, currentTheme, renderHome, renderCategory, onBeenClick, surprisePick, pickAgain } from './ui.js';
+import { initTheme, toggleTheme, currentTheme, renderHome, renderCategory, surprisePick, pickAgain } from './ui.js';
 import { parse, go, href, setRouteHandler } from './router.js';
 import { toggleMapPanel } from './listmap.js';
 import { openSubmit } from './submit.js';
@@ -161,7 +161,6 @@ document.addEventListener('click', (e) => {
         case 'wiki-mode': toggleWikiMode(); break;
         case 'wk-theme': toggleTheme(); break;
         case 'submit': openSubmit({ kind: a.dataset.kind, entry: a.dataset.entry, list: a.dataset.list }); break;
-        case 'been': onBeenClick(a); break;
         case 'tool': TOOLS[a.dataset.tool]?.(); break;
         case 'share': shareList(); break;
         case 'stickers': openStickerBook(); break;
@@ -300,6 +299,13 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     window.addEventListener('load', () => navigator.serviceWorker.register(new URL('sw.js', document.baseURI)).catch(() => { }));
 }
 
+// The one "last updated" on the site: the newest list date, in the footer
+function showLastUpdated() {
+    const el = document.getElementById('lastUpdated');
+    const last = Object.values(dataNs.wikiData || {}).map(l => l.updated).filter(Boolean).sort().pop();
+    if (el && last) el.textContent = `Last updated: ${dataNs.prettyDate(last)}`;
+}
+
 initTheme();
 bindStatic();
 initBracket();
@@ -307,6 +313,7 @@ initSlot();
 initBingo();
 initEasterEggs();
 updateBadge();
+showLastUpdated();
 setRouteHandler(route);
 route();
 // The 3D skyline (three.js + the scene, ~700 KB) waits until the page is up and the browser is idle,

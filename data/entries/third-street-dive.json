@@ -1,9 +1,9 @@
 {
   "name": "Third Street Dive",
-  "tags": ["music-stage-and-screen", "bars-and-late-night", "late"],
+  "tags": ["music-stage-and-screen", "bars", "late"],
   "sections": {
     "music-stage-and-screen": "Music Venues",
-    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+    "bars": "4 AM Bars (Some or All Nights)"
   },
   "note": "Downtown. Punk-rock dive with shows most nights.",
   "coords": [38.25123, -85.75592],

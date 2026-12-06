@@ -101,7 +101,7 @@ export function wikiList(key, entryId) {
         ${crumbs([[key]])}
         <h1>${esc(key)}</h1>
         <p class="wk-lede">${key === 'Dining Directory' ? 'Every restaurant on the wiki. Click a column heading to sort. Names go to a Google search; [site] goes to their own page.' : esc(data.description || '')}</p>
-        <p class="wk-meta">${realItems(key).length} entries${data.updated ? ` &middot; updated ${esc(prettyDate(data.updated))}` : ''}</p>
+        <p class="wk-meta">${realItems(key).length} entries</p>
         ${data.callout ? `<p class="wk-lede"><b><a href="${esc(data.callout.url)}" target="_blank" rel="noopener">${esc(data.callout.title)}</a></b> &ndash; ${esc(data.callout.text || '')}</p>` : ''}
         ${toc(heads)}
         ${body}
@@ -140,8 +140,8 @@ export function wikiPreset(id, entryId) {
 }
 
 const GROUPS = [
-    ['Eat', ['Dining Directory', 'Oldest Restaurants', 'Coffee', 'Groceries & Markets']],
-    ['Drink', ['Bars & Late Night', 'Breweries & Distilleries']],
+    ['Eat', ['Dining Directory', 'Oldest Restaurants', 'Late Night Eats', 'Coffee', 'Groceries & Markets']],
+    ['Drink', ['Bars', 'Breweries & Distilleries']],
     ['History and oddities', ['Oldest Landmarks', 'Weird & Wonderful', 'Lost Louisville', 'Church Picnics & Fish Fries', 'Louisville History Timeline']],
 ];
 export function wikiHood(slug, area, entryId) {

@@ -1,8 +1,8 @@
 {
   "name": "Chill Bar Highlands",
-  "tags": ["bars-and-late-night", "late", "patio"],
+  "tags": ["bars", "late"],
   "sections": {
-    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+    "bars": "4 AM Bars (Some or All Nights)"
   },
   "note": "Bardstown Rd. Big patio, open until about 3:30 AM.",
   "coords": [38.2381, -85.72029],

@@ -2,7 +2,7 @@
 
 **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**
 
-1130 places, events and legends in 25 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
+1123 places, events and legends in 26 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
 
 **The Directory**
 
@@ -17,13 +17,15 @@
 * 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (56)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars & Late Night](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars-and-late-night) (55)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (46)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
 * 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
+* 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
 * ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee) (29)
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
 * 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (38)
+* 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (9)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (21)
 * 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (10)
 * 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (28)
@@ -33,8 +35,7 @@
 * 🎳 [Sports, Clubs & Activities](https://fartmasterflex.github.io/LouisvilleWiki/#/c/sports-clubs-and-activities) (41)
 * 🦇 [Weird & Wonderful](https://fartmasterflex.github.io/LouisvilleWiki/#/c/weird-and-wonderful) (21)
 * 📅 [Notable Annual Events](https://fartmasterflex.github.io/LouisvilleWiki/#/c/notable-annual-events) (44)
-* 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
-* 🆓 [Free Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free) (130)
+* 🆓 [Free Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free) (111)
 
 **Can't decide?**
 

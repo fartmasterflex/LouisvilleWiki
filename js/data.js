@@ -14,7 +14,6 @@ export const LOST = "Lost Louisville";
 // Lists that live inside another list's page (a banner at the top) instead of in the big grid
 export const COMPANIONS = {
     "Louisville History Timeline": ["Neighborhoods", "Lost Louisville"],
-    "Notable Annual Events": ["Church Picnics & Fish Fries"],
 };
 // Lists that are reachable by link and search but kept off the home grid and pager
 // (Eats & Lingo opens from the cardinal instead)
@@ -23,7 +22,6 @@ export const HIDDEN_LISTS = new Set(["Eats & Lingo"]);
 export const COMPANION_NOTES = {
     "Neighborhoods": (n) => `The history continues street by street: ${n} neighborhoods →`,
     "Lost Louisville": (n) => `${n} places we still give directions by →`,
-    "Church Picnics & Fish Fries": (n) => `${n} parish picnics and Lenten fish fries →`,
 };
 
 // ---------------------------------------------------------------
@@ -105,7 +103,8 @@ const EMOJI = {
     "Dining Directory": "🍽️",
     "Oldest Restaurants": "🥘",
     "Oldest Landmarks": "🏛️",
-    "Bars & Late Night": "🍺",
+    "Bars": "🍺",
+    "Late Night Eats": "🌙",
     "Shops & Digging": "🛍️",
     "Made in Louisville": "🎁",
     "Groceries & Markets": "🧺",
@@ -144,7 +143,7 @@ const keyToSlug = {};
 categoryKeys.forEach(k => { const s = slugify(k); slugToKey[s] = k; keyToSlug[k] = s; });
 // old links from before a category was renamed or merged
 const RENAMED = {
-    'dive-bars': 'Bars & Late Night', 'bars': 'Bars & Late Night', 'late-night-and-24-7': 'Bars & Late Night',
+    'dive-bars': 'Bars', 'bars-and-late-night': 'Bars', 'late-night-and-24-7': 'Late Night Eats',
     'thrift-vintage-and-digging': 'Shops & Digging', 'local-business': 'Shops & Digging',
     'bookstores': 'Books, Libraries & Schools', 'libraries': 'Books, Libraries & Schools', 'books-and-libraries': 'Books, Libraries & Schools', 'education': 'Books, Libraries & Schools',
     'theatre-the-stage': 'Music, Stage & Screen', 'cinema-and-drive-ins': 'Music, Stage & Screen', 'stage-and-screen': 'Music, Stage & Screen', 'music-venues': 'Music, Stage & Screen',
@@ -185,10 +184,9 @@ export const LINK_LABEL = { site: 'Site', menu: 'Menu', facebook: 'Facebook', in
 
 // ---------------------------------------------------------------
 // PRACTICAL DETAILS (optional fields on any entry)
-//   hours: "24/7" · cash: true · kids: true · dogs: true · patio: true · accessible: true | "partial"
+//   hours: "24/7" · cash: true · kids: true · dogs: true · accessible: true | "partial"
 // ---------------------------------------------------------------
 export const FEATURES = [
-    { key: 'patio', label: 'Patio', icon: '☀️' },
     { key: 'dogs', label: 'Dog friendly', icon: '🐕' },
     { key: 'kids', label: 'Kid friendly', icon: '🧒' },
     { key: 'accessible', label: 'Wheelchair access', icon: '♿' },
@@ -369,7 +367,7 @@ export const PRESETS = {
     free: {
         title: "Free Louisville",
         emoji: "🆓",
-        desc: "Everything on the wiki that costs nothing to get into. Parks, libraries, legends, sunsets and a summer of parish picnics.",
+        desc: "Everything on the wiki that costs nothing to get into. Parks, libraries, legends, sunsets and free festivals.",
         test: (item) => item.free,
         grid: true,
     },

@@ -1,8 +1,8 @@
 {
   "name": "The Irish Rover",
-  "tags": ["dining-directory", "bars-and-late-night", "patio"],
+  "tags": ["dining-directory", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Clifton",
   "cuisine": "Pub & Bar",
@@ -11,7 +11,7 @@
   "price": "$$",
   "url": "https://www.theirishroverky.com",
   "aka": {
-    "bars-and-late-night": "Irish Rover"
+    "bars": "Irish Rover"
   },
   "coords": [38.25371, -85.70247],
   "coordsSource": "OSM: The Irish Rover, 2319, Frankfort Avenue"

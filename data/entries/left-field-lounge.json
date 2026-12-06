@@ -1,8 +1,8 @@
 {
   "name": "Left Field Lounge",
-  "tags": ["bars-and-late-night"],
+  "tags": ["bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "coords": [38.22405, -85.69131],
   "coordsSource": "addr: 2282 BARDSTOWN RD, LOUISVILLE, KY, 40205"

@@ -1,9 +1,9 @@
 {
   "name": "Zanzabar",
-  "tags": ["music-stage-and-screen", "bars-and-late-night", "late"],
+  "tags": ["music-stage-and-screen", "bars", "late"],
   "sections": {
     "music-stage-and-screen": "Music Venues",
-    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+    "bars": "4 AM Bars (Some or All Nights)"
   },
   "note": "Schnitzelburg. Pinball and live music until 4 AM Fri & Sat, 2 AM other nights.",
   "coords": [38.21737, -85.74613],

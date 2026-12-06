@@ -1,8 +1,8 @@
 {
   "name": "Big Rock Bar & Brew",
-  "tags": ["bars-and-late-night"],
+  "tags": ["bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "coords": [38.224, -85.69381],
   "coordsSource": "OSM: Big Rock Bar & Brew, 2120, Bardstown Road, Highlands Douglass Neighborhood, Strathmoor Gardens, Loui"

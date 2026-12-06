@@ -1,8 +1,8 @@
 {
   "name": "Garage Bar",
-  "tags": ["dining-directory", "bars-and-late-night", "patio"],
+  "tags": ["dining-directory", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "NuLu",
   "cuisine": "Pizza",

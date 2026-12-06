@@ -9,7 +9,7 @@ const presetSections = (id) => dataNs.presetSections?.(id) || [];
 const presetCount = (id) => dataNs.presetCount?.(id) || 0;
 // Lists shown inside a parent list's page (a cached older data.js stores a single name, not an array)
 const companionsOf = (key) => [].concat(COMPANIONS[key] || []).filter(k => wikiData[k]);
-import { state, isBeen, toggleBeen, beenCount } from './state.js';
+import { state } from './state.js';
 import { gSearch, escapeHtml as esc, openModal, prefersReducedMotion, rand, store, $, slugify } from './utils.js';
 import { foundCount, SECRETS } from './secrets.js';
 import { sfx } from './audio.js';
@@ -61,7 +61,6 @@ export function renderHome() {
     const card = (key, i, featured = false) => {
         const data = wikiData[key];
         const n = countOf(key);
-        const been = beenCount(key, data.items);
         return `
         <a class="cat-card ${featured ? 'featured' : ''}" href="${catHref(key)}" style="--i:${i}" data-tilt>
             ${featured ? '<span class="star-badge">★</span>' : ''}
@@ -69,7 +68,6 @@ export function renderHome() {
             <span class="cc-emoji" aria-hidden="true">${emojiOf(key)}</span>
             <span class="cc-name">${esc(key)}</span>
             <span class="cc-desc">${esc(data.description || '')}</span>
-            ${been ? `<span class="cc-been"><span>been ${been}</span><span class="meter"><i style="width:${Math.round(been / n * 100)}%"></i></span></span>` : ''}
         </a>`;
     };
 
@@ -139,6 +137,14 @@ export function renderHome() {
         <div class="divider"></div>
 
         <div class="section-head">
+            <h2 class="section-title">Every <span class="hl">List</span></h2>
+            <span class="scrawl">all ${lists.length} of them, A to Z</span>
+        </div>
+        <div class="cat-grid">${lists.map((r, i) => r.html(i + 4)).join('')}</div>
+
+        <div class="divider"></div>
+
+        <div class="section-head">
             <h2 class="section-title">Generators <span class="hl">&amp; Tools</span></h2>
             <span class="scrawl">for when you can't decide</span>
         </div>
@@ -180,14 +186,6 @@ export function renderHome() {
             </button>
         </div>
 
-        <div class="divider"></div>
-
-        <div class="section-head">
-            <h2 class="section-title">Every <span class="hl">List</span></h2>
-            <span class="scrawl">all ${lists.length} of them, A to Z</span>
-        </div>
-        <div class="cat-grid">${lists.map((r, i) => r.html(i + 4)).join('')}</div>
-
     </div>`;
 
     bindTilt();
@@ -223,7 +221,6 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
     state.currentCategory = key;
 
     const n = countOf(key);
-    const been = beenCount(key, data.items);
     const navKeys = orderedKeys.filter(k => !HIDDEN_LISTS.has(k) || k === key);
     const i = navKeys.indexOf(key);
     const prev = navKeys[(i - 1 + navKeys.length) % navKeys.length];
@@ -262,15 +259,9 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
             <div class="cat-sub">
                 <span class="stamp ink">${n} entries</span>
                 <span class="stamp">${esc(typeLabel(data.type, key))}</span>
-                ${data.updated ? `<span class="stamp updated" title="Last time this list changed">updated ${esc(prettyDate(data.updated))}</span>` : ''}
             </div>
         </header>
         <p class="cat-desc">${esc(data.description || '')}</p>
-        ${data.type !== 'events' && key !== 'Louisville History Timeline' ? `
-        <div class="been-meter">
-            <span>BEEN THERE: <b id="beenNum">${been}</b>/${n}</span>
-            <span class="meter"><i id="beenBar" style="width:${n ? Math.round(been / n * 100) : 0}%"></i></span>
-        </div>` : ''}
 
         ${withMap(key, body)}
 
@@ -282,6 +273,7 @@ export function renderCategory(key, focusIdx = null, { afterHero = false } = {})
     </div>`;
 
     mountMap(mapEntries(key));
+    if (key === 'Louisville History Timeline') mountTimeline();
     if (focusIdx !== null) focusEntry(focusIdx, afterHero);
 }
 
@@ -339,7 +331,7 @@ function featureBadges(cat, item) {
     return feats || hours ? `<span class="feats">${hours}${feats}</span>` : '';
 }
 
-// "Also on: 🍺 Bars & Late Night" links to the same place on other lists
+// "Also on: 🍺 Bars" links to the same place on other lists
 function alsoChips(cat, item) {
     const others = alsoIn(cat, item.name);
     if (!others.length) return '';
@@ -366,33 +358,31 @@ function beforeAfter(item) {
 const moreBtn = (item, has) => has
     ? `<button type="button" class="more-btn" data-action="entry-more" aria-expanded="false" aria-label="Details for ${esc(item.name)}"><span aria-hidden="true">▾</span></button>`
     : '<span class="more-btn is-empty" aria-hidden="true"></span>';
-const beenBtn = (item, been) => `<button type="button" class="been-btn" data-action="been" aria-pressed="${been}" title="Been there?" aria-label="Mark ${esc(item.name)} as been there">✓</button>`;
 
 // One list row: the name (a Google search for "<name> Louisville"), a few small tags, and a
 // ▾ that drops down the note, then/now photos and "also on" links
 export function entryHTML(cat, item, idx, { rank = null, extraClass = '', i = 0, lead = '', tail = '' } = {}) {
-    const been = isBeen(cat, item.name);
     const meta = [item.year ? `(${esc(item.year)})` : '', item.month ? `(${esc(item.month)})` : ''].join('');
     const details = [
         item.note ? `<p class="entry-note">${esc(item.note)}</p>` : '',
+        item.address ? `<p class="entry-addr"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.name + ', ' + item.address)}" target="_blank" rel="noopener">📍 ${esc(item.address)}</a></p>` : '',
         item.from && wikiData[item.from] ? `<p class="entry-note"><a href="${catHref(item.from)}">${emojiOf(item.from)} ${esc(item.from)} →</a></p>` : '',
         beforeAfter(item),
         tail,
         typeof idx === 'number' ? alsoChips(cat, item) : '',
     ].join('').trim();
     return `
-    <li class="entry ${been ? 'is-been' : ''} ${extraClass}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(cat)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
+    <li class="entry ${item.pinned ? 'is-pinned' : ''} ${extraClass}" id="${esc(item.id || '')}" data-id="${esc(item.id || '')}" data-cat="${esc(cat)}" data-name="${esc(item.name)}" style="--i:${Math.min(i, 40)}">
         <div class="entry-line">
             ${lead}
             <div class="entry-main">
                 ${rank !== null ? `<span class="rank">#${rank}</span>` : ''}
-                <a class="entry-name" href="${gSearch(item.name)}" target="_blank" rel="noopener" title="Search Google for ${esc(item.name)} Louisville">${esc(item.name)}</a>
+                ${item.pinned ? '<span class="pin-tag" aria-hidden="true">📌</span>' : ''}<a class="entry-name" href="${item.pinned && item.url ? esc(item.url) : gSearch(item.name)}" target="_blank" rel="noopener" title="${item.pinned && item.url ? 'Open ' + esc(item.name) : `Search Google for ${esc(item.name)} Louisville`}">${esc(item.name)}${item.pinned && item.url ? ' ↗' : ''}</a>
                 ${meta ? `<span class="entry-meta">${meta}</span>` : ''}${freeTag(item)}${featureBadges(cat, item)}
             </div>
-            <div class="entry-actions">${moreBtn(item, !!details)}${beenBtn(item, been)}</div>
+            <div class="entry-actions">${moreBtn(item, !!details)}</div>
         </div>
         ${details ? `<div class="entry-more" hidden>${details}</div>` : ''}
-        <span class="been-stamp" aria-hidden="true">BEEN THERE</span>
     </li>`;
 }
 
@@ -526,20 +516,57 @@ function renderEvents(key, data) {
 }
 
 function renderTimeline(key, data) {
-    let html = '<ol class="timeline">';
+    let html = '<ol class="timeline" data-reveal>';
     let side = 0;
     let i = 0;
     data.items.forEach((item, idx) => {
         if (item.header) { html += `<li class="tl-era"><span>${esc(item.header)}</span></li>`; side = 0; return; }
+        const ph = item.photo;
         html += `
-        <li class="tl-item ${side++ % 2 ? 'right' : 'left'}" id="${esc(item.id || '')}" style="--i:${Math.min(i++, 40)}">
+        <li class="tl-item ${side++ % 2 ? 'right' : 'left'}${ph?.src ? ' has-photo' : ''}" id="${esc(item.id || '')}" style="--i:${Math.min(i++, 40)}">
             <div class="tl-card">
                 <div class="tl-year">${esc(item.name)}</div>
+                ${ph?.src ? `<figure class="tl-photo">
+                    <a href="${esc(ph.source || ph.src)}" target="_blank" rel="noopener" title="See the original and its license"><img src="${esc(ph.src)}" alt="${esc(ph.alt || '')}" loading="lazy" decoding="async"></a>
+                    <figcaption>${esc(ph.alt || '')}${ph.credit ? ` · ${esc(ph.credit)}` : ''}${ph.license ? ` · ${esc(ph.license)}` : ''} · <a href="${esc(ph.source || ph.src)}" target="_blank" rel="noopener">source ↗</a></figcaption>
+                </figure>` : ''}
                 ${item.note ? `<p>${esc(item.note)}</p>` : ''}
             </div>
         </li>`;
     });
     return html + '</ol>';
+}
+
+// The timeline comes alive as you scroll: cards slide in from their side, photos develop,
+// and the spine fills in behind you. Without IntersectionObserver (or with reduced motion) it's all just there.
+let tlObserver = null;
+let tlScroll = null;
+function mountTimeline() {
+    tlObserver?.disconnect();
+    if (tlScroll) { window.removeEventListener('scroll', tlScroll); tlScroll = null; }
+    const tl = document.querySelector('.timeline[data-reveal]');
+    if (!tl || prefersReducedMotion() || !('IntersectionObserver' in window)) return;
+    tl.classList.add('reveal-on');
+    tlObserver = new IntersectionObserver((hits) => hits.forEach(h => {
+        if (!h.isIntersecting) return;
+        h.target.classList.add('in');
+        tlObserver.unobserve(h.target);
+    }), { rootMargin: '0px 0px -12% 0px', threshold: 0.15 });
+    tl.querySelectorAll('.tl-item, .tl-era').forEach(el => tlObserver.observe(el));
+    let ticking = false;
+    tlScroll = () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+            ticking = false;
+            if (!tl.isConnected) { window.removeEventListener('scroll', tlScroll); tlScroll = null; return; }
+            const r = tl.getBoundingClientRect();
+            const p = Math.min(1, Math.max(0, (innerHeight * 0.7 - r.top) / r.height));
+            tl.style.setProperty('--tl-progress', p.toFixed(4));
+        });
+    };
+    window.addEventListener('scroll', tlScroll, { passive: true });
+    tlScroll();
 }
 
 // ---------------------------------------------------------------
@@ -591,29 +618,6 @@ const emptyFilters = () => ({ cuisine: [], price: [], area: [], feature: [], tex
 let diningPool = null;
 export function setDiningPool(fn) { diningPool = fn; }
 
-// ---------------------------------------------------------------
-// BEEN THERE
-// ---------------------------------------------------------------
-export function onBeenClick(btn) {
-    const entry = btn.closest('.entry');
-    if (!entry) return;
-    const { cat, name } = entry.dataset;
-    const on = toggleBeen(cat, name);
-    entry.classList.toggle('is-been', on);
-    btn.setAttribute('aria-pressed', on);
-    if (on) {
-        entry.classList.remove('just-stamped');
-        void entry.offsetWidth;
-        entry.classList.add('just-stamped');
-        sfx.stamp();
-    }
-    const n = countOf(cat);
-    const b = beenCount(cat, wikiData[cat].items);
-    const num = document.getElementById('beenNum');
-    const bar = document.getElementById('beenBar');
-    if (num) num.textContent = b;
-    if (bar) bar.style.width = `${Math.round(b / n * 100)}%`;
-}
 
 // ---------------------------------------------------------------
 // SURPRISE / PICK

@@ -1,6 +1,6 @@
 {
   "name": "Monnik Beer Company",
-  "tags": ["dining-directory", "breweries-and-distilleries", "patio"],
+  "tags": ["dining-directory", "breweries-and-distilleries"],
   "sections": {
     "breweries-and-distilleries": "Craft Breweries"
   },

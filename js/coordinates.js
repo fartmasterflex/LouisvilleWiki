@@ -131,6 +131,7 @@ export const manualCoords = {
     "Choi's Asian Food Market": [38.25881, -85.60385], // addr: 607 LYNDON LN, LOUISVILLE, KY, 40222
     "Christ Church Cathedral": [38.25197, -85.7535], // OSM: Christ Church Cathedral, 421, South 2nd Street, Louisville, Kentucky, 40202
     "Christi's Cafe": [38.07005, -85.88496], // addr: 12810 Dixie Hwy, Louisville, KY 40272
+    "Church Fish Frynder": null, // online guide, no single location
     "Churchill Downs": [38.20227, -85.77076], // OSM: Churchill Downs, South 3rd Street, Louisville, Kentucky, 40292
     "Ciao Ristorante": [38.24724, -85.72731], // OSM: Ciao Ristorante, 1201, Payne Street, Clifton
     "Cincinnati, OH": [39.10128, -84.51274], // OSM: Cincinnati, Hamilton County, Ohio
@@ -418,7 +419,6 @@ export const manualCoords = {
     "Louisville Tool Library": [38.23229, -85.73979], // OSM: Louisville Tool Library, 1227, Logan Street, Germantown, Louisville, Kentucky, 40204, United
     "Louisville Water Tower": [38.2806, -85.7012], // 3005 River Rd (kept: the address geocoder lands ~400 m off the tower)
     "Louisville Zoo": [38.20499, -85.70522], // OSM: Louisville zoo, Taylor Avenue, Louisville-Jefferson County, Louisville, Kentucky, 40213, Uni
-    "LPM's Fish Frynder": null, // online guide, no single location
     "Lucia's Cafecito y Mas": [38.23275, -85.71056], // addr: 1433 BARDSTOWN RD, LOUISVILLE, KY, 40204
     "Lucretia's Kitchen": [38.23559, -85.76456], // OSM: Lucretia's Kitchen, 617, West Oak Street, Louisville
     "LVL1 Hackerspace": [38.25741, -85.72955], // OSM: LVL1, 1205, East Washington Street, Louisville, Kentucky, 40206

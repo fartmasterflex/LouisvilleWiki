@@ -8,8 +8,8 @@ import { href } from './router.js';
 import { entryHTML, hoodChips, withMap, mountMap, focusEntry } from './ui.js';
 
 const GROUPS = [
-    ['Eat', '🍽️', ['Dining Directory', 'Oldest Restaurants', 'Coffee', 'Groceries & Markets']],
-    ['Drink', '🍺', ['Bars & Late Night', 'Breweries & Distilleries']],
+    ['Eat', '🍽️', ['Dining Directory', 'Oldest Restaurants', 'Late Night Eats', 'Coffee', 'Groceries & Markets']],
+    ['Drink', '🍺', ['Bars', 'Breweries & Distilleries']],
     ['Do', '🎟️', ['Attractions & Outings', 'Parks', 'Active Louisville', 'Music, Stage & Screen', 'Museums & Galleries', 'Shops & Digging', 'Made in Louisville', 'Sports, Clubs & Activities', 'Books, Libraries & Schools', 'Notable Annual Events', 'Day Trips']],
     ['History & oddities', '🏛️', ['Oldest Landmarks', 'Weird & Wonderful', 'Lost Louisville', 'Church Picnics & Fish Fries', 'Louisville History Timeline']],
 ];

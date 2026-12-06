@@ -1,5 +1,5 @@
 // --- js/crawl.js ---
-// Bar Crawl: three bars from "Bars & Late Night" (its bar sections only) that you can actually walk between.
+// Bar Crawl: three bars from "Bars" that you can actually walk between.
 // The whole route (bar 1 → 2 → 3) is capped at MAX_MILES of estimated walking.
 import { openModal, rand, store } from './utils.js';
 import { wikiData } from './data.js';
@@ -12,7 +12,7 @@ const RECENT_KEY = 'louCrawlRecent';
 const RECENT_MAX = 12;            // bars shown lately get pushed to the back of the line
 const RECENT_WEIGHT = .12;
 const NOT_ON_CRAWL = new Set(["Bud's Tavern", "Stooges"]);   // on the Bars list, never on a crawl
-const BAR_LIST = 'Bars & Late Night';
+const BAR_LIST = 'Bars';
 const isBarSection = (header) => /\bbars\b/i.test(header);  // "Bars", "4 AM Bars…" (not the diners or late-night food)
 
 function barItems() {

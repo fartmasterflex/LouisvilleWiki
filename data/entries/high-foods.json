@@ -1,8 +1,8 @@
 {
   "name": "High Foods",
-  "tags": ["bars-and-late-night", "late"],
+  "tags": ["late-night-eats", "late"],
   "sections": {
-    "bars-and-late-night": "The 24/7 Legends"
+    "late-night-eats": "Open 24/7"
   },
   "hours": "24/7",
   "note": "Fegenbush Ln. Smash burgers, wings and breakfast, 24 hours a day.",

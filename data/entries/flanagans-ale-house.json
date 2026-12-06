@@ -1,8 +1,8 @@
 {
   "name": "Flanagan's Ale House",
-  "tags": ["dining-directory", "bars-and-late-night"],
+  "tags": ["dining-directory", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Highlands",
   "cuisine": "Pub & Bar",

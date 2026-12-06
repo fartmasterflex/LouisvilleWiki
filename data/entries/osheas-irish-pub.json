@@ -1,8 +1,8 @@
 {
   "name": "O'Shea's Irish Pub",
-  "tags": ["dining-directory", "patio", "bars-and-late-night"],
+  "tags": ["dining-directory", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Highlands",
   "cuisine": "Pub & Bar",

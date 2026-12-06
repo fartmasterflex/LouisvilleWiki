@@ -143,6 +143,10 @@ for (const d of fs.readdirSync(new URL('list/', ROOT))) {
     if (/^hood-/.test(d) && !hoods.some(a => 'hood-' + slugify(a) === d)) fs.rmSync(new URL(`list/${d}/`, ROOT), { recursive: true });
 }
 
+// lists that were renamed: their old address forwards to the new one
+for (const [old, now] of Object.entries({ 'bars-and-late-night': 'bars' }))
+    write(`list/${old}/index.html`, `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>The Louisville Wiki</title><link rel="canonical" href="${SITE}list/${now}/"><meta http-equiv="refresh" content="0; url=../${now}/"></head><body><a href="../${now}/">This list moved here.</a></body></html>\n`);
+
 // the old index address
 write('list/index.html', `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>The Louisville Wiki</title><link rel="canonical" href="${SITE}"><meta http-equiv="refresh" content="0; url=../"></head><body><a href="../">The index is here.</a></body></html>\n`);
 

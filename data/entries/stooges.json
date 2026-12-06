@@ -1,8 +1,8 @@
 {
   "name": "Stooges",
-  "tags": ["bars-and-late-night"],
+  "tags": ["bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "coords": [38.14705, -85.73688],
   "coordsSource": "addr: 7123 GRADE LN, LOUISVILLE, KY, 40213"

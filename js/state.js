@@ -40,7 +40,7 @@ let been = store.get(BEEN_KEY, {}) || {};
 // Stamps saved under lists that were merged (2026-10-10) move to their new home.
 // Targets can themselves be merged later; the chain is followed to the end.
 const MERGED = {
-    'Bars': 'Bars & Late Night', 'Late Night & 24/7': 'Bars & Late Night',
+    'Bars & Late Night': 'Bars', 'Late Night & 24/7': 'Late Night Eats',
     'Thrift, Vintage & Digging': 'Shops & Digging', 'Local Business': 'Shops & Digging',
     'Bookstores': 'Books & Libraries', 'Libraries': 'Books & Libraries',
     'Books & Libraries': 'Books, Libraries & Schools', 'Education': 'Books, Libraries & Schools',

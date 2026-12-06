@@ -1,8 +1,8 @@
 {
   "name": "Canary Club",
-  "tags": ["bars-and-late-night"],
+  "tags": ["bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "coords": [38.23153, -85.74171],
   "coordsSource": "addr: 1247 S SHELBY ST, LOUISVILLE, KY, 40203"

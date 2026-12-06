@@ -1,8 +1,8 @@
 {
   "name": "Kern's Korner",
-  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night", "late"],
+  "tags": ["dining-directory", "oldest-restaurants", "bars", "late"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Highlands",
   "cuisine": "Pub & Bar",

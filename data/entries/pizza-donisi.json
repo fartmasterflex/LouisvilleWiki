@@ -1,8 +1,8 @@
 {
   "name": "Pizza Donisi",
-  "tags": ["dining-directory", "bars-and-late-night", "late"],
+  "tags": ["dining-directory", "late-night-eats", "late"],
   "sections": {
-    "bars-and-late-night": "Late-Night Food (Open Past 1 AM)"
+    "late-night-eats": "Open Past 1 AM"
   },
   "area": "Old Louisville",
   "cuisine": "Pizza",

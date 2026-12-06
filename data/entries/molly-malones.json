@@ -1,8 +1,8 @@
 {
   "name": "Molly Malone's",
-  "tags": ["dining-directory", "bars-and-late-night", "patio"],
+  "tags": ["dining-directory", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Highlands",
   "cuisine": "Pub & Bar",

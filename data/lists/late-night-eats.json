@@ -1,0 +1,16 @@
+{
+  "title": "Late Night Eats",
+  "emoji": "🌙",
+  "colors": [
+    "#2b2d6e",
+    "#ffd23f"
+  ],
+  "description": "Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours change, so check before you drive.",
+  "type": "custom",
+  "sort": "name",
+  "updated": "2026-12-06",
+  "sections": [
+    "Open 24/7",
+    "Open Past 1 AM"
+  ]
+}

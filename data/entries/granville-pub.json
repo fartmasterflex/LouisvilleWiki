@@ -1,8 +1,8 @@
 {
   "name": "Granville Pub",
-  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night"],
+  "tags": ["dining-directory", "oldest-restaurants", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Old Louisville",
   "cuisine": "Pub & Bar",

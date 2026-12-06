@@ -1,8 +1,8 @@
 {
   "name": "Shenanigans",
-  "tags": ["dining-directory", "bars-and-late-night", "late"],
+  "tags": ["dining-directory", "bars", "late"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Highlands",
   "cuisine": "Pub & Bar",

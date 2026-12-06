@@ -1,10 +1,10 @@
 {
   "name": "Whirling Tiger",
-  "tags": ["music-stage-and-screen", "bars-and-late-night", "coffee"],
+  "tags": ["music-stage-and-screen", "bars", "coffee"],
   "sections": {
     "coffee": "Cafe",
     "music-stage-and-screen": "Music Venues",
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "note": "Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.",
   "coords": [38.25681, -85.72685],

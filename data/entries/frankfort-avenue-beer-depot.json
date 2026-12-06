@@ -1,8 +1,8 @@
 {
   "name": "Frankfort Avenue Beer Depot",
-  "tags": ["dining-directory", "patio", "bars-and-late-night"],
+  "tags": ["dining-directory", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "coords": [38.25428, -85.67549],
   "coordsSource": "addr: 3204 Frankfort Ave, Louisville, KY 40206",
@@ -13,10 +13,10 @@
   "dishCategory": "BBQ & Smoked",
   "price": "$",
   "aka": {
-    "bars-and-late-night": "Frankfort Ave Beer Depot"
+    "bars": "Frankfort Ave Beer Depot"
   },
   "notes": {
-    "bars-and-late-night": "Beer store and bar in one: a long cooler wall and taps to try before you buy.",
-    "dining-directory": ""
+    "dining-directory": "",
+    "bars": "Beer store and bar in one: a long cooler wall and taps to try before you buy."
   }
 }

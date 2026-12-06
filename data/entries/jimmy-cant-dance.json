@@ -1,8 +1,8 @@
 {
   "name": "Jimmy Can't Dance",
-  "tags": ["bars-and-late-night"],
+  "tags": ["bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "coords": [38.25328, -85.73941],
   "coordsSource": "addr: 730 E MARKET ST, LOUISVILLE, KY, 40202"

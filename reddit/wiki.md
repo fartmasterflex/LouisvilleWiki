@@ -1,8 +1,8 @@
 # ⚜ The Louisville Wiki
 
-**1130 Louisville places, events, legends and local knowledge in 25 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1123 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
-🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 130 entries ). Linked names go to the place's own site.
+🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 111 entries ). Linked names go to the place's own site.
 
 ---
 
@@ -11,18 +11,20 @@
 * 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (286)
 * 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants) (26)
 * 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (46)
-* ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (66)
+* ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (59)
 * 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods) (36)
 * 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (56)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars & Late Night](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars-and-late-night) (55)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (46)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
 * 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
+* 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
 * ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee) (29)
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
 * 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (38)
+* 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (9)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (21)
 * 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (10)
 * 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (28)
@@ -32,7 +34,6 @@
 * 🎳 [Sports, Clubs & Activities](https://fartmasterflex.github.io/LouisvilleWiki/#/c/sports-clubs-and-activities) (41)
 * 🦇 [Weird & Wonderful](https://fartmasterflex.github.io/LouisvilleWiki/#/c/weird-and-wonderful) (21)
 * 📅 [Notable Annual Events](https://fartmasterflex.github.io/LouisvilleWiki/#/c/notable-annual-events) (44)
-* 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
 
 ## 🎲 Generators & Tools (on the site)
 
@@ -485,7 +486,7 @@
 
 ## ⏳ Louisville History Timeline
 
-*A deep dive into the events that shaped the Derby City.* · 66 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline)
+*A deep dive into the events that shaped the Derby City.* · 59 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline)
 
 ### 18th Century: The Frontier
 
@@ -551,19 +552,12 @@
 * **2002** – The Louisville Extreme Park (now David Armstrong Extreme Park) opens. The first Forecastle Festival is held modestly in Tyler Park.
 * **2003** – The Louisville Metro Government officially takes effect, making Louisville the 16th largest city by population in the US.
 * **2005** – The Muhammad Ali Center opens downtown.
-* **2006** – 21c Museum Hotel opens, pioneering a new wave of downtown boutique hospitality and contemporary art.
 * **2010** – The KFC Yum! Center opens on the riverfront, becoming the new home for UofL basketball.
 * **2013** – The Big Four Bridge opens to pedestrian traffic, completing a major riverfront revitalization piece stretching to Indiana.
-* **2015** – The Abraham Lincoln Bridge opens downtown; the East End (Lewis and Clark) Bridge follows in late 2016.
-* **2016** – Global mourning and celebration as Louisville lays its favorite son, Muhammad Ali, to rest after a massive procession through the city.
-* **2019** – Standiford Field is renamed Louisville Muhammad Ali International Airport.
-* **2020** – Protests for racial justice center in downtown Louisville following the death of Breonna Taylor.
-* **2020** – Lynn Family Stadium opens, giving Louisville City FC (and, from 2021, Racing Louisville FC) a permanent home.
-* **2022** – Craig Greenberg is elected mayor.
+* **2015** – The Abraham Lincoln Bridge opens downtown (Dec. 6), the first new Ohio River bridge here in decades. Its partner, the East End (Lewis and Clark) Bridge, follows on Dec. 18, 2016.
+* **2020** – On March 13, Breonna Taylor, a 26-year-old ER technician, is murdered in her own apartment by Louisville police serving an illegal no-knock warrant. Months of protests for racial justice center downtown, and Metro Council bans no-knock warrants with Breonna's Law.
 * **2023** – The DOJ releases its findings on LMPD (March). A mass shooting at the Old National Bank downtown kills five (April 10).
-* **2024** – Norton West Louisville Hospital opens, the West End's first hospital in generations. The 150th Kentucky Derby is won by Mystik Dan.
 * **2025** – A record April flood on the Ohio River forces the first-ever cancellation of Thunder Over Louisville. On Nov. 4, UPS Flight 2976, an MD-11 cargo jet, crashes on takeoff from the airport, killing 15.
-* **2026** – Golden Tempo wins the 152nd Derby, and Cherie DeVaux becomes the first woman to train a Derby winner (May 2). The Louisville Kings win the UFL title in their first season (June 13).
 
 ---
 
@@ -648,7 +642,7 @@
 * **Angio's** – closed 2023 – The pizza and Italian spot closed in January 2023.
 * **Annie May's Sweet Cafe** – 2011–2024 – Frankfort Ave's allergen-free bakery closed in January 2024 after 13 years.
 * **Anoosh Bistro** – closed 2026 – Known for salmon & vegetarian options. It was on Dining Directory.
-* **The Back Door** – closed 2024 – Bardstown Rd dive famous for wings and stiff pours. It closed for good in May 2024, 39 years in, after founder John Dant died. It was on Bars & Late Night.
+* **The Back Door** – closed 2024 – Bardstown Rd dive famous for wings and stiff pours. It closed for good in May 2024, 39 years in, after founder John Dant died. It was on Bars.
 * **Baxter Avenue Theatres** – 1996–2025 – The Highlands' indie and midnight-movie house. It closed Dec. 31, 2025.
 * **Bluegrass Brewing Co.** – about 33 years – One of the city's first brewpubs. Its closing ended a 33-year run.
 * **Bristol Bar & Grille (Highlands original)** – 1977–2026 – The Bardstown Rd original closed in March 2026 after nearly 50 years. The Hurstbourne Bristol carries on, green chili wontons and all.
@@ -780,9 +774,9 @@
 
 ---
 
-## 🍺 Bars & Late Night
+## 🍺 Bars
 
-*Dives, pubs and cocktail bars, plus where to go when they close. Late hours shift, so call before a 3 AM trek.* · 55 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars-and-late-night)
+*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 46 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
 
 ### Bars
 
@@ -835,21 +829,6 @@
 * **Spring Street Bar** – *Irish Hill* – Irish Hill. Wings and chili cheese fries until 2 AM; the bar runs to 4.
 * **Third Street Dive** – Downtown. Punk-rock dive with shows most nights.
 * **Zanzabar** – Schnitzelburg. Pinball and live music until 4 AM Fri & Sat, 2 AM other nights.
-
-### Late-Night Food (Open Past 1 AM)
-
-* **Highlands Tap Room** – Bardstown Rd. Bar grill serving 11 AM to 4 AM, every day.
-* **[Pizza Donisi](https://pizzadonisi.com)** – *Old Louisville* – Old Louisville. Slices until 2 AM (1 AM Wed & Thu), right next to Mag Bar.
-* **The Service Station** – Old Louisville (E Burnett). Southern comfort food in an old gas station, until 4 AM Fri & Sat.
-* **Spinelli's Pizzeria** – *Multiple Locations* – Baxter Ave & S 4th St. NY-style slices until about 5 AM; St. Matthews keeps shorter hours.
-* **Wavy Kitchen** – S 3rd St by UofL. Open until 2:30 AM most nights.
-
-### The 24/7 Legends
-
-* **[Burger Boy Diner](https://burgerboydiner.com)** – *Old Louisville* – 1980 – Old Louisville. The undisputed king of 24/7 diner food.
-* **[Burger Girl Diner](https://burgergirl.com)** – *St. Matthews* – Frankfort Ave. The sister diner to Burger Boy, also open around the clock.
-* **High Foods** – Fegenbush Ln. Smash burgers, wings and breakfast, 24 hours a day.
-* **Waffle House** – Bardstown Rd & Crittenden Drive are late-night cultural experiences.
 
 ---
 
@@ -956,6 +935,45 @@
 * **TEN20**
 * **Trellis Brewing**
 * **West Sixth Nulu**
+
+---
+
+## 🐟 Church Picnics & Fish Fries
+
+*Rides, bingo, beer booths and fried fish, all for a good cause. Getting in is usually free, but the games, food and drinks cost money. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.* · 26 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries)
+
+* **[Church Fish Frynder](https://www.lpm.org/news/2026-02-20/order-up-here-is-the-2026-fish-frynder)** – Louisville Public Media's Fish Frynder: a searchable map of 50+ parish fish fries with hours, menus and drive-thru options, rebuilt every Lent. Start here on a Friday.
+
+### Summer Picnics
+
+* **Ascension Picnic** – *Lynnbrook Dr* – Late May. One of the first of the season.
+* **Good Shepherd Picnic** – *Portland* – Mid September. The season's last call.
+* **Holy Family Picnic** – *Poplar Level Rd* – Late June.
+* **Holy Trinity Picnic** – *Cherrywood Rd* – Late July into August.
+* **Most Blessed Sacrament Picnic** – *Taylor Blvd* – Early June.
+* **Our Lady of Mount Carmel Picnic** – *New Cut Rd* – Mid June.
+* **St. Agnes Picnic** – *Newburg Rd* – Mid July. Thursday is ride night.
+* **St. Albert the Great Picnic** – *Girard Dr* – Mid to late June.
+* **St. Bernard Picnic** – *Tangelo Dr* – Early June.
+* **St. Edward Picnic** – *Jeffersontown* – Early June. Thursday is ride night.
+* **St. Gabriel Picnic** – *Bardstown Rd* – Mid July.
+* **St. Joe's Picnic** – *Frankfort Ave* – Early August. The big one. It benefits the St. Joseph Children's Home.
+* **St. Lawrence Picnic** – *Lewiston Dr* – Mid June.
+* **St. Martha Picnic** – *Klondike Ln* – Late June.
+* **St. Paul Picnic** – *Dixie Hwy* – Mid to late June. Thursday is ride night.
+* **St. Peter the Apostle Picnic** – *Johnsontown Rd* – Early June.
+* **St. Raphael Picnic** – *Lancashire Ave* – Mid to late June.
+* **St. Rita Picnic** – *Preston Hwy* – The third Thursday through Saturday of July. Thursday is ride night.
+
+### Lenten Fish Fries (Fridays, Late Feb to Easter)
+
+* **Ascension Fish Fry** – *Lynnbrook Dr*
+* **Holy Family Fish Fry** – *Poplar Level Rd*
+* **St. Agnes Fish Fry** – *Newburg Rd*
+* **St. Albert the Great Fish Fry** – *Girard Dr*
+* **St. Athanasius Fish Fry** – *Outer Loop*
+* **St. Augustine Fish Fry** – *W Broadway*
+* **[Suburban Social Club Fish Fry](https://suburbanfishfry.com)** – *Fern Creek* – 1919 – Runs well beyond Lent. See Oldest Restaurants.
 
 ---
 
@@ -1131,6 +1149,27 @@
 * **Phoenix Hill/NuLu Farmers Market** 🆓 – 1007 E. Jefferson St. Tuesday afternoons, May through October.
 * **Riverside Farmers Market** 🆓 – Riverside, the Farnsley-Moremen Landing. Sunday mornings in summer.
 * **West End Farmers Market** 🆓 – California Park (1600 St. Catherine St). Every other Sunday afternoon, bringing fresh food to the West End. Support this one.
+
+---
+
+## 🌙 Late Night Eats
+
+*Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours checked December 2026; they change, so check before you drive.* · 9 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats)
+
+### Open 24/7
+
+* **[Burger Boy Diner](https://burgerboydiner.com)** – *Old Louisville* – 1980 – Old Louisville. The undisputed king of 24/7 diner food.
+* **[Burger Girl Diner](https://burgergirl.com)** – *St. Matthews* – Frankfort Ave. The sister diner to Burger Boy, also open around the clock.
+* **High Foods** – Fegenbush Ln. Smash burgers, wings and breakfast, 24 hours a day.
+* **Waffle House** – Bardstown Rd & Crittenden Drive are late-night cultural experiences.
+
+### Open Past 1 AM
+
+* **Highlands Tap Room** – Bardstown Rd. Bar grill serving 11 AM to 4 AM, every day.
+* **[Pizza Donisi](https://pizzadonisi.com)** – *Old Louisville* – Old Louisville. Slices until 2 AM (1 AM Wed & Thu), right next to Mag Bar.
+* **The Service Station** – Old Louisville (E Burnett). Southern comfort food in an old gas station, until 4 AM Fri & Sat.
+* **Spinelli's Pizzeria** – *Multiple Locations* – Baxter Ave & S 4th St. NY-style slices until about 5 AM; St. Matthews keeps shorter hours.
+* **Wavy Kitchen** – S 3rd St by UofL. Open until 2:30 AM most nights.
 
 ---
 
@@ -1540,7 +1579,7 @@
 ### June
 
 * **[Butchertown Art Fair](https://www.butchertownlou.org/)**
-* **[Church Picnic Season](https://www.archlou.org/parishes/picnics-festivals/)** 🆓 – May-Sept
+* **[Church Picnic Season](https://www.archlou.org/parishes/picnics-festivals/)** – May-Sept
 * **[Juneteenth Jubilee](https://louisvilleky.gov/)**
 * **[Kentuckiana Pride Festival](https://kypride.com/festival/)**
 * **[Kentucky Highland Renaissance Festival](https://www.kyrenfaire.com/)** – June-July – Eminence, KY — 45 min. Late May through July weekends.
@@ -1556,7 +1595,7 @@
 ### August
 
 * **[KY State Fair](https://kystatefair.org/)**
-* **St. Joes Picnic** 🆓 – Early August. The big one. It benefits the St. Joseph Children's Home.
+* **St. Joes Picnic** – Early August. The big one. It benefits the St. Joseph Children's Home.
 
 ### September
 
@@ -1590,44 +1629,6 @@
 ### Year-Round
 
 * **[F.A.T. Friday Trolley Hop](https://louisvilleky.gov/)** – Spring-Fall
-
----
-
-## 🐟 Church Picnics & Fish Fries
-
-*Rides, bingo, beer booths and fried fish, all for a good cause. Picnic season runs May to September, and fish fries run on the Fridays of Lent. Dates shift every year, so check the parish first.* · 26 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries)
-
-### Summer Picnics
-
-* **Ascension Picnic** 🆓 – *Lynnbrook Dr* – Late May. One of the first of the season.
-* **Good Shepherd Picnic** 🆓 – *Portland* – Mid September. The season's last call.
-* **Holy Family Picnic** 🆓 – *Poplar Level Rd* – Late June.
-* **Holy Trinity Picnic** 🆓 – *Cherrywood Rd* – Late July into August.
-* **Most Blessed Sacrament Picnic** 🆓 – *Taylor Blvd* – Early June.
-* **Our Lady of Mount Carmel Picnic** 🆓 – *New Cut Rd* – Mid June.
-* **St. Agnes Picnic** 🆓 – *Newburg Rd* – Mid July. Thursday is ride night.
-* **St. Albert the Great Picnic** 🆓 – *Girard Dr* – Mid to late June.
-* **St. Bernard Picnic** 🆓 – *Tangelo Dr* – Early June.
-* **St. Edward Picnic** 🆓 – *Jeffersontown* – Early June. Thursday is ride night.
-* **St. Gabriel Picnic** 🆓 – *Bardstown Rd* – Mid July.
-* **St. Joe's Picnic** 🆓 – *Frankfort Ave* – Early August. The big one. It benefits the St. Joseph Children's Home.
-* **St. Lawrence Picnic** 🆓 – *Lewiston Dr* – Mid June.
-* **St. Martha Picnic** 🆓 – *Klondike Ln* – Late June.
-* **St. Paul Picnic** 🆓 – *Dixie Hwy* – Mid to late June. Thursday is ride night.
-* **St. Peter the Apostle Picnic** 🆓 – *Johnsontown Rd* – Early June.
-* **St. Raphael Picnic** 🆓 – *Lancashire Ave* – Mid to late June.
-* **St. Rita Picnic** 🆓 – *Preston Hwy* – The third Thursday through Saturday of July. Thursday is ride night.
-
-### Lenten Fish Fries (Fridays, Late Feb to Easter)
-
-* **Ascension Fish Fry** – *Lynnbrook Dr*
-* **Holy Family Fish Fry** – *Poplar Level Rd*
-* **[LPM's Fish Frynder](https://www.lpm.org/news/2026-02-20/order-up-here-is-the-2026-fish-frynder)** – Louisville Public Media's searchable map of 50+ fish fries, rebuilt every Lent. The easiest way to find this year's.
-* **St. Agnes Fish Fry** – *Newburg Rd*
-* **St. Albert the Great Fish Fry** – *Girard Dr*
-* **St. Athanasius Fish Fry** – *Outer Loop*
-* **St. Augustine Fish Fry** – *W Broadway*
-* **[Suburban Social Club Fish Fry](https://suburbanfishfry.com)** – *Fern Creek* – 1919 – Runs well beyond Lent. See Oldest Restaurants.
 
 ---
 

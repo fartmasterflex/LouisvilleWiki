@@ -1,9 +1,9 @@
 {
   "name": "Mag Bar",
-  "tags": ["music-stage-and-screen", "bars-and-late-night", "late"],
+  "tags": ["music-stage-and-screen", "bars", "late"],
   "sections": {
     "music-stage-and-screen": "Music Venues",
-    "bars-and-late-night": "4 AM Bars (Some or All Nights)"
+    "bars": "4 AM Bars (Some or All Nights)"
   },
   "note": "Old Louisville. Cheap beer, punk rock, malört, and a 4 AM last call every night.",
   "coords": [38.22886, -85.75817],

@@ -1,8 +1,8 @@
 {
   "name": "Clifton Tavern",
-  "tags": ["dining-directory", "bars-and-late-night"],
+  "tags": ["dining-directory", "bars"],
   "sections": {
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Clifton",
   "address": "1800 Frankfort Ave",

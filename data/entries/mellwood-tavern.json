@@ -1,9 +1,9 @@
 {
   "name": "Mellwood Tavern",
-  "tags": ["dining-directory", "oldest-restaurants", "bars-and-late-night", "patio"],
+  "tags": ["dining-directory", "oldest-restaurants", "bars"],
   "sections": {
     "oldest-restaurants": "Honorable Mentions",
-    "bars-and-late-night": "Bars"
+    "bars": "Bars"
   },
   "area": "Clifton",
   "cuisine": "Pub & Bar",
