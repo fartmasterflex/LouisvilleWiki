@@ -145,5 +145,37 @@ export const sfx = {
     kazoo() { // weird mode
         const a = ac(); if (!a) return;
         [392, 440, 494, 392].forEach((f, i) => tone(a, { f, t: i * .12, d: .12, type: 'sawtooth', vol: .05 }));
-    }
+    },
+    // the 1937 flood: a long rising rush of water
+    flood() {
+        const a = ac(); if (!a) return;
+        noise(a, { d: 3.2, vol: .22, freq: 520, q: .5 });
+        noise(a, { t: .4, d: 2.6, vol: .12, freq: 1400, type: 'bandpass', q: .8 });
+    },
+    // the Witches' Tree: a wobbly witch cackle
+    cackle() {
+        const a = ac(); if (!a) return;
+        [0, .16, .3, .43, .55].forEach((t, i) => tone(a, { f: 880 - i * 40, slide: 620 - i * 30, t, d: .13, type: 'square', vol: .045 }));
+    },
+    // a car horn (the one parked in the Mag Bar)
+    honk() {
+        const a = ac(); if (!a) return;
+        [[0, .18], [.26, .42]].forEach(([t, d]) => [415, 523].forEach(f => tone(a, { f, t, d, type: 'square', vol: .05, attack: .01 })));
+    },
+    // the disco ball: a quick four-on-the-floor arpeggio
+    disco() {
+        const a = ac(); if (!a) return;
+        [262, 330, 392, 523, 392, 330, 262, 330].forEach((f, i) => tone(a, { f, t: i * .11, d: .1, type: 'square', vol: .05 }));
+        [0, .44].forEach(t => tone(a, { f: 120, slide: 45, t, d: .18, vol: .25 }));
+    },
+    // a balloon burner: a short roar
+    burner() {
+        const a = ac(); if (!a) return;
+        noise(a, { d: .9, vol: .2, freq: 900, type: 'bandpass', q: .4 });
+    },
+    // heads coming up out of the river
+    bubble() {
+        const a = ac(); if (!a) return;
+        for (let i = 0; i < 4; i++) tone(a, { f: 300 + i * 90, slide: 700 + i * 120, t: i * .15, d: .09, vol: .07 });
+    },
 };

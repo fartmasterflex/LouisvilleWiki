@@ -1,6 +1,7 @@
 // --- js/three/hero.js ---
-// The masthead: a clickable 3D Louisville. Daylight by day; neon noir with the switch on.
-// Skyline + Ohio River + Big Four Bridge + the Belle + the Big Bat + a floating fleur.
+// The masthead: a clickable, cartoon Louisville along the Ohio, west to east. Daylight by day; neon noir with the switch on.
+// Churchill Downs → Old Louisville → Germantown → Main Street → downtown → Big Four → Waterfront → Water Tower → Cave Hill.
+// Wider than the screen: it drifts side to side, and you can drag it. landmarks.js has most of the city.
 import * as THREE from 'three';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
@@ -10,6 +11,7 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { makeRisoPass, printClean } from './riso.js';
 import { ADS, loadAds, makeHouseAds, drawHouseAds } from '../ads.js';
 import { fleurGeometry, fleurOutline, batGeometry, beam, mergeBeams, makeSteamboat, softDotTexture, windowTextures, towerBox } from './shapes.js';
+import { buildCaricature, Kit } from './landmarks.js';
 
 function mulberry32(a) {
     return function () {
@@ -41,7 +43,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         night: night ? 1 : 0, nightT: night ? 1 : 0,
         neon: neon ? 1 : 0, neonT: neon ? 1 : 0,
         compact: compact ? 1 : 0, compactT: compact ? 1 : 0,
-        t: 0, px: 0, py: 0, pxS: 0, pyS: 0,
+        t: 0, px: 0, py: 0, pxS: 0, pyS: 0, scroll: 0,
         W: 1, H: 1,
     };
 
@@ -50,7 +52,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         skyTopN: new THREE.Color(0x020309), skyHorN: new THREE.Color(0x1d1733),
         skyTopX: new THREE.Color(0x03050f), skyHorX: new THREE.Color(0x1a1846),
         fogD: new THREE.Color(0xeee8d8), fogN: new THREE.Color(0x0d0c14), fogX: new THREE.Color(0x0b1030),
-        groundD: new THREE.Color(0xb9b3a4), groundN: new THREE.Color(0x14131a),
+        groundD: new THREE.Color(0xc9c79a), groundN: new THREE.Color(0x14131a),
         waterD: new THREE.Color(0xb3d2dc), waterN: new THREE.Color(0x0e1826), waterX: new THREE.Color(0x060b1c),
         steelD: new THREE.Color(0x5b6166), steelN: new THREE.Color(0x1c1f24),
         glowA: new THREE.Color(0xff4fa3), glowB: new THREE.Color(0x2fd4ff),
@@ -216,7 +218,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         g.translate(x, lift + h / 2, z);
         occupied.push({ x, z, w, d });
         if (neon) addNeon(g, true);
-        if (mat) { const m = new THREE.Mesh(g, mat); scene.add(m); cityParts.push(m); return m; }
+        if (mat) { const m = new THREE.Mesh(g, mat); scene.add(m); cityParts.push(m); heroInk.inkOnly(g); return m; }
         towerGeos.push(g);
         return null;
     };
@@ -225,74 +227,58 @@ export function createHero({ canvas, container, night = false, neon = false, com
         m.position.set(x, y, z);
         scene.add(m);
         cityParts.push(m);
-        addNeon(geo.clone().translate(x, y, z), false);
+        const wg = geo.clone().translate(x, y, z);
+        addNeon(wg, false);
+        heroInk.inkOnly(wg);
         return m;
     };
 
-    // Landmarks (loosely, lovingly inaccurate)
-    // 400 West Market — the barrel-vault crown
-    addTower(-4.5, -21, 3.4, 19, 3.4);
-    const vault = new THREE.CylinderGeometry(1.7, 1.7, 3.4, 18, 1, false, 0, Math.PI);
-    vault.rotateX(Math.PI / 2); vault.rotateZ(Math.PI / 2);
-    addPart(vault, darkMat, -4.5, 19.2, -21);
-    // PNC Plaza
-    addTower(-9, -18.5, 3, 15.5, 3);
-    addPart(new THREE.CylinderGeometry(.06, .06, 3, 4), darkMat, -9, 17.2, -18.5);
-    // Humana Building — stepped pink granite
-    addTower(0.6, -17.5, 3.4, 11, 3.2, { mat: pinkMat });
-    addTower(0.6, -17.5, 2.8, 3.2, 2.6, { mat: pinkMat, lift: 11.2 });
-    addTower(0.6, -17.5, 2.0, 2.2, 2.0, { mat: pinkMat, lift: 14.4 });
-    const hPyr = new THREE.ConeGeometry(1.35, 1.4, 4); hPyr.rotateY(Math.PI / 4);
-    addPart(hPyr, pinkMat, 0.6, 17.3, -17.5);
-    // Meidinger Tower
-    addTower(4.2, -23, 2.7, 13.5, 2.7);
-    addTower(4.2, -23, 2.2, 1.2, 2.2, { lift: 13.7 });
+    // Downtown, oversized (loosely, lovingly inaccurate). Everything else is in landmarks.js.
+    const heroInk = new Kit({ ink: !lite, inkT: .13 });
+    // Galt House, with the revolving restaurant on top
+    addTower(-1.8, -16.5, 4.2, 9, 3.2);
+    addPart(new THREE.CylinderGeometry(1.5, 1.5, 1.1, 16), darkMat, -1.8, 9.8, -16.5);
     // Omni
-    addTower(-12.5, -25, 2.8, 14, 2.8);
-    const oPyr = new THREE.ConeGeometry(1.9, 2.4, 4); oPyr.rotateY(Math.PI / 4);
-    addPart(oPyr, darkMat, -12.5, 15.4, -25);
-    // Slugger Museum (short) — bat leans on it
-    addTower(3.4, -10.2, 3.4, 3.4, 3.0);
-    occupied.push({ x: 6.2, z: -8.6, w: 2, d: 2 });          // the bat
-    occupied.push({ x: -7.5, z: -9.6, w: 11.4, d: 6.8 });    // Yum! Center
-    occupied.push({ x: -20.5, z: -12, w: 2.4, d: 2.4 });     // billboard pole
-
-    // Fill buildings, tallest near downtown
-    const clear = (x, z, w, d) => occupied.every(o => Math.abs(o.x - x) > (o.w + w) / 2 + .3 || Math.abs(o.z - z) > (o.d + d) / 2 + .3);
-    for (let i = 0, tries = 0; i < 95 && tries < 900; tries++) {
-        const x = -44 + rnd() * 94;
-        const z = -11 - rnd() * 36;
-        if (x < -28 && z < -30) continue;           // keep Pope Lick sightline open
-        if (x > 9 && x < 16 && z > -14) continue;   // bridge landing
-        const w = 1.7 + rnd() * 2.6, d = 1.7 + rnd() * 2.4;
-        if (!clear(x, z, w, d)) continue;
-        const core = Math.exp(-Math.pow((x + 3) / 13, 2));
-        const h = 1.6 + core * (4 + rnd() * 9) + rnd() * 3.2 - Math.max(0, (-z - 30) * .1);
-        addTower(x, z, w, Math.max(1.4, h), d, { neon: h > 4.5 && i % 3 !== 2 });
-        i++;
-    }
+    addTower(-1.4, -26, 3.2, 17, 3.2);
+    const oPyr = new THREE.ConeGeometry(2.2, 2.8, 4); oPyr.rotateY(Math.PI / 4);
+    addPart(oPyr, darkMat, -1.4, 18.6, -26);
+    // PNC Plaza
+    addTower(2.4, -20.5, 3.4, 17.5, 3.4);
+    addPart(new THREE.CylinderGeometry(.08, .08, 3.4, 4), darkMat, 2.4, 19.4, -20.5);
+    // 400 West Market — the barrel-vault crown
+    addTower(6.2, -24, 3.8, 22, 3.8);
+    const vault = new THREE.CylinderGeometry(1.9, 1.9, 3.8, 18, 1, false, 0, Math.PI);
+    vault.rotateX(Math.PI / 2); vault.rotateZ(Math.PI / 2);
+    addPart(vault, darkMat, 6.2, 22.2, -24);
+    // Humana Building — stepped pink granite, the star of the show
+    addTower(10, -19, 4.2, 14, 3.8, { mat: pinkMat });
+    addTower(10, -19, 3.4, 4, 3.1, { mat: pinkMat, lift: 14.2 });
+    addTower(10, -19, 2.5, 2.8, 2.4, { mat: pinkMat, lift: 18.2 });
+    const hPyr = new THREE.ConeGeometry(1.7, 1.8, 4); hPyr.rotateY(Math.PI / 4);
+    addPart(hPyr, pinkMat, 10, 21.9, -19);
+    // Meidinger Tower
+    addTower(14, -25, 3, 15.5, 3);
+    addTower(14, -25, 2.4, 1.4, 2.4, { lift: 15.7 });
+    // Slugger Museum's neighbours behind Main Street
+    addTower(-6.5, -21, 3.2, 8, 3);
+    addTower(16.5, -18, 2.8, 9, 2.8);
+    occupied.push({ x: -6.6, z: -11.6, w: 2, d: 2 });          // the bat
+    occupied.push({ x: 13.6, z: -9.6, w: 9, d: 5.6 });         // Yum! Center
     const city = new THREE.Mesh(mergeGeometries(towerGeos), bMat);
-    towerGeos.forEach(g => g.dispose());
+    towerGeos.forEach(g => { heroInk.inkOnly(g); g.dispose(); });
     scene.add(city);
     cityParts.push(city);
 
     // KFC Yum! Center — the silver shell by the river
     const yumMat = new THREE.MeshStandardMaterial({ color: 0xcfd4d8, metalness: .55, roughness: .35, flatShading: true });
     const yum = new THREE.Mesh(new THREE.SphereGeometry(1, 22, 10, 0, Math.PI * 2, 0, Math.PI / 2), yumMat);
-    yum.scale.set(5.6, 2.1, 3.3);
-    yum.position.set(-7.5, 0.2, -9.6);
+    yum.scale.set(4.4, 2, 2.8);
+    yum.position.set(13.6, 0.2, -9.6);
     scene.add(yum);
+    heroInk.inkOnly(yum.geometry.clone().applyMatrix4(yum.updateMatrixWorld() || yum.matrixWorld));
 
-    // Waterfront Park trees
     const treeGeo = new THREE.ConeGeometry(0.55, 1.6, 5);
-    const trees = new THREE.InstancedMesh(treeGeo, new THREE.MeshStandardMaterial({ color: 0x5c7a52, flatShading: true }), 34);
     const tm = new THREE.Matrix4();
-    for (let i = 0; i < 34; i++) {
-        const s = .7 + rnd() * .6;
-        tm.compose(new THREE.Vector3(-34 + i * 1.3 + rnd() * .5, .2 + .8 * s, -7.4 - rnd() * 1.6), new THREE.Quaternion(), new THREE.Vector3(s, s, s));
-        trees.setMatrixAt(i, tm);
-    }
-    scene.add(trees);
 
     // ---------------- THE BILLBOARD ----------------
     // Parody ads from /ads (see js/ads.js). Tri-vision slats flip to the next ad every ADS.seconds.
@@ -300,8 +286,8 @@ export function createHero({ canvas, container, night = false, neon = false, com
     const SLAT_R = SLAT_W / (2 * Math.sqrt(3));              // prism inradius (circumradius is 2x)
     const TRI = Math.PI * 2 / 3;
     const BB_SPOTS = {
-        wide: { x: -20.5, y: 0.2, z: -12, faceY: 16, scale: 1 },
-        tall: { x: -6, y: 0.2, z: -34, faceY: 30, scale: 1.3 },
+        wide: { x: -17, y: 0.2, z: -28, faceY: 19.5, scale: 1 },
+        tall: { x: -15, y: 0.2, z: -34, faceY: 24, scale: 1.05 },
     };
     const billboard = new THREE.Group();
     const bbFace = new THREE.Group();
@@ -443,14 +429,15 @@ export function createHero({ canvas, container, night = false, neon = false, com
 
     // ---------------- THE BIG BAT ----------------
     const batPivot = new THREE.Group();
-    batPivot.position.set(6.2, 0.2, -8.6);
-    const batGeo = batGeometry(11.5, 20);
+    batPivot.position.set(-6.6, 0.2, -11.6);
+    const batGeo = batGeometry(14, 20);
     batGeo.rotateZ(Math.PI);
-    batGeo.translate(0, 11.5, 0);
+    batGeo.translate(0, 14, 0);
     const bat = new THREE.Mesh(batGeo, new THREE.MeshStandardMaterial({ color: 0x9a6636, flatShading: true, roughness: .7 }));
     batPivot.add(bat);
-    const batHit = new THREE.Mesh(new THREE.BoxGeometry(2.6, 12, 2.6), new THREE.MeshBasicMaterial({ visible: false }));
-    batHit.position.y = 6;
+    const batHit = new THREE.Mesh(new THREE.BoxGeometry(2.8, 14.5, 2.8), new THREE.MeshBasicMaterial({ visible: false }));
+    batHit.position.y = 7.2;
+    heroInk.inkOnly(batGeo.clone().translate(-6.6, .2, -11.6), .12);
     batPivot.add(batHit);
     const batRest = 0.15;
     batPivot.rotation.z = batRest;
@@ -463,12 +450,12 @@ export function createHero({ canvas, container, night = false, neon = false, com
 
     // ---------------- THE BIG FOUR BRIDGE ----------------
     const bridge = new THREE.Group();
-    bridge.position.set(12.5, 0, -7);
-    bridge.rotation.y = Math.atan2(22, 33);
+    bridge.position.set(63, 0, -7);
+    bridge.rotation.y = .3;
     scene.add(bridge);
     const steelMat = new THREE.MeshStandardMaterial({ color: C.steelD.clone(), flatShading: true, roughness: .6, metalness: .3 });
     const pierMat = new THREE.MeshStandardMaterial({ color: 0xa9a293, flatShading: true });
-    const SPANS = 7, SPAN = 7, DECK = 4.6, HALF = 1.05, PANELS = 8;
+    const SPANS = 6, SPAN = 7, DECK = 4.6, HALF = 1.05, PANELS = 8;
     const beams = [];
     const ledPts = [];
     const topY = (t) => DECK + 0.9 + 2.5 * Math.pow(Math.sin(Math.PI * t), 0.75);
@@ -520,7 +507,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
     const islandGrassMat = new THREE.MeshStandardMaterial({ color: 0x6f8f5a, flatShading: true, roughness: 1 });
     const islandTreeMat = new THREE.MeshStandardMaterial({ color: 0x4d6b45, flatShading: true });
     const island = new THREE.Group();
-    island.position.set(14.5, 0, 3.4);
+    island.position.set(59, 0, 3.8);
     const sand = new THREE.Mesh(new THREE.CylinderGeometry(1, 1.15, .5, 14), islandSandMat);
     sand.scale.set(2.3, 1, 1.2);
     sand.position.y = .12;
@@ -536,17 +523,17 @@ export function createHero({ canvas, container, night = false, neon = false, com
     });
     scene.add(island);
     const islandHit = new THREE.Mesh(new THREE.BoxGeometry(5.6, 3.4, 3.2), new THREE.MeshBasicMaterial({ visible: false }));
-    islandHit.position.set(14.5, 1.2, 3.4);
+    islandHit.position.set(59, 1.2, 3.8);
     scene.add(islandHit);
 
     // ---------------- THE BELLE ----------------
     // A loop: upriver on lane z=2, U-turn short of Six Mile Island, back downriver on z=6.5, U-turn off screen left
-    const BELLE_PATH = { xL: -36, xR: 6.5, z0: 2, z1: 6.5 };
+    const BELLE_PATH = { xL: -52, xR: 54, z0: 2, z1: 6.5 };
     BELLE_PATH.r = (BELLE_PATH.z1 - BELLE_PATH.z0) / 2;
     BELLE_PATH.run = BELLE_PATH.xR - BELLE_PATH.xL;
     BELLE_PATH.arc = Math.PI * BELLE_PATH.r;
     BELLE_PATH.len = 2 * (BELLE_PATH.run + BELLE_PATH.arc);
-    let belleS = 32;     // starts at x=-4 heading upriver
+    let belleS = 50;     // starts at x=-2 heading upriver
     const belleP = new THREE.Vector3();   // (x, z, heading)
     function bellePose(s, out) {
         const P = BELLE_PATH, zc = P.z0 + P.r;
@@ -560,10 +547,10 @@ export function createHero({ canvas, container, night = false, neon = false, com
         const a = s / P.r;
         return out.set(P.xL - P.r * Math.sin(a), zc + P.r * Math.cos(a), -Math.PI - a);
     }
-    const belle = makeSteamboat({ scale: 1.1 });
+    const belle = makeSteamboat({ scale: 1.45 });
     belle.position.set(-4, 0.15, 2);
     scene.add(belle);
-    const belleHit = new THREE.Mesh(new THREE.BoxGeometry(8, 5, 3), new THREE.MeshBasicMaterial({ visible: false }));
+    const belleHit = new THREE.Mesh(new THREE.BoxGeometry(6.4, 4, 2.4), new THREE.MeshBasicMaterial({ visible: false }));
     belleHit.position.set(0, 1.6, 0);
     belle.add(belleHit);
     let belleToot = 0;
@@ -593,62 +580,21 @@ export function createHero({ canvas, container, night = false, neon = false, com
     // ---------------- FLEUR ----------------
     const fleurMat = new THREE.MeshStandardMaterial({ color: 0xeaff00, emissive: 0x4a5200, metalness: .35, roughness: .35 });
     const fleur = new THREE.Mesh(fleurGeometry(), fleurMat);
-    fleur.scale.setScalar(4.2);
-    const fleurHome = new THREE.Vector3(15, 20.5, -30);
+    fleur.scale.setScalar(.75);     // tiny now, and hidden: the weathervane on Cave Hill's clock tower
+    const fleurHome = new THREE.Vector3(49, 8.75, -11.4);
     fleur.position.copy(fleurHome);
     scene.add(fleur);
     const fleurTube = new THREE.LineSegments(fleurOutline(), new THREE.LineBasicMaterial({ color: new THREE.Color(0xd9ff3a).multiplyScalar(2.2), transparent: true, opacity: 0, fog: false, toneMapped: false }));
     fleurTube.visible = false;
     fleur.add(fleurTube);
     let fleurSpin = 0;
-
-    // ---------------- GALLOPALOOZA HORSE ----------------
-    // A painted horse statue on the riverfront lawn, right of the title. Click it and it rears.
-    const horseMat = new THREE.MeshStandardMaterial({ color: 0xd7263d, flatShading: true, roughness: .5 });
-    const maneMat = new THREE.MeshStandardMaterial({ color: 0xeaff00, flatShading: true, roughness: .6 });
-    const hoofMat = new THREE.MeshStandardMaterial({ color: 0x1a1a1a, flatShading: true });
-    const plinthMat = new THREE.MeshStandardMaterial({ color: 0xd9d4c7, flatShading: true });
-    const horseSpot = new THREE.Group();
-    horseSpot.position.set(9.3, 0.2, -6.5);
-    horseSpot.rotation.y = -0.35;           // three-quarter view toward the camera
-    horseSpot.scale.setScalar(1.15);
-    scene.add(horseSpot);
-    const plinth = new THREE.Mesh(new THREE.BoxGeometry(1.9, .36, .8), plinthMat);
-    plinth.position.y = .18;
-    horseSpot.add(plinth);
-    // rears from the hind hooves
-    const horseRear = new THREE.Group();
-    horseRear.position.set(-.55, .36, 0);
-    horseSpot.add(horseRear);
-    const horse = new THREE.Group();
-    horse.position.x = .55;
-    horseRear.add(horse);
-    const hPart = (geo, mat, x, y, z = 0, rz = 0) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.rotation.z = rz; horse.add(m); return m; };
-    hPart(new THREE.CapsuleGeometry(.27, .95, 3, 8).rotateZ(Math.PI / 2), horseMat, 0, 1.0);
-    hPart(new THREE.BoxGeometry(.3, .72, .26), horseMat, .66, 1.36, 0, -.55);
-    hPart(new THREE.BoxGeometry(.5, .22, .22), horseMat, .98, 1.66, 0, -.45);
-    hPart(new THREE.BoxGeometry(.08, .62, .1), maneMat, .56, 1.48, 0, -.55);
-    hPart(new THREE.ConeGeometry(.12, .7, 6), maneMat, -.78, .86, 0, -.5);
-    [-.06, .06].forEach(z => hPart(new THREE.ConeGeometry(.045, .16, 4), horseMat, .84, 1.86, z, -.3));
-    const horseLegs = [[.42, .14], [.42, -.14], [-.42, .14], [-.42, -.14]].map(([x, z]) => {
-        const leg = new THREE.Group();
-        leg.position.set(x, .78, z);
-        const shin = new THREE.Mesh(new THREE.BoxGeometry(.11, .7, .11), horseMat);
-        shin.position.y = -.35;
-        const hoof = new THREE.Mesh(new THREE.BoxGeometry(.13, .1, .13), hoofMat);
-        hoof.position.y = -.73;
-        leg.add(shin, hoof);
-        horse.add(leg);
-        return leg;
-    });
-    const horseHit = new THREE.Mesh(new THREE.BoxGeometry(3, 3.2, 1.8), new THREE.MeshBasicMaterial({ visible: false }));
-    horseHit.position.y = 1.2;
-    horseSpot.add(horseHit);
-    const horseAnim = { t: -1 };
+    const fleurHit = new THREE.Mesh(new THREE.SphereGeometry(1.1, 8, 6), new THREE.MeshBasicMaterial({ visible: false }));
+    fleurHit.position.copy(fleurHome);
+    scene.add(fleurHit);
 
     // ---------------- POPE LICK TRESTLE ----------------
-    // West side of town, behind and below the billboard, where it isn't lost behind the Big Four
-    const PL_X = -50;
+    // Far east, behind Cave Hill (where it really is: out east, off Pope Lick Road)
+    const PL_X = 78;
     const hillMat = new THREE.MeshStandardMaterial({ color: 0xbfc7ae, flatShading: true });
     const hillA = new THREE.Mesh(new THREE.IcosahedronGeometry(10, 1), hillMat);
     hillA.scale.set(1.15, 1.3, 1); hillA.position.set(PL_X - 13, -1, -68);
@@ -718,6 +664,45 @@ export function createHero({ canvas, container, night = false, neon = false, com
         });
     }
 
+    // ---------------- THE CARICATURE (landmarks.js) ----------------
+    const caric = buildCaricature({ scene, lite, rnd, puffTex, egg: (id, p) => on.egg?.(id, p), addNeon });
+    caric.goat.position.set(PL_X + 1.6, -.4, -61.5);
+    caric.goat.scale.setScalar(1.3);
+    eyes.position.set(PL_X + 1.6, 3.4, -60.8);
+    eyesHit.position.copy(eyes.position);
+
+    // Floodwater for the 1937 gag: a second sheet of river over the whole city, normally out of sight below ground
+    const floodPlane = new THREE.Mesh(new THREE.PlaneGeometry(300, 170, 60, 30).rotateX(-Math.PI / 2), waterMat);
+    floodPlane.position.set(-5, -2, -92);
+    floodPlane.visible = false;
+    scene.add(floodPlane);
+    const flood = caric.flood;     // { t } — set by the Water Tower click
+    let floodY = 0;
+
+    // ---------------- THE DISCO BALL ----------------
+    // Tiny, hanging under the Big Four's third span, over the river
+    const disco = new THREE.Group();
+    const discoBall = new THREE.Mesh(new THREE.IcosahedronGeometry(.42, 1), new THREE.MeshStandardMaterial({ color: 0xdfe6ee, metalness: 1, roughness: .15, flatShading: true, emissive: 0x222833 }));
+    disco.add(discoBall);
+    const discoString = new THREE.Mesh(new THREE.CylinderGeometry(.015, .015, .9, 3), new THREE.MeshBasicMaterial({ color: 0x222222 }));
+    discoString.position.y = .65;
+    disco.add(discoString);
+    disco.position.set(0, DECK - 1.2, SPAN * 2.5);
+    bridge.add(disco);
+    const discoHit = new THREE.Mesh(new THREE.SphereGeometry(1.2, 8, 6), new THREE.MeshBasicMaterial({ visible: false }));
+    disco.add(discoHit);
+    const flecks = [];
+    for (let i = 0; i < (lite ? 10 : 26); i++) {
+        const f = new THREE.Sprite(new THREE.SpriteMaterial({ map: puffTex, color: new THREE.Color().setHSL(i / 26, 1, .65), transparent: true, opacity: 0, depthWrite: false, fog: false, toneMapped: false }));
+        f.scale.setScalar(.35);
+        scene.add(f);
+        flecks.push({ f, a: rnd() * Math.PI * 2, e: rnd() * 1.2 - .9, r: 2 + rnd() * 4 });
+    }
+    let discoParty = 0;
+    const discoWorld = new THREE.Vector3();
+
+    heroInk.build(scene, {}, caric.inkMat);
+
     // ---------------- POST ----------------
     const composer = new EffectComposer(renderer);
     composer.addPass(new RenderPass(scene, camera));
@@ -728,18 +713,31 @@ export function createHero({ canvas, container, night = false, neon = false, com
     composer.addPass(riso);
 
     // ---------------- CAMERA ----------------
+    // The city is wider than the screen. `pan` slides the camera along the river:
+    // it drifts on its own, and you can drag it (or swipe sideways on a phone).
+    const WORLD = { min: -82, max: 100, home: 4 };
+    const cam = { pan: null, panT: 0, dir: 1, idleUntil: 6, drag: null, moved: false, R: 0, x: 0, wantW: 80 };
     const target = new THREE.Vector3();
     function placeCamera() {
         const aspect = S.W / S.H;
         const portrait = aspect < 1;
-        const wantW = lerp(portrait ? 38 : 66, 84, S.compact);
+        const wantW = lerp(portrait ? 46 : Math.min(124, Math.max(74, aspect * 50)), 130, S.compact);
+        cam.wantW = wantW;
+        const mid = (WORLD.min + WORLD.max) / 2;
+        cam.R = Math.max(0, (WORLD.max - WORLD.min - wantW) / 2);
+        if (cam.pan === null) cam.pan = cam.panT = WORLD.home - mid;
+        cam.panT = Math.max(-cam.R, Math.min(cam.R, cam.panT));
+        cam.pan = Math.max(-cam.R, Math.min(cam.R, cam.pan));
+        cam.x = mid + cam.pan;
         let dist = 50;
         let fov = 2 * Math.atan((wantW / 2) / (dist * aspect)) * 180 / Math.PI;
         if (fov > 56) { fov = 56; dist = (wantW / 2) / (Math.tan(28 * Math.PI / 180) * aspect); }
         fov = Math.max(fov, 7);
         camera.fov = fov;
-        target.set(S.pxS * 1.2, lerp(portrait ? 4.5 : 7.4, 10.5, S.compact), -14);
-        camera.position.set(target.x + S.pxS * 2.6, target.y + 1.4 - S.pyS * 1.2 + (portrait ? 2 : 0), target.z + dist);
+        // scroll parallax: as the page scrolls the hero away, the camera rises and looks down a touch
+        const sc = S.scroll * (1 - S.compact);
+        target.set(cam.x + S.pxS * 1.2, lerp(portrait ? 5.5 : 4.6, 9, S.compact) + sc * 2.5, -14);
+        camera.position.set(target.x + S.pxS * 2.6, target.y + 1.4 - S.pyS * 1.2 + (portrait ? 2 : 0) + sc * 9, target.z + dist);
         camera.lookAt(target);
         camera.updateProjectionMatrix();
         placeBillboard(portrait);
@@ -764,10 +762,11 @@ export function createHero({ canvas, container, night = false, neon = false, com
         { obj: bridgeHit, fn: () => clickBridge() },
         { obj: bbHit, fn: () => clickBillboard() },
         { obj: belleHit, fn: () => clickBelle() },
-        { obj: horseHit, fn: () => clickHorse() },
         { obj: islandHit, fn: () => on.egg?.('island') },
         { obj: batHit, fn: () => clickBat() },
-        { obj: fleur, fn: () => clickFleur() },
+        { obj: fleurHit, fn: () => clickFleur() },
+        { obj: discoHit, fn: () => clickDisco() },
+        ...caric.clickables,
         { obj: water, fn: () => skipStone(lastPoint), quiet: true },
         { obj: sun, fn: () => on.toggleTheme?.(), when: () => S.night < .5 },
         { obj: moon, fn: () => on.toggleTheme?.(), when: () => S.night >= .5 },
@@ -776,6 +775,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         ...cityParts.map(obj => ({ obj, fn: () => on.egg?.('city') })),
     ];
 
+    const SMALL = new Set([eyesHit, shootHit, fleurHit, discoHit]);
     let lastPoint = null;
     function pick(e, hover = false) {
         const r = canvas.getBoundingClientRect();
@@ -785,7 +785,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         const hits = raycaster.intersectObjects(live.map(c => c.obj), false);
         if (!hits.length) return null;
         // tiny, rare targets win even if a big hitbox (the bridge) is in front
-        const hit = hits.find(h => h.object === eyesHit || h.object === shootHit) || hits[0];
+        const hit = hits.find(h => SMALL.has(h.object)) || hits[0];
         lastPoint = hit.point;
         return live.find(c => c.obj === hit.object) || null;
     }
@@ -809,9 +809,32 @@ export function createHero({ canvas, container, night = false, neon = false, com
     };
     const onLeave = () => { S.px = 0; S.py = 0; container.classList.remove('gl-hover'); };
     const onClick = (e) => {
+        if (cam.moved) { cam.moved = false; return; }     // that was a drag, not a click
         const hit = pick(e);
         if (hit) { hit.fn(); on.interacted?.(); if (reducedMotion) wake(); }
     };
+    // drag (or swipe sideways) to slide along the river
+    const onDown = (e) => {
+        if (e.button !== undefined && e.button !== 0) return;
+        cam.drag = { x: e.clientX, pan: cam.panT, id: e.pointerId };
+        cam.moved = false;
+    };
+    const onDrag = (e) => {
+        if (!cam.drag || e.pointerId !== cam.drag.id) return;
+        const dx = e.clientX - cam.drag.x;
+        if (Math.abs(dx) > 6) cam.moved = true;
+        if (!cam.moved) return;
+        cam.panT = cam.drag.pan - dx * cam.wantW / S.W;
+        cam.idleUntil = S.t + 12;
+        if (reducedMotion) wake();
+    };
+    const onUp = () => { cam.drag = null; };
+    const onScroll = () => { S.scroll = Math.min(1, Math.max(0, window.scrollY / Math.max(1, S.H))); };
+    canvas.addEventListener('pointerdown', onDown);
+    window.addEventListener('pointermove', onDrag);
+    window.addEventListener('pointerup', onUp);
+    window.addEventListener('pointercancel', onUp);
+    window.addEventListener('scroll', onScroll, { passive: true });
     container.addEventListener('pointermove', onMove);
     container.addEventListener('pointerleave', onLeave);
     canvas.addEventListener('click', onClick);
@@ -831,10 +854,10 @@ export function createHero({ canvas, container, night = false, neon = false, com
         nextAd(true);
         if (bb.idx !== before) on.egg?.('ad', { idx: bb.idx, total: bb.ads.length });
     }
-    function clickHorse() {
-        if (horseAnim.t >= 0) return;
-        horseAnim.t = 0;
-        on.egg?.('horse');
+    function clickHorse() { caric.acts.horse(); }
+    function clickDisco() {
+        discoParty = 8;
+        on.egg?.('disco');
     }
     function clickBat() {
         if (batSwing.t >= 0) return;
@@ -904,6 +927,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         waterMat.roughness = lerp(.32, .14, X);
         groundMat.color.copy(C.groundD).lerp(C.groundN, N);
         hillMat.color.setHex(0xbfc7ae).lerp(C.groundN, N);
+        caric.hillMat.color.setHex(0x9fb98a).lerp(C.groundN, N * .9);
         islandSandMat.color.setHex(0xd8c9a0).lerp(C.groundN, N * .45);
         islandGrassMat.color.setHex(0x6f8f5a).lerp(C.groundN, N * .35);
         islandTreeMat.color.setHex(0x4d6b45).lerp(C.groundN, N * .25);
@@ -956,7 +980,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
         // Belle looping up to Six Mile Island and back
         belleS += dt * 1.25 * k;
         bellePose(belleS, belleP);
-        belle.position.set(belleP.x, .15 + Math.sin(T * 1.6) * .07, belleP.y);
+        belle.position.set(belleP.x, .15 + Math.sin(T * 1.6) * .07 + floodY, belleP.y);
         belle.rotation.y = belleP.z;
         belle.rotation.z = Math.sin(T * 1.1) * .018;
         belle.rotation.x = Math.sin(T * .9) * .012;
@@ -966,15 +990,6 @@ export function createHero({ canvas, container, night = false, neon = false, com
         if (puffTimer <= 0) { puff(false); puffTimer = .45 + Math.random() * .3; }
         belleToot = Math.max(0, belleToot - dt);
 
-        // horse: rear up, paw the air, settle (1.6s)
-        if (horseAnim.t >= 0) {
-            horseAnim.t += dt;
-            const u = Math.min(1, horseAnim.t / 1.6);
-            const lift = Math.sin(u * Math.PI);
-            horseRear.rotation.z = lift * .62;
-            horseLegs[0].rotation.z = horseLegs[1].rotation.z = lift * (.9 + Math.sin(horseAnim.t * 16) * .45);
-            if (u >= 1) { horseAnim.t = -1; horseRear.rotation.z = 0; horseLegs[0].rotation.z = horseLegs[1].rotation.z = 0; }
-        }
         puffs.forEach(p => {
             if (p.life <= 0) return;
             p.life -= dt;
@@ -992,7 +1007,8 @@ export function createHero({ canvas, container, night = false, neon = false, com
         const mode = LED_MODES[ledMode];
         ledPts.forEach((l, i) => {
             const u = l.along;
-            if (mode === 'rainbow') col.setHSL(((u * .018 - T * .22) % 1 + 1) % 1, 1, .55);
+            if (discoParty > 0) col.setHSL(((u * .07 + T * 1.4) % 1 + 1) % 1, 1, Math.sin(T * 16 + u) > 0 ? .6 : .2);
+            else if (mode === 'rainbow') col.setHSL(((u * .018 - T * .22) % 1 + 1) % 1, 1, .55);
             else if (mode === 'cards') col.setHex(Math.floor(u * .9 - T * 5) % 3 === 0 ? 0x220000 : 0xff1a2e);
             else if (mode === 'divided') col.setHex(l.side < 0 ? 0xff1a2e : 0x1a5cff).multiplyScalar(.6 + .4 * Math.sin(u * .6 - T * 4));
             else if (mode === 'sparkle') col.setScalar(Math.random() < .08 ? 1.4 : .12);
@@ -1004,9 +1020,8 @@ export function createHero({ canvas, container, night = false, neon = false, com
 
         // fleur
         fleurSpin = Math.max(0, fleurSpin - dt * .55);
-        fleur.rotation.y += dt * (.45 + fleurSpin * fleurSpin * 18) * k;
-        fleur.position.y = fleurHome.y + Math.sin(T * .8) * .6;
-        fleur.rotation.z = Math.sin(T * .6) * .06;
+        fleur.rotation.y = Math.sin(T * .35) * .9 + (fleur.userData.spun = (fleur.userData.spun || 0) + dt * fleurSpin * fleurSpin * 22 * k);
+        fleur.position.y = fleurHome.y + fleurSpin * Math.sin(fleurSpin * Math.PI) * .8;
         fleurMat.emissive.setHex(0x4a5200).lerp(col.setHex(0xb8c800), fleurSpin).multiplyScalar(1 - X * .9);
 
         // bat swing
@@ -1115,6 +1130,42 @@ export function createHero({ canvas, container, night = false, neon = false, com
         eyes.scale.set(1, blink, 1);
         eyes.position.x = EYES_X + Math.sin(T * .3) * .8;
 
+        // drift along the river when nobody is dragging
+        if (!reducedMotion && !cam.drag && T > cam.idleUntil && cam.R > 0) {
+            cam.panT += cam.dir * 1.6 * dt;
+            if (cam.panT > cam.R) { cam.panT = cam.R; cam.dir = -1; cam.idleUntil = T + 5; }
+            else if (cam.panT < -cam.R) { cam.panT = -cam.R; cam.dir = 1; cam.idleUntil = T + 5; }
+        }
+        cam.pan = damp(cam.pan ?? cam.panT, cam.panT, cam.drag ? 14 : 2.4, dt);
+
+        // 1937: the river climbs to the line on the Water Tower, holds, and drains
+        if (flood.t >= 0) {
+            flood.t += dt;
+            const u = flood.t;
+            const lvl = u < 2.4 ? easeInOutCubic(u / 2.4) : u < 6 ? 1 : u < 9 ? 1 - easeInOutCubic((u - 6) / 3) : 0;
+            floodY = lvl * caric.floodH;
+            if (u >= 9) { flood.t = -1; floodY = 0; }
+        }
+        water.position.y = floodY;
+        floodPlane.visible = floodY > .05;
+        floodPlane.position.y = floodY - .05;
+        island.position.y = Math.min(0, -floodY * .2);
+
+        // the disco ball: always turning; click it for a few seconds of party
+        discoParty = Math.max(0, discoParty - dt);
+        discoBall.rotation.y += dt * (discoParty > 0 ? 4 : 1) * k;
+        disco.getWorldPosition(discoWorld);
+        const party = discoParty > 0 ? Math.min(1, discoParty) : 0;
+        flecks.forEach((fl, i) => {
+            const a = fl.a + T * (discoParty > 0 ? 1.6 : .6) * k;
+            const r = .8 + fl.r * (party * 3.5 + .25);
+            fl.f.position.set(discoWorld.x + Math.cos(a) * r, Math.max(.35, discoWorld.y + fl.e * r * .6), discoWorld.z + Math.sin(a) * r);
+            fl.f.material.opacity = party * .95 + (1 - party) * (.25 + N * .5) * (Math.sin(T * 7 + i * 2.3) > .2 ? 1 : .2);
+            fl.f.visible = fl.f.material.opacity > .02;
+        });
+
+        caric.update(dt, T, { N, X, k, floodY, camX: cam.x, swimX: cam.x + (S.W > S.H ? cam.wantW * .17 : 0), reduced: reducedMotion });
+
         placeCamera();
     }
 
@@ -1167,8 +1218,10 @@ export function createHero({ canvas, container, night = false, neon = false, com
         setCompact(v) { S.compactT = v ? 1 : 0; if (reducedMotion) wake(); },
         // The skyline's clickable things, for keyboard and screen-reader users (see the hero's button list)
         act(name) {
-            const fn = { bridge: clickBridge, belle: clickBelle, billboard: clickBillboard, horse: clickHorse, bat: clickBat, fleur: clickFleur, island: () => on.egg?.('island') }[name];
+            const fn = { bridge: clickBridge, belle: clickBelle, billboard: clickBillboard, horse: clickHorse, bat: clickBat, fleur: clickFleur, island: () => on.egg?.('island'), disco: clickDisco, ...caric.acts }[name];
             if (!fn) return;
+            const fx = { bridge: 64, belle: belle.position.x, billboard: bbSpot?.x, bat: -6.6, fleur: 49, island: 59, disco: 66, ...caric.focus }[name];
+            if (fx !== undefined) { cam.panT = fx - (WORLD.min + WORLD.max) / 2; cam.idleUntil = S.t + 14; }
             fn();
             on.interacted?.();
             wake();
@@ -1184,6 +1237,11 @@ export function createHero({ canvas, container, night = false, neon = false, com
             container.removeEventListener('pointermove', onMove);
             container.removeEventListener('pointerleave', onLeave);
             canvas.removeEventListener('click', onClick);
+            canvas.removeEventListener('pointerdown', onDown);
+            window.removeEventListener('pointermove', onDrag);
+            window.removeEventListener('pointerup', onUp);
+            window.removeEventListener('pointercancel', onUp);
+            window.removeEventListener('scroll', onScroll);
             renderer.dispose();
         }
     };

@@ -629,6 +629,12 @@ const SKIP_BRAG = [
 ];
 const WISHES = ['No construction on Bardstown Road.', 'A parking spot in NuLu.', 'Derby tickets. Good ones.', 'A Hot Brown that doesn’t put you to sleep.', 'The Watterson, but empty.', 'Cards AND Cats both win. (impossible)', 'Spring that lasts longer than a week.'];
 
+// A new secret gets its "secret found" toast first; the fact follows (and shows alone after that)
+function factToast(id, html, emoji) {
+    const first = unlock(id);
+    setTimeout(() => toast(html, { emoji, duration: 4600 }), first ? 1900 : 0);
+}
+
 export function onHeroEgg(id, payload) {
     switch (id) {
         case 'bridge':
@@ -670,6 +676,62 @@ export function onHeroEgg(id, payload) {
             break;
         case 'splash':
             sfx.tick();
+            break;
+        // ---- the caricature's landmarks (js/three/landmarks.js) ----
+        case 'flood':
+            sfx.flood();
+            factToast('flood', '<b>The Great Flood of 1937</b><br><small>The Ohio crested at 85.4 feet. About 70% of Louisville went underwater, and 175,000 people had to leave home.</small>', '🌊');
+            break;
+        case 'witch': {
+            const dark = document.documentElement.getAttribute('data-theme') === 'dark' || state.neonOn;
+            sfx.cackle();
+            if (!dark) { toast('<b>The Witches’ Tree</b><br><small>Gnarly by day. Come back after dark.</small>', { emoji: '🌳', duration: 2600 }); break; }
+            factToast('witch', '<b>The Witches’ Tree</b><br><small>Legend says the city cut down the witches’ maple at 6th & Park for May Day 1889. “Beware the 11th month,” they warned. Eleven months later, on March 27, 1890, a tornado tore through town.</small>', '🧙');
+            break;
+        }
+        case 'redbike':
+            sfx.whoosh();
+            factToast('redbike', '<b>October 1954</b><br><small>Someone stole 12-year-old Cassius Clay’s red Schwinn. He told a police officer, Joe Martin, that he wanted to whup the thief. Martin said to learn to fight first.</small>', '🚲');
+            break;
+        case 'alicenter':
+            sfx.pop();
+            toast('<b>Muhammad Ali Center</b><br><small>The Champ’s museum on the riverfront. He rests at Cave Hill, a few miles east.</small>', { emoji: '🥊', duration: 3200 });
+            break;
+        case 'magbar':
+            sfx.honk();
+            factToast('magbar', '<b>The Mag Bar</b><br><small>In 2013 an SUV drove straight into Old Louisville’s Magnolia Bar. Getting “MagBarred” is its own rite of passage.</small>', '🚗');
+            break;
+        case 'disco':
+            sfx.disco();
+            factToast('disco', 'Big Four dance party. Somebody hung a disco ball under the bridge.', '🪩');
+            break;
+        case 'swimmers':
+            sfx.bubble();
+            factToast('swimmers', '<b>Swimmers in the Ohio</b><br><small>A nod to Slint’s <i>Spiderland</i> (1991). Please don’t actually swim in the Ohio.</small>', '🏊');
+            break;
+        case 'david':
+            sfx.pop();
+            toast('<b>David</b><br><small>Thirty feet tall and gold, outside 21c on Main Street since 2012. He gets a little shy.</small>', { emoji: '🗿', duration: 3200 });
+            break;
+        case 'balloon':
+            sfx.burner();
+            toast('<b>Great Balloon Race</b><br><small>A Kentucky Derby Festival tradition: hot air balloons over Louisville every spring.</small>', { emoji: '🎈', duration: 3000 });
+            break;
+        case 'cavehill':
+            sfx.ding();
+            toast('<b>Cave Hill Cemetery</b><br><small>Muhammad Ali, Colonel Sanders and George Rogers Clark all rest here.</small>', { emoji: '🕊️', duration: 3200 });
+            break;
+        case 'palace':
+            sfx.click();
+            toast(`The Palace marquee: <b>${escapeHtml(payload || '')}</b>`, { emoji: '🎭', duration: 2000 });
+            break;
+        case 'shotgun':
+            sfx.pop();
+            toast('<b>Shotgun houses</b><br><small>One room wide and lined up front to back. The saying goes you could fire a shotgun through the front door and out the back. Germantown is full of them.</small>', { emoji: '🏠', duration: 3600 });
+            break;
+        case 'barrels':
+            sfx.clink();
+            toast('<b>Whiskey Row</b><br><small>These cast-iron fronts on Main Street held the bourbon trade in the 1800s. Watch your toes.</small>', { emoji: '🥃', duration: 3200 });
             break;
         case 'skip': {
             const n = payload;

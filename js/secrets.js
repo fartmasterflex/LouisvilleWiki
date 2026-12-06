@@ -5,7 +5,7 @@ import { sfx } from './audio.js';
 
 export const SECRETS = [
     { id: 'sign', emoji: '🔤', name: 'Call the Sign Guy', hint: 'The title likes attention. Give it three.' },
-    { id: 'fleur', emoji: '⚜️', name: 'Fleur Storm', hint: 'The gold fleur-de-lis floating over downtown likes to be poked.' },
+    { id: 'fleur', emoji: '⚜️', name: 'Fleur Storm', hint: 'A tiny gold fleur-de-lis is hiding up high somewhere in town. Poke it.' },
     { id: 'derby', emoji: '🏇', name: 'And They’re Off', hint: 'A painted horse is loose on the riverfront. Give it a pat.' },
     { id: 'boat', emoji: '🚢', name: 'Stowaway', hint: 'Something is docked at the very bottom.' },
     { id: 'gems', emoji: '💎', name: 'Hidden Gems', hint: 'Beat Cincinnati on the water.' },
@@ -24,6 +24,12 @@ export const SECRETS = [
     { id: '502', emoji: '☎️', name: 'Bad Gateway', hint: 'Dial the area code.' },
     { id: 'homerun', emoji: '⚾', name: 'Home Run', hint: 'The world’s biggest bat needs a swing.' },
     { id: 'ads', emoji: '🪧', name: 'Ad Nauseam', hint: 'Read every billboard in town. Click through all of them.' },
+    { id: 'flood', emoji: '🌊', name: 'High Water', hint: 'The Water Tower remembers 1937. Ask it.' },
+    { id: 'witch', emoji: '🧙', name: 'Beware the 11th Month', hint: 'Visit a gnarled old tree in Old Louisville after dark.' },
+    { id: 'redbike', emoji: '🚲', name: 'Who Stole My Bike?', hint: 'Something red is parked outside the Champ’s place.' },
+    { id: 'magbar', emoji: '🚗', name: 'MagBarred', hint: 'Somebody parked in a bar in Old Louisville. Honk at them.' },
+    { id: 'disco', emoji: '🪩', name: 'Saturday Night', hint: 'Somewhere over the river, a very small party is waiting.' },
+    { id: 'swimmers', emoji: '🏊', name: 'Swimmers', hint: 'Every few minutes the Ohio has company. Wave back.' },
 ];
 
 // The super secret: not on the vault grid and not in the count. The vault only whispers about it.
