@@ -7,5 +7,12 @@
   "note": "The Great Flood of 1937 devastates Louisville, submerging 70% of the city and forcing 175,000 residents from their homes.",
   "order": {
     "louisville-history-timeline": 407
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Looking_west_on_Fourth_Avenue_during_the_1937_Flood.jpg?width=640",
+    "alt": "Looking west on Fourth Avenue during the 1937 flood",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Looking_west_on_Fourth_Avenue_during_the_1937_Flood.jpg"
   }
 }

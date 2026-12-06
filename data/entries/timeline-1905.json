@@ -7,5 +7,12 @@
   "note": "The Seelbach Hotel opens, soon becoming a legendary hub for gangsters, politicians, and writers (including F. Scott Fitzgerald).",
   "order": {
     "louisville-history-timeline": 398
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Seelbach_Hotel,_Louisville.jpg?width=640",
+    "alt": "The Seelbach Hotel",
+    "credit": "by local louisville",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seelbach_Hotel,_Louisville.jpg"
   }
 }

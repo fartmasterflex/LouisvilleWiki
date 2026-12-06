@@ -7,5 +7,12 @@
   "note": "Lewis and Clark meet in Louisville/Clarksville to form the Corps of Discovery before their western expedition.",
   "order": {
     "louisville-history-timeline": 378
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lewis_and_Clark.jpg?width=640",
+    "alt": "Meriwether Lewis and William Clark",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Lewis_and_Clark.jpg"
   }
 }

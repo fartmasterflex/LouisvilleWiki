@@ -7,5 +7,12 @@
   "note": "The town of Portland is established below the Falls of the Ohio, serving as a rival river port. The first steamboat on the Ohio River, the New Orleans, also arrives.",
   "order": {
     "louisville-history-timeline": 379
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/First_Boat_Built_on_the_Western_Waters,_1812.jpg?width=640",
+    "alt": "The New Orleans, the first steamboat on western waters",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:First_Boat_Built_on_the_Western_Waters,_1812.jpg"
   }
 }

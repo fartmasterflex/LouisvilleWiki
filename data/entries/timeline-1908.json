@@ -7,5 +7,12 @@
   "note": "The Louisville Free Public Library's Carnegie-funded Main Library opens at 4th and York. The Western Branch moves into its own building the same year, the first library in the country run by and for Black patrons.",
   "order": {
     "louisville-history-timeline": 399
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lfpl.png?width=640",
+    "alt": "The Main Library at 4th and York",
+    "credit": "by Jchs08",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lfpl.png"
   }
 }

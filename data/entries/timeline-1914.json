@@ -7,5 +7,12 @@
   "note": "The Belle of Louisville (originally launched as the Idlewild) is built.",
   "order": {
     "louisville-history-timeline": 401
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Belle_of_Louisville_2.jpg?width=640",
+    "alt": "The Belle of Louisville",
+    "credit": "by Bo",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Belle_of_Louisville_2.jpg"
   }
 }

@@ -7,5 +7,12 @@
   "note": "The Louisville Palace (originally the Loew's and United Artists State Theatre) opens, designed by John Eberson.",
   "order": {
     "louisville-history-timeline": 405
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/LouisvillePalaceFullSign.jpg?width=640",
+    "alt": "The Louisville Palace sign",
+    "credit": "by Stevietheman",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:LouisvillePalaceFullSign.jpg"
   }
 }

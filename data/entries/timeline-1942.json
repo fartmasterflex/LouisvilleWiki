@@ -7,5 +7,12 @@
   "note": "Cassius Marcellus Clay Jr. (Muhammad Ali) is born in Louisville.",
   "order": {
     "louisville-history-timeline": 408
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali_NYWTS.jpg?width=640",
+    "alt": "Muhammad Ali in 1967",
+    "credit": "by Ira Rosenberg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"
   }
 }

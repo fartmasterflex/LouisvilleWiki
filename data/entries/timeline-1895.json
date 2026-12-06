@@ -7,5 +7,12 @@
   "note": "St. James Court is developed, becoming the centerpiece of Old Louisville's Victorian architecture.",
   "order": {
     "louisville-history-timeline": 397
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/St._James_Court_fountain.jpg?width=640",
+    "alt": "The fountain on St. James Court",
+    "credit": "by Brando03",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:St._James_Court_fountain.jpg"
   }
 }

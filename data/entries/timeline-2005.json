@@ -7,5 +7,12 @@
   "note": "The Muhammad Ali Center opens downtown.",
   "order": {
     "louisville-history-timeline": 423
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/AliCenter.jpg?width=640",
+    "alt": "The Muhammad Ali Center",
+    "credit": "by Stevietheman",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AliCenter.jpg"
   }
 }

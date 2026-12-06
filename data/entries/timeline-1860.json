@@ -7,5 +7,12 @@
   "note": "The Louisville Water Tower, the oldest ornamental water tower in the world, begins operation.",
   "order": {
     "louisville-history-timeline": 388
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Louisville_Water_Tower,_Zorn_Avenue,_The_Point,_Louisville,_KY_-_54033157097.jpg?width=640",
+    "alt": "The Louisville Water Tower on Zorn Avenue",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Louisville_Water_Tower,_Zorn_Avenue,_The_Point,_Louisville,_KY_-_54033157097.jpg"
   }
 }

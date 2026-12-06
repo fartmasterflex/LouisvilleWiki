@@ -7,5 +7,12 @@
   "note": "Waverly Hills Sanatorium opens to treat a severe local tuberculosis epidemic, eventually growing into a massive facility.",
   "order": {
     "louisville-history-timeline": 400
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Waverlyhillssanatorium.jpg?width=640",
+    "alt": "Waverly Hills Sanatorium",
+    "credit": "by Kris Arnold",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Waverlyhillssanatorium.jpg"
   }
 }

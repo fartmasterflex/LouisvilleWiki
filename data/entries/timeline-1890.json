@@ -7,5 +7,12 @@
   "note": "A devastating tornado (an estimated F4) strikes Louisville, killing at least 76 people and destroying numerous buildings downtown.",
   "order": {
     "louisville-history-timeline": 394
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tornado_outbreak_weather_map,_March_27,_1890.jpg?width=640",
+    "alt": "Weather map for March 27, 1890",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tornado_outbreak_weather_map,_March_27,_1890.jpg"
   }
 }

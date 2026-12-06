@@ -7,5 +7,12 @@
   "note": "Louisville serves as a major Union supply depot and hospital base during the Civil War, deeply divided politically.",
   "order": {
     "louisville-history-timeline": 389
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave_Hill_National_Cemetery_2.jpg?width=640",
+    "alt": "Union graves at Cave Hill National Cemetery",
+    "credit": "by Bedford at English Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cave_Hill_National_Cemetery_2.jpg"
   }
 }

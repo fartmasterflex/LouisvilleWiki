@@ -1154,7 +1154,7 @@
 
 ## 🌙 Late Night Eats
 
-*Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours checked December 2026; they change, so check before you drive.* · 9 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats)
+*Every place in town that feeds you after 1 AM: the 24/7 diners, then the kitchens that stay open past 1 at least some nights. Hours change, so check before you drive.* · 9 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats)
 
 ### Open 24/7
 

@@ -7,5 +7,12 @@
   "note": "The Virginia General Assembly formally grants the town charter, naming it Louisville in honor of King Louis XVI of France.",
   "order": {
     "louisville-history-timeline": 375
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Louisville_1846.jpg?width=640",
+    "alt": "Louisville from the river, 1846",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Louisville_1846.jpg"
   }
 }

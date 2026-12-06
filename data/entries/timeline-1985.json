@@ -7,5 +7,12 @@
   "note": "The Humana Building, designed by Michael Graves, is completed, marking a landmark in postmodern architecture.",
   "order": {
     "louisville-history-timeline": 418
+  },
+  "photo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/HumanaBuilding1.jpg?width=640",
+    "alt": "The Humana Building",
+    "credit": "by Angry Aspie",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:HumanaBuilding1.jpg"
   }
 }
