@@ -1128,7 +1128,6 @@
 * **Anar Food Mart** – Middle Eastern grocery with halal meat
 * **Choi's Asian Food Market**
 * **Dong Phuong Oriental Market**
-* **Five Star Halal Grocery**
 * **[Frank's Meat & Produce](https://www.franksmeatandproduce.com/deli-menu)** – *Preston Hwy* – 1979
 * **Golden Key Market** – European
 * **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
@@ -1137,6 +1136,7 @@
 * **Lanceta Trading** – Filipino
 * **[Lori's Fish Market](https://lorisfish.com/)** – *St. Matthews*
 * **[Lotsa Pasta](https://lotsapasta.com)** – *St. Matthews* – Lexington Rd. Italian specialty mini-grocery: fresh pasta, imports and a deli counter
+* **Makkah Halal Market** – Formerly Five Star Halal Grocery.
 * **My Tindahan** – Filipino
 * **Patel Brothers**
 * **Paul's Fruit Market**
@@ -1478,7 +1478,7 @@
 * **Natural Mystic**
 * **Oscars Hardware**
 * **Preston Arts Center**
-* **Swag's Sport Shoes**
+* **Swag's Sport Shoes** – Two stores: East (9407 Westport Rd) and South (323 W Woodlawn Ave).
 
 ---
 

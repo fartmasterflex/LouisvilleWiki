@@ -221,7 +221,6 @@ export const manualCoords = {
     "Fern Creek": null, // new branch opens 2027
     "Filson Historical Society": [38.23229, -85.75919], // address: 1310 S 3rd St, Louisville, KY 40208 (Google, geocoded Dec 2026)
     "First Public Cemetery": [38.25451, -85.76956], // OSM: Baxter Square, Louisville, Kentucky
-    "Five Star Halal Grocery": [38.18152, -85.76725], // OSM: Five Star Halal Meat & Grocery Store, 310, West Woodlawn Avenue, Beechmont, Louisville, Kent
     "Flanagan's Ale House": [38.24145, -85.72533], // addr: 934 BAXTER AVE, LOUISVILLE, KY, 40204
     "Fleur de Flea Vintage Urban Market": [38.23959, -85.73694], // address: 947 E Breckinridge St, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Floyd Theater": [38.21727, -85.75471], // address: 2100 S Floyd St (3rd Floor, SAC), Louisville, KY 40208 (Google, geocoded Dec 2026)
@@ -448,6 +447,7 @@ export const manualCoords = {
     "Mag Bar": [38.22883, -85.75811], // address: 1398 S 2nd St, Louisville, KY 40208 (Google, geocoded Dec 2026)
     "Maira": [38.23351, -85.63521], // addr: 4000 Dutchmans Ln, Louisville, KY 40207
     "Maker's Mark Distillery": [37.64683, -85.34899], // OSM: Maker's Mark Distillery, 3350, Burkes Spring Road, Burkes Spring, Loretto, Marion County, Kentucky,
+    "Makkah Halal Market": [38.18163, -85.76727], // address: 318 W Woodlawn Ave, Louisville, KY 40214 (Google, geocoded Dec 2026)
     "Malone's": [38.30812, -85.57595], // addr: 4370 Summit Plaza Dr, Louisville, KY 40241
     "Mammoth Cave National Park": [37.18702, -86.10128], // OSM: Mammoth Cave National Park Visitor Center, 1, Edmonson County, Kentucky, 42259
     "Maple Inn": [38.20696, -85.5824], // address: 9416 Taylorsville Rd, Jeffersontown (geocoded from the street address, Dec 2026)

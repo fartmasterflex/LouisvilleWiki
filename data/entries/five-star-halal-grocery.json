@@ -1,9 +1,10 @@
 {
-  "name": "Five Star Halal Grocery",
+  "name": "Makkah Halal Market",
   "tags": ["groceries-and-markets"],
   "sections": {
     "groceries-and-markets": "Grocers & Specialty Markets"
   },
-  "coords": [38.18152, -85.76725],
-  "coordsSource": "OSM: Five Star Halal Meat & Grocery Store, 310, West Woodlawn Avenue, Beechmont, Louisville, Kent"
+  "coords": [38.18163, -85.76727],
+  "coordsSource": "address: 318 W Woodlawn Ave, Louisville, KY 40214 (Google, geocoded Dec 2026)",
+  "note": "Formerly Five Star Halal Grocery."
 }
