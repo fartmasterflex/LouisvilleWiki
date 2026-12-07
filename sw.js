@@ -10,7 +10,7 @@
 // served CACHE-FIRST.
 //
 // Bump VERSION to drop every old cache on the next visit.
-const VERSION = '2026-12-07b';
+const VERSION = '2026-12-07c';
 const CACHE = `louwiki-${VERSION}`;
 
 // The shell: enough to open the wiki, browse every list and search with no signal.
