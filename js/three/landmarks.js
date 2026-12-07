@@ -1264,8 +1264,236 @@ export function buildCaricature({ scene, lite = false, rnd = Math.random, puffTe
     // -----------------------------------------------------------
     const statics = kit.build(scene, mats, inkMat);
 
+    // -----------------------------------------------------------
+    // RIVER LIFE: a towboat shoving coal barges, a duck family, a kayaker,
+    // and at night the lamps and towers smear warm streaks across the water
+    // -----------------------------------------------------------
+    const tow = new THREE.Group();
+    {
+        const K = sub({ inkT: .05 });
+        // three rust-red hopper barges, heaped with coal
+        for (let b = 0; b < 3; b++) {
+            const bx = 3.2 + b * 4.25;
+            K.box(4.1, .7, 2.3, b === 1 ? 0x8f3b2c : 0xa4482f, { x: bx, y: .12, r: .12 });
+            K.box(3.7, .14, 2.0, 0x5e2a20, { x: bx, y: .5, ink: false, r: .04 });
+            for (let c = 0; c < (full ? 9 : 4); c++) K.ball(.42 + rnd() * .25, 0x2c2a33, { x: bx - 1.4 + (c % 3) * 1.4 + (rnd() - .5) * .4, y: .62, z: -.6 + Math.floor(c / 3) * .6, sy: .55, ink: false }, 10, 6);
+        }
+        // the towboat: square bow with push knees, white decks stacked like a wedding cake
+        K.box(3.4, .8, 2.4, 0x2f4f7a, { x: -1, y: .15, r: .14 });
+        K.box(.25, 1.1, .3, 0xf2b632, { x: .75, y: .7, z: -.75 });
+        K.box(.25, 1.1, .3, 0xf2b632, { x: .75, y: .7, z: .75 });
+        K.box(2.6, .8, 2.0, 0xf7f3ea, { x: -1.25, y: .95, r: .1 });
+        K.box(1.8, .7, 1.7, 0xf7f3ea, { x: -1.35, y: 1.7, r: .1 });
+        K.box(1.3, .62, 1.5, 0xf7f3ea, { x: -1.3, y: 2.35, r: .1 });
+        K.box(1.5, .1, 1.7, P.red, { x: -1.3, y: 2.72, r: .03 });
+        K.box(2.7, .08, 2.06, P.red, { x: -1.25, y: 1.38, ink: false, r: .02 });
+        K.windows(-1.75, 2.38, .76, 3, 1, .38, 1, .26, .26, { frame: 0xffffff, sill: false, mullion: false, rnd, lit: .9 });
+        K.windows(-2.0, 1.72, .86, 3, 1, .5, 1, .3, .26, { frame: 0xffffff, sill: false, mullion: false, rnd, lit: .5 });
+        [-.35, .35].forEach(z => { K.cyl(.11, .13, 1.4, 12, 0x2a2238, { x: -2.2, y: 2.8, z }); K.cyl(.17, .11, .18, 12, P.red, { x: -2.2, y: 3.52, z }); });
+        K.cyl(.05, .05, .9, 6, 0x2a2238, { x: -.75, y: 3.1, ink: false });
+        dyn(K, tow);
+        const flag = new THREE.Mesh(new THREE.PlaneGeometry(.5, .3), toon({ color: P.red, side: THREE.DoubleSide }));
+        flag.position.set(-.5, 3.4, 0);
+        tow.add(flag);
+        tow.userData.flag = flag;
+        const wake = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 2.6).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: puffTex, color: 0xffffff, transparent: true, opacity: .55, depthWrite: false }));
+        wake.position.set(-3.6, .05, 0);
+        tow.add(wake);
+    }
+    tow.scale.setScalar(.85);
+    tow.position.set(20, 0, 9.6);
+    scene.add(tow);
+    const towLight = new THREE.Sprite(new THREE.SpriteMaterial({ map: puffTex, color: 0xfff1b0, transparent: true, opacity: 0, depthWrite: false, fog: false, blending: THREE.AdditiveBlending }));
+    towLight.position.set(15.5, 1.4, 0); towLight.scale.setScalar(1.4);
+    tow.add(towLight);
+
+    // mama duck and four ducklings paddling along the bank
+    const ducks = new THREE.Group();
+    const duckList = [];
+    for (let i = 0; i < 5; i++) {
+        const d = new THREE.Group();
+        const K = sub({ inkT: .025, ao: false });
+        const big = i === 0, s = big ? 1 : .55;
+        const body = big ? 0x9a7650 : 0xffd84a, head = big ? 0x3f8f5a : 0xffd84a;
+        K.ball(.32 * s, body, { sx: 1.45, sy: .8 });
+        K.cone(.14 * s, .3 * s, 8, body, { x: -.42 * s, y: .1 * s, rz: Math.PI / 2 + .6 });
+        K.ball(.2 * s, head, { x: .33 * s, y: .3 * s });
+        K.cone(.07 * s, .2 * s, 8, 0xf29a2e, { x: .55 * s, y: .27 * s, rz: -Math.PI / 2, sz: .6, ink: false });
+        K.ball(.035 * s + .01, P.black, { x: .45 * s, y: .36 * s, z: .1 * s, ink: false }, 6, 4);
+        K.ball(.035 * s + .01, P.black, { x: .45 * s, y: .36 * s, z: -.1 * s, ink: false }, 6, 4);
+        if (big) K.ball(.05, 0xffffff, { x: .26, y: .14, z: .17, sx: 2, ink: false }, 6, 4);
+        dyn(K, d);
+        d.position.x = -i * (i === 1 ? .95 : .7);
+        ducks.add(d);
+        duckList.push(d);
+    }
+    ducks.scale.setScalar(1.8);
+    ducks.position.set(-10, 0, -3.6);
+    scene.add(ducks);
+    const duckRun = { x0: -50, x1: 58, v: .55 };
+
+    // a kayaker, paddling hard and getting nowhere fast
+    const kayak = new THREE.Group();
+    let paddle;
+    {
+        const K = sub({ inkT: .03 });
+        K.capsule(.22, 1.9, 0xff6b3d, { rz: Math.PI / 2, sy: .55, y: .08 });
+        K.ball(.2, 0x2a2238, { y: .15, sx: 1.6, sy: .3, ink: false });
+        K.capsule(.16, .25, 0x2f9fd8, { y: .45 });                // life vest
+        K.ball(.14, P.peach, { y: .8 });
+        K.ball(.15, P.mustard, { y: .86, sy: .6 });               // helmet
+        dyn(K, kayak);
+        const P2 = sub({ inkT: .02 });
+        P2.cyl(.03, .03, 1.8, 6, 0x2a2238, { rx: Math.PI / 2, ink: false });
+        P2.box(.08, .32, .18, P.mustard, { z: .9, r: .03 });
+        P2.box(.08, .32, .18, P.mustard, { z: -.9, r: .03 });
+        paddle = new THREE.Group();
+        dyn(P2, paddle);
+        paddle.position.set(.12, .55, 0);
+        kayak.add(paddle);
+    }
+    kayak.position.set(30, 0, 3.2);
+    kayak.rotation.y = Math.PI;
+    scene.add(kayak);
+
+    // night reflections: warm streaks under the lamps and downtown windows
+    const streakTex = (() => {
+        const c = document.createElement('canvas'); c.width = 16; c.height = 64;
+        const g = c.getContext('2d');
+        const gr = g.createLinearGradient(0, 0, 0, 64);
+        gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+        g.fillStyle = gr;
+        for (let y = 0; y < 64; y += 5) { const w = 8 + Math.random() * 6; g.fillRect(8 - w / 2, y, w, 3); }
+        const t = new THREE.CanvasTexture(c); return t;
+    })();
+    const streaks = [];
+    const addStreak = (x, col, w, len) => {
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(w, len).rotateX(-Math.PI / 2).translate(0, 0, len / 2), new THREE.MeshBasicMaterial({ map: streakTex, color: col, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false }));
+        m.position.set(x, .2, -5.9);
+        m.visible = false;
+        scene.add(m);
+        streaks.push({ m, ph: rnd() * 6, base: .7 + rnd() * .3 });
+    };
+    lamps.forEach(p => addStreak(p.x, 0xffc76b, .9, 6 + rnd() * 3));
+    if (full) [[-1.8, 0xffcf6b], [2.4, 0x9fe8ff], [6.2, 0xffcf6b], [10, 0xffb48a], [14, 0xffcf6b], [-26.6, 0xff4fa3], [6.2, 0xff4a4a]].forEach(([x, c]) => addStreak(x + (rnd() - .5), c, 1.6, 10 + rnd() * 4));
+
+    updaters.push((dt, T, E) => {
+        const k = E.k, fy = E.floodY;
+        // towboat: slow and steady, east to west and back
+        tow.position.x += dt * k * 1.1 * (tow.userData.dir || 1);
+        if (tow.position.x > 95) { tow.userData.dir = -1; tow.rotation.y = Math.PI; }
+        if (tow.position.x < -95) { tow.userData.dir = 1; tow.rotation.y = 0; }
+        tow.position.y = fy + Math.sin(T * .9) * .05;
+        tow.rotation.z = Math.sin(T * .7) * .012;
+        tow.userData.flag.rotation.y = Math.sin(T * 4) * .35;
+        towLight.material.opacity = E.N * .9;
+        // ducks: bob, wiggle and follow mama
+        ducks.position.x += dt * k * duckRun.v;
+        if (ducks.position.x > duckRun.x1) ducks.position.x = duckRun.x0;
+        ducks.position.y = fy;
+        duckList.forEach((d, i) => {
+            d.position.y = .06 + Math.sin(T * 3 + i * 1.3) * .04;
+            d.rotation.z = Math.sin(T * 3 + i * 1.3) * .08;
+            d.rotation.y = Math.sin(T * 1.7 + i) * .15;
+        });
+        // kayak: wobbly paddling, drifting upstream
+        kayak.position.x -= dt * k * .7;
+        if (kayak.position.x < -60) kayak.position.x = 60;
+        kayak.position.y = fy + Math.sin(T * 2.2) * .05;
+        kayak.rotation.x = Math.sin(T * 3) * .06;
+        paddle.rotation.x = Math.sin(T * 3) * .7;
+        paddle.rotation.z = .2;
+        // reflections
+        const vis = E.N > .03;
+        streaks.forEach(s => {
+            s.m.visible = vis;
+            if (!vis) return;
+            s.m.position.y = .2 + fy;
+            s.m.material.opacity = E.N * s.base * (E.reduced ? 1 : .8 + .2 * Math.sin(T * 2.3 + s.ph));
+            s.m.scale.x = 1 + .15 * Math.sin(T * 1.7 + s.ph);
+        });
+    });
+
+    // Big Four Bridge walkers, cyclists and a dog (hero.js hands over the bridge group once it exists)
+    const onBridge = (bridge, deckY, len) => {
+        const people = [];
+        const cols = [P.red, P.teal, P.mustard, P.purple, P.coral, P.sky, P.mint, P.pink];
+        for (let i = 0; i < (full ? 12 : 5); i++) {
+            const g = new THREE.Group();
+            const K = sub({ inkT: .02, ao: false });
+            const kind = i % 5 === 4 ? 'bike' : i % 7 === 3 ? 'dog' : 'walk';
+            const c = cols[i % cols.length];
+            if (kind === 'dog') {
+                K.capsule(.1, .22, 0xb07a45, { rx: Math.PI / 2, y: .16 });
+                K.ball(.1, 0xb07a45, { z: .22, y: .26 });
+                K.cyl(.025, .025, .14, 5, 0x7a5030, { z: -.2, y: .28, rx: .9, ink: false });
+            } else {
+                K.capsule(.13, .32, c, { y: kind === 'bike' ? .75 : .45 });
+                K.ball(.12, [P.peach, 0xc68a5e, 0x8a5a3c][i % 3], { y: kind === 'bike' ? 1.12 : .82 });
+                if (kind === 'bike') {
+                    [-.32, .32].forEach(z => K.add(new THREE.TorusGeometry(.2, .03, 6, 16).rotateY(Math.PI / 2), 0x2a2238, { z, y: .22, ink: false }));
+                    K.beam(new THREE.Vector3(0, .22, -.32), new THREE.Vector3(0, .5, .2), .025, c, { ink: false });
+                } else {
+                    K.cyl(.05, .05, .3, 6, 0x2a2238, { y: .14, z: .05, ink: false });
+                    K.cyl(.05, .05, .3, 6, 0x2a2238, { y: .14, z: -.05, ink: false });
+                }
+            }
+            dyn(K, g);
+            const dir = i % 2 ? 1 : -1;
+            g.rotation.y = dir > 0 ? 0 : Math.PI;
+            g.scale.setScalar(.75);
+            g.position.set(dir * .45, deckY + .1, rnd() * len);
+            bridge.add(g);
+            people.push({ g, dir, v: (kind === 'bike' ? 1.8 : .55) * (.8 + rnd() * .4), kind, ph: rnd() * 6 });
+            if (kind === 'dog' && people.length > 1) { const owner = people[people.length - 2]; g.position.z = owner.g.position.z + owner.dir * .6; g.position.x = owner.g.position.x; people[people.length - 1].v = owner.v; people[people.length - 1].dir = owner.dir; g.rotation.y = owner.g.rotation.y; }
+        }
+        updaters.push((dt, T, E) => people.forEach(p => {
+            p.g.position.z += p.dir * p.v * dt * E.k;
+            if (p.g.position.z > len) p.g.position.z = 0;
+            if (p.g.position.z < 0) p.g.position.z = len;
+            p.g.position.y = deckY + .1 + (p.kind === 'bike' ? 0 : Math.abs(Math.sin(T * 7 + p.ph)) * .06);
+        }));
+    };
+
+    // a kite over Waterfront Park, tugging on its string
+    const kite = new THREE.Group();
+    {
+        const K = sub({ inkT: .03, ao: false });
+        const s = new THREE.Shape(); s.moveTo(0, .9); s.lineTo(.55, 0); s.lineTo(0, -.9); s.lineTo(-.55, 0); s.lineTo(0, .9);
+        K.add(new THREE.ShapeGeometry(s), P.red, {});
+        const s2 = new THREE.Shape(); s2.moveTo(0, .9); s2.lineTo(.55, 0); s2.lineTo(0, 0); s2.lineTo(0, .9);
+        K.add(new THREE.ShapeGeometry(s2), P.gold, { z: .01, ink: false });
+        const s3 = new THREE.Shape(); s3.moveTo(0, -.9); s3.lineTo(-.55, 0); s3.lineTo(0, 0); s3.lineTo(0, -.9);
+        K.add(new THREE.ShapeGeometry(s3), P.gold, { z: .01, ink: false });
+        for (let b = 0; b < 4; b++) K.box(.22, .12, .02, [P.teal, P.pink, P.mustard, P.teal][b], { x: Math.sin(b) * .12, y: -1.15 - b * .32, rz: b % 2 ? .5 : -.5, ink: false, r: .02 });
+        dyn(K, kite);
+    }
+    kite.position.set(24, 12.5, -11);
+    scene.add(kite);
+    const kiteStr = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]), new THREE.LineBasicMaterial({ color: 0x2a2238, transparent: true, opacity: .55 }));
+    scene.add(kiteStr);
+    const kiteAnchor = new THREE.Vector3(22.5, .9, -10.2);
+    {   // the flyer
+        const g = new THREE.Group(), K = sub({ inkT: .02, ao: false });
+        K.capsule(.13, .3, P.purple, { y: .45 });
+        K.ball(.12, 0x8a5a3c, { y: .82 });
+        K.cyl(.05, .05, .3, 6, 0x2a2238, { y: .14, ink: false });
+        dyn(K, g);
+        g.position.set(22.3, .2, -10.2);
+        scene.add(g);
+    }
+    updaters.push((dt, T, E) => {
+        kite.visible = kiteStr.visible = E.N < .6;
+        kite.position.set(24 + Math.sin(T * .5) * 1.4, 12.5 + Math.sin(T * .8) * .7, -11);
+        kite.rotation.z = Math.sin(T * 1.1) * .25;
+        const p = kiteStr.geometry.attributes.position;
+        p.setXYZ(0, kiteAnchor.x, kiteAnchor.y, kiteAnchor.z);
+        p.setXYZ(1, kite.position.x, kite.position.y - .9, kite.position.z);
+        p.needsUpdate = true;
+    });
+
     return {
-        kit, clickables, acts, inkMat, statics, goat, sub,
+        kit, clickables, acts, inkMat, statics, goat, sub, onBridge,
         // where each clickable thing stands, so a keyboard press can slide the camera to it
         focus: { horse: CD.x + 6, witch: WT.x, shotgun: -34, magbar: MB.x, bike: AC.x + 3.8, david: DV.x, barrels: -2, palace: PL.x, flood: WTW.x, cavehill: CH.x },
         floodH: FLOOD_H,

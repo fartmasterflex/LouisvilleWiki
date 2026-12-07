@@ -737,6 +737,7 @@ export function createHero({ canvas, container, night = false, neon = false, com
     // ---------------- THE CARICATURE (landmarks.js) ----------------
     const caric = buildCaricature({ scene, lite, rnd, puffTex, egg: (id, p) => on.egg?.(id, p), addNeon });
     if (!lite) inkify(belle, caric.inkMat, .045);
+    caric.onBridge(bridge, DECK, (SPANS - 1) * SPAN);
     caric.goat.position.set(PL_X + 1.6, -.4, -61.5);
     caric.goat.scale.setScalar(1.3);
     eyes.position.set(PL_X + 1.6, 3.4, -60.8);
