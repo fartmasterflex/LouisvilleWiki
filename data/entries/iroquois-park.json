@@ -6,8 +6,8 @@
     "parks": "Olmsted Parks"
   },
   "note": "Olmsted's southern giant. The overlook at dusk is the best view of the city.",
-  "coords": [38.16093, -85.78696],
-  "coordsSource": "OSM: Iroquois Park, 5216, Parkwood, Louisville, Kentucky, 40214",
+  "coords": [38.15996, -85.78098],
+  "coordsSource": "address: 2120 Rundill Rd, Louisville, KY 40214 (Google, geocoded Dec 2026)",
   "notes": {
     "active-louisville": "Iroquois Golf Course, an 18-hole Metro course on the park's south side, plus a wooded disc golf course and the climb to the North Overlook."
   }

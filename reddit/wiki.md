@@ -13,7 +13,7 @@
 * 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (46)
 * ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (59)
 * 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods) (36)
-* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (63)
+* 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (64)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
 * 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (66)
@@ -30,7 +30,7 @@
 * 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (28)
 * 🎸 [Music, Stage & Screen](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen) (45)
 * 🌳 [Parks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks) (41)
-* 🛍️ [Shops & Digging](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging) (25)
+* 🛍️ [Shops & Digging](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging) (24)
 * 🎳 [Sports, Clubs & Activities](https://fartmasterflex.github.io/LouisvilleWiki/#/c/sports-clubs-and-activities) (41)
 * 🦇 [Weird & Wonderful](https://fartmasterflex.github.io/LouisvilleWiki/#/c/weird-and-wonderful) (21)
 * 📅 [Notable Annual Events](https://fartmasterflex.github.io/LouisvilleWiki/#/c/notable-annual-events) (44)
@@ -601,7 +601,7 @@
 
 ## 🕯️ Lost Louisville
 
-*Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.* · 63 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville)
+*Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.* · 64 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville)
 
 ### All-Time Greats
 
@@ -635,6 +635,7 @@
 ### Recently Closed (Last 5 Years)
 
 * **21st in Germantown** – closed – It was on Bars.
+* **Acorn Apparel** – closed – Very trendy, curated 90s/Y2K and vintage streetwear. It was on Shops & Digging.
 * **Angio's** – closed 2023 – The pizza and Italian spot closed in January 2023.
 * **Annie May's Sweet Cafe** – 2011–2024 – Frankfort Ave's allergen-free bakery closed in January 2024 after 13 years.
 * **Anoosh Bistro** – closed 2026 – Known for salmon & vegetarian options. It was on Dining Directory.
@@ -694,7 +695,7 @@
 * **Climb NuLu** – Bouldering gym right in the middle of the NuLu neighborhood.
 * **David Armstrong Extreme Park** 🆓 – 40,000 sq ft concrete skate park, open 6 AM to 11 PM daily. Famous for its massive 24-foot full pipe.
 * **GoodBounce Pickleball Yard** – Open-play and league pickleball with a bar attached.
-* **Iceland Sports Complex** – Near the airport (1701 UPS Dr). Ice rink and home of the Louisville Skating Academy: public skates, figure skating and hockey.
+* **Iceland Sports Complex** – East End (1701 UPS Dr, off Hurstbourne). Ice rink and home of the Louisville Skating Academy: public skates, figure skating and hockey.
 * **Louisville Hardcourt Bike Polo** – Polo on fixed-gear bikes in Shelby Park. No set schedule, so ask around or check their socials.
 * **Rocksport** – Jeffersontown. The city's only rope-climbing gym (top-rope and lead). Reopened in 2026 under new climber-owners.
 * **Turners Circus** – Learn aerial silks, trapeze, and gymnastics at the historic Turners club.
@@ -1441,11 +1442,10 @@
 
 ## 🛍️ Shops & Digging
 
-*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* · 25 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging)
+*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* · 24 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging)
 
 ### Curated Vintage & Boutiques
 
-* **Acorn Apparel** – Very trendy, curated 90s/Y2K and vintage streetwear.
 * **Barret Babes** – Inclusive, heavily curated vintage with a highly localized aesthetic.
 * **Fat Rabbit Thrift & Vintage** – Cheap, chaotic, punk-rock thrift. Books, tapes, weird clothes.
 * **Hey Tiger** – Eclectic mix of vintage and modern quirky clothes.

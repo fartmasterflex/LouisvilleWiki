@@ -8,6 +8,6 @@
   "dishCategory": "Hot Chicken & Fried Chicken",
   "price": "$$",
   "url": "https://eaglerestaurant.com",
-  "coords": [38.23476, -85.71473],
-  "coordsSource": "OSM: The Eagle, 1314, Bardstown Road, Highlands, Louisville"
+  "coords": [38.2348, -85.71454],
+  "coordsSource": "address: 1314 Bardstown Rd, Louisville, KY 40204 (Google, geocoded Dec 2026)"
 }

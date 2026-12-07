@@ -8,6 +8,6 @@
   "dishCategory": "BBQ & Smoked",
   "price": "$$",
   "url": "https://feastbbq.com",
-  "coords": [38.2531, -85.73545],
-  "coordsSource": "OSM: Feast BBQ, 909, East Market Street, Louisville"
+  "coords": [38.253, -85.73578],
+  "coordsSource": "address: 909 E Market St #100, Louisville, KY 40206 (Google, geocoded Dec 2026)"
 }

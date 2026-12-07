@@ -2,7 +2,7 @@
 
 **1,150+ Louisville spots, legends and dates, boiled down to one page.** The full site (search, maps, filters, a been-there tracker, generators and plenty of easter eggs) is at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**. Every heading below links to its full list.
 
-🆓 = free · $ to $$$$ = price · lists last updated Dec 6, 2026
+🆓 = free · $ to $$$$ = price · lists last updated Dec 7, 2026
 
 ---
 
@@ -200,7 +200,7 @@
 
 ## 🕯️ Lost Louisville
 
-*Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.* **[Full list (63) →](https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/)**
+*Gone but not forgotten. On one side, the all-time greats: places that ran 20 years or more, or that the city still gives directions by. On the other, what we've lost in the last five years.* **[Full list (64) →](https://fartmasterflex.github.io/LouisvilleWiki/list/lost-louisville/)**
 
 **All-Time Greats**
 
@@ -234,6 +234,7 @@
 **Recently Closed (Last 5 Years)**
 
 * **21st in Germantown** (closed) – It was on Bars.
+* **Acorn Apparel** (closed) – Very trendy, curated 90s/Y2K and vintage streetwear.
 * **Angio's** (closed 2023) – The pizza and Italian spot closed in January 2023.
 * **Annie May's Sweet Cafe** (2011–2024) – Frankfort Ave's allergen-free bakery closed in January 2024 after 13 years.
 * **Anoosh Bistro** (closed 2026) – Known for salmon & vegetarian options.
@@ -293,7 +294,7 @@
 * **Climb NuLu** – Bouldering gym right in the middle of the NuLu neighborhood.
 * **David Armstrong Extreme Park** 🆓 – 40,000 sq ft concrete skate park, open 6 AM to 11 PM daily.
 * **GoodBounce Pickleball Yard** – Open-play and league pickleball with a bar attached.
-* **Iceland Sports Complex** – Near the airport (1701 UPS Dr).
+* **Iceland Sports Complex** – East End (1701 UPS Dr, off Hurstbourne).
 * **Louisville Hardcourt Bike Polo** – Polo on fixed-gear bikes in Shelby Park.
 * **Rocksport** – Jeffersontown.
 * **Turners Circus** – Learn aerial silks, trapeze, and gymnastics at the historic Turners club.
@@ -1040,11 +1041,10 @@
 
 ## 🛍️ Shops & Digging
 
-*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* **[Full list (25) →](https://fartmasterflex.github.io/LouisvilleWiki/list/shops-and-digging/)**
+*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* **[Full list (24) →](https://fartmasterflex.github.io/LouisvilleWiki/list/shops-and-digging/)**
 
 **Curated Vintage & Boutiques**
 
-* **Acorn Apparel** – Very trendy, curated 90s/Y2K and vintage streetwear.
 * **Barret Babes** – Inclusive, heavily curated vintage with a highly localized aesthetic.
 * **Fat Rabbit Thrift & Vintage** – Cheap, chaotic, punk-rock thrift.
 * **Hey Tiger** – Eclectic mix of vintage and modern quirky clothes.
@@ -1219,7 +1219,7 @@
 
 ## 📍 Everything in one neighborhood
 
-[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (63) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (30) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (25) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (25) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (23) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (21) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (19) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (19) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (18) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (12) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (10) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (9) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8) · [Okolona](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-okolona/) (8) · [Jeffersontown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-jeffersontown/) (8) · [Fern Creek](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-fern-creek/) (8)
+[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (63) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (30) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (26) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (25) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (23) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (21) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (19) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (19) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (18) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (12) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (10) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (9) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8) · [Okolona](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-okolona/) (8) · [Jeffersontown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-jeffersontown/) (8) · [Fern Creek](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-fern-creek/) (8)
 
 ## 🎲 On the site, not on this page
 

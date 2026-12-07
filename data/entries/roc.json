@@ -8,6 +8,6 @@
   "dishCategory": "Pasta & Italian",
   "price": "$$$",
   "url": "https://rocrestaurant.com",
-  "coords": [38.23498, -85.71424],
-  "coordsSource": "OSM: ROC, 1327, Bardstown Road, Highlands, Louisville"
+  "coords": [38.2348, -85.71428],
+  "coordsSource": "address: 1327 Bardstown Rd, Louisville, KY 40204 (Google, geocoded Dec 2026)"
 }

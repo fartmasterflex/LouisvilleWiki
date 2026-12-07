@@ -8,6 +8,6 @@
   "description": "The big list. Sort it, filter it, map it. Click a name to Google it (photos, hours, reviews), or tap ▾ for the details.",
   "type": "table",
   "sort": "name",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sections": []
 }

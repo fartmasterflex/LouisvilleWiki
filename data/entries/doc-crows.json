@@ -8,6 +8,6 @@
   "dishCategory": "BBQ & Smoked",
   "price": "$$",
   "url": "https://doccrows.com",
-  "coords": [38.25635, -85.75276],
-  "coordsSource": "OSM: Doc Crow's, West Main Street, Louisville"
+  "coords": [38.25619, -85.75206],
+  "coordsSource": "address: 127 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
 }

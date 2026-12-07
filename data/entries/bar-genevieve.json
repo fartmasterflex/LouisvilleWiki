@@ -9,6 +9,6 @@
   "price": "$$$",
   "url": "https://bargenevieve.com",
   "note": "Rooftop bar at Hotel Genevieve",
-  "coords": [38.25298, -85.7391],
-  "coordsSource": "OSM: Bar Genevieve, 730, East Market Street, Louisville"
+  "coords": [38.25328, -85.73941],
+  "coordsSource": "address: 730 E Market St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
 }

@@ -11,8 +11,8 @@
   "dishCategory": "Burgers",
   "price": "$",
   "url": "",
-  "coords": [38.22719, -85.7083],
-  "coordsSource": "OSM: Shenanigans Bar & Grill, 1611, Norris Place, Highlands, Louisville, Kentucky, 40205, United",
+  "coords": [38.22706, -85.70839],
+  "coordsSource": "address: 1611 Norris Pl, Louisville, KY 40205 (Google, geocoded Dec 2026)",
   "notes": {
     "late-night-eats": "Highlands (1611 Norris Pl). Irish pub and grill, open until 4 AM Thursday to Saturday, 2 AM most other nights.",
     "bars": "Highlands (1611 Norris Pl). Irish pub and grill, open until 4 AM Thursday to Saturday, 2 AM most other nights."

@@ -4,6 +4,6 @@
   "sections": {
     "breweries-and-distilleries": "Craft Breweries"
   },
-  "coords": [38.23606, -85.72758],
-  "coordsSource": "OSM: Awry Brewing, 1025, Barret Avenue, Louisville, Kentucky, 40204"
+  "coords": [38.23581, -85.72763],
+  "coordsSource": "address: 1025 Barret Ave, Louisville, KY 40204 (Google, geocoded Dec 2026)"
 }

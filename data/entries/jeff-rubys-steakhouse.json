@@ -8,6 +8,6 @@
   "dishCategory": "Steaks & Chops",
   "price": "$$$$",
   "url": "https://jeffruby.com/louisville",
-  "coords": [38.25679, -85.75561],
-  "coordsSource": "OSM: Jeff Ruby's Steakhouse - Louisville, 325, West Main Street, Louisville"
+  "coords": [38.25654, -85.75529],
+  "coordsSource": "address: 325 W Main St, Suite 120, Louisville, KY 40202 (Google, geocoded Dec 2026)"
 }

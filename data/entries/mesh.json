@@ -8,6 +8,6 @@
   "dishCategory": "Steaks & Chops",
   "price": "$$",
   "url": "https://www.meshrestaurants.com",
-  "coords": [38.26413, -85.67141],
-  "coordsSource": "OSM: Mesh, 3608, Brownsboro Road"
+  "coords": [38.26437, -85.67116],
+  "coordsSource": "address: 3608 Brownsboro Rd, Louisville, KY 40207 (Google, geocoded Dec 2026)"
 }

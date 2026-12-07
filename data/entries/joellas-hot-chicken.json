@@ -8,6 +8,6 @@
   "dishCategory": "Hot Chicken & Fried Chicken",
   "price": "$$",
   "url": "https://joellas.com",
-  "coords": [38.25378, -85.6699],
-  "coordsSource": "OSM: Joella's Hot Chicken, 3400, Frankfort Avenue"
+  "coords": [38.254, -85.6704],
+  "coordsSource": "address: 3400 Frankfort Ave, Louisville, KY 40207 (Google, geocoded Dec 2026)"
 }

@@ -8,6 +8,6 @@
   "dishCategory": "Steaks & Chops",
   "price": "$$$",
   "url": "https://bourbonsbistro.com",
-  "coords": [38.2535, -85.70403],
-  "coordsSource": "OSM: Bourbons Bistro, 2255, Frankfort Avenue, Clifton"
+  "coords": [38.25346, -85.70427],
+  "coordsSource": "address: 2255 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)"
 }

@@ -8,6 +8,6 @@
   "dishCategory": "Tacos & Mexican",
   "price": "$$",
   "url": "https://tacochoza.com",
-  "coords": [38.2535, -85.6546],
-  "coordsSource": "OSM: Taco Choza, 3922, Westport Road, Cherrywood Village"
+  "coords": [38.2535, -85.65477],
+  "coordsSource": "address: 3922 Westport Rd, St. Matthews, KY 40207 (Google, geocoded Dec 2026)"
 }

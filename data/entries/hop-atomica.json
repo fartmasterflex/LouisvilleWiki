@@ -4,6 +4,6 @@
   "sections": {
     "breweries-and-distilleries": "Craft Breweries"
   },
-  "coords": [38.22854, -85.73924],
-  "coordsSource": "OSM: Hop Atomica, 1318, Mc Henry Street, Germantown, Louisville, Kentucky, 40217"
+  "coords": [38.22823, -85.7392],
+  "coordsSource": "address: 1318 McHenry St, Louisville, KY 40217 (Google, geocoded Dec 2026)"
 }

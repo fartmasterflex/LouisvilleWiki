@@ -10,8 +10,8 @@
   "dishCategory": "Burgers",
   "price": "$",
   "url": "https://hauckscorner.com",
-  "coords": [38.22764, -85.73642],
-  "coordsSource": "OSM: Hauck's Corner, 1000, Goss Avenue, Germantown, Louisville",
+  "coords": [38.22776, -85.73638],
+  "coordsSource": "address: 1000 Goss Ave, Louisville, KY 40217 (Google, geocoded Dec 2026)",
   "notes": {
     "late-night-eats": "Germantown (1000 Goss Ave). Smashburgers at the bar until 2 AM every day."
   }

@@ -10,6 +10,6 @@
   "dishCategory": "Burgers",
   "price": "$",
   "url": "https://www.facebook.com/TheBambiBar",
-  "coords": [38.2215, -85.6818],
-  "coordsSource": "2701 Bardstown Rd (kept: neither geocoder matched)"
+  "coords": [38.22155, -85.6819],
+  "coordsSource": "address: 2701 Bardstown Rd, Louisville, KY 40205 (Google, geocoded Dec 2026)"
 }

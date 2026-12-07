@@ -6,8 +6,8 @@
     "parks": "Olmsted Parks"
   },
   "note": "Olmsted's masterpiece. The 2.4-mile scenic loop is mandatory.",
-  "coords": [38.23746, -85.69698],
-  "coordsSource": "OSM: Cherokee Park, Cherokee Garden, Metro Council District 9, Louisville, Kentucky, United State",
+  "coords": [38.24333, -85.6945],
+  "coordsSource": "address: 745 Cochran Hill Rd, Louisville, KY 40206 (Google, geocoded Dec 2026)",
   "notes": {
     "active-louisville": "The 2.4-mile Scenic Loop is the city's favorite run and ride (one lane is set aside for people on foot and bikes), and Cherokee Golf Course is a hilly 9-hole public course inside the park."
   }
