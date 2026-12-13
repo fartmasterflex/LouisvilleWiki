@@ -1,36 +1,36 @@
 # ⚜ The Louisville Wiki
 
-**1178 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1287 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
-🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 111 entries ). Linked names go to the place's own site.
+🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 113 entries ). Linked names go to the place's own site.
 
 ---
 
 ## Contents
 
-* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (285)
+* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (330)
 * 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants) (26)
 * 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (46)
 * ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (59)
 * 🏘️ [Neighborhoods](https://fartmasterflex.github.io/LouisvilleWiki/#/c/neighborhoods) (36)
 * 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (64)
-* 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (47)
+* 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (50)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (66)
-* 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (42)
-* 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (31)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (84)
+* 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (45)
+* 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (34)
 * 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
-* ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee) (29)
+* ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee) (35)
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
-* 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (43)
+* 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (53)
 * 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (33)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (21)
 * 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (10)
-* 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (28)
-* 🎸 [Music, Stage & Screen](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen) (45)
-* 🌳 [Parks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks) (41)
-* 🛍️ [Shops & Digging](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging) (24)
+* 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (34)
+* 🎸 [Music, Stage & Screen](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen) (48)
+* 🌳 [Parks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks) (43)
+* 🛍️ [Shops & Digging](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging) (34)
 * 🎳 [Sports, Clubs & Activities](https://fartmasterflex.github.io/LouisvilleWiki/#/c/sports-clubs-and-activities) (41)
 * 🦇 [Weird & Wonderful](https://fartmasterflex.github.io/LouisvilleWiki/#/c/weird-and-wonderful) (21)
 * 📅 [Notable Annual Events](https://fartmasterflex.github.io/LouisvilleWiki/#/c/notable-annual-events) (44)
@@ -49,7 +49,7 @@
 
 ## 🍽️ Dining Directory
 
-*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 285 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
+*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 330 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
 
 ### American (Casual & Burgers)
 
@@ -65,18 +65,24 @@
 * **Crave Cafe** (Clifton, $) – Granny Ruth's Chicken Salad
 * **[Ditto's](https://dittosgrill.com)** (Highlands, $$) – Thai Wings & The Grill
 * **[Dizzy Whizz](https://dizzywhizz.com)** (Old Louisville, $) – The Whizzburger
+* **Ev's Deli** (Downtown, $) – Deli sandwiches
 * **[Frank's Meat & Produce](https://www.franksmeatandproduce.com/deli-menu)** (Preston Hwy, $) – Ribeye Sandwich
 * **[Game](https://wildgameburgers.com)** (Irish Hill, $$) – Exotic Meat Burgers (Elk/Kangaroo)
 * **[Grind Burger Kitchen](https://grindburgerkitchen.com)** (NuLu, $$) – B&B Burger & Veggie Burger
 * **[Hauck's Corner](https://hauckscorner.com)** (Germantown / Schnitzelburg, $) – Smashburgers
+* **In Season Harvest Kitchen** (Downtown, $) – Farm-fresh breakfast, salads & grain bowls
 * **[Jays Burgers](https://www.eatjaysburgers.com/)** (Germantown / Schnitzelburg, $) – Smashburgers
+* **[Kayrouz Deli](https://www.kayrouzdeli.com/)** (Crescent Hill, $) – Reuben, burger & fish and chips
 * **Kingsley Meats** (Taylorsville Rd, $) – Crab Cakes & Deli Sandwiches
+* **[Little Angel Burgers and Wings](https://littleangelsky.com/)** (Jeffersontown, $) – Halal burgers, wings & loaded fries
+* **[Load It!](https://myloadit.com/)** (Middletown, $) – Loaded baked potatoes & nachos
 * **[M. Peppers](https://mpeppers.com)** (Highlands, $) – Au Poivre Burger
 * **Morris' Deli** (Highlands, $) – Country Ham Sandwich
 * **[Mussel & Burger Bar](https://mussel-burger-bar.com)** (Jeffersontown, $$) – CEO Burger & Mussels
 * **[Ollie's Trolley](https://www.facebook.com/OlliesTrolleyLouisville)** (Old Louisville, $) – The Ollie Burger & Fries
 * **[Oskar's Slider Bar](https://oskarssliderbar.com)** (Poplar Level, $$) – Nordic Sliders
 * **Parkway Diner** (Germantown / Schnitzelburg, $) – Pancakes & Potato Melt
+* **Prepping With Peppers** (Jeffersontown, $) – Ready-made meal prep & charcuterie boards
 * **[Red Hog](https://redhogartisanmeat.com)** (Crescent Hill, $$) – Butcher Cuts & Charcuterie
 * **[Ricky B's Club Cafe](https://www.facebook.com/RBClubCafe)** (St. Matthews, $) – Club Sandwich & Wings
 * **[Sam's Chicago Grill](https://samschicagogrill.com)** (Shively, $) – Chicago Italian Beef & Gyros
@@ -86,8 +92,10 @@
 * **[SmashD](https://smashdburgersandfries.com)** (Clifton, $) – Double SmashD Burger
 * **[Soupys](https://soupys.net)** (Buechel / Hikes Point, $) – Homemade Soups & Club Sandwich
 * **[Stevens & Stevens Deli](https://stevensdeli.com)** (Highlands, $$) – The Woody Allen (Pastrami)
+* **[The Block Gourmet Deli](https://theblockgourmet.com/)** (Middletown, $) – Sandwiches, soups & salads
 * **[The Cafe](https://thecafetogo.com)** (Paristown, $$) – The Hot Brown
 * **[The Goose Eatery & Hangout](https://thegooselyndon.com)** (East End, $$) – Hot Brown & Fried Green Tomatoes
+* **The Table** (Portland, $) – Seasonal soups, salads & sandwiches
 * **[Toastys Tavern](https://toastystavern.com)** (Shelby Park, $) – The Classic Burger
 * **Twig and Leaf** (Highlands, $) – Diner Breakfast
 * **[Uptown Cafe](https://www.uptownlouisville.com)** (Highlands, $$) – Caesar Salad & Cakes
@@ -102,6 +110,7 @@
 * **[Bourbons Bistro](https://bourbonsbistro.com)** (Clifton, $$$) – Bourbon Selection & Pork Chop
 * **[Brown Hotel Lobby Bar & Grill](https://www.brownhotel.com/dining/lobby-bar)** (Downtown, $$$) – The 'Original' Hot Brown
 * **[Buck's Restaurant](https://www.bucksLou.com)** (Old Louisville, $$$) – White Flower Cake & Ambience
+* **[Cultured](https://culturedcheeseshop.com/)** (Butchertown, $) – Cheese & charcuterie boards with cocktails
 * **[Decade](https://decaderestaurant.com)** (Butchertown, $$) – New American & Cocktails
 * **[Jack Fry's](https://jackfrys.com)** (Highlands, $$$) – Shrimp & Grits & Lamb Chops
 * **[Lou Lou on Market](https://loulouonmarket.com)** (NuLu, $$) – Cajun/Creole Fusion
@@ -117,6 +126,7 @@
 ### Asian
 
 * **A Chau Restaurant** (South End, $) – Pho & Banh Mi
+* **Ala Eh Eats** (East End, $) – Filipino plates & sushi
 * **[Anko Sushi](https://www.instagram.com/anko.sushi.louisville)** (South End, $$$) – Omakase & Crunch Munch Roll
 * **Annie's Cafe** (South End, $) – Pho, vermicelli bowls & clay pots
 * **Bahn Thai** (Fern Creek, $$) – Pad Thai & Curries
@@ -142,6 +152,7 @@
 * **Osaka Japanese Restaurant** (Crescent Hill, $$) – Sushi Rolls
 * **Ramen House** (Irish Hill, $$) – Tonkotsu Ramen
 * **[Sapporo Japanese Grill](https://sapporolouisville.com)** (Highlands, $$) – Sushi & Teppanyaki
+* **[Sarang](https://www.facebook.com/Sarang-Korean-Well-Being-1535064110113793/?ref=page_internal&mt_nav=1)** (Highlands, $) – Korean classics & bubble tea
 * **Serai** (Clifton, $$) – Malaysian & Thai curries and wok dishes
 * **[Shalimar Indian Restaurant](https://shalimarlouisville.com)** (East End, $$) – Chicken Tikka Masala
 * **Shreeji Indian Vegetarian Street Food** (East End, $) – Pani Puri & Dabeli
@@ -150,9 +161,11 @@
 * **TANA** (Germantown / Schnitzelburg, $$$) – Mapo tofu cavatelli & whole fried chicken (TFC)
 * **Tandoori Fusion** (East End, $$) – Indian Buffet
 * **[Time 4 Thai](https://time4thaiky.com)** (Clifton, $$) – Pad Thai & Crispy Garlic Shrimp
+* **ToGo Sushi** (East End, $) – Sushi rolls, with a drive-thru
 * **Top 1 Korean BBQ & Hotpot** (Highlands, $$) – All-You-Can-Eat Korean BBQ & Hot Pot
 * **[Vietnam Kitchen](https://www.facebook.com/VietnamKitchenLouisville)** (South End, $) – K8 (Hu Tieu Satay Soup)
 * **VinBun** (Middletown, $) – Beef Pho & Banh Mi
+* **[White Buddha](https://white-buddha.com/)** (Middletown, $$) – Sushi, hibachi & teriyaki
 * **[Yen Ching Chinese](https://yenchinglouisville.com)** (East End, $$) – General Tso's Chicken & Crab Rangoon
 * **[Yi Sushi Omakase](https://yisushiomakase.com)** (Highlands, $$$$) – Omakase & Wagyu Roll
 
@@ -162,14 +175,18 @@
 * **[Biscuit Belly](https://biscuitbelly.com)** (NuLu, $$) – The Rockwell (Fried Chicken Biscuit)
 * **[Blue Dog Bakery](https://bluedogbakeryandcafe.com)** (Crescent Hill, $) – Artisan Bread & Pastries
 * **[Born 2 Bagel](https://born2bagel.com)** (East End, $) – NY Style Bagels
+* **[Clifton Donut Shop](https://m.facebook.com/cliftondonut/)** (Clifton, $) – Donuts
 * **[Cold Smoke Bagels](https://coldsmokebagels.com)** (NuLu, $$) – Lox Bagel & Egg Sandwich
 * **Gralehaus** (Highlands, $$) – Biscuits & Gravy / Coffee
 * **[Heitzman Bakery](https://heitzmanbakery.com)** (East End, $) – Donuts & Kuchens
 * **[Highland Morning](https://highlandmorning.com)** (Highlands, $$) – Pancakes & Waffles
+* **[JW Cafe & Bakery](https://www.facebook.com/jwcafebakery)** (Middletown, $) – Bakery & cafe
 * **[Maya Bagel Express](https://mayabagelexpress.com)** (Poplar Level, $) – Bagel Sandwiches
 * **[Morning Fork](https://morningforklouisville.com)** (Clifton, $$) – Short Rib Benedict
+* **[Noah's Kitchen](https://eatatnoahskitchen.com/)** (East End, $) – French toast, shrimp & grits, chicken & waffles
 * **[Nord's Bakery](https://www.facebook.com/NordsBakery/)** (Germantown / Schnitzelburg, $) – Maple Bacon Donut
 * **[Payne Street Bakehouse](https://paynestreetbakehouse.com)** (Irish Hill, $) – Bagels (Smoked Salmon)
+* **Pinnamel Patisserie** (Crescent Hill, $) – French pastries & cafe breakfast
 * **[Plehns Bakery](https://plehns.com)** (St. Matthews, $) – Christmas Cookies & Kuchen
 * **Secret Recipe** (Downtown, $) – Macarons, cakes & cinnamon rolls (438 W Market)
 * **[Wild Eggs](https://wildeggs.com)** (St. Matthews, $$) – Kalamity Katie's Border Benedict
@@ -178,6 +195,7 @@
 ### Barbecue
 
 * **[Back Deck BBQ](https://backdeckbbq.com)** (South End, $$) – Brisket, Ribs & Wings
+* **Brown Bag BBQ** (Fern Creek, $) – Smoked BBQ
 * **[Doc Crow's](https://doccrows.com)** (Downtown, $$) – Smokehouse BBQ & Oysters
 * **[Feast BBQ](https://feastbbq.com)** (NuLu, $$) – Brisket & Tater Tots
 * **Frankfort Avenue Beer Depot** (Crescent Hill, $) – BBQ & Patio
@@ -200,14 +218,26 @@
 ### Dessert & Sweets
 
 * **Acai-Ville Cafe** (West End, $) – Acai bowls & smoothies at the Norton Sports & Learning Center
+* **[Bae's Baekery](https://www.baesbaekerylou.com/)** (Highlands, $) – Baked goods & pastries
+* **[Cherry Pickin'](https://cherrypickin.appfront.app/)** (NuLu, $) – Juices & smoothies
 * **[Comfy Cow](https://thecomfycow.com)** (Multiple Locations, $) – Local small-batch ice cream (Middletown & Westport Village)
+* **Crawley Creative Confections** (Okolona, $) – Hand-iced sugar cookies, macarons & cookie cakes
 * **[Dairy Del](https://dairydel.com)** (Shelby Park, $) – Soft Serve & Coneys
 * **[Dairy Kastle](https://www.facebook.com/DairyKastle)** (Germantown / Schnitzelburg, $) – Chili Dogs & Soft Serve
+* **[Georgia's Sweet Potato Pie Company](https://www.georgiassweets.com/)** (Highlands, $$) – Sweet potato pie
 * **[Homemade Ice Cream and Pie Kitchen](https://piekitchen.com)** (Multiple Locations, $) – Dutch Apple Pie & Ice Cream
+* **Kizito Cookies** (Highlands, $) – Cookies
+* **[Louisville Pudding Company](https://louisvillepuddingco.com/)** (East End, $) – Banana pudding & other puddings
 * **[Panchitos](https://panchitosicecream.com/)** (Okolona, $) – Ice Cream & Paletas
+* **Penny and Pearl's Bakeshop** (St. Matthews, $) – Baked goods
+* **[Rose Bakery](https://rosecakelouisville.com/)** (East End, $) – Cakes & pastries
+* **[Scoops N Such Ice Cream](https://www.scoopsnsuch.com/jeffersontown-ice-cream.asp)** (Jeffersontown, $) – Ice cream
+* **SissyCakes** (St. Matthews, $$) – Cupcakes & custom cakes
+* **[The Barrel Of Fun Ice Cream](https://www.facebook.com/The-Barrel-of-Fun-Ice-Cream-115167418576447/)** (Okolona, $) – Soft serve & sundaes
 
 ### International & Mediterranean
 
+* **[Abol Cafe](https://www.abollouisville.com/)** (St. Matthews, $) – Ethiopian vegan platter on injera, plus coffee
 * **[Abyssinia](https://abyssinialouisville.com)** (Downtown, $) – Doro Wot & Veggie Combo (Injera)
 * **[Al Watan](https://alwatanbakery.com)** (Buechel / Hikes Point, $) – Bakery & Middle Eastern
 * **Aladdin's** (Southern Indiana, $$) – Mediterranean & Middle Eastern plates
@@ -219,6 +249,8 @@
 * **Hurry for Curry** (Highlands, $) – Indian, Nepali & Tibetan: biryani & butter chicken
 * **Imanka** (Downtown, $) – Somali chicken suqaar & goat with rice, inside the International Mall
 * **[Jasmin Bakery European Bread](https://www.facebook.com/JasminBakeryLouisville)** (Buechel / Hikes Point, $) – Gyros & Fresh Bread
+* **JJ Grill Mediterranean** (East End, $) – Halal shish tawook, shawarma & falafel
+* **[JoJo Gyros](https://jojogyros2.com/)** (St. Matthews, $) – Gyros
 * **[Kebab House](https://kebabhouseky.com/)** (Highlands, $) – Gyros
 * **[Le Relais](https://lerelaisrestaurant.com/dinner/)** (Taylorsville Rd, $$$) – French Classics & Airport View
 * **Maira** (St. Matthews, $) – Gyro & Hummus
@@ -235,9 +267,13 @@
 * **[Shawarma Shack](https://www.facebook.com/ShawarmaShackLou/)** (St. Matthews, $) – Shawarma & Kunafa
 * **Shiraz Grill** (Multiple Locations, $$) – Kabobs & Basmati Rice
 * **[Syrian Grill](https://www.facebook.com/SyrianGrillAbuAbdu)** (Buechel / Hikes Point, $) – Chicken Shawarma
+* **[Tandoori Wings](https://thetandooriwings.com/)** (Fern Creek, $$) – Tandoori wings & Indian plates
 * **The Charcoal Restaurant** (East End, $) – Middle Eastern Chicken
+* **[Tikka Tacos](https://tikkatacofusion.com/)** (Preston Hwy, $) – Indian-Mexican fusion tacos
 * **Turmeric Indian Bistro** (Buechel / Hikes Point, $$) – South Indian including gongura curry; lunch buffet
 * **Unice's Kitchen** (Buechel / Hikes Point, $) – Liberian & West African
+* **[Yafa Bakery & Market](https://yafabakerymarket.com/)** (Buechel / Hikes Point, $) – Palestinian falafel, shawarma & baklava; maqluba Fridays
+* **[Ziba's Bistro](https://www.zibasbistrous.com/)** (Shelby Park, $) – Pasta, meat & seafood plates
 * **Zila Indian Kitchen** (St. Matthews, $$) – Fast-casual Indian: biryani & naan 'Naanos'
 
 ### Italian
@@ -264,13 +300,16 @@
 ### Mexican Latin & Caribbean
 
 * **[Agave & Rye](https://agaveandrye.com)** (Highlands, $$) – The 'Swipe Right' Taco
+* **[Alchemy Restaurant](https://alchemylouisville.com/)** (East End, $$) – Venezuelan-Latin picanha, empanadas & tequeños
 * **[Con Huevos](https://conhuevos.com)** (Crescent Hill, $$) – Huevos Rancheros & Tres Leches
+* **[El Cimarron Cuban Restaurant](https://elcimarronrestaurant.com/)** (Buechel / Hikes Point, $) – Cuban plates & sandwiches
 * **[El Molcajete](https://elmolcajetelouisville.com)** (South End, $$) – Molcajete Dish
 * **El Mundo** (Highlands, $$) – Fish Tacos & Margaritas
 * **El Pastorcito** (Buechel / Hikes Point, $) – Tacos Al Pastor & Birria
 * **El Rey Market** (South End, $) – Mexican market & carniceria on National Turnpike
 * **Empanadas Alchemy** (NuLu, $) – Brisket Empanadas
 * **Foko** (Shelby Park, $) – Breakfast Burritos
+* **Guaca Mole Modern Mexican** (NuLu, $$) – Modern Mexican plates & margaritas
 * **[Havana Rumba](https://www.havanarumbaonline.com)** (Highlands, $$) – Masas de Puerco & Mojitos
 * **[I love Tacos](https://ilovetacoslouisville.com)** (Multiple Locations, $) – Birria Tacos
 * **[Jamaican Jerk Center](https://www.facebook.com/JamaicanJerkCenter)** (Buechel / Hikes Point, $$) – Jerk Chicken & Oxtails
@@ -293,6 +332,7 @@
 * **Sweet Colada** (Shelby Park, $) – Cuban cafe: cafecito & Cuban sandwiches
 * **[Taco Choza](https://tacochoza.com)** (St. Matthews, $$) – Birria Tacos & Margaritas
 * **[Tacolandia](https://tacolandiaworld.com)** (Preston Hwy, $) – Tacos & Tortas
+* **Tacos La Esperanza** (Buechel / Hikes Point, $) – Tacos
 * **Trujillo** (Okolona, $) – Honduran baleadas
 * **[Tumbleweed](https://tumbleweedrestaurants.com)** (South End, $$) – Chili Con Queso & Tex-Mex
 * **[Veronica's Mexican](https://veronicasmexrest.com)** (Poplar Level, $$) – Birria Platter & Quesabirria
@@ -302,11 +342,14 @@
 * **Annie's Pizza** (Portland, $) – The 28-inch pizza
 * **[Bearno's Pizza](https://bearnos.com)** (Taylorsville Rd, $$) – Mama Bearno's Pizza
 * **Cafe Lou Lou** (Highlands, $$) – Calzones & Cajun Pizza
+* **[Chef's Cut Pizzeria](https://chefscutpizza.com/)** (East End, $) – Pizza, sandwiches & wings
 * **Classico Pizzeria** (Downtown, $) – Argentine-style fugazzeta & slices across from Slugger Field (400 E Main)
 * **[Coals Artisan Pizza](https://coalsartisanpizza.com)** (St. Matthews, $$) – Coal-Fired Pizza (The Waverly)
 * **[Danny Mac's Pizza](https://dannymacspizza.com)** (Clifton, $$) – Cracksticks & Pizza
 * **[Garage Bar](https://garageonmarket.com)** (NuLu, $$) – Wood-fired Pizza & Country Ham
 * **[Impellizzeri's Pizza](https://impellizzeris.com)** (Highlands, $$) – Louisville-Style Pizza (Thick Crust)
+* **Locals Food Hub & Pizza Pub** (Smoketown, $) – Wood-fired pizza with Kentucky cheeses
+* **MozzaPi** (East End, $) – Neapolitan pizza & bread from house-milled flour
 * **[Papalino's](https://papalinospizzaky.com/)** (Germantown / Schnitzelburg, $) – New York-Style Slices
 * **[Pizza Donisi](https://pizzadonisi.com)** (Old Louisville, $) – Late Night Pizza by the Slice
 * **[Pizza Lupo](https://pizzalupo.com)** (Butchertown, $$) – Neapolitan Pizza & Sting Like a Bee
@@ -373,12 +416,14 @@
 
 ### Steakhouse
 
+* **[Connors Steak & Seafood](https://www.connorsrestaurant.com/louisville-ky-steakhouse.html)** (East End, $$) – Aged steaks & fresh seafood
 * **[Jeff Ruby's Steakhouse](https://jeffruby.com/louisville)** (Downtown, $$$$) – The Collinsworth Steak & Sushi
 * **[Le Moo](https://lemoorestaurant.com/dinner-menu/)** (Irish Hill, $$$) – Steak & Drunk Cut Fries
 * **[Malone's](https://bluegrasshospitality.com/malones)** (Multiple Locations, $$$) – Prime Beef & Lexington Salad
 * **Mill Iron 4** (Clifton, $$$) – Live-fire steakhouse with whole-animal butchery (old Enso space, 1758 Frankfort Ave)
 * **[Pat's Steakhouse](https://patssteakhouselouisville.com)** (Clifton, $$$) – Old School Steaks & Lima Beans
 * **[Repeal Oak-Fired Steakhouse](https://repeallouisville.com)** (Downtown, $$$) – Oak-Fired Steaks
+* **[Steakhouse Bourré Bonne](https://www.steakhousebb.com/)** (Downtown, $$$$) – Tomahawk ribeye, wagyu picanha & king crab
 * **Swizzle Dinner & Drinks** (Downtown, $$$) – Revolving View & Pork Chops
 
 ---
@@ -681,7 +726,7 @@
 
 ## 🚴 Active Louisville
 
-*How to burn off the bourbon and Hot Browns: trails, climbing, paddling, golf, and the bike shops that keep you rolling.* · 47 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville)
+*How to burn off the bourbon and Hot Browns: trails, climbing, paddling, golf, and the bike shops that keep you rolling.* · 50 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville)
 
 ### Parks & Trails
 
@@ -702,6 +747,7 @@
 * **Iceland Sports Complex** – East End (1701 UPS Dr, off Hurstbourne). Ice rink and home of the Louisville Skating Academy: public skates, figure skating and hockey.
 * **Louisville Hardcourt Bike Polo** – Polo on fixed-gear bikes in Shelby Park. No set schedule, so ask around or check their socials.
 * **Rocksport** – Jeffersontown. The city's only rope-climbing gym (top-rope and lead). Reopened in 2026 under new climber-owners.
+* **Sprak Skatepark** – Portland (800 N 27th St). Skatepark.
 * **Turners Circus** – Learn aerial silks, trapeze, and gymnastics at the historic Turners club.
 
 ### Waterways
@@ -737,8 +783,10 @@
 
 * **Bardstown Road Bicycle Co.** – Highlands shop at 1051 Bardstown Rd for about 30 years. Sales, repairs, rentals
 * **CycleSmiths**
+* **E-Rides** – Crescent Hill (3230 Frankfort Ave). E-bike shop.
 * **Falls City Community BikeWorks!** – Volunteer Based Community Shop
 * **Grit Cycling**
+* **Middle of Town Cycling** – Near Bowman Field (2140 Gardiner Ln). Bike shop.
 * **Middletown Cycling**
 * **N+1 Bikes**
 * **On Your Left Cycles**
@@ -783,36 +831,54 @@
 
 ## 🍺 Bars
 
-*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 66 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
+*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 84 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
 
 ### Bars
 
 * **[Bambi Bar](https://www.facebook.com/TheBambiBar)** – *Highlands*
+* **The Bar at Fort Nelson** – Downtown (801 W Main St). The cocktail bar upstairs at Michter's Fort Nelson Distillery.
+* **Bar Nada Nada** – NuLu (829 E Market St). Cocktail bar.
 * **[Bar Vetti](https://barvetti.com)** – *NuLu*
 * **[Barret Bar](https://www.facebook.com/barretbar/)** – *Highlands*
 * **Big Bar** – Highlands. Tiny, chandeliered gay bar, open until 3:30 AM every night.
 * **Big Rock Bar & Brew**
 * **Bud's Tavern** – *Jeffersontown*
+* **Bungalow Joe's** – Okolona (7813 Beulah Church Rd). Family-friendly sports bar with a patio.
 * **Canary Club**
 * **Chill Bar Highlands** – Highlands (Bardstown Rd). Open until 2 AM, 2:30 on Friday and Saturday.
 * **Clifton Tavern** – *Clifton*
+* **The Craftery DIY Studio + Bar** – NuLu (823 E Market St). Make a craft project while you drink.
+* **Darling's** – Highlands (1765 Bardstown Rd). Cocktail bar.
+* **Epiphany** – Highlands (1525 Highland Ave). Cocktail bar.
 * **[Flanagan's Ale House](https://flanagansalehouse.com)** – *Highlands*
 * **[Four Pegs](https://fourpegs.com)** – *Germantown / Schnitzelburg*
 * **Frankfort Ave Beer Depot** – *Crescent Hill* – Beer store and bar in one: a long cooler wall and taps to try before you buy.
 * **Galaxie**
 * **[Garage Bar](https://garageonmarket.com)** – *NuLu*
+* **Garden & Gun Club** – Shively (3860 Fitzgerald Rd). Cocktail bar.
 * **[Granville Pub](https://www.facebook.com/GranvillePub)** – *Old Louisville* – 1939
 * **High Horse**
 * **Holy Grale** – *Highlands*
 * **[Irish Rover](https://www.theirishroverky.com)** – *Clifton*
 * **Jimmy Can't Dance**
 * **[Kern's Korner](https://www.facebook.com/Kernskorner)** – *Highlands* – 1978
+* **The Louisville Cigar Company & Speakeasy** – Highlands (967 Baxter Ave). A cigar shop with a speakeasy bar.
 * **[Mellwood Tavern](https://themellwoodtavern.com)** – *Clifton* – 1885 – Claims to be the longest continually running tavern in town
 * **[Merle's Whiskey Kitchen](https://merleswhiskeykitchen.com)** – *Downtown*
 * **The Merryweather**
 * **Molly Malone's** – *Highlands*
+* **Neat Bourbon Bar & Bottle Shop** – Highlands (1139 Bardstown Rd). Bourbon bar and bottle shop.
+* **Nic & Norman's** – Downtown (108 W Washington St). Bar and grill from the Walking Dead's Norman Reedus and Greg Nicotero.
+* **Nouvelle Bar & Bottle** – Downtown (214 S Clay St). Wine bar and bottle shop.
 * **[O'Shea's Irish Pub](https://osheaslouisville.com)** – *Highlands*
+* **OVRDRIVE** – Downtown (112 W Jefferson St). Sports bar with games and self-pour beer taps.
+* **PG&J's Dog Park Bar** – Highlands (800 Baxter Ave). An off-leash dog park with a bar.
+* **Sergio's World Beers** – Butchertown (1605 Story Ave). A huge list of beers, including rare ones.
 * **Sidebar at Whiskey Row** – *Downtown*
+* **Tartan House** – NuLu (1027 E Main St). Bar.
+* **Taste Fine Wines and Bourbons** – NuLu (634 E Market St). Wine and bourbon tasting bar and bottle shop.
+* **Trial + Error** – Downtown (722 W Main St, lower level). Cocktail bar.
+* **Vines Wine Bar & Spirits Shop** – Highlands (1985 Douglass Blvd). Wine bar and bottle shop.
 * **Voilà** – Downtown (425 W Chestnut). A cocktail bar that opened in October 2026; the espresso martini is on draft.
 * **Whirling Tiger** – Moving down Story Ave to a bigger space in early 2027; open at the current spot until then.
 
@@ -861,7 +927,7 @@
 
 ## 📚 Books, Libraries & Schools
 
-*Read local, learn local. Indie bookstores, every LFPL branch, a library that lends power drills, and the colleges in town.* · 42 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools)
+*Read local, learn local. Indie bookstores, every LFPL branch, a library that lends power drills, and the colleges in town.* · 45 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools)
 
 ### Bookstores
 
@@ -871,9 +937,12 @@
 * **Carmichael's Kids** – The children's branch: picture books, YA, toys and story times
 * **Foxing Bookstore**
 * **Paul Wheeldon's Second Hand Books** – Shares a Frankfort Ave shop with Matt Anthony's records
+* **Pop's Comics & Collectibles** – Germantown / Schnitzelburg (903 Hess Ln). Comic shop.
 * **The Rosewater** – Beechmont. Volunteer-run used bookstore with pay-what-you-can prices and open mics
 * **Set & Setting**
+* **Ultra Pop** – Highlands (960 Barret Ave). Comics and pop culture.
 * **Yer Mom's Book & Wine Cafe** – Coming to NuLu Marketplace
+* **Zone Comics & Toys** – St. Matthews (285 N Hubbards Ln). Comics and toys.
 
 ### Libraries
 
@@ -921,7 +990,7 @@
 
 ## 🥃 Breweries & Distilleries
 
-*Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.* · 31 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries)
+*Local suds and world-class bourbon. Kentucky has more bourbon barrels aging than people living in it.* · 34 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries)
 
 ### Distilleries: The Big Houses
 
@@ -937,6 +1006,7 @@
 * **Brough Brothers Distillery** – Kentucky's first Black-owned distillery, founded by three brothers.
 * **Chicken Cock Tasting Room** – NuLu (821 E Market). Tasting room and speakeasy for the revived 1856 whiskey brand.
 * **Copper & Kings American Brandy** – Butchertown. Louisville's brandy distillery, back in local hands since 2025. Aged to music in sonic-maturation cellars; great rooftop bar.
+* **Green River Distilling Co.** – Downtown (714 W Main St). Green River Whiskey's Whiskey Row tasting room.
 * **Kentucky Peerless Distilling** – Downtown (120 N 10th St). A pre-Prohibition family name revived in 2015. Excellent rye.
 * **Prova Spirits** – Phoenix Hill nano-distillery (opened 2025).
 
@@ -954,12 +1024,14 @@
 * **Gravely Brewing**
 * **Greenside Pizzeria by Gravely** – E Main at Campbell. Gravely's pizza-and-beer spinoff (Feb 2026).
 * **Holsopple Brewing**
+* **Hometown Brewing Company** – Preston Hwy (4041 Preston Hwy). Brewery at Craft House Pizza.
 * **Hop Atomica**
 * **Mile Wide Beer Co** – Barret Ave. Owners say they will close Dec 31, 2026 unless a buyer steps in.
 * **[Monnik Beer Company](https://www.monnikbeer.com)** – *Germantown / Schnitzelburg*
 * **Noble Funk**
 * **Old Louisville Brewery**
 * **TEN20**
+* **TEN20 Anchorage** – Anchorage (11505 Park Rd). TEN20's second taproom.
 * **Trellis Brewing**
 * **West Sixth Nulu**
 
@@ -1006,7 +1078,7 @@
 
 ## ☕ Coffee
 
-*Roasters, neighborhood cafes and Yemeni coffeehouses. Where Louisville gets its caffeine.* · 29 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee)
+*Roasters, neighborhood cafes and Yemeni coffeehouses. Where Louisville gets its caffeine.* · 35 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee)
 
 ### Roasters and Cafe
 
@@ -1027,19 +1099,25 @@
 * **Cup of Joy**
 * **Day's Coffee** – Highlands (1420 Bardstown Rd). An independent espresso bar since 1994, with couches, booths, local art and plenty of outlets.
 * **Elixir Cafe**
+* **European Patisserie** – East End (203 N Hurstbourne Pkwy). Pastries and coffee.
 * **Full Stop** – Germantown (1132 E St. Catherine). A converted gas station with coffee, vegan-friendly food, a mini market and beer after dark.
+* **Goldie's** – NuLu (829 E Market St). Coffee shop.
+* **Grounds for Hope Cafe** – Anchorage (11605 Hazelwood Rd). Small coffee shop.
 * **Haraz** – Downtown (4th St, by the Brown Hotel) and Highlands (Baxter & Highland). Yemeni coffee, saffron and cardamom drinks, pistachio milk cake.
 * **Haymarket | NuLu** – A compact bodega-style shop and café with curated wines and spirits.
 * **Haymarket | River Road** – A spacious farm-to-table market and café with outdoor patio seating and a drive-through.
 * **Haymarket Bistro** – A casual breakfast and lunch spot serving made-to-order deli sandwiches and flatbreads.
 * **Heine Bros** – The local chain since 1994, all fair trade and organic. The flagship sits at Bardstown Rd & Longest Ave.
+* **Highview Ice Cream and Coffee** – Okolona (7525 Outer Loop). Coffee and ice cream.
 * **La Pana Bakery** – Smoketown (991 Logan St, next to Foko). Oaxacan-rooted bakery from fourth-generation baker Diego Hernandez, with a walk-up window.
 * **Lucia's Cafecito y Mas** – *Highlands* – Cherokee Triangle (1433 Bardstown Rd). Cafecito and empanadas, open since early 2026.
 * **Mixmix Cafe** – *Highlands* – Taylorsville Rd (2240), at the same address as My Tindahan Filipino grocery. Croffles, matcha and halo-halo.
 * **Ntaba** – Brownsboro Rd (2407), near Clifton. A small coffee haus with a loyal following.
 * **Please & Thank You** – NuLu (Market & Shelby) and Frankfort Ave. Coffee with the famous chocolate chip cookie. Back in local hands since Sept 2026: the owners of Good Folks Coffee and the Wild Eggs founders bought it out of bankruptcy.
+* **Purrfect Day Cat Cafe** – Highlands (1741 Bardstown Rd). Coffee with adoptable cats.
 * **Quills Coffee** – Local roaster. The Baxter Ave original, plus a converted firehouse on E Main St in NuLu that houses the roastery.
 * **The Well** – Iroquois (5225 New Cut Rd), across from Iroquois Park. Comfy seats and seasonal drinks.
+* **The Well Coffee Co.** – South End (5225 New Cut Rd). Coffee shop.
 * **Whirling Tiger Coffee** – Butchertown (Story Ave), at the music venue. Moving down Story Ave in early 2027.
 * **Witches Brew** – Clifton (1813 Frankfort Ave). Witch-themed coffee with tarot readings, open since 2024. Halloween all year.
 
@@ -1125,22 +1203,30 @@
 
 ## 🧺 Groceries & Markets
 
-*Local provisions, international grocers and farmers markets. Shop local whenever you can.* · 43 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets)
+*Local provisions, international grocers and farmers markets. Shop local whenever you can.* · 53 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets)
 
 ### Grocers & Specialty Markets
 
+* **Al Sham Markets** – Buechel / Hikes Point (3819 Bardstown Rd). Middle Eastern grocery.
 * **Anar Food Mart** – Middle Eastern grocery with halal meat
 * **Asian Bazaar** – Hikes Point (2218 Hikes Ln). Nepali and South Asian groceries.
+* **Asian Food Mart (Dixie Oriental Market)** – Buechel / Hikes Point (3900 Bardstown Rd). Asian grocery.
+* **BH International Market** – Buechel / Hikes Point (3914 Bardstown Rd). International grocery.
+* **CharCUTErie Creations** – South End (304 W Woodlawn Ave). Charcuterie boards to go.
 * **Choi's Asian Food Market**
 * **Dong Phuong Oriental Market**
 * **Foods World** – South End (307 W Woodlawn Ave). Asian grocery.
 * **[Frank's Meat & Produce](https://www.franksmeatandproduce.com/deli-menu)** – *Preston Hwy* – 1979
+* **Garden Gate Fruit Market** – Buechel / Hikes Point (4411 Breckenridge Ln). Produce market.
 * **Golden Key Market** – European
 * **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
 * **[Highland Fish Market](https://highlandfish.com/)** – *Middletown*
 * **International Halal Supermarket** – Poplar Level Rd (5057 Poplar Level Rd). Halal meat, spices, bakery goods and Middle Eastern, Turkish and Bosnian groceries.
+* **Jay Hind International Grocery** – East End (1941 S Hurstbourne Pkwy). Indian grocery.
+* **Jigg's Market** – Okolona (7718 Outer Loop). Produce market.
 * **Kingsley Meats & Catering** – *Taylorsville Rd*
 * **Lanceta Trading** – Filipino
+* **Lobster King** – Poplar Level (5009 Poplar Level Rd). Seafood market.
 * **[Lori's Fish Market](https://lorisfish.com/)** – *St. Matthews*
 * **[Lotsa Pasta](https://lotsapasta.com)** – *St. Matthews* – Lexington Rd. Italian specialty mini-grocery: fresh pasta, imports and a deli counter
 * **Makkah Halal Market** – Formerly Five Star Halal Grocery.
@@ -1148,12 +1234,14 @@
 * **Patel Brothers**
 * **Paul's Fruit Market**
 * **Phuoc Binh Grocery** – South End (5301 S 3rd St). Vietnamese grocery.
+* **Primo Oils and Vinegars** – Highlands (2237 Bardstown Rd). Olive oils and vinegars to taste.
 * **Rainbow Blossom**
 * **[Red Hog](https://redhogartisanmeat.com)** – *Crescent Hill* – Frankfort Ave. Butcher counter and specialty mini-grocery, plus a food menu
 * **Saraga International Grocery** – Opened Sept 2026 in the old Lucky's at the Forum Center (Hurstbourne). Groceries from 50+ countries plus a food court
 * **Supermercado Guanajuato**
 * **Viet Hoa Food Market**
 * **Vietnam Oriental Market**
+* **Zi Olive** – St. Matthews (The Mall, 1301 Herr Ln). Olive oils and vinegars to taste.
 
 ### Market & Food Halls
 
@@ -1292,7 +1380,7 @@
 
 ## 🖼️ Museums & Galleries
 
-*The intersection of fine art, weird history, and local makers.* · 28 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries)
+*The intersection of fine art, weird history, and local makers.* · 34 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries)
 
 ### The Heavy Hitters
 
@@ -1318,25 +1406,33 @@
 * **21c Museum Hotel** – A free, 24/7 contemporary art museum disguised as a boutique hotel.
 * **American Printing House for the Blind** – 1858 – Braille-book factory tours, plus the new Dot Experience museum, opened Oct 30, 2026.
 * **Carnegie Center (New Albany)** 🆓 – New Albany (201 E Spring St). The 1904 Carnegie library's art and history exhibits, now run by the Floyd County Library as its Carnegie Cultural Arts Center. Free.
+* **Edenside Gallery** – Highlands (1422 Bardstown Rd). Local art, antique jewelry and gifts.
+* **Flame Run** – Downtown (815 W Market St). Glass-blowing studio and gallery; watch them work.
+* **Galerie Hertz** – Old Louisville (1253 S Preston St). Art gallery.
 * **Garner Narrative** – Intimate gallery in NuLu with a focus on contemporary, provocative pieces.
 * **Howard Steamboat Museum** – Gorgeous Victorian mansion detailing riverboat history (Jeffersonville).
 * **Kentucky Center for African American Heritage** – Russell (1701 W Muhammad Ali Blvd). Exhibits and events on Black Kentucky history in a restored trolley barn. Weekdays 10 to 4.
+* **Kore Gallery** – Germantown / Schnitzelburg (942 E Kentucky St). Art gallery.
 * **Little Loomhouse** – Kenwood Hill (328 Kenwood Hill Rd). Three tiny 1870s cabins where Lou Tate revived hand weaving. Tours Tuesday to Saturday, plus weaving classes.
 * **Louisville Stoneware** – Paristown. Watch the pottery get made and paint your own piece.
 * **Mellwood Art Center** – A massive former slaughterhouse turned into a maze of artist studios.
+* **Muhammad Ali Childhood Home** – West End (3302 Grand Ave). Ali's restored boyhood home, with tours.
 * **Portland Museum** – A deep dive into the river heritage and history of the Portland neighborhood.
 * **Revelry Boutique Gallery** – NuLu spot championing hyper-local artists.
 * **Thomas Edison House** – 1850s – He lived in Louisville briefly; this shotgun house explores his time here.
+* **WheelHouse Art** – Clifton (2650 Frankfort Ave). Art gallery.
 
 ---
 
 ## 🎸 Music, Stage & Screen
 
-*Live music, theatre, dance and comedy, plus the movie houses and drive-ins.* · 45 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen)
+*Live music, theatre, dance and comedy, plus the movie houses and drive-ins.* · 48 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen)
 
 ### Music Venues
 
 * **Camp Spaceman**
+* **Christy's Garden** – Paristown (720 Brent St). Outdoor concert venue.
+* **Clifton Center** – Clifton (2117 Payne St). Concerts, talks and classes.
 * **Headliners**
 * **Iroquois Amphitheater** – Outdoor concerts in a hollow of Iroquois Park.
 * **Kaiju** – Germantown (1004 E Oak St). Bar and venue, 4 PM to 4 AM every day.
@@ -1375,6 +1471,7 @@
 * **Stage One**
 * **Thrust Theatre**
 * **UofL Theatre Arts**
+* **Wyatt Center for the Arts** – Highlands (1700 Loftus Cir). Performing arts center.
 
 ### Movies: Local Screens & Drive-Ins
 
@@ -1395,7 +1492,7 @@
 
 ## 🌳 Parks
 
-*Green Spaces.* · 41 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks)
+*Green Spaces.* · 43 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks)
 
 ### Olmsted Parks
 
@@ -1436,6 +1533,7 @@
 * **Beargrass Creek State Nature Preserve** 🆓 – Woods and creek trails tucked behind Joe Creason Park, next to the Louisville Nature Center.
 * **Bernheim Arboretum & Research Forest** – 30 min south. 16,000 acres of forest, art installations, and Thomas Dambo's giant wooden trolls (Mama Loumari, Little Nis & Little Elina).
 * **Big Rock** 🆓 – Cherokee Park. A giant boulder in Beargrass Creek; the city's favorite creek-wading spot.
+* **Broad Run Park** 🆓 – Parklands of Floyds Fork (11551 Bardstown Rd). Cliffside playground, sprayground and trails.
 * **Caperton Swamp** 🆓 – River Road. A rare urban wetland with a one-mile loop through woods and ponds. Feels impossibly wild for the city.
 * **Creasey Mahan Nature Preserve** 🆓 – Goshen, just past the East End. 174 acres of mature mixed forest with excellent creek wading.
 * **Fairmount Falls** 🆓 – Jefferson Memorial Forest. A seasonal waterfall at the end of a short hike, best after rain.
@@ -1445,18 +1543,20 @@
 * **Joe Creason Park** 🆓 – *Trevilian Way* – Next to the Zoo. Wooded trails, a dog park and the Louisville Tennis Center.
 * **Louisville Nature Center**
 * **Otter Creek Outdoor Recreation Area** – Meade County, about 45 min. Mountain biking and bluffs over the Ohio.
+* **Pope Lick Park** 🆓 – Parklands of Floyds Fork (4002 S Pope Lick Rd). Trails and open fields.
 * **Thurman-Hutchins Park** 🆓 – River Road riverfront trails. Excellent birdwatching and quiet riverside hiking.
 
 ---
 
 ## 🛍️ Shops & Digging
 
-*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* · 24 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging)
+*Vintage racks, flea markets, record bins and things made here. For collectors, weirdos and anyone avoiding the mall.* · 34 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/shops-and-digging)
 
 ### Curated Vintage & Boutiques
 
 * **Barret Babes** – Inclusive, heavily curated vintage with a highly localized aesthetic.
 * **Fat Rabbit Thrift & Vintage** – Cheap, chaotic, punk-rock thrift. Books, tapes, weird clothes.
+* **Grady Goods** – Highlands (976 Barret Ave). Gift shop.
 * **Hey Tiger** – Eclectic mix of vintage and modern quirky clothes.
 * **The Nitty Gritty** – The absolute godfather of Louisville vintage clothing. Incredible curation.
 
@@ -1467,6 +1567,8 @@
 * **Louisville Antique Market** – 845 E Jefferson. Three floors of dealers in an old NuLu building.
 * **Mellwood Antiques & Interiors** – Huge antique mall perfect for mid-century modern hunting.
 * **Peddler's Malls** – Basically indoor yard sales. High trash-to-treasure ratio.
+* **Shirley's Deals** – Pleasure Ridge Park (6802 Dixie Hwy). Thrift store that funds Shirley's Way.
+* **South Louisville Antique & Toy Mall** – Okolona (4150 E Blue Lick Rd). Antiques and vintage toys.
 * **Tickled Pink Memorabilia Mall** – Classic, dusty, packed-to-the-brim antique mall.
 
 ### Records & Music
@@ -1480,13 +1582,20 @@
 
 ### Odds & Ends
 
+* **Art Eatables** – Downtown (631 W Main St). Bourbon chocolates and truffles.
+* **Blast Off Gaming** – Okolona (7513 Outer Loop). Trading cards and games.
 * **Caufield's Novelty**
 * **The Great Escape**
 * **Home Skateshop**
+* **Just Creations** – Crescent Hill (2722 Frankfort Ave). Fair-trade gifts.
+* **Kawaii Candy & Karaoke** – Middletown (2612 Chamberlain Ln). Candy shop with karaoke.
 * **Keith's Hardware**
+* **Miso's Game Room and Collectibles** – Buechel / Hikes Point (8603 Citadel Way). Trading cards, games and collectibles.
 * **Natural Mystic**
 * **Oscars Hardware**
+* **Playthings Toy Shoppe** – St. Matthews (4209 Shelbyville Rd). Independent toy store.
 * **Preston Arts Center**
+* **Sea Love** – St. Matthews (The Mall, 1301 Herr Ln). Gift shop.
 * **Swag's Sport Shoes** – Two stores: East (9407 Westport Rd) and South (323 W Woodlawn Ave).
 
 ---
