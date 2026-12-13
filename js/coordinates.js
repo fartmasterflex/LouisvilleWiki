@@ -177,7 +177,6 @@ export const manualCoords = {
     "Comfy Cow": [38.26824, -85.61379], // addr: 1301 Herr Ln, Louisville, KY 40222
     "Commonwealth Theatre Center": [38.24673, -85.72824], // addr: 1123 PAYNE ST, LOUISVILLE, KY, 40204
     "Con Huevos": [38.25359, -85.70154], // address: 2339 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
-    "Connors Steak & Seafood": [38.23895, -85.57594], // address: 615 S Hurstbourne Pkwy, Louisville, KY 40222 (Google Places, Dec 2026)
     "Conrad-Caldwell House": [38.22917, -85.76311], // address: 1402 St James Ct, Louisville, KY 40208 (Google, geocoded Dec 2026)
     "Copper & Kings American Brandy": [38.257, -85.73066], // address: 1121 East Washington Street (geocoded from the street address, Dec 2026)
     "Corner Tavern": [38.09272, -85.66734], // address: 5207 Mount Washington Rd (geocoded from the street address, Dec 2026)
@@ -650,7 +649,6 @@ export const manualCoords = {
     "Portal": [38.26221, -85.77434], // addr: 1512 PORTLAND AVE, LOUISVILLE, KY, 40203
     "Portland Museum": [38.26973, -85.78643], // address: 2308 Portland Avenue (geocoded from the street address, Dec 2026)
     "Prado 264": [38.23165, -85.7085], // addr: 1514 Bardstown Rd, Louisville, KY 40205
-    "Prepping With Peppers": [38.21381, -85.53838], // address: 1929 Blankenbaker Pkwy, Louisville, KY 40299 (Google Places, Dec 2026)
     "Preston Arts Center": [38.2629, -85.60767], // addr: 8101 WARWICK AVE, LOUISVILLE, KY, 40222
     "Primo Oils and Vinegars": [38.22448, -85.69212], // address: 2237 Bardstown Rd, Louisville, KY 40205 (Google Places, Dec 2026)
     "Proof on Main": [38.25711, -85.7616], // address: 702 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
@@ -806,7 +804,6 @@ export const manualCoords = {
     "TEN20": [38.25516, -85.73268], // address: 1020 East Washington Street (geocoded from the street address, Dec 2026)
     "TEN20 Anchorage": [38.26568, -85.54038], // address: 11505 Park Rd, Louisville, KY 40223 (Google Places, Dec 2026)
     "Tha Drippin Crab": [38.25543, -85.77103], // address: 1219 W Jefferson St (geocoded from the street address, Dec 2026)
-    "The Bar at Fort Nelson": [38.25765, -85.76325], // address: 801 W Main St, Louisville, KY 40202 (Google Places, Dec 2026)
     "The Bard's Town": [38.22832, -85.70075], // addr: 1801 BARDSTOWN RD, LOUISVILLE, KY, 40205
     "The Barrel Of Fun Ice Cream": [38.11062, -85.64482], // address: 9421 Smyrna Pkwy, Louisville, KY 40229 (Google Places, Dec 2026)
     "The Belle of Louisville": [38.25877, -85.75697], // address: 401 W River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)
