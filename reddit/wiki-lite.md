@@ -29,7 +29,7 @@
 
 ## 🍽️ Dining Directory
 
-*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (330) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
+*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (328) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
 
 | Neighborhood | Spots |
 |:--|:--|
@@ -54,9 +54,9 @@
 | **Buechel / Hikes Point** | Al Watan · Aljazzar Meats & Grill · Bellissimo · El Cimarron Cuban Restaurant · El Pastorcito · Jamaican Jerk Center · Jasmin Bakery European Bread · Kathmandu Kitchen · Las Gorditas · Momo House · Soupys · Syrian Grill · Tacos La Esperanza · Turmeric Indian Bistro · Unice's Kitchen · Yafa Bakery & Market · Yummy Pollo |
 | **Taylorsville Rd** | Bearno's Pizza · Kingsley Meats · Le Relais · Queen of Sheba |
 | **St. Matthews** | Abol Cafe · Bourbon and Burgers · Burger Girl Diner · Coals Artisan Pizza · District 6 · Joella's Hot Chicken · JoJo Gyros · Lori's Fish Market · Lotsa Pasta · Maira · Mojito in Havana · Momma's Mustard Pickles & BBQ · Nam Nam Cafe · Oriental House · Penny and Pearl's Bakeshop · Plehns Bakery · Ricky B's Club Cafe · Shawarma Shack · Silvio's Italian Restaurant · SissyCakes · Taco Choza · The Fishery · W.W. Cousins · Wild Eggs · Zila Indian Kitchen |
-| **East End** | Ala Eh Eats · Alchemy Restaurant · Born 2 Bagel · Brasserie Provence · Bristol Bar & Grille · Cask Southern Kitchen · Chef's Cut Pizzeria · Connors Steak & Seafood · Grassa Gramma · Heitzman Bakery · Jade Palace · JJ Grill Mediterranean · La Rosita Sol · Louisville Pudding Company · Martin's Bar-B-Que Joint · Martini Italian Bistro · Mesh · MozzaPi · Noah's Kitchen · Osteria Italian Seafood · Rose Bakery · Selena's at Willow Lake Tavern · Shady Lane Cafe · Shalimar Indian Restaurant · Shreeji Indian Vegetarian Street Food · Take Thai · Tandoori Fusion · The Charcoal Restaurant · The Goose Eatery & Hangout · ToGo Sushi · Yen Ching Chinese |
+| **East End** | Ala Eh Eats · Alchemy Restaurant · Born 2 Bagel · Brasserie Provence · Bristol Bar & Grille · Cask Southern Kitchen · Chef's Cut Pizzeria · Grassa Gramma · Heitzman Bakery · Jade Palace · JJ Grill Mediterranean · La Rosita Sol · Louisville Pudding Company · Martin's Bar-B-Que Joint · Martini Italian Bistro · Mesh · MozzaPi · Noah's Kitchen · Osteria Italian Seafood · Rose Bakery · Selena's at Willow Lake Tavern · Shady Lane Cafe · Shalimar Indian Restaurant · Shreeji Indian Vegetarian Street Food · Take Thai · Tandoori Fusion · The Charcoal Restaurant · The Goose Eatery & Hangout · ToGo Sushi · Yen Ching Chinese |
 | **Middletown** | Clay Oven · Highland Fish Market · JW Cafe & Bakery · Load It! · Peru Peruvian · The Block Gourmet Deli · VinBun · White Buddha |
-| **Jeffersontown** | Buds Tavern · Little Angel Burgers and Wings · Mussel & Burger Bar · Passtime Fish House · Prepping With Peppers · Recbar · Scoops N Such Ice Cream |
+| **Jeffersontown** | Buds Tavern · Little Angel Burgers and Wings · Mussel & Burger Bar · Passtime Fish House · Recbar · Scoops N Such Ice Cream |
 | **Fern Creek** | Bahn Thai · Brown Bag BBQ · Hungry Pelican · Pide Point · Tandoori Wings |
 | **River Road** | Captain's Quarters Riverside Grille · Cunningham's Creekside · KingFish · River House Restaurant and Raw Bar |
 | **Shively** | Daddy Vic's Soul Food · Ott's Tavern · Sam's Chicago Grill |
@@ -381,12 +381,11 @@
 
 ## 🍺 Bars
 
-*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* **[Full list (84) →](https://fartmasterflex.github.io/LouisvilleWiki/list/bars/)**
+*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* **[Full list (83) →](https://fartmasterflex.github.io/LouisvilleWiki/list/bars/)**
 
 **Bars**
 
 * **Bambi Bar**
-* **The Bar at Fort Nelson** – Downtown (801 W Main St).
 * **Bar Nada Nada** – NuLu (829 E Market St).
 * **Bar Vetti**
 * **Barret Bar**
@@ -1288,7 +1287,7 @@
 
 ## 📍 Everything in one neighborhood
 
-[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (79) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (41) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (38) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (32) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (27) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (27) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (26) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (25) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (22) · [Okolona](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-okolona/) (15) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (14) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (13) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (12) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (12) · [Jeffersontown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-jeffersontown/) (11) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (10) · [Fern Creek](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-fern-creek/) (10) · [Middletown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-middletown/) (9) · [Portland](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-portland/) (8) · [Poplar Level](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-poplar-level/) (8)
+[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (79) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (40) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (37) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (32) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (27) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (27) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (26) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (25) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (22) · [Okolona](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-okolona/) (15) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (14) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (13) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (12) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (12) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (10) · [Jeffersontown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-jeffersontown/) (10) · [Fern Creek](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-fern-creek/) (10) · [Middletown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-middletown/) (9) · [Portland](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-portland/) (8) · [Poplar Level](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-poplar-level/) (8)
 
 ## 🎲 On the site, not on this page
 

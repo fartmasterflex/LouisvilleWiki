@@ -1,6 +1,6 @@
 # ⚜ The Louisville Wiki
 
-**1287 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1284 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
 🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 113 entries ). Linked names go to the place's own site.
 
@@ -8,7 +8,7 @@
 
 ## Contents
 
-* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (330)
+* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (328)
 * 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants) (26)
 * 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (46)
 * ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (59)
@@ -16,7 +16,7 @@
 * 🕯️ [Lost Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/lost-louisville) (64)
 * 🚴 [Active Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/active-louisville) (50)
 * 🎡 [Attractions & Outings](https://fartmasterflex.github.io/LouisvilleWiki/#/c/attractions-and-outings) (19)
-* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (84)
+* 🍺 [Bars](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars) (83)
 * 📚 [Books, Libraries & Schools](https://fartmasterflex.github.io/LouisvilleWiki/#/c/books-libraries-and-schools) (45)
 * 🥃 [Breweries & Distilleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/breweries-and-distilleries) (34)
 * 🐟 [Church Picnics & Fish Fries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/church-picnics-and-fish-fries) (26)
@@ -49,7 +49,7 @@
 
 ## 🍽️ Dining Directory
 
-*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 330 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
+*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 328 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
 
 ### American (Casual & Burgers)
 
@@ -82,7 +82,6 @@
 * **[Ollie's Trolley](https://www.facebook.com/OlliesTrolleyLouisville)** (Old Louisville, $) – The Ollie Burger & Fries
 * **[Oskar's Slider Bar](https://oskarssliderbar.com)** (Poplar Level, $$) – Nordic Sliders
 * **Parkway Diner** (Germantown / Schnitzelburg, $) – Pancakes & Potato Melt
-* **Prepping With Peppers** (Jeffersontown, $) – Ready-made meal prep & charcuterie boards
 * **[Red Hog](https://redhogartisanmeat.com)** (Crescent Hill, $$) – Butcher Cuts & Charcuterie
 * **[Ricky B's Club Cafe](https://www.facebook.com/RBClubCafe)** (St. Matthews, $) – Club Sandwich & Wings
 * **[Sam's Chicago Grill](https://samschicagogrill.com)** (Shively, $) – Chicago Italian Beef & Gyros
@@ -416,7 +415,6 @@
 
 ### Steakhouse
 
-* **[Connors Steak & Seafood](https://www.connorsrestaurant.com/louisville-ky-steakhouse.html)** (East End, $$) – Aged steaks & fresh seafood
 * **[Jeff Ruby's Steakhouse](https://jeffruby.com/louisville)** (Downtown, $$$$) – The Collinsworth Steak & Sushi
 * **[Le Moo](https://lemoorestaurant.com/dinner-menu/)** (Irish Hill, $$$) – Steak & Drunk Cut Fries
 * **[Malone's](https://bluegrasshospitality.com/malones)** (Multiple Locations, $$$) – Prime Beef & Lexington Salad
@@ -831,12 +829,11 @@
 
 ## 🍺 Bars
 
-*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 84 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
+*Dives, pubs and cocktail bars, plus the ones that pour until 4 AM. Late hours shift, so call before a 3 AM trek. Hungry after last call? See Late Night Eats.* · 83 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/bars)
 
 ### Bars
 
 * **[Bambi Bar](https://www.facebook.com/TheBambiBar)** – *Highlands*
-* **The Bar at Fort Nelson** – Downtown (801 W Main St). The cocktail bar upstairs at Michter's Fort Nelson Distillery.
 * **Bar Nada Nada** – NuLu (829 E Market St). Cocktail bar.
 * **[Bar Vetti](https://barvetti.com)** – *NuLu*
 * **[Barret Bar](https://www.facebook.com/barretbar/)** – *Highlands*
