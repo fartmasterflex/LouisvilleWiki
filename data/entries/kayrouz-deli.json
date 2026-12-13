@@ -1,0 +1,19 @@
+{
+  "name": "Kayrouz Deli",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Crescent Hill",
+  "address": "3202 Frankfort Ave",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Reuben, burger & fish and chips",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "https://www.kayrouzdeli.com/",
+  "coords": [
+    38.25412,
+    -85.6753
+  ],
+  "coordsSource": "address: 3202 Frankfort Ave, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

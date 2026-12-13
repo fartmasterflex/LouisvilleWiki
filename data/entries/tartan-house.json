@@ -1,0 +1,15 @@
+{
+  "name": "Tartan House",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "NuLu (1027 E Main St). Bar.",
+  "coords": [
+    38.25434,
+    -85.73255
+  ],
+  "coordsSource": "address: 1027 E Main St, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Abol Cafe",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "St. Matthews",
+  "address": "102 1/2 Cannons Ln",
+  "cuisine": "International & Mediterranean",
+  "dish": "Ethiopian vegan platter on injera, plus coffee",
+  "dishCategory": "African",
+  "price": "$",
+  "url": "https://www.abollouisville.com/",
+  "coords": [
+    38.25369,
+    -85.67046
+  ],
+  "coordsSource": "address: 102 1/2 Cannons Ln, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

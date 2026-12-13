@@ -1,0 +1,19 @@
+{
+  "name": "Cultured",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Butchertown",
+  "address": "1121 E Washington St",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Cheese & charcuterie boards with cocktails",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$",
+  "url": "https://culturedcheeseshop.com/",
+  "coords": [
+    38.25668,
+    -85.73056
+  ],
+  "coordsSource": "address: 1121 E Washington St, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

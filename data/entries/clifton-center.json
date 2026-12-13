@@ -1,0 +1,15 @@
+{
+  "name": "Clifton Center",
+  "tags": [
+    "music-stage-and-screen"
+  ],
+  "sections": {
+    "music-stage-and-screen": "Music Venues"
+  },
+  "note": "Clifton (2117 Payne St). Concerts, talks and classes.",
+  "coords": [
+    38.25278,
+    -85.70694
+  ],
+  "coordsSource": "address: 2117 Payne St Unit 305, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

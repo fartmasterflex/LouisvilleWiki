@@ -1,0 +1,15 @@
+{
+  "name": "Christy's Garden",
+  "tags": [
+    "music-stage-and-screen"
+  ],
+  "sections": {
+    "music-stage-and-screen": "Music Venues"
+  },
+  "note": "Paristown (720 Brent St). Outdoor concert venue.",
+  "coords": [
+    38.24308,
+    -85.73517
+  ],
+  "coordsSource": "address: 720 Brent St, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Steakhouse Bourré Bonne",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Downtown",
+  "address": "133 W Market St",
+  "cuisine": "Steakhouse",
+  "dish": "Tomahawk ribeye, wagyu picanha & king crab",
+  "dishCategory": "Steaks & Chops",
+  "price": "$$$$",
+  "url": "https://www.steakhousebb.com/",
+  "note": "Inside Hotel Bourré Bonne (133 W Market St).",
+  "coords": [
+    38.25506,
+    -85.75315
+  ],
+  "coordsSource": "address: 133 W Market St, Louisville, KY 40202 (Google Places, Dec 2026)"
+}

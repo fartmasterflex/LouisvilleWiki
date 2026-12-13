@@ -1,0 +1,20 @@
+{
+  "name": "JoJo Gyros",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "St. Matthews",
+  "address": "7900 Shelbyville Rd",
+  "cuisine": "International & Mediterranean",
+  "dish": "Gyros",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://jojogyros2.com/",
+  "note": "Oxmoor Center (7900 Shelbyville Rd).",
+  "coords": [
+    38.24679,
+    -85.61073
+  ],
+  "coordsSource": "address: 7900 Shelbyville Rd, Louisville, KY 40222 (Google Places, Dec 2026)"
+}

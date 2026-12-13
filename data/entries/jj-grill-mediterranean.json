@@ -1,0 +1,19 @@
+{
+  "name": "JJ Grill Mediterranean",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "3741 Pamela Rae Dr",
+  "cuisine": "International & Mediterranean",
+  "dish": "Halal shish tawook, shawarma & falafel",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.30129,
+    -85.54285
+  ],
+  "coordsSource": "address: 3741 Pamela Rae Dr, Louisville, KY 40241 (Google Places, Dec 2026)"
+}

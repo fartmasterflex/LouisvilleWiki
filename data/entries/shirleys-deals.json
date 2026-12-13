@@ -1,0 +1,15 @@
+{
+  "name": "Shirley's Deals",
+  "tags": [
+    "shops-and-digging"
+  ],
+  "sections": {
+    "shops-and-digging": "Malls, Fleas & Digging"
+  },
+  "note": "Pleasure Ridge Park (6802 Dixie Hwy). Thrift store that funds Shirley's Way.",
+  "coords": [
+    38.15182,
+    -85.83719
+  ],
+  "coordsSource": "address: 6802 Dixie Hwy, Louisville, KY 40258 (Google Places, Dec 2026)"
+}

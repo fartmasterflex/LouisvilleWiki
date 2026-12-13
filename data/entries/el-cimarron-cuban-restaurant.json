@@ -1,0 +1,19 @@
+{
+  "name": "El Cimarron Cuban Restaurant",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "address": "3425 Bardstown Rd",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Cuban plates & sandwiches",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$",
+  "url": "https://elcimarronrestaurant.com/",
+  "coords": [
+    38.20434,
+    -85.66499
+  ],
+  "coordsSource": "address: 3425 Bardstown Rd, Louisville, KY 40218 (Google Places, Dec 2026)"
+}

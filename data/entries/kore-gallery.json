@@ -1,0 +1,15 @@
+{
+  "name": "Kore Gallery",
+  "tags": [
+    "museums-and-galleries"
+  ],
+  "sections": {
+    "museums-and-galleries": "Independent Galleries & Niche Museums"
+  },
+  "note": "Germantown / Schnitzelburg (942 E Kentucky St). Art gallery.",
+  "coords": [
+    38.23591,
+    -85.73822
+  ],
+  "coordsSource": "address: 942 E Kentucky St, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

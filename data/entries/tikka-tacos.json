@@ -1,0 +1,19 @@
+{
+  "name": "Tikka Tacos",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Preston Hwy",
+  "address": "3311 Preston Hwy",
+  "cuisine": "International & Mediterranean",
+  "dish": "Indian-Mexican fusion tacos",
+  "dishCategory": "Global & Fusion",
+  "price": "$",
+  "url": "https://tikkatacofusion.com/",
+  "coords": [
+    38.20057,
+    -85.73315
+  ],
+  "coordsSource": "address: 3311 Preston Hwy, Louisville, KY 40213 (Google Places, Dec 2026)"
+}

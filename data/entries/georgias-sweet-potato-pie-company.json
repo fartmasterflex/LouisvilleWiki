@@ -1,0 +1,19 @@
+{
+  "name": "Georgia's Sweet Potato Pie Company",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Highlands",
+  "address": "1559 Bardstown Rd",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Sweet potato pie",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$$",
+  "url": "https://www.georgiassweets.com/",
+  "coords": [
+    38.2314,
+    -85.70609
+  ],
+  "coordsSource": "address: 1559 Bardstown Rd, Louisville, KY 40205 (Google Places, Dec 2026)"
+}

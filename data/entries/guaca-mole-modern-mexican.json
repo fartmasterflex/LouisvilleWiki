@@ -1,0 +1,19 @@
+{
+  "name": "Guaca Mole Modern Mexican",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "NuLu",
+  "address": "900 E Market St",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Modern Mexican plates & margaritas",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$$",
+  "url": "",
+  "coords": [
+    38.25269,
+    -85.73592
+  ],
+  "coordsSource": "address: 900 E Market St, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

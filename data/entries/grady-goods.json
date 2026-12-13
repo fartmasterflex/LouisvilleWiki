@@ -1,0 +1,15 @@
+{
+  "name": "Grady Goods",
+  "tags": [
+    "shops-and-digging"
+  ],
+  "sections": {
+    "shops-and-digging": "Curated Vintage & Boutiques"
+  },
+  "note": "Highlands (976 Barret Ave). Gift shop.",
+  "coords": [
+    38.23708,
+    -85.72902
+  ],
+  "coordsSource": "address: 976 Barret Ave, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

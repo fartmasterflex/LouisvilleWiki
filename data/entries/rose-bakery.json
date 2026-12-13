@@ -1,0 +1,19 @@
+{
+  "name": "Rose Bakery",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "13206 W U.S. Hwy 42 #115",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Cakes & pastries",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://rosecakelouisville.com/",
+  "coords": [
+    38.36483,
+    -85.60113
+  ],
+  "coordsSource": "address: 13206 W U.S. Hwy 42 #115, Prospect, KY 40059 (Google Places, Dec 2026)"
+}

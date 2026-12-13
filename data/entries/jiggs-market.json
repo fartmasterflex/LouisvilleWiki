@@ -1,0 +1,15 @@
+{
+  "name": "Jigg's Market",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Okolona (7718 Outer Loop). Produce market.",
+  "coords": [
+    38.13717,
+    -85.61689
+  ],
+  "coordsSource": "address: 7718 Outer Loop, Louisville, KY 40228 (Google Places, Dec 2026)"
+}

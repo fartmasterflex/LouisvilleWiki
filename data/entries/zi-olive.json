@@ -1,0 +1,15 @@
+{
+  "name": "Zi Olive",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "St. Matthews (The Mall, 1301 Herr Ln). Olive oils and vinegars to taste.",
+  "coords": [
+    38.26867,
+    -85.61337
+  ],
+  "coordsSource": "address: 1301 Herr Ln #157, Louisville, KY 40222 (Google Places, Dec 2026)"
+}

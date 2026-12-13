@@ -1,0 +1,19 @@
+{
+  "name": "Load It!",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Middletown",
+  "address": "12905 Factory Ln",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Loaded baked potatoes & nachos",
+  "dishCategory": "Global & Fusion",
+  "price": "$",
+  "url": "https://myloadit.com/",
+  "coords": [
+    38.2884,
+    -85.51243
+  ],
+  "coordsSource": "address: 12905 Factory Ln, Louisville, KY 40245 (Google Places, Dec 2026)"
+}

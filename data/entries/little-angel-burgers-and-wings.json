@@ -1,0 +1,19 @@
+{
+  "name": "Little Angel Burgers and Wings",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Jeffersontown",
+  "address": "9015 Galene Dr",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Halal burgers, wings & loaded fries",
+  "dishCategory": "Burgers",
+  "price": "$",
+  "url": "https://littleangelsky.com/",
+  "coords": [
+    38.19919,
+    -85.59045
+  ],
+  "coordsSource": "address: 9015 Galene Dr, Louisville, KY 40299 (Google Places, Dec 2026)"
+}

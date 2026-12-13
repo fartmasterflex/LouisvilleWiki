@@ -1,0 +1,15 @@
+{
+  "name": "Trial + Error",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Downtown (722 W Main St, lower level). Cocktail bar.",
+  "coords": [
+    38.25701,
+    -85.76259
+  ],
+  "coordsSource": "address: 722 W Main St Ste LL, Louisville, KY 40202 (Google Places, Dec 2026)"
+}

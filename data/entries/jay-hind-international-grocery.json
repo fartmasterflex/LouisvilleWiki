@@ -1,0 +1,15 @@
+{
+  "name": "Jay Hind International Grocery",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "East End (1941 S Hurstbourne Pkwy). Indian grocery.",
+  "coords": [
+    38.21612,
+    -85.58484
+  ],
+  "coordsSource": "address: 1941 S Hurstbourne Pkwy, Louisville, KY 40220 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Playthings Toy Shoppe",
+  "tags": [
+    "shops-and-digging"
+  ],
+  "sections": {
+    "shops-and-digging": "Odds & Ends"
+  },
+  "note": "St. Matthews (4209 Shelbyville Rd). Independent toy store.",
+  "coords": [
+    38.25198,
+    -85.63885
+  ],
+  "coordsSource": "address: 4209 Shelbyville Rd, Louisville, KY 40207 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Broad Run Park",
+  "tags": [
+    "parks",
+    "free"
+  ],
+  "sections": {
+    "parks": "Hidden Gems"
+  },
+  "note": "Parklands of Floyds Fork (11551 Bardstown Rd). Cliffside playground, sprayground and trails.",
+  "coords": [
+    38.08705,
+    -85.55496
+  ],
+  "coordsSource": "address: 11551 Bardstown Rd, Louisville, KY 40291 (Google Places, Dec 2026)"
+}

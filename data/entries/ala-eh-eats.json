@@ -1,0 +1,19 @@
+{
+  "name": "Ala Eh Eats",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "9407 Westport Rd #118",
+  "cuisine": "Asian",
+  "dish": "Filipino plates & sushi",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.28726,
+    -85.57688
+  ],
+  "coordsSource": "address: 9407 Westport Rd #118, Louisville, KY 40241 (Google Places, Dec 2026)"
+}

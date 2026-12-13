@@ -1,0 +1,15 @@
+{
+  "name": "Al Sham Markets",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Buechel / Hikes Point (3819 Bardstown Rd). Middle Eastern grocery.",
+  "coords": [
+    38.19654,
+    -85.65424
+  ],
+  "coordsSource": "address: 3819 Bardstown Rd Ste B, Louisville, KY 40218 (Google Places, Dec 2026)"
+}

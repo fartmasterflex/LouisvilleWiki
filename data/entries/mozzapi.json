@@ -1,0 +1,19 @@
+{
+  "name": "MozzaPi",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "12102 La Grange Rd",
+  "cuisine": "Pizza",
+  "dish": "Neapolitan pizza & bread from house-milled flour",
+  "dishCategory": "Pizza",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.26264,
+    -85.53034
+  ],
+  "coordsSource": "address: 12102 La Grange Rd, Louisville, KY 40223 (Google Places, Dec 2026)"
+}

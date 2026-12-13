@@ -1,0 +1,19 @@
+{
+  "name": "Sarang",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Highlands",
+  "address": "1908 Eastern Pkwy",
+  "cuisine": "Asian",
+  "dish": "Korean classics & bubble tea",
+  "dishCategory": "Korean, Chinese & Asian Plates",
+  "price": "$",
+  "url": "https://www.facebook.com/Sarang-Korean-Well-Being-1535064110113793/?ref=page_internal&mt_nav=1",
+  "coords": [
+    38.23163,
+    -85.70935
+  ],
+  "coordsSource": "address: 1908 Eastern Pkwy, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

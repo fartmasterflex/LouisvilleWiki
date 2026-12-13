@@ -1,0 +1,19 @@
+{
+  "name": "Scoops N Such Ice Cream",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Jeffersontown",
+  "address": "3830 Ruckriegel Pkwy Ste 102",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Ice cream",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://www.scoopsnsuch.com/jeffersontown-ice-cream.asp",
+  "coords": [
+    38.18974,
+    -85.56523
+  ],
+  "coordsSource": "address: 3830 Ruckriegel Pkwy Ste 102, Jeffersontown, KY 40299 (Google Places, Dec 2026)"
+}

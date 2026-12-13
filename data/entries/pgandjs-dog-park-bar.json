@@ -1,0 +1,15 @@
+{
+  "name": "PG&J's Dog Park Bar",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Highlands (800 Baxter Ave). An off-leash dog park with a bar.",
+  "coords": [
+    38.24308,
+    -85.7269
+  ],
+  "coordsSource": "address: 800 Baxter Ave, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Chef's Cut Pizzeria",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "9901 C La Grange Rd",
+  "cuisine": "Pizza",
+  "dish": "Pizza, sandwiches & wings",
+  "dishCategory": "Pizza",
+  "price": "$",
+  "url": "https://chefscutpizza.com/",
+  "coords": [
+    38.27152,
+    -85.56942
+  ],
+  "coordsSource": "address: 9901 C La Grange Rd, Louisville, KY 40223 (Google Places, Dec 2026)"
+}

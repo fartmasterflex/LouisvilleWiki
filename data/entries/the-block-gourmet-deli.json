@@ -1,0 +1,19 @@
+{
+  "name": "The Block Gourmet Deli",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Middletown",
+  "address": "14041 Shelbyville Rd",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Sandwiches, soups & salads",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "https://theblockgourmet.com/",
+  "coords": [
+    38.23933,
+    -85.48874
+  ],
+  "coordsSource": "address: 14041 Shelbyville Rd, Louisville, KY 40245 (Google Places, Dec 2026)"
+}

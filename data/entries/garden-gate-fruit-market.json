@@ -1,0 +1,15 @@
+{
+  "name": "Garden Gate Fruit Market",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Buechel / Hikes Point (4411 Breckenridge Ln). Produce market.",
+  "coords": [
+    38.18167,
+    -85.62612
+  ],
+  "coordsSource": "address: 4411 Breckenridge Ln, Louisville, KY 40218 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "The Table",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Portland",
+  "address": "1800 Portland Ave",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Seasonal soups, salads & sandwiches",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "",
+  "note": "Pay-what-you-can community cafe (1800 Portland Ave).",
+  "coords": [
+    38.26446,
+    -85.77768
+  ],
+  "coordsSource": "address: 1800 Portland Ave, Louisville, KY 40203 (Google Places, Dec 2026)"
+}

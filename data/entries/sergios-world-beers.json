@@ -1,0 +1,15 @@
+{
+  "name": "Sergio's World Beers",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Butchertown (1605 Story Ave). A huge list of beers, including rare ones.",
+  "coords": [
+    38.25911,
+    -85.72128
+  ],
+  "coordsSource": "address: 1605 Story Ave, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

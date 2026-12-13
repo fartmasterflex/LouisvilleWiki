@@ -1,0 +1,20 @@
+{
+  "name": "Alchemy Restaurant",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "10640 Meeting St",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Venezuelan-Latin picanha, empanadas & tequeños",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$",
+  "url": "https://alchemylouisville.com/",
+  "note": "Norton Commons (10640 Meeting St, Prospect).",
+  "coords": [
+    38.32431,
+    -85.56625
+  ],
+  "coordsSource": "address: 10640 Meeting St, Prospect, KY 40059 (Google Places, Dec 2026)"
+}

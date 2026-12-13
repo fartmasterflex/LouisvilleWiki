@@ -1,0 +1,19 @@
+{
+  "name": "Tacos La Esperanza",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "address": "3401 Breckenridge Ln",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Tacos",
+  "dishCategory": "Tacos & Mexican",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.19995,
+    -85.62336
+  ],
+  "coordsSource": "address: 3401 Breckenridge Ln, Louisville, KY 40220 (Google Places, Dec 2026)"
+}

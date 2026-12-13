@@ -1,0 +1,15 @@
+{
+  "name": "TEN20 Anchorage",
+  "tags": [
+    "breweries-and-distilleries"
+  ],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "Anchorage (11505 Park Rd). TEN20's second taproom.",
+  "coords": [
+    38.26568,
+    -85.54038
+  ],
+  "coordsSource": "address: 11505 Park Rd, Louisville, KY 40223 (Google Places, Dec 2026)"
+}

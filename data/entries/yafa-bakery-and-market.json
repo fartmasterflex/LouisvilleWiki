@@ -1,0 +1,19 @@
+{
+  "name": "Yafa Bakery & Market",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Buechel / Hikes Point",
+  "address": "3417 Breckenridge Ln",
+  "cuisine": "International & Mediterranean",
+  "dish": "Palestinian falafel, shawarma & baklava; maqluba Fridays",
+  "dishCategory": "Middle Eastern & Mediterranean",
+  "price": "$",
+  "url": "https://yafabakerymarket.com/",
+  "coords": [
+    38.19928,
+    -85.62174
+  ],
+  "coordsSource": "address: 3417 Breckenridge Ln, Louisville, KY 40220 (Google Places, Dec 2026)"
+}

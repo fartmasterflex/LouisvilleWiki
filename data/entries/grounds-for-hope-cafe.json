@@ -1,0 +1,15 @@
+{
+  "name": "Grounds for Hope Cafe",
+  "tags": [
+    "coffee"
+  ],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Anchorage (11605 Hazelwood Rd). Small coffee shop.",
+  "coords": [
+    38.26589,
+    -85.53896
+  ],
+  "coordsSource": "address: 11605 Hazelwood Rd, Anchorage, KY 40223 (Google Places, Dec 2026)"
+}

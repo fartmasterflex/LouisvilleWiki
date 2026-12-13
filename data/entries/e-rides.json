@@ -1,0 +1,15 @@
+{
+  "name": "E-Rides",
+  "tags": [
+    "active-louisville"
+  ],
+  "sections": {
+    "active-louisville": "Bike Shops"
+  },
+  "note": "Crescent Hill (3230 Frankfort Ave). E-bike shop.",
+  "coords": [
+    38.25407,
+    -85.67371
+  ],
+  "coordsSource": "address: 3230 Frankfort Ave, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

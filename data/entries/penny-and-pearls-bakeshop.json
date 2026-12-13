@@ -1,0 +1,19 @@
+{
+  "name": "Penny and Pearl's Bakeshop",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "St. Matthews",
+  "address": "106 Fairfax Ave",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Baked goods",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.25202,
+    -85.65113
+  ],
+  "coordsSource": "address: 106 Fairfax Ave, Louisville, KY 40207 (Google Places, Dec 2026)"
+}

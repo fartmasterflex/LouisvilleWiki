@@ -1,0 +1,15 @@
+{
+  "name": "The Bar at Fort Nelson",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Downtown (801 W Main St). The cocktail bar upstairs at Michter's Fort Nelson Distillery.",
+  "coords": [
+    38.25765,
+    -85.76325
+  ],
+  "coordsSource": "address: 801 W Main St, Louisville, KY 40202 (Google Places, Dec 2026)"
+}

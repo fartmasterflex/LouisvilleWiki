@@ -1,0 +1,15 @@
+{
+  "name": "Neat Bourbon Bar & Bottle Shop",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Highlands (1139 Bardstown Rd). Bourbon bar and bottle shop.",
+  "coords": [
+    38.23764,
+    -85.71934
+  ],
+  "coordsSource": "address: 1139 Bardstown Rd, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

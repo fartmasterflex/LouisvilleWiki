@@ -1,0 +1,15 @@
+{
+  "name": "Bar Nada Nada",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "NuLu (829 E Market St). Cocktail bar.",
+  "coords": [
+    38.25346,
+    -85.73663
+  ],
+  "coordsSource": "address: 829 E Market St Ste B, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

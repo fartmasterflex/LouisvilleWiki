@@ -1,0 +1,19 @@
+{
+  "name": "Locals Food Hub & Pizza Pub",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Smoketown",
+  "address": "822 E Broadway",
+  "cuisine": "Pizza",
+  "dish": "Wood-fired pizza with Kentucky cheeses",
+  "dishCategory": "Pizza",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.24432,
+    -85.73838
+  ],
+  "coordsSource": "address: 822 E Broadway, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

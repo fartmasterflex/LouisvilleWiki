@@ -1,0 +1,15 @@
+{
+  "name": "Goldie's",
+  "tags": [
+    "coffee"
+  ],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "NuLu (829 E Market St). Coffee shop.",
+  "coords": [
+    38.25346,
+    -85.73663
+  ],
+  "coordsSource": "address: 829 E Market St Ste A, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

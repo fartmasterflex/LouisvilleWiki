@@ -1,0 +1,19 @@
+{
+  "name": "Clifton Donut Shop",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Clifton",
+  "address": "2317 Brownsboro Rd",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Donuts",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://m.facebook.com/cliftondonut/",
+  "coords": [
+    38.25866,
+    -85.70265
+  ],
+  "coordsSource": "address: 2317 Brownsboro Rd, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

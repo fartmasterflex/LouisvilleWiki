@@ -1,0 +1,15 @@
+{
+  "name": "European Patisserie",
+  "tags": [
+    "coffee"
+  ],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "East End (203 N Hurstbourne Pkwy). Pastries and coffee.",
+  "coords": [
+    38.24773,
+    -85.57676
+  ],
+  "coordsSource": "address: 203 N Hurstbourne Pkwy, Louisville, KY 40222 (Google Places, Dec 2026)"
+}

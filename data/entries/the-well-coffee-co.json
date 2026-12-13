@@ -1,0 +1,15 @@
+{
+  "name": "The Well Coffee Co.",
+  "tags": [
+    "coffee"
+  ],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "South End (5225 New Cut Rd). Coffee shop.",
+  "coords": [
+    38.15982,
+    -85.77838
+  ],
+  "coordsSource": "address: 5225 New Cut Rd, Louisville, KY 40214 (Google Places, Dec 2026)"
+}

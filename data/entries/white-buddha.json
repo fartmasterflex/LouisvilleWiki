@@ -1,0 +1,19 @@
+{
+  "name": "White Buddha",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Middletown",
+  "address": "12907 Factory Ln Ste D",
+  "cuisine": "Asian",
+  "dish": "Sushi, hibachi & teriyaki",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$$",
+  "url": "https://white-buddha.com/",
+  "coords": [
+    38.28858,
+    -85.5117
+  ],
+  "coordsSource": "address: 12907 Factory Ln Ste D, Louisville, KY 40245 (Google Places, Dec 2026)"
+}

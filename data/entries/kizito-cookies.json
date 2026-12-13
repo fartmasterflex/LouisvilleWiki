@@ -1,0 +1,19 @@
+{
+  "name": "Kizito Cookies",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Highlands",
+  "address": "1398 Bardstown Rd",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Cookies",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.2333,
+    -85.712
+  ],
+  "coordsSource": "address: 1398 Bardstown Rd, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

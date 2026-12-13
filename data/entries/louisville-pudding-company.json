@@ -1,0 +1,19 @@
+{
+  "name": "Louisville Pudding Company",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "4100 Towne Center Dr",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Banana pudding & other puddings",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://louisvillepuddingco.com/",
+  "coords": [
+    38.29922,
+    -85.55401
+  ],
+  "coordsSource": "address: 4100 Towne Center Dr, Louisville, KY 40241 (Google Places, Dec 2026)"
+}

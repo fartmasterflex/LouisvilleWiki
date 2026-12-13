@@ -1,0 +1,19 @@
+{
+  "name": "SissyCakes",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "St. Matthews",
+  "address": "102 Fairfax Ave B",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Cupcakes & custom cakes",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$$",
+  "url": "",
+  "coords": [
+    38.25216,
+    -85.65146
+  ],
+  "coordsSource": "address: 102 Fairfax Ave B, Louisville, KY 40207 (Google Places, Dec 2026)"
+}

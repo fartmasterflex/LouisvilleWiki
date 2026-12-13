@@ -1,0 +1,15 @@
+{
+  "name": "Asian Food Mart (Dixie Oriental Market)",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Buechel / Hikes Point (3900 Bardstown Rd). Asian grocery.",
+  "coords": [
+    38.19501,
+    -85.65336
+  ],
+  "coordsSource": "address: 3900 Bardstown Rd, Louisville, KY 40218 (Google Places, Dec 2026)"
+}

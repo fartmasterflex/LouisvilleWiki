@@ -1,0 +1,15 @@
+{
+  "name": "Epiphany",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Highlands (1525 Highland Ave). Cocktail bar.",
+  "coords": [
+    38.24026,
+    -85.72486
+  ],
+  "coordsSource": "address: 1525 Highland Ave, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

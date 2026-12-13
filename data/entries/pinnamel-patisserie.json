@@ -1,0 +1,19 @@
+{
+  "name": "Pinnamel Patisserie",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Crescent Hill",
+  "address": "3110 Frankfort Ave",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "French pastries & cafe breakfast",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.25414,
+    -85.67666
+  ],
+  "coordsSource": "address: 3110 Frankfort Ave, Louisville, KY 40206 (Google Places, Dec 2026)"
+}

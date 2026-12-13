@@ -1,0 +1,19 @@
+{
+  "name": "ToGo Sushi",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "700 Lyndon Ln",
+  "cuisine": "Asian",
+  "dish": "Sushi rolls, with a drive-thru",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.25988,
+    -85.60526
+  ],
+  "coordsSource": "address: 700 Lyndon Ln, Louisville, KY 40222 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Pope Lick Park",
+  "tags": [
+    "parks",
+    "free"
+  ],
+  "sections": {
+    "parks": "Hidden Gems"
+  },
+  "note": "Parklands of Floyds Fork (4002 S Pope Lick Rd). Trails and open fields.",
+  "coords": [
+    38.18374,
+    -85.48759
+  ],
+  "coordsSource": "address: 4002 S Pope Lick Rd, Louisville, KY 40299 (Google Places, Dec 2026)"
+}

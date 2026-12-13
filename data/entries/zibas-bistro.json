@@ -1,0 +1,20 @@
+{
+  "name": "Ziba's Bistro",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Shelby Park",
+  "address": "1001 Logan St",
+  "cuisine": "International & Mediterranean",
+  "dish": "Pasta, meat & seafood plates",
+  "dishCategory": "Global & Fusion",
+  "price": "$",
+  "url": "https://www.zibasbistrous.com/",
+  "note": "Logan Street Market (1001 Logan St).",
+  "coords": [
+    38.23567,
+    -85.73916
+  ],
+  "coordsSource": "address: 1001 Logan St, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

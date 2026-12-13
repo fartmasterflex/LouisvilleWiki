@@ -1,0 +1,19 @@
+{
+  "name": "Bae's Baekery",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Highlands",
+  "address": "1021 Bardstown Rd",
+  "cuisine": "Dessert & Sweets",
+  "dish": "Baked goods & pastries",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://www.baesbaekerylou.com/",
+  "coords": [
+    38.23993,
+    -85.72334
+  ],
+  "coordsSource": "address: 1021 Bardstown Rd, Louisville, KY 40204 (Google Places, Dec 2026)"
+}

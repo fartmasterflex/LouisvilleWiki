@@ -1,0 +1,19 @@
+{
+  "name": "Ev's Deli",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Downtown",
+  "address": "500 W Jefferson St",
+  "cuisine": "American (Casual & Burgers)",
+  "dish": "Deli sandwiches",
+  "dishCategory": "Sandwiches & Deli",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.25387,
+    -85.75935
+  ],
+  "coordsSource": "address: 500 W Jefferson St, Louisville, KY 40202 (Google Places, Dec 2026)"
+}

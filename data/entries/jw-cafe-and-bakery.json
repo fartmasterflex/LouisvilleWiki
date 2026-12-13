@@ -1,0 +1,19 @@
+{
+  "name": "JW Cafe & Bakery",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Middletown",
+  "address": "2301 Terra Crossing Blvd #105",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Bakery & cafe",
+  "dishCategory": "Sweets, Bakeries & Bagels",
+  "price": "$",
+  "url": "https://www.facebook.com/jwcafebakery",
+  "coords": [
+    38.27139,
+    -85.49498
+  ],
+  "coordsSource": "address: 2301 Terra Crossing Blvd #105, Louisville, KY 40245 (Google Places, Dec 2026)"
+}

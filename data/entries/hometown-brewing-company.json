@@ -1,0 +1,15 @@
+{
+  "name": "Hometown Brewing Company",
+  "tags": [
+    "breweries-and-distilleries"
+  ],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "note": "Preston Hwy (4041 Preston Hwy). Brewery at Craft House Pizza.",
+  "coords": [
+    38.19337,
+    -85.72859
+  ],
+  "coordsSource": "address: 4041 Preston Hwy, Louisville, KY 40213 (Google Places, Dec 2026)"
+}

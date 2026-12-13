@@ -1,0 +1,19 @@
+{
+  "name": "Noah's Kitchen",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "East End",
+  "address": "9850 Von Allmen Ct #101",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "French toast, shrimp & grits, chicken & waffles",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$",
+  "url": "https://eatatnoahskitchen.com/",
+  "coords": [
+    38.31253,
+    -85.56889
+  ],
+  "coordsSource": "address: 9850 Von Allmen Ct #101, Louisville, KY 40241 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Brown Bag BBQ",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "Fern Creek",
+  "address": "8402 Hudson Ln",
+  "cuisine": "Barbecue",
+  "dish": "Smoked BBQ",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$",
+  "url": "",
+  "coords": [
+    38.16544,
+    -85.59854
+  ],
+  "coordsSource": "address: 8402 Hudson Ln, Louisville, KY 40291 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Highview Ice Cream and Coffee",
+  "tags": [
+    "coffee"
+  ],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "note": "Okolona (7525 Outer Loop). Coffee and ice cream.",
+  "coords": [
+    38.13853,
+    -85.61958
+  ],
+  "coordsSource": "address: 7525 Outer Loop, Louisville, KY 40228 (Google Places, Dec 2026)"
+}

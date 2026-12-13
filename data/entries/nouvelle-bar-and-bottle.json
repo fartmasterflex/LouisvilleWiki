@@ -1,0 +1,15 @@
+{
+  "name": "Nouvelle Bar & Bottle",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Downtown (214 S Clay St). Wine bar and bottle shop.",
+  "coords": [
+    38.25296,
+    -85.74025
+  ],
+  "coordsSource": "address: 214 S Clay St B, Louisville, KY 40202 (Google Places, Dec 2026)"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lobster King",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Poplar Level (5009 Poplar Level Rd). Seafood market.",
+  "coords": [
+    38.16693,
+    -85.68061
+  ],
+  "coordsSource": "address: 5009 Poplar Level Rd A, Louisville, KY 40219 (Google Places, Dec 2026)"
+}

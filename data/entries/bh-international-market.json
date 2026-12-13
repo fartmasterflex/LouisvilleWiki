@@ -1,0 +1,15 @@
+{
+  "name": "BH International Market",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Buechel / Hikes Point (3914 Bardstown Rd). International grocery.",
+  "coords": [
+    38.19444,
+    -85.65262
+  ],
+  "coordsSource": "address: 3914 Bardstown Rd #101, Louisville, KY 40218 (Google Places, Dec 2026)"
+}

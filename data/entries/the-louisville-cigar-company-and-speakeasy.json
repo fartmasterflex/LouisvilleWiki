@@ -1,0 +1,15 @@
+{
+  "name": "The Louisville Cigar Company & Speakeasy",
+  "tags": [
+    "bars"
+  ],
+  "sections": {
+    "bars": "Bars"
+  },
+  "note": "Highlands (967 Baxter Ave). A cigar shop with a speakeasy bar.",
+  "coords": [
+    38.24083,
+    -85.7243
+  ],
+  "coordsSource": "address: 967 Baxter Ave, Louisville, KY 40204 (Google Places, Dec 2026)"
+}
