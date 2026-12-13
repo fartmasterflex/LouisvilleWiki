@@ -1,0 +1,15 @@
+{
+  "name": "International Halal Supermarket",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Poplar Level Rd (5057 Poplar Level Rd). Halal meat, spices, bakery goods and Middle Eastern, Turkish and Bosnian groceries.",
+  "coords": [
+    38.164,
+    -85.678
+  ],
+  "coordsSource": "address: 5057 Poplar Level Rd, Louisville, KY 40219 (Google, geocoded Dec 2026)"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Foods World",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "South End (307 W Woodlawn Ave). Asian grocery.",
+  "coords": [
+    38.18187,
+    -85.76684
+  ],
+  "coordsSource": "address: 307 W Woodlawn Ave, Louisville, KY 40214 (Google, geocoded Dec 2026)"
+}

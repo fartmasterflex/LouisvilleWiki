@@ -1,0 +1,19 @@
+{
+  "name": "Back Deck BBQ",
+  "tags": [
+    "dining-directory"
+  ],
+  "sections": {},
+  "area": "South End",
+  "address": "801 W Kenwood Dr",
+  "cuisine": "Barbecue",
+  "dish": "Brisket, Ribs & Wings",
+  "dishCategory": "BBQ & Smoked",
+  "price": "$$",
+  "url": "https://backdeckbbq.com",
+  "coords": [
+    38.16194,
+    -85.7782
+  ],
+  "coordsSource": "address: 801 W Kenwood Dr, Louisville, KY 40214 (Google, geocoded Dec 2026)"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Asian Bazaar",
+  "tags": [
+    "groceries-and-markets"
+  ],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "note": "Hikes Point (2218 Hikes Ln). Nepali and South Asian groceries.",
+  "coords": [
+    38.19983,
+    -85.65794
+  ],
+  "coordsSource": "address: 2218 Hikes Ln, Louisville, KY 40218 (Google, geocoded Dec 2026)"
+}
