@@ -2,7 +2,7 @@
 
 **1,150+ Louisville spots, legends and dates, boiled down to one page.** The full site (search, maps, filters, a been-there tracker, generators and plenty of easter eggs) is at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**. Every heading below links to its full list.
 
-🆓 = free · $ to $$$$ = price · lists last updated Dec 7, 2026
+🆓 = free · $ to $$$$ = price · lists last updated Dec 13, 2026
 
 ---
 
@@ -29,7 +29,7 @@
 
 ## 🍽️ Dining Directory
 
-*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (281) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
+*Every restaurant on the site, by neighborhood. The full list has dishes, prices, cuisines, filters and a map.* **[Full list (285) →](https://fartmasterflex.github.io/LouisvilleWiki/list/dining-directory/)**
 
 | Neighborhood | Spots |
 |:--|:--|
@@ -47,7 +47,7 @@
 | **Old Louisville** | 610 Magnolia · Buck's Restaurant · Burger Boy · Dizzy Whizz · Granville Pub · Lucretia's Kitchen · Old Louisville Tavern · Ollie's Trolley · Pizza Donisi |
 | **Portland** | Annie's Pizza |
 | **West End** | Acai-Ville Cafe · Gigi's Kitchen |
-| **South End** | A Chau Restaurant · Anko Sushi · Beechmont Bakeshop · Christi's Cafe · DaLat's Cafe · El Molcajete · El Rey Market · Indi's Chicken · La Chiquita Bakery · Mike Linnig's · Rubbies · Sam's Gyros · Shack in the Back BBQ · Suburban Social Club Fish Fry · Tumbleweed · Tuscany Italian · Vietnam Kitchen · Wagner's Pharmacy · Weekend Burger |
+| **South End** | A Chau Restaurant · Anko Sushi · Annie's Cafe · Back Deck BBQ · Beechmont Bakeshop · Christi's Cafe · DaLat's Cafe · El Molcajete · El Rey Market · Hong Kong Fast Food · Indi's Chicken · La Chiquita Bakery · Mike Linnig's · Rubbies · Sam's Gyros · Sanag Halal Grocery & Restaurant · Shack in the Back BBQ · Suburban Social Club Fish Fry · Tumbleweed · Tuscany Italian · Vietnam Kitchen · Wagner's Pharmacy · Weekend Burger |
 | **Okolona** | Eden & Kissi · Panchitos · Sichuan House · Trujillo |
 | **Preston Hwy** | Frank's Meat & Produce · Koreana Restaurant III · La Rosita · La Torta Loca · La Tropicana · Mirage Mediterranean · Tacolandia |
 | **Poplar Level** | Kum's Cafe & Arirang · Lee's Korean Restaurant · Louie's Hot Chicken · Maya Bagel Express · Open Caribbean Kitchen · Oskar's Slider Bar · Veronica's Mexican |
@@ -720,17 +720,20 @@
 
 ## 🧺 Groceries & Markets
 
-*Local provisions, international grocers and farmers markets. Shop local whenever you can.* **[Full list (38) →](https://fartmasterflex.github.io/LouisvilleWiki/list/groceries-and-markets/)**
+*Local provisions, international grocers and farmers markets. Shop local whenever you can.* **[Full list (43) →](https://fartmasterflex.github.io/LouisvilleWiki/list/groceries-and-markets/)**
 
 **Grocers & Specialty Markets**
 
 * **Anar Food Mart** – Middle Eastern grocery with halal meat
+* **Asian Bazaar** – Hikes Point (2218 Hikes Ln).
 * **Choi's Asian Food Market**
 * **Dong Phuong Oriental Market**
+* **Foods World** – South End (307 W Woodlawn Ave).
 * **Frank's Meat & Produce** – 1979
 * **Golden Key Market** – European
 * **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
 * **Highland Fish Market**
+* **International Halal Supermarket** – Poplar Level Rd (5057 Poplar Level Rd).
 * **Kingsley Meats & Catering**
 * **Lanceta Trading** – Filipino
 * **Lori's Fish Market**
@@ -739,6 +742,7 @@
 * **My Tindahan** – Filipino
 * **Patel Brothers**
 * **Paul's Fruit Market**
+* **Phuoc Binh Grocery** – South End (5301 S 3rd St).
 * **Rainbow Blossom**
 * **Red Hog** – Frankfort Ave.
 * **Saraga International Grocery** – Opened Sept 2026 in the old Lucky's at the Forum Center (Hurstbourne).
@@ -752,6 +756,7 @@
 * **International Mall** – S 8th St.
 * **Logan Street Market** 🆓 – Shelby Park.
 * **Mashup Food Hall** – NuLu (750 E Jefferson).
+* **The Streatery** – South End (304 W Woodlawn Ave).
 
 **Farmers Markets: Saturday Staples**
 
@@ -1219,7 +1224,7 @@
 
 ## 📍 Everything in one neighborhood
 
-[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (63) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (30) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (26) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (25) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (23) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (21) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (19) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (19) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (18) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (12) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (10) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (9) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8) · [Okolona](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-okolona/) (8) · [Jeffersontown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-jeffersontown/) (8) · [Fern Creek](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-fern-creek/) (8)
+[Highlands](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-highlands/) (63) · [Downtown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-downtown/) (30) · [South End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-south-end/) (30) · [East End](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-east-end/) (26) · [Germantown / Schnitzelburg](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-germantown-schnitzelburg/) (25) · [St. Matthews](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-st-matthews/) (21) · [NuLu](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-nulu/) (19) · [Clifton](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-clifton/) (19) · [Buechel / Hikes Point](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-buechel-hikes-point/) (19) · [Old Louisville](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-old-louisville/) (12) · [Preston Hwy](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-preston-hwy/) (12) · [Butchertown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-butchertown/) (10) · [Shelby Park](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-shelby-park/) (9) · [Crescent Hill](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-crescent-hill/) (8) · [Okolona](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-okolona/) (8) · [Jeffersontown](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-jeffersontown/) (8) · [Fern Creek](https://fartmasterflex.github.io/LouisvilleWiki/list/hood-fern-creek/) (8)
 
 ## 🎲 On the site, not on this page
 

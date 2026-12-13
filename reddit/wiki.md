@@ -1,6 +1,6 @@
 # ⚜ The Louisville Wiki
 
-**1169 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1178 Louisville places, events, legends and local knowledge in 26 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
 🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 111 entries ). Linked names go to the place's own site.
 
@@ -8,7 +8,7 @@
 
 ## Contents
 
-* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (281)
+* 🍽️ [Dining Directory](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory) (285)
 * 🥘 [Oldest Restaurants](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-restaurants) (26)
 * 🏛️ [Oldest Landmarks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/oldest-landmarks) (46)
 * ⏳ [Louisville History Timeline](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-history-timeline) (59)
@@ -23,7 +23,7 @@
 * ☕ [Coffee](https://fartmasterflex.github.io/LouisvilleWiki/#/c/coffee) (29)
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (27)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (24)
-* 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (38)
+* 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (43)
 * 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (33)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (21)
 * 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (10)
@@ -49,7 +49,7 @@
 
 ## 🍽️ Dining Directory
 
-*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 281 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
+*The big list, grouped by cuisine. Linked names go to each restaurant’s site or menu.* · 285 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/dining-directory)
 
 ### American (Casual & Burgers)
 
@@ -118,6 +118,7 @@
 
 * **A Chau Restaurant** (South End, $) – Pho & Banh Mi
 * **[Anko Sushi](https://www.instagram.com/anko.sushi.louisville)** (South End, $$$) – Omakase & Crunch Munch Roll
+* **Annie's Cafe** (South End, $) – Pho, vermicelli bowls & clay pots
 * **Bahn Thai** (Fern Creek, $$) – Pad Thai & Curries
 * **[Banh Mi & Pho Lounge](https://www.facebook.com/BanhMiPhoLounge)** (Highlands, $) – Banh Mi & Pho
 * **[Clay Oven](https://clayovenlouisville.com)** (Middletown, $$) – Butter Chicken & Naan
@@ -125,6 +126,7 @@
 * **District 6** (St. Matthews, $$) – Vietnamese Gastropub
 * **[Dragon King's Daughter](https://dragonkingsdaughter.com)** (Highlands, $$) – Sushi Tacos
 * **[Heart & Soy / Roots](https://heartandsoy.net)** (Highlands, $$) – Vegetarian Street Food & Tofu
+* **Hong Kong Fast Food** (South End, $) – Roast Duck & Singapore Mei Fun
 * **[Jade Palace](https://jadepalacetogo.com)** (East End, $$) – Authentic Dim Sum & Peking Duck
 * **Jaymar Japanese Grill** (Germantown / Schnitzelburg, $$) – Japanese grill & sushi
 * **Kashmir Indian Restaurant** (Highlands, $$) – Butter Chicken
@@ -175,6 +177,7 @@
 
 ### Barbecue
 
+* **[Back Deck BBQ](https://backdeckbbq.com)** (South End, $$) – Brisket, Ribs & Wings
 * **[Doc Crow's](https://doccrows.com)** (Downtown, $$) – Smokehouse BBQ & Oysters
 * **[Feast BBQ](https://feastbbq.com)** (NuLu, $$) – Brisket & Tater Tots
 * **Frankfort Avenue Beer Depot** (Crescent Hill, $) – BBQ & Patio
@@ -228,6 +231,7 @@
 * **[Ramsi's Cafe on the World](https://ramsiscafe.com)** (Highlands, $$) – Global Comfort Food (The World)
 * **[Safier Mediterranean Deli](https://safierdeli.com)** (Downtown, $) – Shawarma & Hummus
 * **Sam's Gyros** (South End, $) – Lamb Gyro Platter
+* **Sanag Halal Grocery & Restaurant** (South End, $) – Somali rice with goat or chicken & sambusas, with a halal grocery
 * **[Shawarma Shack](https://www.facebook.com/ShawarmaShackLou/)** (St. Matthews, $) – Shawarma & Kunafa
 * **Shiraz Grill** (Multiple Locations, $$) – Kabobs & Basmati Rice
 * **[Syrian Grill](https://www.facebook.com/SyrianGrillAbuAbdu)** (Buechel / Hikes Point, $) – Chicken Shawarma
@@ -1121,17 +1125,20 @@
 
 ## 🧺 Groceries & Markets
 
-*Local provisions, international grocers and farmers markets. Shop local whenever you can.* · 38 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets)
+*Local provisions, international grocers and farmers markets. Shop local whenever you can.* · 43 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets)
 
 ### Grocers & Specialty Markets
 
 * **Anar Food Mart** – Middle Eastern grocery with halal meat
+* **Asian Bazaar** – Hikes Point (2218 Hikes Ln). Nepali and South Asian groceries.
 * **Choi's Asian Food Market**
 * **Dong Phuong Oriental Market**
+* **Foods World** – South End (307 W Woodlawn Ave). Asian grocery.
 * **[Frank's Meat & Produce](https://www.franksmeatandproduce.com/deli-menu)** – *Preston Hwy* – 1979
 * **Golden Key Market** – European
 * **Haymarket by Ashbourne Farms** – Farm market & cafe on River Rd
 * **[Highland Fish Market](https://highlandfish.com/)** – *Middletown*
+* **International Halal Supermarket** – Poplar Level Rd (5057 Poplar Level Rd). Halal meat, spices, bakery goods and Middle Eastern, Turkish and Bosnian groceries.
 * **Kingsley Meats & Catering** – *Taylorsville Rd*
 * **Lanceta Trading** – Filipino
 * **[Lori's Fish Market](https://lorisfish.com/)** – *St. Matthews*
@@ -1140,6 +1147,7 @@
 * **My Tindahan** – Filipino
 * **Patel Brothers**
 * **Paul's Fruit Market**
+* **Phuoc Binh Grocery** – South End (5301 S 3rd St). Vietnamese grocery.
 * **Rainbow Blossom**
 * **[Red Hog](https://redhogartisanmeat.com)** – *Crescent Hill* – Frankfort Ave. Butcher counter and specialty mini-grocery, plus a food menu
 * **Saraga International Grocery** – Opened Sept 2026 in the old Lucky's at the Forum Center (Hurstbourne). Groceries from 50+ countries plus a food court
@@ -1153,6 +1161,7 @@
 * **International Mall** – S 8th St. A market hall of small international grocers, food counters and shops under one roof.
 * **Logan Street Market** 🆓 – Shelby Park. Not a farmers market: a year-round indoor market hall with local makers and food stalls.
 * **Mashup Food Hall** – NuLu (750 E Jefferson). A food hall with a handful of counters under one roof: bagels, burgers, tacos and more.
+* **The Streatery** – South End (304 W Woodlawn Ave). An international food hall with a full bar: wings, Asian plates, mochi donuts, spam musubi and boba.
 
 ### Farmers Markets: Saturday Staples
 
