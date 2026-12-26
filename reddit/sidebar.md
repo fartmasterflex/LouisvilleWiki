@@ -2,7 +2,7 @@
 
 **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**
 
-1429 places, events and legends in 27 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
+1427 places, events and legends in 27 lists. Search it, map it, track where you've been. [Read the whole thing as text](/r/YOURSUB/wiki/louisvillewiki).
 
 **The Directory**
 
@@ -25,10 +25,10 @@
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (34)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (25)
 * 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (57)
-* 🧳 [Here for a Day or a Weekend](https://fartmasterflex.github.io/LouisvilleWiki/#/c/here-for-a-day-or-a-weekend) (66)
+* 🧳 [Here for a Day or a Weekend](https://fartmasterflex.github.io/LouisvilleWiki/#/c/here-for-a-day-or-a-weekend) (65)
 * 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (33)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (23)
-* 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (12)
+* 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (11)
 * 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (35)
 * 🎸 [Music, Stage & Screen](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen) (48)
 * 🌳 [Parks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks) (47)

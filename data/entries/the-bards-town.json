@@ -4,6 +4,7 @@
   "sections": {
     "music-stage-and-screen": "The Stage: Theatre, Dance, Opera & Comedy"
   },
-  "note": "Left its Bardstown Road home for E Burnett Ave; check that it is operating before you go.",
-  "coords": null
+  "note": "Theatre at 511 E Burnett Ave (formerly on Bardstown Road).",
+  "coords": [38.22597, -85.74862],
+  "coordsSource": "address: 511 E Burnett Ave"
 }

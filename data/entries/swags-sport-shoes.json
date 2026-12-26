@@ -1,10 +1,10 @@
 {
-  "name": "Swag's Sport Shoes",
+  "name": "Swags",
   "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Odds & Ends"
   },
   "coords": [38.28746, -85.57705],
   "coordsSource": "OSM: Swag's Shoes, 9407, Westport Road, Meadow Vale, Kentucky, 40241",
-  "note": "Two stores: East (9407 Westport Rd) and South (323 W Woodlawn Ave)."
+  "note": "Two stores: East (9407 Westport Rd) and a south Louisville store."
 }

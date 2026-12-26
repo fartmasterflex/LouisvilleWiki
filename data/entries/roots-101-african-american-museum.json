@@ -6,12 +6,13 @@
     "here-for-a-day-or-a-weekend": "Rainy Day"
   },
   "note": "Dedicated to telling the story of the African American journey from Africa to Kentucky.",
-  "coords": [38.2546, -85.75163],
-  "coordsSource": "address: 110 East Market Street (geocoded from the street address, Dec 2026)",
   "order": {
     "here-for-a-day-or-a-weekend": 48
   },
   "notes": {
     "here-for-a-day-or-a-weekend": "African American history and culture downtown."
-  }
+  },
+  "address": "124 N 1st St",
+  "coords": [38.25749, -85.75158],
+  "coordsSource": "OSM, geocoded 2026-12-26: 124, North 1st Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
 }

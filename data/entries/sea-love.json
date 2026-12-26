@@ -1,15 +1,10 @@
 {
   "name": "Sea Love",
-  "tags": [
-    "shops-and-digging"
-  ],
+  "tags": ["shops-and-digging"],
   "sections": {
     "shops-and-digging": "Odds & Ends"
   },
-  "note": "St. Matthews (The Mall, 1301 Herr Ln). Gift shop.",
-  "coords": [
-    38.26845,
-    -85.61333
-  ],
+  "note": "Westport Village (1301 Herr Ln). Gift shop.",
+  "coords": [38.26845, -85.61333],
   "coordsSource": "address: 1301 Herr Ln Ste 135, Louisville, KY 40222 (Google Places, Dec 2026)"
 }

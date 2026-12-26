@@ -4,6 +4,8 @@
   "sections": {
     "coffee": "Cafe"
   },
-  "coords": null,
-  "coordsSource": "Portland; address not verified"
+  "coords": [38.26849, -85.7885],
+  "coordsSource": "address: 2507 Bank St (US Census geocoder)",
+  "address": "2507 Bank St",
+  "note": "Portland (2507 Bank St)."
 }

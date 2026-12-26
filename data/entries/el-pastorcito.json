@@ -2,12 +2,13 @@
   "name": "El Pastorcito",
   "tags": ["dining-directory"],
   "sections": {},
-  "area": "Buechel / Hikes Point",
+  "area": "Okolona",
   "cuisine": "Mexican Latin & Caribbean",
   "dish": "Tacos Al Pastor & Birria",
   "dishCategory": "Tacos & Mexican",
   "price": "$",
   "url": "",
-  "coords": [38.21915, -85.5838],
-  "coordsSource": "addr: 2060 S Hurstbourne Pkwy, Louisville, KY 40220"
+  "address": "4132 Outer Loop",
+  "coords": [38.13697, -85.6831],
+  "coordsSource": "OSM, geocoded 2026-12-26: 4132, Outer Loop, Okolona, Louisville, Jefferson County, Kentucky, 40219, United States (spot-check on the map)"
 }

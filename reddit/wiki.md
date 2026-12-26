@@ -1,6 +1,6 @@
 # ⚜ The Louisville Wiki
 
-**1429 Louisville places, events, legends and local knowledge in 27 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
+**1427 Louisville places, events, legends and local knowledge in 27 lists.** The full interactive version lives at **[fartmasterflex.github.io/LouisvilleWiki](https://fartmasterflex.github.io/LouisvilleWiki/)**, with search, maps, a been-there tracker, generators and a pile of easter eggs. This page is the plain-text copy of everything on it.
 
 🆓 = free to get into ( [see every free thing](https://fartmasterflex.github.io/LouisvilleWiki/#/p/free), 113 entries ). Linked names go to the place's own site.
 
@@ -24,10 +24,10 @@
 * 🚗 [Day Trips](https://fartmasterflex.github.io/LouisvilleWiki/#/c/day-trips) (34)
 * 🗣️ [Eats & Lingo](https://fartmasterflex.github.io/LouisvilleWiki/#/c/eats-and-lingo) (25)
 * 🧺 [Groceries & Markets](https://fartmasterflex.github.io/LouisvilleWiki/#/c/groceries-and-markets) (57)
-* 🧳 [Here for a Day or a Weekend](https://fartmasterflex.github.io/LouisvilleWiki/#/c/here-for-a-day-or-a-weekend) (66)
+* 🧳 [Here for a Day or a Weekend](https://fartmasterflex.github.io/LouisvilleWiki/#/c/here-for-a-day-or-a-weekend) (65)
 * 🌙 [Late Night Eats](https://fartmasterflex.github.io/LouisvilleWiki/#/c/late-night-eats) (33)
 * 📰 [Louisville Media](https://fartmasterflex.github.io/LouisvilleWiki/#/c/louisville-media) (23)
-* 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (12)
+* 🎁 [Made in Louisville](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville) (11)
 * 🖼️ [Museums & Galleries](https://fartmasterflex.github.io/LouisvilleWiki/#/c/museums-and-galleries) (35)
 * 🎸 [Music, Stage & Screen](https://fartmasterflex.github.io/LouisvilleWiki/#/c/music-stage-and-screen) (48)
 * 🌳 [Parks](https://fartmasterflex.github.io/LouisvilleWiki/#/c/parks) (47)
@@ -245,7 +245,6 @@
 * **[Abol Cafe](https://www.abollouisville.com/)** (St. Matthews, $) – Ethiopian vegan platter on injera, plus coffee
 * **[Abyssinia](https://abyssinialouisville.com)** (Downtown, $) – Doro Wot & Veggie Combo (Injera)
 * **[Al Watan](https://alwatanbakery.com)** (Buechel / Hikes Point, $) – Bakery & Middle Eastern
-* **Aladdin's** (Southern Indiana, $$) – Mediterranean & Middle Eastern plates
 * **[Aljazzar Meats & Grill](https://aljazzarmeatsandgrill.com)** (Buechel / Hikes Point, $) – Shawarma & Mixed Grill
 * **[Bellissimo](https://www.facebook.com/bellissimo.lou)** (Buechel / Hikes Point, $$) – Afghan & Italian Fusion (Qabili Palow)
 * **[Brasserie Provence](https://brasserieprovence.com/dinner-menu/)** (East End, $$$) – French Onion Soup & Steak Frites
@@ -262,6 +261,7 @@
 * **[MeeshMeesh](https://meeshmeesh.com)** (NuLu, $$$) – Levantine Cuisine
 * **Mimi's Ethiopian** (Highlands, $$) – Doro wat, kitfo & a traditional coffee ceremony
 * **[Mirage Mediterranean](https://miragemediterranean.com)** (Preston Hwy, $$) – Shawarma & Hummus
+* **[Petra Mediterranean](https://www.petraindiana.com/)** (Southern Indiana, $$) – Mediterranean & Middle Eastern plates
 * **[Pide Point](https://pidepoint.com)** (Fern Creek, $) – Turkish stone-oven pide & kebabs (all halal)
 * **Prado 264** (Highlands, $$$) – Italian-Cuban: ropa vieja ravioli & picadillo lasagna
 * **[Queen of Sheba](https://queenofshebalouisville.com)** (Taylorsville Rd, $$) – Ethiopian Platter (Injera)
@@ -312,7 +312,7 @@
 * **[El Cimarron Cuban Restaurant](https://elcimarronrestaurant.com/)** (Buechel / Hikes Point, $) – Cuban plates & sandwiches
 * **[El Molcajete](https://elmolcajetelouisville.com)** (South End, $$) – Molcajete Dish
 * **El Mundo** (Highlands, $$) – Fish Tacos & Margaritas
-* **El Pastorcito** (Buechel / Hikes Point, $) – Tacos Al Pastor & Birria
+* **El Pastorcito** (Okolona, $) – Tacos Al Pastor & Birria
 * **El Rey Market** (South End, $) – Mexican market & carniceria on National Turnpike
 * **Elliment Restaurant and Lounge** (Downtown, $$) – Jerk chicken & oxtail
 * **Empanadas Alchemy** (NuLu, $) – Brisket Empanadas
@@ -509,7 +509,7 @@
 19. **1855** – **Whitehall** – Lexington Rd. A Greek Revival mansion with formal gardens, now a Metro-owned house museum and event venue.
 20. **1857** – **Heigold House Facade** – A German stonecutter's carved house front, 'Hail to the City of Louisville.' Now at the Frankfort Ave roundabout
 21. **1858** – **American Printing House for the Blind** – Braille-book factory tours, plus the new Dot Experience museum, opened Oct 30, 2026.
-22. **1860** – **Louisville Water Tower** – World's oldest ornamental water tower
+22. **1860** – **Louisville Water Tower** – World's oldest ornamental water tower.
 23. **1868** – **Brennan House** – Downtown Italianate townhouse with its original furnishings
 24. **1870s** – **Old Louisville Historic District** 🆓 – Built mostly 1870s to 1910s, sparked by the 1883 to 1887 Southern Exposition. About 48 blocks, the largest Victorian-era historic district in the US.
 25. **1873** – **Louisville City Hall**
@@ -876,6 +876,7 @@
 * **Clifton Tavern** – *Clifton*
 * **The Craftery DIY Studio + Bar** – NuLu (823 E Market St). Make a craft project while you drink.
 * **Darling's** – Highlands (1765 Bardstown Rd). Cocktail bar.
+* **Double Deuce Sports Bar & Grill** – West End (2529 W Broadway).
 * **Epiphany** – Highlands (1525 Highland Ave). Cocktail bar.
 * **[Flanagan's Ale House](https://flanagansalehouse.com)** – *Highlands*
 * **[Four Pegs](https://fourpegs.com)** – *Germantown / Schnitzelburg*
@@ -922,7 +923,6 @@
 * **Corner Tavern** – South End (5207 Mount Washington Rd). Neighborhood tavern, open until 4 AM every day.
 * **The Deuce** – Preston Hwy. No-frills dive, open until 4 AM Tue to Sat.
 * **Dive Bar on Frankfort** – Clifton (Frankfort Ave). Until 4 AM Friday and Saturday, 2 AM most other nights.
-* **Double Deuce Sports Bar & Grill** – West End (2529 W Broadway). Until 4 AM Friday and Saturday.
 * **The Fox Den** – St. Matthews (3814 Frankfort Ave). Billiards, bites and brews; until 4 AM Thursday to Sunday.
 * **The Grüv Sports Bar & Lounge** – Downtown (434 W Market St). Until 4 AM Thursday to Saturday.
 * **Habana Blues** – Preston Hwy (6112). Latin nightclub, Saturdays 10 PM to 4 AM.
@@ -1140,7 +1140,7 @@
 * **Blackbeard** – Downtown (718 W Main, Museum Row). Started in a converted bread truck in 2014 and has roasted on Main St since 2018.
 * **Blak Koffee** – Russell (MOLO Village, 1219 W Jefferson) and Parkland (Goodwill Opportunity Campus). Black-owned, built around an Ethiopian house blend.
 * **Crescent Hill Coffee** – *Crescent Hill* – Neighborhood coffeehouse sharing its space with Elixir Cafe.
-* **Cup of Joy**
+* **Cup of Joy** – Portland (2507 Bank St).
 * **Day's Coffee** – Highlands (1420 Bardstown Rd). An independent espresso bar since 1994, with couches, booths, local art and plenty of outlets.
 * **Elixir Cafe**
 * **European Patisserie** – East End (203 N Hurstbourne Pkwy). Pastries and coffee.
@@ -1329,7 +1329,7 @@
 
 ## 🧳 Here for a Day or a Weekend
 
-*Only in town for a bit? Day One hits the icons and Day Two walks the neighborhoods, each in a sensible order. Then pick from food, bourbon and rainy-day backups. Hours change, so check before you go.* · 66 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/here-for-a-day-or-a-weekend)
+*Only in town for a bit? Day One hits the icons and Day Two walks the neighborhoods, each in a sensible order. Then pick from food, bourbon and rainy-day backups. Hours change, so check before you go.* · 65 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/here-for-a-day-or-a-weekend)
 
 ### Day One: The Icons
 
@@ -1365,7 +1365,6 @@
 * **[Derby-Pie](https://derbypie.com)** – The trademarked chocolate-walnut pie. Look for it on local menus.
 * **[Homemade Ice Cream and Pie Kitchen](https://piekitchen.com)** – *Multiple Locations* – Pie and ice cream, a local standby.
 * **[Royals Hot Chicken](https://royalshotchicken.com)** – *NuLu* – Hot chicken in NuLu, ten years in.
-* **[Shirley Mae's Cafe](https://shirleymaescafe.com)** – *Smoketown* – Smoketown soul food institution. Limited days.
 * **[Proof on Main](https://proofonmain.com)** – *Downtown* – Dinner and art inside 21c, with a deep bourbon list.
 
 ### Drink This
@@ -1401,7 +1400,7 @@
 
 ### If You Have Extra Time
 
-* **Louisville Water Tower** – 1860 – 1860 landmark on River Road with a small water museum.
+* **Louisville Water Tower** – 1860 – 1860 landmark on River Road with a small water museum. The museum is open the second Sunday of the month.
 * **Locust Grove** – 1792 – George Rogers Clark’s last home; Lewis and Clark stopped here.
 * **Crescent Hill** – A relaxed, local stretch of cafes, shops and restaurants.
 * **Muhammad Ali Childhood Home** – The pink house on Grand Avenue. Tours are not currently offered, so see it from the street.
@@ -1508,11 +1507,10 @@
 
 ## 🎁 Made in Louisville
 
-*Things made here, by people from here. Candy, sauces, pottery and goods that make the best gifts and the best souvenirs.* · 12 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville)
+*Things made here, by people from here. Candy, sauces, pottery and goods that make the best gifts and the best souvenirs.* · 11 entries · [open on the site](https://fartmasterflex.github.io/LouisvilleWiki/#/c/made-in-louisville)
 
 ### Sweets & Snacks
 
-* **Cellar Door Chocolates** – Butchertown. Small-batch truffles, bourbon flavors included.
 * **[Kern's Kitchen Derby-Pie](https://derbypie.com)** – The one and only trademarked chocolate-walnut Derby-Pie, baked by the family that invented it in 1950. Sold at local groceries and online.
 * **[Louisville Jerky Co.](https://www.lvjco.com/)** – Smoky plant-based jerky in flavors like Maple Bacon, sold in groceries nationwide. An easy stocking stuffer.
 * **Muth's Candies** – 1921 – NuLu (630 E Market). Candy makers since 1921 and the home of the Modjeska, caramel wrapped around marshmallow.
@@ -1550,7 +1548,7 @@
 * **KMAC Museum** – Contemporary art focusing on craft and material.
 * **Locust Grove** – 1792 – 18th-century farm and final home of George Rogers Clark. Great living-history days.
 * **Louisville Slugger Museum & Factory** – 1884 – Look for the 120-foot baseball bat leaning against the building.
-* **Louisville Water Tower** – 1860 – WaterWorks Museum inside the 1860 pumping station, the world's oldest ornamental water tower.
+* **Louisville Water Tower** – 1860 – WaterWorks Museum inside the 1860 pumping station, the world's oldest ornamental water tower. The museum is open the second Sunday of the month.
 * **Muhammad Ali Center** – A spectacular, multi-story interactive museum dedicated to the Greatest.
 * **Riverside, the Farnsley-Moremen Landing** – 1837 – 1837 farmhouse on a working river landing in the southwest. Free grounds.
 * **Roots 101 African American Museum** – Dedicated to telling the story of the African American journey from Africa to Kentucky.
@@ -1607,7 +1605,7 @@
 ### The Stage: Theatre, Dance, Opera & Comedy
 
 * **Actors Theatre of Louisville**
-* **The Bard's Town** – Left its Bardstown Road home for E Burnett Ave; check that it is operating before you go.
+* **The Bard's Town** – Theatre at 511 E Burnett Ave (formerly on Bardstown Road).
 * **Belknap Playhouse**
 * **The Brown Theatre**
 * **Bunbury Theatre**
@@ -1756,8 +1754,8 @@
 * **Oscars Hardware**
 * **Playthings Toy Shoppe** – St. Matthews (4209 Shelbyville Rd). Independent toy store.
 * **Preston Arts Center**
-* **Sea Love** – St. Matthews (The Mall, 1301 Herr Ln). Gift shop.
-* **Swag's Sport Shoes** – Two stores: East (9407 Westport Rd) and South (323 W Woodlawn Ave).
+* **Sea Love** – Westport Village (1301 Herr Ln). Gift shop.
+* **Swags** – Two stores: East (9407 Westport Rd) and a south Louisville store.
 
 ---
 
