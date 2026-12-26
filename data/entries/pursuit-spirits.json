@@ -1,0 +1,13 @@
+{
+  "name": "Pursuit Spirits",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Distilleries: Craft & Indie"
+  },
+  "area": "Downtown",
+  "address": "722 W Main St",
+  "url": "",
+  "note": "Whiskey Row tasting and blending experiences.",
+  "coords": [38.25691, -85.76262],
+  "coordsSource": "OSM, geocoded 2026-12-26: Boomer's Cafe, 722, West Main Street, Louisville, Jefferson County, Kentucky, 40202, Unite (spot-check on the map)"
+}

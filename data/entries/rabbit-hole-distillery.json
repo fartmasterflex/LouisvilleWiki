@@ -1,10 +1,17 @@
 {
   "name": "Rabbit Hole Distillery",
-  "tags": ["breweries-and-distilleries"],
+  "tags": ["breweries-and-distilleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "breweries-and-distilleries": "Distilleries: The Big Houses"
+    "breweries-and-distilleries": "Distilleries: The Big Houses",
+    "here-for-a-day-or-a-weekend": "Drink This"
   },
   "note": "NuLu. Stunning architecture, open-concept rickhouse. The Cavehill bourbon is exceptional.",
   "coords": [38.25204, -85.74002],
-  "coordsSource": "addr: 711 E JEFFERSON ST, LOUISVILLE, KY, 40202"
+  "coordsSource": "addr: 711 E JEFFERSON ST, LOUISVILLE, KY, 40202",
+  "order": {
+    "here-for-a-day-or-a-weekend": 35
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Striking modern NuLu distillery with a rooftop-level bar. Reservations advised."
+  }
 }

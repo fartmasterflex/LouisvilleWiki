@@ -1,15 +1,10 @@
 {
   "name": "Sprak Skatepark",
-  "tags": [
-    "active-louisville"
-  ],
+  "tags": ["active-louisville"],
   "sections": {
     "active-louisville": "Adrenaline & Movement"
   },
-  "note": "Portland (800 N 27th St). Skatepark.",
-  "coords": [
-    38.27618,
-    -85.79115
-  ],
+  "note": "Portland (800 N 27th St). Indoor skatepark, about 13,000 sq ft, opened 2024.",
+  "coords": [38.27618, -85.79115],
   "coordsSource": "address: 800 N 27th St, Louisville, KY 40212 (Google Places, Dec 2026)"
 }

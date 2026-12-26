@@ -1,0 +1,15 @@
+{
+  "name": "The House of Marigold",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "NuLu",
+  "address": "624 E Market St",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Brunch",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$$",
+  "url": "",
+  "note": "All-day spot with greenhouse and rooftop bars; a sister location is in Norton Commons (10715 Meeting St).",
+  "coords": [38.25314, -85.74093],
+  "coordsSource": "OSM, geocoded 2026-12-26: 624, East Market Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

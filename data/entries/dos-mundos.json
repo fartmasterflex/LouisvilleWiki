@@ -1,0 +1,15 @@
+{
+  "name": "Dos Mundos",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Clifton",
+  "address": "2244 Frankfort Ave",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Udon saltado & ceviche nikkei",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$",
+  "url": "",
+  "note": "Peruvian-Vietnamese kitchen that moved in from Simpsonville in December 2026.",
+  "coords": [38.25319, -85.70404],
+  "coordsSource": "OSM, geocoded 2026-12-26: 2244, Frankfort Avenue, Clifton, Metro Council District 9, Louisville, Jefferson County, K (spot-check on the map)"
+}

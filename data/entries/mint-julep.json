@@ -1,0 +1,14 @@
+{
+  "name": "Mint Julep",
+  "tags": ["here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Drink This"
+  },
+  "order": {
+    "here-for-a-day-or-a-weekend": 30
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "The Derby drink: bourbon, mint, sugar and crushed ice."
+  },
+  "coords": null
+}

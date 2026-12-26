@@ -1,0 +1,13 @@
+{
+  "name": "Ink & Intimacy",
+  "tags": ["books-libraries-and-schools"],
+  "sections": {
+    "books-libraries-and-schools": "Bookstores"
+  },
+  "area": "Shelby Park",
+  "address": "1122 S Shelby St",
+  "url": "",
+  "note": "Romance bookstore opened Oct. 10, 2026.",
+  "coords": [38.23394, -85.74155],
+  "coordsSource": "OSM, geocoded 2026-12-26: 1122, South Shelby Street, Germantown, Louisville, Jefferson County, Kentucky, 40203, Unit (spot-check on the map)"
+}

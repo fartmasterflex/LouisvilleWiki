@@ -1,7 +1,9 @@
 {
   "name": "Royals Hot Chicken",
-  "tags": ["dining-directory"],
-  "sections": {},
+  "tags": ["dining-directory", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Eat This"
+  },
   "area": "NuLu",
   "cuisine": "Chicken",
   "dish": "Nashville Hot Chicken",
@@ -9,5 +11,11 @@
   "price": "$$",
   "url": "https://royalshotchicken.com",
   "coords": [38.25326, -85.73929],
-  "coordsSource": "address: 736 East Market Street (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 736 East Market Street (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 26
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Hot chicken in NuLu, ten years in."
+  }
 }

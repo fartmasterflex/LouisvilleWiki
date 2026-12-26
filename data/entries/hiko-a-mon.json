@@ -1,0 +1,15 @@
+{
+  "name": "Hiko-A-Mon",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "address": "1115 Herr Ln",
+  "cuisine": "Asian",
+  "dish": "Sushi & ramen",
+  "dishCategory": "Sushi & Japanese",
+  "price": "$$",
+  "url": "",
+  "note": "Long-running Japanese spot off Westport Road.",
+  "coords": [38.27988, -85.62475],
+  "coordsSource": "OSM, geocoded 2026-12-26: Herr Lane, Manor Creek, Louisville, Jefferson County, Kentucky, 40222, United States (spot-check on the map)"
+}

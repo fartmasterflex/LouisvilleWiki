@@ -9,5 +9,6 @@
   "price": "$$",
   "url": "https://edenandkissi.com",
   "coords": [38.16221, -85.66012],
-  "coordsSource": "address: 6006 Shepherdsville Road (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 6006 Shepherdsville Road (geocoded from the street address, Dec 2026)",
+  "address": "6006 Shepherdsville Rd"
 }

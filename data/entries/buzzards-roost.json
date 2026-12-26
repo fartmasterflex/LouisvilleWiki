@@ -1,0 +1,13 @@
+{
+  "name": "Buzzard's Roost",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Distilleries: Craft & Indie"
+  },
+  "area": "Downtown",
+  "address": "624 W Main St",
+  "url": "",
+  "note": "Whiskey Row tasting room and bar.",
+  "coords": [38.25676, -85.76106],
+  "coordsSource": "OSM, geocoded 2026-12-26: 624, West Main Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

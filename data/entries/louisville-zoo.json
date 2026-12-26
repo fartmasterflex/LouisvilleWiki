@@ -1,10 +1,17 @@
 {
   "name": "Louisville Zoo",
-  "tags": ["attractions-and-outings"],
+  "tags": ["attractions-and-outings", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces"
+    "attractions-and-outings": "Icons & Green Spaces",
+    "here-for-a-day-or-a-weekend": "If You Have Extra Time"
   },
   "note": "134 acres. The Glacier Run and Gorilla Forest are world-class.",
   "coords": [38.20655, -85.71057],
-  "coordsSource": "address: 1100 Trevilian Way, Louisville, KY 40213 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 1100 Trevilian Way, Louisville, KY 40213 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 57
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "A solid half day with kids."
+  }
 }

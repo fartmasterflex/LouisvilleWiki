@@ -1,9 +1,17 @@
 {
   "name": "Louder Than Life",
-  "tags": ["notable-annual-events"],
-  "sections": {},
+  "tags": ["notable-annual-events", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Plan Around These"
+  },
   "month": "Sept",
   "monthIndex": 9,
-  "when": "Four days in mid-September at the Highland Festival Grounds at the Expo Center.",
-  "url": "https://louderthanlifefestival.com/"
+  "when": "Sept 16 to 19, 2027, at the Kentucky Exposition Center.",
+  "url": "https://louderthanlifefestival.com/",
+  "order": {
+    "here-for-a-day-or-a-weekend": 65
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Big September rock festival; hotels fill up."
+  }
 }

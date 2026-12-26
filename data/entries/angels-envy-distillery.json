@@ -1,10 +1,17 @@
 {
   "name": "Angel's Envy Distillery",
-  "tags": ["breweries-and-distilleries"],
+  "tags": ["breweries-and-distilleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "breweries-and-distilleries": "Distilleries: The Big Houses"
+    "breweries-and-distilleries": "Distilleries: The Big Houses",
+    "here-for-a-day-or-a-weekend": "Drink This"
   },
   "note": "East Main, by Slugger Field. Finished in port wine casks. One of the most popular distilleries in the city.",
   "coords": [38.25517, -85.74378],
-  "coordsSource": "address: 500 E Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 500 E Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 34
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Popular East Main tour next to Slugger Field. Reserve early."
+  }
 }

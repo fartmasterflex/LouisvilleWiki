@@ -17,6 +17,15 @@ import { href } from './router.js';
 import { mountListMap } from './listmap.js';
 
 const content = () => document.getElementById('content-area');
+
+// The visitor list gets its own banner at the top of the home page
+const VISITOR = 'Here for a Day or a Weekend';
+const HOME_GROUPS = [
+    { id: 'eat', title: 'Eat & Drink', short: 'Eat', lists: ['Dining Directory', 'Bars', 'Coffee', 'Breweries & Distilleries', 'Late Night Eats', 'Oldest Restaurants', 'Groceries & Markets', 'Church Picnics & Fish Fries'] },
+    { id: 'do', title: 'Go & Do', short: 'Do', lists: ['Attractions & Outings', 'Museums & Galleries', 'Parks', 'Active Louisville', 'Music, Stage & Screen', 'Sports, Clubs & Activities', 'Day Trips', 'Free Louisville'] },
+    { id: 'local', title: 'Shop & Local', short: 'Shop', lists: ['Shops & Digging', 'Made in Louisville', 'Books, Libraries & Schools', 'Louisville Media'] },
+    { id: 'story', title: 'History & Oddities', short: 'History', lists: ['Louisville History Timeline', 'Oldest Landmarks', 'Neighborhoods', 'Lost Louisville', 'Weird & Wonderful'] },
+];
 // Real page addresses: list/<slug>/, list/<slug>/#<entry id>, hood/<slug>/
 const catHref = (key, x) => href.list(slugOf(key), typeof x === 'number' ? wikiData[key]?.items[x]?.id : x);
 export const presetHref = (id) => PRESETS[id]?.hood ? href.hood(slugify(PRESETS[id].hood)) : href.list(id);
@@ -52,45 +61,45 @@ export function initTheme() {
 // ---------------------------------------------------------------
 // HOME
 // ---------------------------------------------------------------
+// Phones show one group at a time; remember which, so Back lands where you were
+let homeGroup = 'eat';
+const openGroup = (groups) => groups.some(g => g.id === homeGroup) ? homeGroup : groups[0].id;
+export function showHomeGroup(id) {
+    homeGroup = id;
+    document.querySelectorAll('.group-tabs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.group === id));
+    document.querySelectorAll('.list-group').forEach(s => s.classList.toggle('is-open', s.dataset.group === id));
+}
+
 export function renderHome() {
     state.currentCategory = '';
     const month = new Date().getMonth() + 1;
     const months = [month, month % 12 + 1].map(m => ({ m, events: eventsInMonth(m) }));
     const evHref = (e) => catHref(ANNUAL_EVENTS, wikiData[ANNUAL_EVENTS].items.indexOf(e));
 
-    const card = (key, i, featured = false) => {
-        const data = wikiData[key];
-        const n = countOf(key);
-        return `
-        <a class="cat-card ${featured ? 'featured' : ''}" href="${catHref(key)}" style="--i:${i}" data-tilt>
-            ${featured ? '<span class="star-badge">★</span>' : ''}
-            <span class="cc-count">${n} ${n === 1 ? 'ENTRY' : 'ENTRIES'}</span>
-            <span class="cc-emoji" aria-hidden="true">${emojiOf(key)}</span>
-            <span class="cc-name">${esc(key)}</span>
-            <span class="cc-desc">${esc(data.description || '')}</span>
+    // One compact tile per list, grouped by what you're in the mood for
+    const tile = (href, emoji, name, n) => `
+        <a class="tile" href="${href}">
+            <span class="tile-emoji" aria-hidden="true">${emoji}</span>
+            <span class="tile-name">${esc(name)}</span>
+            <span class="tile-count">${n}<span class="sr-only"> entries</span></span>
         </a>`;
-    };
 
-    // Gathered lists (Free Louisville) ride in the grid like any other list
-    const presetCard = (id, i) => {
-        const p = PRESETS[id], n = presetCount(id);
-        return `
-        <a class="cat-card" href="${presetHref(id)}" style="--i:${i}" data-tilt>
-            <span class="cc-count">${n} ${n === 1 ? 'ENTRY' : 'ENTRIES'}</span>
-            <span class="cc-emoji" aria-hidden="true">${p.emoji}</span>
-            <span class="cc-name">${esc(p.title)}</span>
-            <span class="cc-desc">${esc(p.desc)}</span>
-        </a>`;
+    // companions (Neighborhoods, Lost Louisville) also show on their parent's page
+    const names = [
+        ...orderedKeys.filter(k => k !== ANNUAL_EVENTS && k !== VISITOR && !HIDDEN_LISTS.has(k)),
+        ...Object.keys(PRESETS).filter(id => PRESETS[id].grid).map(id => PRESETS[id].title),
+    ];
+    const tileFor = (name) => {
+        if (wikiData[name]) return tile(catHref(name), emojiOf(name), name, countOf(name));
+        const id = Object.keys(PRESETS).find(k => PRESETS[k].title === name);
+        return tile(presetHref(id), PRESETS[id].emoji, name, presetCount(id));
     };
-
-    // the pinned four lead the page in their own row of bigger cards
-    const featured = PINNED.filter(k => wikiData[k]);
-    // companions (Neighborhoods, Lost Louisville, …) live inside their parent's page only
-    const companions = Object.keys(COMPANIONS).flatMap(companionsOf);
-    const lists = [
-        ...orderedKeys.filter(k => !featured.includes(k) && k !== ANNUAL_EVENTS && !companions.includes(k) && !HIDDEN_LISTS.has(k)).map(k => ({ name: k, html: (i) => card(k, i) })),
-        ...Object.keys(PRESETS).filter(id => PRESETS[id].grid).map(id => ({ name: PRESETS[id].title, html: (i) => presetCard(id, i) })),
-    ].sort((a, b) => a.name.localeCompare(b.name));
+    const placed = new Set(HOME_GROUPS.flatMap(g => g.lists));
+    const groups = [
+        ...HOME_GROUPS.map(g => ({ ...g, lists: g.lists.filter(n => names.includes(n)) })),
+        { id: 'more', title: 'More', lists: names.filter(n => !placed.has(n)) },
+    ].filter(g => g.lists.length);
+    const visitor = wikiData[VISITOR];
 
     content().innerHTML = `
     <div class="view home">
@@ -109,6 +118,24 @@ export function renderHome() {
             <div id="searchResults" class="search-results" role="listbox" hidden></div>
         </section>
 
+        ${visitor ? `
+        <a class="visitor-banner" href="${catHref(VISITOR)}">
+            <span class="vb-emoji" aria-hidden="true">${emojiOf(VISITOR)}</span>
+            <span class="vb-text"><b>Here for a day or a weekend?</b><small>The must-sees, in an order that makes sense →</small></span>
+        </a>` : ''}
+
+        <nav class="group-tabs" aria-label="List groups">
+            ${groups.map(g => `<button type="button" data-action="home-tab" data-group="${g.id}" aria-pressed="${g.id === openGroup(groups)}">${esc(g.short || g.title)}</button>`).join('')}
+        </nav>
+
+        <div class="group-board">
+            ${groups.map(g => `
+            <section class="list-group ${g.id === openGroup(groups) ? 'is-open' : ''}" data-group="${g.id}">
+                <h2 class="group-title">${esc(g.title)}</h2>
+                <div class="tile-grid">${g.lists.map(tileFor).join('')}</div>
+            </section>`).join('')}
+        </div>
+
         ${wikiData[ANNUAL_EVENTS] ? `
         <section class="month-strip" aria-label="Happening this month and next">
             <div class="month-rows">
@@ -126,21 +153,6 @@ export function renderHome() {
                 <span class="ab-desc">The whole year, month by month →</span>
             </a>
         </section>` : ''}
-
-
-        <div class="divider"></div>
-
-        <div class="section-head">
-            <h2 class="section-title">The <span class="hl">Directory</span></h2>
-        </div>
-        <div class="featured-grid">${featured.map((k, i) => card(k, i, true)).join('')}</div>
-        <div class="divider"></div>
-
-        <div class="section-head">
-            <h2 class="section-title">Every <span class="hl">List</span></h2>
-            <span class="scrawl">all ${lists.length} of them, A to Z</span>
-        </div>
-        <div class="cat-grid">${lists.map((r, i) => r.html(i + 4)).join('')}</div>
 
         <div class="divider"></div>
 
@@ -188,25 +200,6 @@ export function renderHome() {
 
     </div>`;
 
-    bindTilt();
-}
-
-// Pointer-driven card tilt
-function bindTilt() {
-    if (prefersReducedMotion() || window.matchMedia('(hover: none)').matches) return;
-    document.querySelectorAll('[data-tilt]').forEach(card => {
-        card.addEventListener('pointermove', (e) => {
-            const r = card.getBoundingClientRect();
-            const x = (e.clientX - r.left) / r.width - .5;
-            const y = (e.clientY - r.top) / r.height - .5;
-            card.style.setProperty('--ry', `${(x * 14).toFixed(2)}deg`);
-            card.style.setProperty('--rx', `${(-y * 12).toFixed(2)}deg`);
-        });
-        card.addEventListener('pointerleave', () => {
-            card.style.setProperty('--rx', '0deg');
-            card.style.setProperty('--ry', '0deg');
-        });
-    });
 }
 
 // ---------------------------------------------------------------
@@ -296,7 +289,7 @@ export function mapEntries(key) {
     return realItems(key).filter(pinned).map(item => ({ cat: key, item }));
 }
 export const mapBanner = () => {
-    const hidden = store.get('lwMapHidden', false);
+    const hidden = store.get('lwMapHidden', matchMedia('(max-width: 700px)').matches);
     return `<aside class="map-banner ${hidden ? 'is-hidden' : ''}" aria-label="Map"><div id="listMap" class="map-frame"></div><div class="map-bar"><p class="map-status" id="mapStatus"></p><button type="button" class="map-hide" data-action="toggle-map" aria-expanded="${!hidden}">${hidden ? '🗺️ show map' : '▴ hide map'}</button></div></aside>`;
 };
 export function withMap(key, body, entries = mapEntries(key)) {

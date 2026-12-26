@@ -1,14 +1,19 @@
 {
   "name": "Churchill Downs",
-  "tags": ["oldest-landmarks", "attractions-and-outings"],
+  "tags": ["oldest-landmarks", "attractions-and-outings", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces"
+    "attractions-and-outings": "Icons & Green Spaces",
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
   },
   "year": "1875",
   "note": "Twin Spires added in 1895",
   "notes": {
-    "attractions-and-outings": "Live racing in the spring and fall meets, not just Derby Day. Grandstand renovated for Derby 150."
+    "attractions-and-outings": "Live racing in the spring and fall meets, not just Derby Day. Grandstand renovated for Derby 150.",
+    "here-for-a-day-or-a-weekend": "Start here. Home of the Derby; live racing only during meets, so check the calendar."
   },
   "coords": [38.20566, -85.77061],
-  "coordsSource": "address: 700 Central Ave, Louisville, KY 40208 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 700 Central Ave, Louisville, KY 40208 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 2
+  }
 }

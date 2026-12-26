@@ -1,0 +1,13 @@
+{
+  "name": "America's Antique Mall",
+  "tags": ["shops-and-digging"],
+  "sections": {
+    "shops-and-digging": "Malls, Fleas & Digging"
+  },
+  "area": "Fern Creek",
+  "address": "5252 Bardstown Rd",
+  "url": "https://www.americasantiquemall.com/",
+  "note": "46,000 sq ft antique and vintage mall in a former Big Lots.",
+  "coords": [38.16792, -85.60699],
+  "coordsSource": "OSM, geocoded 2026-12-26: 5252, Bardstown Road, Louisville, Jefferson County, Kentucky, 40291, United States (spot-check on the map)"
+}

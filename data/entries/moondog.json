@@ -1,10 +1,20 @@
 {
   "name": "MoonDog",
-  "tags": ["late-night-eats", "late"],
+  "tags": ["late-night-eats", "late", "dining-directory"],
   "sections": {
     "late-night-eats": "Open Past 1 AM"
   },
   "note": "Butchertown (1019 E Main St). Dinner runs until 1 AM Monday to Saturday.",
   "coords": [38.25414, -85.73326],
-  "coordsSource": "address: 1019 E Main St (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 1019 E Main St (geocoded from the street address, Dec 2026)",
+  "notes": {
+    "dining-directory": ""
+  },
+  "area": "Butchertown",
+  "address": "1019 E Main St",
+  "cuisine": "American (Upscale & Contemporary)",
+  "dish": "Dinner plates",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$",
+  "url": ""
 }

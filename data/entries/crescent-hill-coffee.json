@@ -1,0 +1,13 @@
+{
+  "name": "Crescent Hill Coffee",
+  "tags": ["coffee"],
+  "sections": {
+    "coffee": "Cafe"
+  },
+  "area": "Crescent Hill",
+  "address": "2714 Frankfort Ave",
+  "url": "",
+  "note": "Neighborhood coffeehouse sharing its space with Elixir Cafe.",
+  "coords": [38.25446, -85.69338],
+  "coordsSource": "OSM, geocoded 2026-12-26: 2714, Frankfort Avenue, Metro Council District 9, Louisville, Jefferson County, Kentucky,  (spot-check on the map)"
+}

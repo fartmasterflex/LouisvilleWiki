@@ -1,0 +1,13 @@
+{
+  "name": "The Old Seelbach Bar",
+  "tags": ["bars"],
+  "sections": {
+    "bars": "Bars"
+  },
+  "area": "Downtown",
+  "address": "500 S 4th St",
+  "url": "",
+  "note": "Historic hotel bar in the Seelbach and an Urban Bourbon Trail stop.",
+  "coords": [38.25093, -85.75783],
+  "coordsSource": "OSM, geocoded 2026-12-26: The Seelbach Hilton Hotel, 500, South 4th Street, Louisville, Jefferson County, Kentucky,  (spot-check on the map)"
+}

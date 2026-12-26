@@ -1,14 +1,19 @@
 {
   "name": "Waterfront Park",
-  "tags": ["attractions-and-outings", "free", "parks"],
+  "tags": ["attractions-and-outings", "free", "parks", "here-for-a-day-or-a-weekend"],
   "sections": {
     "attractions-and-outings": "Icons & Green Spaces",
-    "parks": "Other Notable Parks"
+    "parks": "Other Notable Parks",
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
   },
   "note": "85 riverfront acres downtown. The West End expansion's first piece, PlayPort, opened in 2025.",
   "notes": {
-    "parks": "The riverfront front lawn, growing west into Portland. PlayPort opened in 2025."
+    "parks": "The riverfront front lawn, growing west into Portland. PlayPort opened in 2025.",
+    "here-for-a-day-or-a-weekend": "Riverfront lawns and skyline views right downtown."
   },
   "coords": [38.25871, -85.75117],
-  "coordsSource": "address: 129 River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 129 River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 7
+  }
 }

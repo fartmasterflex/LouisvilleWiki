@@ -100,6 +100,7 @@ export function hoodOf(item) {
 // PRESENTATION
 // ---------------------------------------------------------------
 const EMOJI = {
+    "Here for a Day or a Weekend": "🧳",
     "Dining Directory": "🍽️",
     "Oldest Restaurants": "🥘",
     "Oldest Landmarks": "🏛️",
@@ -402,13 +403,6 @@ export const PRESETS = {
         test: named("The Witches' Tree", "Pope Lick Trestle", "Waverly Hills Sanatorium", "Eastern Cemetery", "Cave Hill Cemetery", "Cave Hill's Famous Graves",
             "Jack O'Lantern Spectacular", "Caufield's Vampire Bat", "Caufield's Novelty", "Hunter S. Thompson's Boyhood Home"),
         season: (d) => d.getMonth() === 9 || (d.getMonth() === 10 && d.getDate() <= 2),
-    },
-    "black-owned": {
-        title: "Black-Owned Louisville",
-        emoji: "✊🏾",
-        desc: "Coffee, soul food, bourbon, books, radio and history, all from Black-owned businesses and Black-led institutions around town.",
-        test: (item) => (item.tags || []).includes('black-owned'),
-        grid: true,
     },
     winter: {
         title: "Lights & Snow Days",

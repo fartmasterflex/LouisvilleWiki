@@ -1,10 +1,17 @@
 {
   "name": "Louisville Mega Cavern",
-  "tags": ["attractions-and-outings"],
+  "tags": ["attractions-and-outings", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "attractions-and-outings": "Entertainment & Oddities"
+    "attractions-and-outings": "Entertainment & Oddities",
+    "here-for-a-day-or-a-weekend": "Rainy Day"
   },
   "note": "A massive former limestone quarry. Ziplines, a ropes course, and holiday lights, all underground.",
   "coords": [38.20231, -85.70428],
-  "coordsSource": "address: 1841 Taylor Avenue (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 1841 Taylor Avenue (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 49
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Underground tram tour and ziplines, comfortable in any weather."
+  }
 }

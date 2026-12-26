@@ -1,0 +1,12 @@
+{
+  "name": "Golden David at 21c",
+  "tags": ["weird-and-wonderful"],
+  "sections": {
+    "weird-and-wonderful": "Giant Things"
+  },
+  "address": "700 W Main St",
+  "url": "",
+  "note": "A 30-foot gold replica of Michelangelo's David (by artist Serkan Ozkaya) standing outside 21c Museum Hotel.",
+  "coords": [38.2568, -85.76186],
+  "coordsSource": "OSM, geocoded 2026-12-26: 21c Museum Hotel, 700, West Main Street, Louisville, Jefferson County, Kentucky, 40202, Un (spot-check on the map)"
+}

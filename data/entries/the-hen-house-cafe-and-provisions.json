@@ -1,0 +1,15 @@
+{
+  "name": "The Hen House Café & Provisions",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "address": "4864 Brownsboro Rd",
+  "cuisine": "Bakery & Breakfast",
+  "dish": "Brunch & fried chicken",
+  "dishCategory": "Breakfast & Brunch",
+  "price": "$$",
+  "url": "",
+  "note": "David Danielson's brunch spot, formerly äta.",
+  "coords": [38.27867, -85.63673],
+  "coordsSource": "OSM, geocoded 2026-12-26: Äta, 4864, Brownsboro Road, Maryhill Estates, Louisville, Jefferson County, Kentucky, 4020 (spot-check on the map)"
+}

@@ -1,14 +1,19 @@
 {
   "name": "Locust Grove",
-  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "tags": ["oldest-landmarks", "museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "The Heavy Hitters"
+    "museums-and-galleries": "The Heavy Hitters",
+    "here-for-a-day-or-a-weekend": "If You Have Extra Time"
   },
   "year": "1792",
   "note": "Final home of George Rogers Clark",
   "notes": {
-    "museums-and-galleries": "18th-century farm and final home of George Rogers Clark. Great living-history days."
+    "museums-and-galleries": "18th-century farm and final home of George Rogers Clark. Great living-history days.",
+    "here-for-a-day-or-a-weekend": "George Rogers Clark’s last home; Lewis and Clark stopped here."
   },
   "coords": [38.28618, -85.66157],
-  "coordsSource": "address: 561 Blankenbaker Ln, Louisville, KY 40207 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 561 Blankenbaker Ln, Louisville, KY 40207 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 52
+  }
 }

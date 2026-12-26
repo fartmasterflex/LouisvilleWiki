@@ -1,0 +1,13 @@
+{
+  "name": "Bardstown Bourbon Company Louisville",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Distilleries: The Big Houses"
+  },
+  "area": "Downtown",
+  "address": "730 W Main St",
+  "url": "",
+  "note": "Whiskey Row tasting room; distilling happens in Bardstown.",
+  "coords": [38.25702, -85.76271],
+  "coordsSource": "OSM, geocoded 2026-12-26: 730, West Main Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

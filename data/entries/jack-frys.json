@@ -1,7 +1,9 @@
 {
   "name": "Jack Fry's",
-  "tags": ["dining-directory", "oldest-restaurants"],
-  "sections": {},
+  "tags": ["dining-directory", "oldest-restaurants", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Eat This"
+  },
   "area": "Highlands",
   "cuisine": "American (Upscale & Contemporary)",
   "dish": "Shrimp & Grits & Lamb Chops",
@@ -13,6 +15,10 @@
   "coords": [38.24007, -85.72387],
   "coordsSource": "address: 1007 Bardstown Rd, Louisville, KY 40204 (Google, geocoded Dec 2026)",
   "notes": {
-    "dining-directory": ""
+    "dining-directory": "",
+    "here-for-a-day-or-a-weekend": "Old-Louisville-supper-club feel on Bardstown Road. Reserve ahead."
+  },
+  "order": {
+    "here-for-a-day-or-a-weekend": 19
   }
 }

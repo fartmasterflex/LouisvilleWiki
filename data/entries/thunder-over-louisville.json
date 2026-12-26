@@ -1,10 +1,18 @@
 {
   "name": "Thunder Over Louisville",
-  "tags": ["notable-annual-events", "free"],
-  "sections": {},
+  "tags": ["notable-annual-events", "free", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Plan Around These"
+  },
   "month": "April",
   "monthIndex": 4,
   "when": "The Saturday two weeks before the Derby. It came back in 2026 after the 2025 flood cancelled it.",
   "rule": "derby-14",
-  "url": "https://thunderoverlouisville.org/"
+  "url": "https://thunderoverlouisville.org/",
+  "order": {
+    "here-for-a-day-or-a-weekend": 61
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Huge spring air show and fireworks that open Derby Festival."
+  }
 }

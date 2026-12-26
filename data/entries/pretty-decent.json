@@ -1,0 +1,13 @@
+{
+  "name": "Pretty Decent",
+  "tags": ["bars"],
+  "sections": {
+    "bars": "Bars"
+  },
+  "area": "Clifton",
+  "address": "2235 Frankfort Ave",
+  "url": "",
+  "note": "Small agave-leaning cocktail bar inside a plant shop.",
+  "coords": [38.25363, -85.70437],
+  "coordsSource": "OSM, geocoded 2026-12-26: 2235, Frankfort Avenue, Clifton, Metro Council District 9, Louisville, Jefferson County, K (spot-check on the map)"
+}

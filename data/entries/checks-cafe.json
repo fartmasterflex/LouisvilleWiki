@@ -1,7 +1,9 @@
 {
   "name": "Check's Cafe",
-  "tags": ["dining-directory", "oldest-restaurants"],
-  "sections": {},
+  "tags": ["dining-directory", "oldest-restaurants", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Eat This"
+  },
   "area": "Germantown / Schnitzelburg",
   "cuisine": "American (Casual & Burgers)",
   "dish": "Chili & Fish Sandwich",
@@ -13,6 +15,10 @@
   "coords": [38.22271, -85.73889],
   "coordsSource": "address: 1101 E Burnett Ave, Louisville, KY 40217 (Google, geocoded Dec 2026)",
   "notes": {
-    "dining-directory": ""
+    "dining-directory": "",
+    "here-for-a-day-or-a-weekend": "Germantown tavern for chili, fish sandwiches and rolled oysters."
+  },
+  "order": {
+    "here-for-a-day-or-a-weekend": 21
   }
 }

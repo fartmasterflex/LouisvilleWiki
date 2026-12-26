@@ -6,7 +6,7 @@
     "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
   },
   "area": "South End",
-  "location": "Fern Creek",
+  "location": "South End",
   "cuisine": "Seafood",
   "dish": "Green River Style Fish",
   "dishCategory": "Seafood & Fish",
@@ -15,9 +15,10 @@
   "year": "1919",
   "note": "Saturdays only, in season",
   "notes": {
-    "church-picnics-and-fish-fries": "Runs well beyond Lent. See Oldest Restaurants.",
+    "church-picnics-and-fish-fries": "South End (3901 S 3rd St). Fish fry Saturdays only, 10 to 5, March through November.",
     "dining-directory": ""
   },
+  "address": "3901 S 3rd St",
   "coords": [38.20003, -85.76482],
-  "coordsSource": "address: 3901 S 3rd St, Louisville, KY 40214 (Google, geocoded Dec 2026)"
+  "coordsSource": "OSM, geocoded 2026-12-26: Suburban Lodge No. 740 F&AM, 3901, South 3rd Street, Wilder Park, Louisville, Jefferson Co (spot-check on the map)"
 }

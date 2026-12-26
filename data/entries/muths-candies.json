@@ -1,15 +1,23 @@
 {
   "name": "Muth's Candies",
-  "tags": ["oldest-restaurants", "made-in-louisville"],
+  "tags": ["oldest-restaurants", "made-in-louisville", "here-for-a-day-or-a-weekend"],
   "sections": {
     "oldest-restaurants": "Honorable Mentions",
-    "made-in-louisville": "Sweets & Snacks"
+    "made-in-louisville": "Sweets & Snacks",
+    "here-for-a-day-or-a-weekend": "Eat This"
   },
   "year": "1921",
   "note": "Home of the Modjeska; still family-run",
   "coords": [38.2535, -85.74143],
   "coordsSource": "address: 630 E Market St, Louisville, KY 40202 (Google, geocoded Dec 2026)",
   "notes": {
-    "made-in-louisville": "NuLu (630 E Market). Candy makers since 1921 and the home of the Modjeska, caramel wrapped around marshmallow."
+    "made-in-louisville": "NuLu (630 E Market). Candy makers since 1921 and the home of the Modjeska, caramel wrapped around marshmallow.",
+    "here-for-a-day-or-a-weekend": "Caramel-wrapped marshmallow, a Louisville candy. Take some home."
+  },
+  "order": {
+    "here-for-a-day-or-a-weekend": 23
+  },
+  "aka": {
+    "here-for-a-day-or-a-weekend": "Modjeskas from Muth’s Candies"
   }
 }

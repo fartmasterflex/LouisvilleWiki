@@ -1,10 +1,18 @@
 {
   "name": "St. James Court Art Show",
-  "tags": ["notable-annual-events", "free"],
-  "sections": {},
+  "tags": ["notable-annual-events", "free", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Plan Around These"
+  },
   "month": "October",
   "monthIndex": 10,
   "when": "The first full weekend of October, in Old Louisville.",
   "rule": "first-fri:10",
-  "url": "https://stjamescourtartshow.com/"
+  "url": "https://stjamescourtartshow.com/",
+  "order": {
+    "here-for-a-day-or-a-weekend": 64
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Old Louisville’s big art fair, first full weekend of October."
+  }
 }

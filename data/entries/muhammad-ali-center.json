@@ -1,10 +1,17 @@
 {
   "name": "Muhammad Ali Center",
-  "tags": ["museums-and-galleries"],
+  "tags": ["museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "The Heavy Hitters"
+    "museums-and-galleries": "The Heavy Hitters",
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
   },
   "note": "A spectacular, multi-story interactive museum dedicated to the Greatest.",
   "coords": [38.2581, -85.75969],
-  "coordsSource": "address: 144 N 6th St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 144 N 6th St, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 5
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Ali’s life and principles, in his hometown. Closed some weekdays, so check first."
+  }
 }

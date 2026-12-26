@@ -1,14 +1,23 @@
 {
   "name": "Big Four Bridge",
-  "tags": ["oldest-landmarks", "free", "attractions-and-outings"],
+  "tags": ["oldest-landmarks", "free", "attractions-and-outings", "parks", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces"
+    "attractions-and-outings": "Icons & Green Spaces",
+    "parks": "Other Notable Parks",
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
   },
   "year": "1895",
-  "note": "The pedestrian bridge connecting Louisville to Indiana. Best walked at sunset.",
+  "note": "Opened 1895; the current steel spans date to 1929. Reopened to walkers and cyclists in 2013. Best walked at sunset.",
   "aka": {
     "attractions-and-outings": "The Big Four Bridge"
   },
   "coords": [38.26163, -85.73666],
-  "coordsSource": "address: 1101 River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 1101 River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "notes": {
+    "parks": "Walk or bike across the Ohio to Jeffersonville on a former railroad bridge.",
+    "here-for-a-day-or-a-weekend": "Walk over the Ohio to Indiana. Sunset is the time."
+  },
+  "order": {
+    "here-for-a-day-or-a-weekend": 8
+  }
 }

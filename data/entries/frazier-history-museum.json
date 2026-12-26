@@ -1,10 +1,17 @@
 {
   "name": "Frazier History Museum",
-  "tags": ["museums-and-galleries"],
+  "tags": ["museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "The Heavy Hitters"
+    "museums-and-galleries": "The Heavy Hitters",
+    "here-for-a-day-or-a-weekend": "Rainy Day"
   },
   "note": "The official starting point of the Bourbon Trail.",
   "coords": [38.25746, -85.76364],
-  "coordsSource": "address: 829 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 829 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 45
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Kentucky history and the official starting point of the Bourbon Trail."
+  }
 }

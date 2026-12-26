@@ -1,10 +1,17 @@
 {
   "name": "Nachbar",
-  "tags": ["bars", "late"],
+  "tags": ["bars", "late", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "bars": "4 AM Bars (Some or All Nights)"
+    "bars": "4 AM Bars (Some or All Nights)",
+    "here-for-a-day-or-a-weekend": "Music, Games & Nights Out"
   },
   "note": "Germantown. Dark, friendly, great jukebox. 3 PM to 4 AM daily.",
   "coords": [38.23057, -85.73627],
-  "coordsSource": "addr: 969 CHARLES ST, LOUISVILLE, KY, 40204"
+  "coordsSource": "addr: 969 CHARLES ST, LOUISVILLE, KY, 40204",
+  "order": {
+    "here-for-a-day-or-a-weekend": 41
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "A locals’ Germantown bar with a great jukebox."
+  }
 }

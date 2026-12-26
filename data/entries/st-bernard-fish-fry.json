@@ -1,0 +1,11 @@
+{
+  "name": "St. Bernard Fish Fry",
+  "tags": ["church-picnics-and-fish-fries"],
+  "sections": {
+    "church-picnics-and-fish-fries": "Lenten Fish Fries (Fridays, Late Feb to Easter)"
+  },
+  "address": "7500 Tangelo Dr",
+  "note": "Lunch and dinner, with a drive-thru.",
+  "coords": [38.14689, -85.62096],
+  "coordsSource": "OSM, geocoded 2026-12-26: 7500, Tangelo Drive, Highview, Louisville, Jefferson County, Kentucky, 40228, United State (spot-check on the map)"
+}

@@ -1,7 +1,9 @@
 {
   "name": "North of Bourbon",
-  "tags": ["dining-directory"],
-  "sections": {},
+  "tags": ["dining-directory", "bars"],
+  "sections": {
+    "bars": "Bars"
+  },
   "area": "Germantown / Schnitzelburg",
   "cuisine": "American (Upscale & Contemporary)",
   "dish": "Bourbon & Cajun/Creole",

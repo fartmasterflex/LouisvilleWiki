@@ -1,7 +1,9 @@
 {
   "name": "Proof on Main",
-  "tags": ["dining-directory"],
-  "sections": {},
+  "tags": ["dining-directory", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Eat This"
+  },
   "area": "Downtown",
   "cuisine": "American (Upscale & Contemporary)",
   "dish": "Bison Burger & Charred Octopus",
@@ -9,5 +11,11 @@
   "price": "$$$",
   "url": "https://proofonmain.com",
   "coords": [38.25711, -85.7616],
-  "coordsSource": "address: 702 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 702 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 28
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Dinner and art inside 21c, with a deep bourbon list."
+  }
 }

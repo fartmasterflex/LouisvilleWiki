@@ -1,0 +1,13 @@
+{
+  "name": "Rainbow Blossom Sunday Farmers Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Weeknights & Sundays"
+  },
+  "area": "St. Matthews",
+  "address": "3738 Lexington Rd",
+  "url": "",
+  "note": "Sundays noon to 4, through late November.",
+  "coords": [38.25205, -85.65897],
+  "coordsSource": "OSM, geocoded 2026-12-26: Rainbow Blossom, 3738, Lexington Road, Cherrywood Village, Metro Council District 9, Louis (spot-check on the map)"
+}

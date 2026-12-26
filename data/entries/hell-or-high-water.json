@@ -1,0 +1,13 @@
+{
+  "name": "Hell or High Water",
+  "tags": ["bars"],
+  "sections": {
+    "bars": "Bars"
+  },
+  "area": "Downtown",
+  "address": "112 W Washington St",
+  "url": "",
+  "note": "Basement cocktail lounge under Whiskey Row; reservations recommended.",
+  "coords": [38.25677, -85.75177],
+  "coordsSource": "OSM, geocoded 2026-12-26: 112, West Washington Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Pappy & Company",
+  "tags": ["made-in-louisville"],
+  "sections": {
+    "made-in-louisville": "Pottery, Goods & Gifts"
+  },
+  "area": "NuLu",
+  "address": "843 E Market St",
+  "url": "https://pappyco.com/",
+  "note": "Van Winkle family shop for bourbon-themed goods (no bourbon sold).",
+  "coords": [38.25329, -85.73611],
+  "coordsSource": "OSM, geocoded 2026-12-26: 843, East Market Street, Louisville, Jefferson County, Kentucky, 40206, United States (spot-check on the map)"
+}

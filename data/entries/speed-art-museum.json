@@ -1,14 +1,19 @@
 {
   "name": "Speed Art Museum",
-  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "tags": ["oldest-landmarks", "museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "The Heavy Hitters"
+    "museums-and-galleries": "The Heavy Hitters",
+    "here-for-a-day-or-a-weekend": "Rainy Day"
   },
   "year": "1927",
   "note": "Kentucky's oldest and largest art museum",
   "notes": {
-    "museums-and-galleries": "The oldest and largest art museum in Kentucky. Pay-what-you-can Sundays; check which ones, since the schedule changed in 2026."
+    "museums-and-galleries": "The oldest and largest art museum in Kentucky. Pay-what-you-can Sundays; check which ones, since the schedule changed in 2026.",
+    "here-for-a-day-or-a-weekend": "Kentucky’s oldest art museum, next to UofL. Closed early in the week."
   },
   "coords": [38.21788, -85.76157],
-  "coordsSource": "address: 2035 South 3rd Street (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 2035 South 3rd Street (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 44
+  }
 }

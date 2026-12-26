@@ -1,11 +1,18 @@
 {
   "name": "Conrad-Caldwell House",
-  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "tags": ["oldest-landmarks", "museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "The Heavy Hitters"
+    "museums-and-galleries": "The Heavy Hitters",
+    "here-for-a-day-or-a-weekend": "Day Two: Walk the Neighborhoods"
   },
   "year": "1895",
   "note": "Old Louisville's Richardsonian Romanesque 'castle' on St. James Court. Guided tours.",
   "coords": [38.22917, -85.76311],
-  "coordsSource": "address: 1402 St James Ct, Louisville, KY 40208 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 1402 St James Ct, Louisville, KY 40208 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 12
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "The stone \"castle\" on St. James Court. Check tour days."
+  }
 }

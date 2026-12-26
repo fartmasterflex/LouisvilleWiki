@@ -1,6 +1,6 @@
 {
   "name": "Old Louisville Tavern",
-  "tags": ["dining-directory"],
+  "tags": ["dining-directory", "oldest-restaurants"],
   "sections": {},
   "area": "Old Louisville",
   "cuisine": "Pub & Bar",
@@ -9,5 +9,8 @@
   "price": "$",
   "url": "https://oldlouisvilletavern.com",
   "coords": [38.22509, -85.76214],
-  "coordsSource": "addr: 1532 S 4th St, Louisville, KY 40208"
+  "coordsSource": "addr: 1532 S 4th St, Louisville, KY 40208",
+  "notes": {
+    "oldest-restaurants": "A tavern in this building since 1933."
+  }
 }

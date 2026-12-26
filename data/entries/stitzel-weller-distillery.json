@@ -1,10 +1,17 @@
 {
   "name": "Stitzel-Weller Distillery",
-  "tags": ["breweries-and-distilleries"],
+  "tags": ["breweries-and-distilleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "breweries-and-distilleries": "Distilleries: The Big Houses"
+    "breweries-and-distilleries": "Distilleries: The Big Houses",
+    "here-for-a-day-or-a-weekend": "If You Have Extra Time"
   },
   "note": "Shively. Home of Blade and Bow and the Bulleit Frontier Whiskey Experience. Gorgeous historic 1935 campus worth the drive.",
   "coords": [38.20952, -85.80722],
-  "coordsSource": "address: 3860 Fitzgerald Road, Shively (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 3860 Fitzgerald Road, Shively (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 59
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Old-school bourbon campus in Shively. Needs a car."
+  }
 }

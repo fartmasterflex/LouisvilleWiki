@@ -1,0 +1,11 @@
+{
+  "name": "1850",
+  "tags": ["louisville-history-timeline"],
+  "sections": {
+    "louisville-history-timeline": "19th Century: The River City Era"
+  },
+  "note": "The Louisville and Nashville (L&N) Railroad is chartered and begins building, going on to make the city a rail hub.",
+  "order": {
+    "louisville-history-timeline": 384.5
+  }
+}

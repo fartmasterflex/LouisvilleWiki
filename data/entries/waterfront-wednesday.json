@@ -1,9 +1,17 @@
 {
   "name": "Waterfront Wednesday",
-  "tags": ["notable-annual-events", "free"],
-  "sections": {},
+  "tags": ["notable-annual-events", "free", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Plan Around These"
+  },
   "month": "Apr-Sept",
   "monthIndex": 4,
-  "when": "The last Wednesday of each month, April to September. Free WFPK concerts on the waterfront.",
-  "url": "https://ourwaterfront.org/"
+  "when": "Usually the last Wednesday of each month, April to September; April and September can shift a week early.",
+  "url": "https://ourwaterfront.org/",
+  "order": {
+    "here-for-a-day-or-a-weekend": 63
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Free WFPK concerts, last Wednesday, April to September."
+  }
 }

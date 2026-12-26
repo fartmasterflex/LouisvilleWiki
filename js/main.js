@@ -142,6 +142,17 @@ async function shareList() {
     } catch (e) { /* share sheet dismissed */ }
 }
 
+function focusSearch() {
+    const focus = () => {
+        const s = document.getElementById('globalSearch');
+        if (!s) return;
+        s.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
+        s.focus({ preventScroll: true });
+    };
+    if (document.getElementById('globalSearch')) focus();
+    else { go(href.home()); setTimeout(focus, 120); }
+}
+
 // ---------------------------------------------------------------
 // GLOBAL EVENTS
 // ---------------------------------------------------------------
@@ -156,6 +167,8 @@ document.addEventListener('click', (e) => {
     switch (a.dataset.action) {
         case 'entry-more': uiNs.toggleEntry?.(a.closest('.entry')); break;
         case 'surprise': surprisePick(); break;
+        case 'search': focusSearch(); break;
+        case 'home-tab': uiNs.showHomeGroup?.(a.dataset.group); break;
         case 'pick-cat': surprisePick(state.currentCategory); break;
         case 'toggle-map': toggleMapPanel(); break;
         case 'wiki-mode': toggleWikiMode(); break;
@@ -182,14 +195,7 @@ document.addEventListener('keydown', (e) => {
     if (typing || topModal()) return;
     if (e.key === '/' || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
         e.preventDefault();
-        const focus = () => {
-            const s = document.getElementById('globalSearch');
-            if (!s) return;
-            s.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
-            s.focus({ preventScroll: true });
-        };
-        if (document.getElementById('globalSearch')) focus();
-        else { go(href.home()); setTimeout(focus, 120); }
+        focusSearch();
     }
 });
 

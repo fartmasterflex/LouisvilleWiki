@@ -1,10 +1,17 @@
 {
   "name": "Michter's Fort Nelson Distillery",
-  "tags": ["breweries-and-distilleries"],
+  "tags": ["breweries-and-distilleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "breweries-and-distilleries": "Distilleries: The Big Houses"
+    "breweries-and-distilleries": "Distilleries: The Big Houses",
+    "here-for-a-day-or-a-weekend": "Drink This"
   },
   "note": "Whiskey Row. In the restored Fort Nelson Building. The bar upstairs is excellent.",
   "coords": [38.25741, -85.76321],
-  "coordsSource": "addr: 801 W MAIN ST, LOUISVILLE, KY, 40202"
+  "coordsSource": "addr: 801 W MAIN ST, LOUISVILLE, KY, 40202",
+  "order": {
+    "here-for-a-day-or-a-weekend": 33
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Tours in a landmark corner building on Main Street."
+  }
 }

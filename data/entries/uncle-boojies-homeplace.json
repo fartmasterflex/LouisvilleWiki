@@ -1,0 +1,13 @@
+{
+  "name": "Uncle Boojie's Homeplace",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Distilleries: Craft & Indie"
+  },
+  "area": "Paristown",
+  "address": "700 Vine St",
+  "url": "",
+  "note": "Bourbon tastings in Paristown, opened 2025.",
+  "coords": [38.24276, -85.7356],
+  "coordsSource": "OSM, geocoded 2026-12-26: 700, Vine Street, Louisville, Jefferson County, Kentucky, 40204, United States (spot-check on the map)"
+}

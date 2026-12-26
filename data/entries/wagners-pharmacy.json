@@ -1,7 +1,9 @@
 {
   "name": "Wagner's Pharmacy",
-  "tags": ["dining-directory", "oldest-restaurants"],
-  "sections": {},
+  "tags": ["dining-directory", "oldest-restaurants", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
+  },
   "area": "South End",
   "cuisine": "American (Casual & Burgers)",
   "dish": "Diner Breakfast & Derby Pie",
@@ -10,5 +12,11 @@
   "url": "https://wagnerspharmacy.com",
   "year": "1922",
   "coords": [38.205, -85.76551],
-  "coordsSource": "address: 3113 South 4th Street (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 3113 South 4th Street (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 1
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Breakfast at the lunch counter across from Churchill Downs, long a horsemen’s hangout."
+  }
 }

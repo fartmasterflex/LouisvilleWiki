@@ -1,9 +1,16 @@
 {
   "name": "Stevie Ray's Blues Bar",
-  "tags": ["music-stage-and-screen"],
+  "tags": ["music-stage-and-screen", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "music-stage-and-screen": "Music Venues"
+    "music-stage-and-screen": "Music Venues",
+    "here-for-a-day-or-a-weekend": "Music, Games & Nights Out"
   },
   "coords": [38.25577, -85.74927],
-  "coordsSource": "addr: 230 E MAIN ST, LOUISVILLE, KY, 40202"
+  "coordsSource": "addr: 230 E MAIN ST, LOUISVILLE, KY, 40202",
+  "order": {
+    "here-for-a-day-or-a-weekend": 40
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Downtown blues bar; check the night’s lineup."
+  }
 }

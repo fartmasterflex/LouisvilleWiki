@@ -1,7 +1,9 @@
 {
   "name": "Homemade Ice Cream and Pie Kitchen",
-  "tags": ["dining-directory", "kids"],
-  "sections": {},
+  "tags": ["dining-directory", "kids", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Eat This"
+  },
   "area": "Multiple Locations",
   "cuisine": "Dessert & Sweets",
   "dish": "Dutch Apple Pie & Ice Cream",
@@ -9,5 +11,11 @@
   "price": "$",
   "url": "https://piekitchen.com",
   "coords": [38.23961, -85.72267],
-  "coordsSource": "OSM: Homemade Ice Cream and Pie Kitchen, 1041, Bardstown Road, Louisville"
+  "coordsSource": "OSM: Homemade Ice Cream and Pie Kitchen, 1041, Bardstown Road, Louisville",
+  "order": {
+    "here-for-a-day-or-a-weekend": 25
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Pie and ice cream, a local standby."
+  }
 }

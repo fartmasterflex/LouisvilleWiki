@@ -1,0 +1,15 @@
+{
+  "name": "Greenside Pizzeria",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Butchertown",
+  "address": "901 E Main St",
+  "cuisine": "Pizza",
+  "dish": "Pizza",
+  "dishCategory": "Pizza",
+  "price": "$$",
+  "url": "",
+  "note": "Butchertown pizzeria.",
+  "coords": [38.25461, -85.73555],
+  "coordsSource": "OSM, geocoded 2026-12-26: 901, East Main Street, Louisville, Jefferson County, Kentucky, 40206, United States (spot-check on the map)"
+}

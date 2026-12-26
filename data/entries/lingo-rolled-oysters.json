@@ -1,8 +1,15 @@
 {
   "name": "Rolled Oysters",
-  "tags": ["eats-and-lingo"],
+  "tags": ["eats-and-lingo", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "eats-and-lingo": "Only-in-Louisville Eats"
+    "eats-and-lingo": "Only-in-Louisville Eats",
+    "here-for-a-day-or-a-weekend": "Eat This"
   },
-  "note": "Three oysters battered, rolled in cracker meal and fried into one fist-sized ball. Mazzoni's (1884) gets the credit. Try them at Check's Cafe, KingFish, Hungry Pelican or Mike Linnig's."
+  "note": "Three oysters battered, rolled in cracker meal and fried into one fist-sized ball. The now-closed Mazzoni's (in business from 1884) usually gets the credit. Try them at Check's Cafe, KingFish, Hungry Pelican or Mike Linnig's.",
+  "order": {
+    "here-for-a-day-or-a-weekend": 20
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "A Louisville original: battered oyster clusters. Try them at Check’s Cafe or Kingfish."
+  }
 }

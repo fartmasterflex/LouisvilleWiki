@@ -1,0 +1,22 @@
+{
+  "title": "Here for a Day or a Weekend",
+  "emoji": "🧳",
+  "colors": [
+    "#ff4c3b",
+    "#ffb511"
+  ],
+  "description": "Only in town for a bit? Day One hits the icons and Day Two walks the neighborhoods, each in a sensible order. Then pick from food, bourbon and rainy-day backups. Hours change, so check before you go.",
+  "type": "custom",
+  "sort": "order",
+  "updated": "2026-12-26",
+  "sections": [
+    "Day One: The Icons",
+    "Day Two: Walk the Neighborhoods",
+    "Eat This",
+    "Drink This",
+    "Music, Games & Nights Out",
+    "Rainy Day",
+    "If You Have Extra Time",
+    "Plan Around These"
+  ]
+}

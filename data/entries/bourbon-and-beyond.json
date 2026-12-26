@@ -1,9 +1,17 @@
 {
-  "name": "Bourbon & Beyond",
-  "tags": ["notable-annual-events"],
-  "sections": {},
+  "name": "& Beyond (formerly Bourbon & Beyond)",
+  "tags": ["notable-annual-events", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Plan Around These"
+  },
   "month": "Sept",
   "monthIndex": 9,
-  "when": "Four days in late September, usually the weekend after Louder Than Life, at the Highland Festival Grounds at the Expo Center.",
-  "url": "https://bourbonandbeyond.com/"
+  "when": "Sept 9 to 12, 2027, at the Kentucky Exposition Center, the weekend before Louder Than Life.",
+  "url": "https://bourbonandbeyond.com/",
+  "order": {
+    "here-for-a-day-or-a-weekend": 66
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "September music, bourbon and food festival, renamed & Beyond for 2027."
+  }
 }

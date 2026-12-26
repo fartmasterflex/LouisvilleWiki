@@ -1,0 +1,13 @@
+{
+  "name": "Whiskey Thief Distilling Co.",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Distilleries: Craft & Indie"
+  },
+  "area": "NuLu",
+  "address": "610 Nanny Goat Strut",
+  "url": "",
+  "note": "NuLu tasting room for the Franklin County distiller.",
+  "coords": [38.25274, -85.74166],
+  "coordsSource": "OSM, geocoded 2026-12-26: 610, Nanny Goat Strut, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

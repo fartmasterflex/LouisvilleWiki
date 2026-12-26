@@ -1,6 +1,16 @@
 {
   "name": "NuLu",
-  "tags": ["neighborhoods"],
-  "sections": {},
-  "note": "Historically a commercial and industrial corridor serving the meatpacking plants of Butchertown, and later a hub for auto shops. Rebranded as NuLu in the 2000s, though its brick facades and warehouses root it firmly in the late 19th and early 20th centuries."
+  "tags": ["neighborhoods", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Day Two: Walk the Neighborhoods"
+  },
+  "note": "Historically a commercial and industrial corridor serving the meatpacking plants of Butchertown, and later a hub for auto shops. Rebranded as NuLu in the 2000s, though its brick facades and warehouses root it firmly in the late 19th and early 20th centuries.",
+  "order": {
+    "here-for-a-day-or-a-weekend": 16
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "East Market Street: shops, galleries, restaurants and bars."
+  },
+  "coords": [38.25327, -85.73709],
+  "coordsSource": "OSM, geocoded 2026-12-26: NULU, Louisville, Jefferson County, Kentucky, United States (spot-check on the map)"
 }

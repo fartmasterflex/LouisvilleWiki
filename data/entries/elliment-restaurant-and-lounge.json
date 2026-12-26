@@ -1,0 +1,15 @@
+{
+  "name": "Elliment Restaurant and Lounge",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "Downtown",
+  "address": "301 W Broadway",
+  "cuisine": "Mexican Latin & Caribbean",
+  "dish": "Jerk chicken & oxtail",
+  "dishCategory": "Latin & Caribbean",
+  "price": "$$",
+  "url": "",
+  "note": "Jamaican jerk chicken and oxtail, with an all-day buffet.",
+  "coords": [38.24653, -85.75692],
+  "coordsSource": "OSM, geocoded 2026-12-26: 301, West Broadway, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

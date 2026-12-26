@@ -1,10 +1,17 @@
 {
   "name": "Old Forester Distillery",
-  "tags": ["breweries-and-distilleries"],
+  "tags": ["breweries-and-distilleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "breweries-and-distilleries": "Distilleries: The Big Houses"
+    "breweries-and-distilleries": "Distilleries: The Big Houses",
+    "here-for-a-day-or-a-weekend": "Drink This"
   },
   "note": "Whiskey Row. America's first bottled bourbon (1870). Beautiful multi-floor tour experience.",
   "coords": [38.25617, -85.75194],
-  "coordsSource": "address: 119 West Main Street (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 119 West Main Street (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 32
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Working distillery on Whiskey Row. Book ahead."
+  }
 }

@@ -1,7 +1,9 @@
 {
   "name": "Brown Hotel Lobby Bar & Grill",
-  "tags": ["dining-directory"],
-  "sections": {},
+  "tags": ["dining-directory", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
+  },
   "area": "Downtown",
   "cuisine": "American (Upscale & Contemporary)",
   "dish": "The 'Original' Hot Brown",
@@ -9,5 +11,14 @@
   "price": "$$$",
   "url": "https://www.brownhotel.com/dining/lobby-bar",
   "coords": [38.24639, -85.75796],
-  "coordsSource": "address: 335 W Broadway (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 335 W Broadway (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 9
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "The Hot Brown where it was invented in 1926: an open-faced turkey sandwich under Mornay."
+  },
+  "aka": {
+    "here-for-a-day-or-a-weekend": "Hot Brown at The Brown Hotel"
+  }
 }

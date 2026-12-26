@@ -1,17 +1,22 @@
 {
   "name": "Belle of Louisville",
-  "tags": ["oldest-landmarks", "attractions-and-outings"],
+  "tags": ["oldest-landmarks", "attractions-and-outings", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces"
+    "attractions-and-outings": "Icons & Green Spaces",
+    "here-for-a-day-or-a-weekend": "Plan Around These"
   },
   "year": "1914",
   "note": "Oldest operating Mississippi-style steamboat",
   "notes": {
-    "attractions-and-outings": "The oldest operating Mississippi-style steamboat in the world."
+    "attractions-and-outings": "The oldest operating Mississippi-style steamboat in the world.",
+    "here-for-a-day-or-a-weekend": "Historic steamboat cruises in the warm months; no winter sailing on the Belle."
   },
   "aka": {
     "attractions-and-outings": "The Belle of Louisville"
   },
   "coords": [38.25877, -85.75697],
-  "coordsSource": "address: 401 W River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 401 W River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 62
+  }
 }

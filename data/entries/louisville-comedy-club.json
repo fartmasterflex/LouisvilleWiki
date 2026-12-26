@@ -4,6 +4,7 @@
   "sections": {
     "music-stage-and-screen": "The Stage: Theatre, Dance, Opera & Comedy"
   },
-  "coords": [38.25282, -85.75712],
-  "coordsSource": "addr: 411 S 4TH ST, LOUISVILLE, KY, 40202"
+  "address": "110 W Main St",
+  "coords": [38.25566, -85.75228],
+  "coordsSource": "OSM, geocoded 2026-12-26: 110, West Main Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
 }

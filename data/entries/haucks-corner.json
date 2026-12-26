@@ -1,8 +1,9 @@
 {
   "name": "Hauck's Corner",
-  "tags": ["dining-directory", "late-night-eats", "late"],
+  "tags": ["dining-directory", "late-night-eats", "late", "bars"],
   "sections": {
-    "late-night-eats": "Open Past 1 AM"
+    "late-night-eats": "Open Past 1 AM",
+    "bars": "Bars"
   },
   "area": "Germantown / Schnitzelburg",
   "cuisine": "American (Casual & Burgers)",

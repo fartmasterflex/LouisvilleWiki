@@ -1,9 +1,19 @@
 {
   "name": "Kern's Kitchen Derby-Pie",
-  "tags": ["made-in-louisville"],
+  "tags": ["made-in-louisville", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "made-in-louisville": "Sweets & Snacks"
+    "made-in-louisville": "Sweets & Snacks",
+    "here-for-a-day-or-a-weekend": "Eat This"
   },
   "note": "The one and only trademarked chocolate-walnut Derby-Pie, baked by the family that invented it in 1950. Sold at local groceries and online.",
-  "url": "https://derbypie.com"
+  "url": "https://derbypie.com",
+  "order": {
+    "here-for-a-day-or-a-weekend": 24
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "The trademarked chocolate-walnut pie. Look for it on local menus."
+  },
+  "aka": {
+    "here-for-a-day-or-a-weekend": "Derby-Pie"
+  }
 }

@@ -2,12 +2,10 @@
   "name": "Con Huevos",
   "tags": ["dining-directory"],
   "sections": {},
-  "area": "Crescent Hill",
+  "area": "Multiple Locations",
   "cuisine": "Mexican Latin & Caribbean",
   "dish": "Huevos Rancheros & Tres Leches",
   "dishCategory": "Tacos & Mexican",
   "price": "$$",
-  "url": "https://conhuevos.com",
-  "coords": [38.25359, -85.70154],
-  "coordsSource": "address: 2339 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)"
+  "url": "https://conhuevos.com"
 }

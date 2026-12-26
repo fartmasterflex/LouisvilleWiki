@@ -31,6 +31,7 @@ export const manualCoords = {
     "Aljazzar Meats & Grill": [38.1888, -85.64001], // address: 4213 Bardstown Rd (geocoded from the street address, Dec 2026)
     "Alpine Ice Arena": [38.20704, -85.68284], // address: 1825 Gardiner Ln, Louisville, KY 40205 (Google, geocoded Dec 2026)
     "AMC Stonybrook": [38.21163, -85.59617], // address: 2745 S Hurstbourne Pkwy, Louisville, KY 40220 (Google, geocoded Dec 2026)
+    "America's Antique Mall": [38.16792, -85.60699], // OSM, geocoded 2026-12-26: 5252, Bardstown Road, Louisville, Jefferson County, Kentucky, 40291, United States (spot-check on the map)
     "American Printing House for the Blind": [38.25687, -85.71456], // address: 1839 Frankfort Avenue (geocoded from the street address, Dec 2026)
     "Anar Food Mart": [38.28082, -85.58959], // address: 8730 Westport Rd (geocoded from the street address, Dec 2026)
     "Angel's Envy Distillery": [38.25517, -85.74378], // address: 500 E Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
@@ -57,6 +58,8 @@ export const manualCoords = {
     "Bar Nada Nada": [38.25346, -85.73663], // address: 829 E Market St Ste B, Louisville, KY 40206 (Google Places, Dec 2026)
     "Bar Vetti": [38.25351, -85.73848], // address: 727 East Market Street (geocoded from the street address, Dec 2026)
     "Bardstown": [37.80925, -85.4669], // OSM: Bardstown, Nelson County, Kentucky, 40004
+    "Bardstown Bourbon Company Louisville": [38.25702, -85.76271], // OSM, geocoded 2026-12-26: 730, West Main Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
+    "Bardstown Road and the Highlands": [38.22729, -85.70829], // OSM, geocoded 2026-12-26: Highlands, Louisville, Jefferson County, Kentucky, 40204, United States (spot-check on the map)
     "Bardstown Road Bicycle Co.": [38.23931, -85.7225], // addr: 1051 BARDSTOWN RD, LOUISVILLE, KY, 40204
     "Bardstown Road Farmers Market": [38.22909, -85.70218], // addr: 1722 BARDSTOWN RD, LOUISVILLE, KY, 40205
     "Barret Babes": [38.23729, -85.72896], // addr: 970 BARRET AVE, LOUISVILLE, KY, 40204
@@ -103,6 +106,7 @@ export const manualCoords = {
     "Brasserie Provence": [38.24935, -85.57828], // addr: 150 N Hurstbourne Pkwy, Louisville, KY 40222
     "Brendon's Catch 23": [38.25093, -85.75745], // address: 505 S 4th St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Brennan House": [38.2482, -85.75962], // addr: 631 S 5TH ST, LOUISVILLE, KY, 40202
+    "Brisé": [38.33113, -85.56629], // OSM, geocoded 2026-12-26: 6301, Meeting Street, Norton Commons, Prospect, Jefferson County, Kentucky, 40059, United  (spot-check on the map)
     "Bristol Bar & Grille": [38.25081, -85.57896], // addr: 300 N Hurstbourne Pkwy, Louisville, KY 40222
     "Broad Run Park": [38.08705, -85.55496], // address: 11551 Bardstown Rd, Louisville, KY 40291 (Google Places, Dec 2026)
     "Brough Brothers Distillery": [38.26247, -85.73398], // address: 1250 River Rd, Louisville, KY 40206 (Google, geocoded Dec 2026)
@@ -120,8 +124,9 @@ export const manualCoords = {
     "Burger Boy Diner": [38.22654, -85.75514], // addr: 1450 S Brook St, Louisville, KY 40208
     "Burger Girl Diner": [38.25405, -85.67114], // address: 3334 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Butcher Cabin Books": [38.23681, -85.72859], // addr: 990 BARRET AVE, LOUISVILLE, KY, 40204
+    "Butchertown": [38.2568, -85.73], // approximate neighborhood center
     "Butchertown Brewing": [38.26279, -85.7132], // address: 1860 Mellwood Ave (geocoded from the street address, Dec 2026)
-    "Cafe Lou Lou": [38.22393, -85.69373], // addr: 2216 Dundee Rd, Louisville, KY 40205
+    "Buzzard's Roost": [38.25676, -85.76106], // OSM, geocoded 2026-12-26: 624, West Main Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "Caffe Classico": [38.25364, -85.70677], // address: 2144 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Camp Spaceman": [38.24382, -85.73403], // addr: 710 BARRET AVE, LOUISVILLE, KY, 40204
     "Canary Club": [38.23153, -85.74171], // addr: 1247 S SHELBY ST, LOUISVILLE, KY, 40203
@@ -131,7 +136,6 @@ export const manualCoords = {
     "Caribbean Cafe": [38.18188, -85.76739], // OSM: Caribbean Cafe, 317, West Woodlawn Avenue, Beechmont, Louisville
     "Carmichael's Bookstore": [38.23556, -85.71567], // address: 1295 Bardstown Rd, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Carmichael's Kids": null, // no verified address yet: no pin, no lookup
-    "Carnegie Center (New Albany)": [38.28644, -85.82194], // address: 201 E Spring St, New Albany, IN 47150 (Google, geocoded Dec 2026)
     "Cask Southern Kitchen": [38.22514, -85.57358], // address: 9980 Linn Station Road (geocoded from the street address, Dec 2026)
     "Cathedral of the Assumption": [38.25244, -85.75887], // address: 433 South 5th Street, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Caufield's Novelty": [38.25768, -85.76679], // addr: 1006 W MAIN ST, LOUISVILLE, KY, 40202
@@ -166,6 +170,7 @@ export const manualCoords = {
     "Cipollini": [38.23062, -85.70462], // addr: 1606 Bardstown Rd, Louisville, KY 40205
     "Classico Pizzeria": [38.25538, -85.74579], // addr: 400 E Main St, Louisville, KY 40202
     "Clay Oven": [38.24408, -85.52161], // address: 12567 Shelbyville Rd, Louisville, KY 40223 (Google, geocoded Dec 2026)
+    "Clayton & Crume": [38.2526, -85.73837], // OSM, geocoded 2026-12-26: 216, South Shelby Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "Clifton Center": [38.25278, -85.70694], // address: 2117 Payne St Unit 305, Louisville, KY 40206 (Google Places, Dec 2026)
     "Clifton Donut Shop": [38.25866, -85.70265], // address: 2317 Brownsboro Rd, Louisville, KY 40206 (Google Places, Dec 2026)
     "Clifton Tavern": [38.25672, -85.71662], // addr: 1800 FRANKFORT AVE, LOUISVILLE, KY, 40206
@@ -176,7 +181,6 @@ export const manualCoords = {
     "Come Back Inn": [38.23913, -85.73657], // addr: 909 Swan St, Louisville, KY 40204
     "Comfy Cow": [38.26824, -85.61379], // addr: 1301 Herr Ln, Louisville, KY 40222
     "Commonwealth Theatre Center": [38.24673, -85.72824], // addr: 1123 PAYNE ST, LOUISVILLE, KY, 40204
-    "Con Huevos": [38.25359, -85.70154], // address: 2339 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Conrad-Caldwell House": [38.22917, -85.76311], // address: 1402 St James Ct, Louisville, KY 40208 (Google, geocoded Dec 2026)
     "Copper & Kings American Brandy": [38.257, -85.73066], // address: 1121 East Washington Street (geocoded from the street address, Dec 2026)
     "Corner Tavern": [38.09272, -85.66734], // address: 5207 Mount Washington Rd (geocoded from the street address, Dec 2026)
@@ -186,6 +190,8 @@ export const manualCoords = {
     "Crawley Creative Confections": [38.12193, -85.63], // address: 8520 Pennsylvania Run Rd, Louisville, KY 40228 (Google Places, Dec 2026)
     "Creasey Mahan Nature Preserve": [38.39851, -85.5797], // addr: 12501 HARMONY LANDING RD, GOSHEN, KY, 40026
     "Crescent Hill": [38.25449, -85.69116], // OSM: Crescent Hill Branch Library Louisville Free Public Library, 2762, Frankfort Avenue, Metro Council Distri
+    "Crescent Hill": [38.2559, -85.70107], // OSM, geocoded 2026-12-26: Crescent Hill, Louisville, Jefferson County, Kentucky, 40206, United States (spot-check on the map)
+    "Crescent Hill Coffee": [38.25446, -85.69338], // OSM, geocoded 2026-12-26: 2714, Frankfort Avenue, Metro Council District 9, Louisville, Jefferson County, Kentucky,  (spot-check on the map)
     "Crescent Hill Community Market": [38.25284, -85.69776], // addr: 201 S PETERSON AVE, LOUISVILLE, KY, 40206
     "Crescent Hill Park": [38.26294, -85.67827], // address: 3110 Brownsboro Rd, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Crescent Hill Reservoir": [38.25767, -85.67908], // OSM: Crescent Hill Reservoir, Metro Council District 9, Louisville, Kentucky
@@ -216,6 +222,7 @@ export const manualCoords = {
     "Doc Crow's": [38.25619, -85.75206], // address: 127 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Dog Hill (Cherokee Park)": [38.23939, -85.70391], // OSM: where Alexander Rd meets Scenic Loop
     "Dong Phuong Oriental Market": [38.15942, -85.76276], // addr: 6705 STRAWBERRY LN, LOUISVILLE, KY, 40214
+    "Dos Mundos": [38.25319, -85.70404], // OSM, geocoded 2026-12-26: 2244, Frankfort Avenue, Clifton, Metro Council District 9, Louisville, Jefferson County, K (spot-check on the map)
     "Double Deuce Sports Bar & Grill": [38.24946, -85.79368], // address: 2529 W Broadway (geocoded from the street address, Dec 2026)
     "Douglass Loop Farmers Market": [38.22548, -85.69346], // address: 2005 Douglass Blvd (geocoded from the street address, Dec 2026)
     "Dragon King's Daughter": [38.23136, -85.70672], // address: 1543 Bardstown Rd, Louisville, KY 40205 (Google, geocoded Dec 2026)
@@ -231,6 +238,7 @@ export const manualCoords = {
     "El Rey Market": [38.14021, -85.75426], // address: 7600 National Tpke, Louisville, KY 40214 (Google, geocoded Dec 2026)
     "El Sazón Oaxaqueño": [38.18182, -85.62782], // address: 4527 Bardstown Rd (geocoded from the street address, Dec 2026)
     "Elixir Cafe": [38.25455, -85.69332], // addr: 2714 FRANKFORT AVE, LOUISVILLE, KY, 40206
+    "Elliment Restaurant and Lounge": [38.24653, -85.75692], // OSM, geocoded 2026-12-26: 301, West Broadway, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "Elliott Park": [38.25155, -85.79878], // OSM: Elliott Square Park, Louisville, Kentucky
     "Emilio's Taqueria": [38.11603, -85.68957], // address: 9218 Blue Lick Rd (geocoded from the street address, Dec 2026)
     "Empanadas Alchemy": [38.25027, -85.73634], // address: 905 E Liberty St, Louisville, KY 40204 (Google, geocoded Dec 2026)
@@ -241,6 +249,7 @@ export const manualCoords = {
     "Evan Williams Bourbon Experience": [38.2568, -85.75869], // address: 528 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Fairdale": [38.10622, -85.76054], // OSM: Fairdale Library, 10620, West Manslick Road, Fairdale, Louisville, Kentucky, 40118, United S
     "Fairmount Falls": [38.09118, -85.57701], // OSM: Fairmount Falls Park, Thixton, Louisville, Jefferson County, Kentucky, United States
+    "Falls City Brewing": [38.25037, -85.73626], // OSM, geocoded 2026-12-26: 901, East Liberty Street, Louisville, Jefferson County, Kentucky, 40204, United States (spot-check on the map)
     "Falls City Community Bikeworks": [38.24384, -85.73839], // address: 716 Logan St, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Falls City Community BikeWorks!": [38.24384, -85.73839], // address: 716 Logan St, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Falls City Market": [38.25217, -85.75488], // address: 400 South 2nd Street (geocoded from the street address, Dec 2026)
@@ -255,6 +264,7 @@ export const manualCoords = {
     "Flame Run": [38.25627, -85.76464], // address: 815 W Market St, Louisville, KY 40202 (Google Places, Dec 2026)
     "Flanagan's Ale House": [38.24145, -85.72533], // addr: 934 BAXTER AVE, LOUISVILLE, KY, 40204
     "Fleur de Flea Vintage Urban Market": [38.23959, -85.73694], // address: 947 E Breckinridge St, Louisville, KY 40204 (Google, geocoded Dec 2026)
+    "Floyd County Carnegie Library Cultural Arts Center": [38.28644, -85.82194], // address: 201 E Spring St, New Albany, IN 47150 (Google, geocoded Dec 2026)
     "Floyd Theater": [38.21727, -85.75471], // address: 2100 S Floyd St (3rd Floor, SAC), Louisville, KY 40208 (Google, geocoded Dec 2026)
     "Foko": [38.23655, -85.73902], // address: 991 Logan Street (geocoded from the street address, Dec 2026)
     "Foods World": [38.18187, -85.76684], // address: 307 W Woodlawn Ave, Louisville, KY 40214 (Google, geocoded Dec 2026)
@@ -283,6 +293,8 @@ export const manualCoords = {
     "Georgetown Drive-In": [38.29567, -85.96045], // address: 8200 IN-64, Georgetown, IN 47122 (Google, geocoded Dec 2026)
     "Georgia's Sweet Potato Pie Company": [38.2314, -85.70609], // address: 1559 Bardstown Rd, Louisville, KY 40205 (Google Places, Dec 2026)
     "Gigi's Kitchen": [38.25884, -85.78896], // addr: 2300 W Market St, Louisville, KY 40212
+    "GOGi 1055 Korean BBQ": [38.23933, -85.72205], // OSM, geocoded 2026-12-26: Gogi 1055 Korean BBQ, 1055, Bardstown Road, Louisville, Jefferson County, Kentucky, 40204, (spot-check on the map)
+    "Golden David at 21c": [38.2568, -85.76186], // OSM, geocoded 2026-12-26: 21c Museum Hotel, 700, West Main Street, Louisville, Jefferson County, Kentucky, 40202, Un (spot-check on the map)
     "Golden Key Market": [38.19609, -85.65391], // address: 3821 Bardstown Rd (geocoded from the street address, Dec 2026)
     "Goldie's": [38.25346, -85.73663], // address: 829 E Market St Ste A, Louisville, KY 40206 (Google Places, Dec 2026)
     "Good Folks Coffee": [38.23356, -85.74124], // address: 1151 South Shelby Street (geocoded from the street address, Dec 2026)
@@ -293,9 +305,10 @@ export const manualCoords = {
     "Gralehaus": [38.23911, -85.72332], // address: 1001 Baxter Ave, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Granville Pub": [38.22445, -85.76042], // addr: 1601 S 3RD ST, LOUISVILLE, KY, 40208
     "Grassa Gramma": [38.2837, -85.63224], // address: 2210 Holiday Manor Center, Louisville, KY 40222 (Google, geocoded Dec 2026)
-    "Gravely Brewing": [38.2544, -85.73561], // address: 905 E Main St, Louisville, KY 40206 (Google, geocoded Dec 2026)
+    "Gravely Brewing": [38.25461, -85.73555], // OSM, geocoded 2026-12-26: 901, East Main Street, Louisville, Jefferson County, Kentucky, 40206, United States (spot-check on the map)
     "Gray Street Farmers Market": [38.24791, -85.74886], // addr: 316 E CHESTNUT ST, LOUISVILLE, KY, 40202
     "Green River Distilling Co.": [38.25687, -85.76231], // address: 714 W Main St, Louisville, KY 40202 (Google Places, Dec 2026)
+    "Greenside Pizzeria": [38.25461, -85.73555], // OSM, geocoded 2026-12-26: 901, East Main Street, Louisville, Jefferson County, Kentucky, 40206, United States (spot-check on the map)
     "Greenside Pizzeria by Gravely": [38.25441, -85.73569], // addr: 901 E MAIN ST, LOUISVILLE, KY, 40206
     "Grind Burger Kitchen": [38.25317, -85.73742], // address: 829 E Market St, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Grit Cycling": [38.21894, -85.74726], // addr: 2020 S PRESTON ST, LOUISVILLE, KY, 40217
@@ -318,15 +331,18 @@ export const manualCoords = {
     "Heigold House Facade": [38.26313, -85.72493], // address: 1681 Lloyd St, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Heine Bros": [38.23556, -85.71567], // address: 1295 Bardstown Rd, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Heitzman Bakery": [38.24623, -85.57535], // address: 9426 Shelbyville Rd, Louisville, KY 40222 (Google, geocoded Dec 2026)
+    "Hell or High Water": [38.25677, -85.75177], // OSM, geocoded 2026-12-26: 112, West Washington Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "Hey Tiger": [38.23101, -85.70572], // address: 1572 Bardstown Rd, Louisville, KY 40205 (Google, geocoded Dec 2026)
     "Hideaway Saloon": [38.2306, -85.70432], // address: 1607 Bardstown Rd, Louisville, KY 40205 (Google, geocoded Dec 2026)
     "High Horse": [38.25249, -85.73753], // address: 810 East Market Street (geocoded from the street address, Dec 2026)
     "Highland Fish Market": [38.2444, -85.5303], // addr: 12121 Shelbyville Rd, Louisville, KY 40243 (re-checked 2026-11-01)
     "Highland Morning": [38.23301, -85.71129], // address: 1416 Bardstown Rd, Louisville, KY 40204 (Google, geocoded Dec 2026)
+    "Highlands": [38.22729, -85.70829], // OSM, geocoded 2026-12-26: Highlands, Louisville, Jefferson County, Kentucky, 40204, United States (spot-check on the map)
     "Highlands Tap Room": [38.23868, -85.72199], // address: 1058 Bardstown Road (geocoded from the street address, Dec 2026)
     "Highlands-Shelby Park": [38.23479, -85.71771], // OSM: Mid City Mall, 1250, Bardstown Road, Highlands, Louisville, Kentucky, 40204
     "Highview Ice Cream and Coffee": [38.13853, -85.61958], // address: 7525 Outer Loop, Louisville, KY 40228 (Google Places, Dec 2026)
     "Highview Park Disc Golf Course": [38.14105, -85.63082], // address: 7118 Briscoe Ln, Louisville, KY 40228 (Google, geocoded Dec 2026)
+    "Hiko-A-Mon": [38.27988, -85.62475], // OSM, geocoded 2026-12-26: Herr Lane, Manor Creek, Louisville, Jefferson County, Kentucky, 40222, United States (spot-check on the map)
     "Hinterhof": [38.23281, -85.73687], // address: 1008 E Oak St, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Hitching Post Inn": [38.14329, -85.6244], // address: 7314 Fegenbush Ln (geocoded from the street address, Dec 2026)
     "Hogan's Fountain": [38.23943, -85.69645], // OSM: Hogan's Fountain, Scenic Loop, Louisville, Jefferson County, Kentucky, 40206, United States
@@ -342,6 +358,7 @@ export const manualCoords = {
     "Hometown Brewing Company": [38.19337, -85.72859], // address: 4041 Preston Hwy, Louisville, KY 40213 (Google Places, Dec 2026)
     "Hong Kong Fast Food": [38.17085, -85.76921], // address: 5312 S 3rd St Ste 102, Louisville, KY 40214 (Google, geocoded Dec 2026)
     "Hop Atomica": [38.22823, -85.7392], // address: 1318 McHenry St, Louisville, KY 40217 (Google, geocoded Dec 2026)
+    "Hot Brown at The Brown Hotel": [38.24639, -85.75796], // address: 335 W Broadway (geocoded from the street address, Dec 2026)
     "Howard Steamboat Museum": [38.27772, -85.72555], // address: 1101 E Market St, Jeffersonville, IN 47130 (Google, geocoded Dec 2026)
     "Huber's Orchard & Winery": [38.42287, -85.92891], // addr: 19816 HUBER RD, STARLIGHT, IN, 47106
     "Hungry Pelican": [38.1669, -85.60213], // address: 5412 Bardstown Rd, Fern Creek, KY 40291 (Google, geocoded Dec 2026)
@@ -356,6 +373,7 @@ export const manualCoords = {
     "In Season Harvest Kitchen": [38.25643, -85.75592], // address: 324 W Main St, Louisville, KY 40202 (Google Places, Dec 2026)
     "Indi's Chicken": [38.17398, -85.76714], // address: 5011 South 3rd Street (geocoded from the street address, Dec 2026)
     "Indiana University Southeast": [38.34575, -85.8166], // address: 4201 Grant Line Rd, New Albany, IN 47150 (Google, geocoded Dec 2026)
+    "Ink & Intimacy": [38.23394, -85.74155], // OSM, geocoded 2026-12-26: 1122, South Shelby Street, Germantown, Louisville, Jefferson County, Kentucky, 40203, Unit (spot-check on the map)
     "International Halal Supermarket": [38.164, -85.678], // address: 5057 Poplar Level Rd, Louisville, KY 40219 (Google, geocoded Dec 2026)
     "Irish Rover": [38.25346, -85.70254], // address: 2319 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Iroquois": [38.17467, -85.78241], // address: 4615 Taylor Blvd, Louisville, KY 40215 (Google, geocoded Dec 2026)
@@ -465,13 +483,14 @@ export const manualCoords = {
     "Louisville Cardinals Basketball": [38.2575, -85.7539], // address: 1 Arena Plaza, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Louisville Cardinals Football": [38.20652, -85.75659], // address: 2800 S Floyd St, Louisville, KY 40209 (Google, geocoded Dec 2026)
     "Louisville Cardinals Hockey": [38.26911, -85.56894], // address: 1701 UPS Drive (geocoded from the street address, Dec 2026)
+    "Louisville Cardinals Softball": [38.21792, -85.75357], // OSM, geocoded 2026-12-26: Ulmer Stadium, East Brandeis Avenue, Louisville, Jefferson County, Kentucky, 40280, United (spot-check on the map)
     "Louisville Cardinals Volleyball": [38.21817, -85.75483], // OSM: L&N Federal Credit Union Arena, South Floyd Street, Louisville, Jefferson County, Kentucky, 40280, U
     "Louisville Cardinals Women's Basketball": [38.2577, -85.75386], // same spot as Louisville Cardinals Basketball
     "Louisville Champions Park": [38.26928, -85.71348], // address: 2050 River Rd, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Louisville Chess Club": null, // no fixed venue confirmed
     "Louisville City FC": [38.26021, -85.73307], // address: 350 Adams St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Louisville City Hall": [38.25426, -85.76038], // address: 601 West Jefferson Street (geocoded from the street address, Dec 2026)
-    "Louisville Comedy Club": [38.25282, -85.75712], // addr: 411 S 4TH ST, LOUISVILLE, KY, 40202
+    "Louisville Comedy Club": [38.25566, -85.75228], // OSM, geocoded 2026-12-26: 110, West Main Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "Louisville Country Dancers": null, // dances at various church halls
     "Louisville Darts": null, // leagues in bars around town
     "Louisville Fencing Center": null, // no pin: location not verified yet
@@ -491,6 +510,7 @@ export const manualCoords = {
     "Louisville Presbyterian Theological Seminary": [38.23973, -85.6886], // address: 1044 Alta Vista Rd, Louisville, KY 40205 (Google, geocoded Dec 2026)
     "Louisville Pudding Company": [38.29922, -85.55401], // address: 4100 Towne Center Dr, Louisville, KY 40241 (Google Places, Dec 2026)
     "Louisville Race Club": null, // meets around town
+    "Louisville Rickhouse Whiskey Co.": [38.25384, -85.7392], // OSM, geocoded 2026-12-26: 717, East Market Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "Louisville Roller Derby": null, // no fixed home venue confirmed
     "Louisville Rowing Club": null, // club, launches vary
     "Louisville Slugger Field": [38.25645, -85.74362], // address: 401 East Main Street (geocoded from the street address, Dec 2026)
@@ -498,6 +518,7 @@ export const manualCoords = {
     "Louisville Stoneware": [38.24305, -85.73467], // addr: 731 BRENT ST, LOUISVILLE, KY, 40204
     "Louisville TKO Boxing": [38.24128, -85.75404], // addr: 104 E BRECKINRIDGE ST, LOUISVILLE, KY, 40203
     "Louisville Tool Library": [38.23221, -85.74006], // address: 1227 Logan St, Louisville, KY 40204 (Google, geocoded Dec 2026)
+    "Louisville Ultimate Disc Association": [38.26953, -85.70934], // OSM, geocoded 2026-12-26: Louisville Champions Park, 2050, Clifton, Metro Council District 9, Louisville, Jefferson  (spot-check on the map)
     "Louisville Water Tower": [38.27796, -85.69848], // address: 3005 River Rd, Louisville, KY 40207 (Google, geocoded Dec 2026)
     "Louisville Zoo": [38.20655, -85.71057], // address: 1100 Trevilian Way, Louisville, KY 40213 (Google, geocoded Dec 2026)
     "Lucia's Cafecito y Mas": [38.23275, -85.71056], // addr: 1433 BARDSTOWN RD, LOUISVILLE, KY, 40204
@@ -514,7 +535,6 @@ export const manualCoords = {
     "Mammoth Cave National Park": [37.18702, -86.10128], // OSM: Mammoth Cave National Park Visitor Center, 1, Edmonson County, Kentucky, 42259
     "Maple Inn": [38.20696, -85.5824], // address: 9416 Taylorsville Rd, Jeffersontown (geocoded from the street address, Dec 2026)
     "Marengo Cave": [38.37552, -86.3395], // OSM: Marengo Cave, 400, Crystal Palace, Marengo, Crawford County, Indiana, 47140, United States
-    "Mark's Feed Store": [38.23149, -85.70854], // OSM: Mark's Feed Store, 1514, Bardstown Road, Bonnycastle Neighborhood, Highlands, Lo
     "Martin's Bar-B-Que Joint": [38.29488, -85.55264], // addr: 3408 Indian Lake Dr, Louisville, KY 40241
     "Martini Italian Bistro": [38.3086, -85.57835], // address: 4021 Summit Plaza Drive (geocoded from the street address, Dec 2026)
     "Mashup Food Hall": [38.25185, -85.73928], // address: 750 E Jefferson St Ste 101, Louisville, KY 40202 (Google, geocoded Dec 2026)
@@ -540,10 +560,12 @@ export const manualCoords = {
     "Mile Wide Beer Co": [38.24574, -85.73248], // address: 636 Barret Avenue (geocoded from the street address, Dec 2026)
     "Mill Iron 4": [38.25699, -85.71744], // addr: 1758 Frankfort Ave, Louisville, KY 40206
     "Mimi's Ethiopian": [38.23138, -85.70787], // address: 1534 Bardstown Road (geocoded from the street address, Dec 2026)
+    "Mint Julep": null,
     "Mirage Mediterranean": [38.19274, -85.72847], // addr: 4100 Preston Hwy, Louisville, KY 40213
     "Miso's Game Room and Collectibles": [38.21235, -85.59824], // address: 8603 Citadel Way Unit 108, Louisville, KY 40220 (Google Places, Dec 2026)
     "Mixmix Cafe": [38.22343, -85.68275], // addr: 2240 TAYLORSVILLE RD, LOUISVILLE, KY, 40205
     "Moby Dick": [38.2101, -85.76306], // address: 2700 South 3rd Street (geocoded from the street address, Dec 2026)
+    "Modjeskas from Muth’s Candies": [38.2535, -85.74143], // address: 630 E Market St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Mojito in Havana": [38.25287, -85.65435], // addr: 3939 Shelbyville Rd, Louisville, KY 40207
     "Molly Malone's": [38.24167, -85.72534], // addr: 933 BAXTER AVE, LOUISVILLE, KY, 40204
     "Mom's Music": [38.26402, -85.71235], // address: 1900 Mellwood Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
@@ -559,7 +581,6 @@ export const manualCoords = {
     "Muhammad Ali Center": [38.2581, -85.75969], // address: 144 N 6th St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Muhammad Ali Childhood Home": [38.24134, -85.80828], // address: 3302 Grand Ave, Louisville, KY 40211 (Google Places, Dec 2026)
     "Murray's Creole Pub": [38.23098, -85.70559], // addr: 1576 Bardstown Rd, Louisville, KY 40205
-    "Mussel & Burger Bar": [38.21226, -85.58746], // addr: 9200 Taylorsville Rd, Louisville, KY 40299
     "Muth's Candies": [38.2535, -85.74143], // address: 630 E Market St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "My Tindahan": [38.22343, -85.68275], // addr: 2240 TAYLORSVILLE RD (shares space with Mixmix Cafe)
     "N+1 Bikes": [38.24868, -85.53473], // addr: 12001 SHELBYVILLE RD, LOUISVILLE, KY, 40243
@@ -582,8 +603,10 @@ export const manualCoords = {
     "Northeast Regional": [38.2665, -85.57548], // address: 15 Bellevoir Circle (geocoded from the street address, Dec 2026)
     "Nouvelle Bar & Bottle": [38.25296, -85.74025], // address: 214 S Clay St B, Louisville, KY 40202 (Google Places, Dec 2026)
     "Ntaba": [38.25834, -85.70135], // address: 2407 Brownsboro Road (geocoded from the street address, Dec 2026)
+    "NuLu": [38.25327, -85.73709], // OSM, geocoded 2026-12-26: NULU, Louisville, Jefferson County, Kentucky, United States (spot-check on the map)
     "O'Shea's Irish Pub": [38.24071, -85.72475], // addr: 956 BAXTER AVE, LOUISVILLE, KY, 40204
     "Old Forester Distillery": [38.25617, -85.75194], // address: 119 West Main Street (geocoded from the street address, Dec 2026)
+    "Old Louisville": [38.23341, -85.75287], // OSM, geocoded 2026-12-26: Old Louisville Dog Run, South Brook Street, Louisville, Jefferson County, Kentucky, 40203, (spot-check on the map)
     "Old Louisville Brewery": [38.22958, -85.7658], // addr: 625 W MAGNOLIA AVE, LOUISVILLE, KY, 40208
     "Old Louisville Farmers Market": [38.23178, -85.76427], // address: Park Ave & S 6th St, Louisville, KY 40208 (Google, geocoded Dec 2026)
     "Old Louisville Historic District": [38.23136, -85.76104], // address: 1340 S 4th St, Louisville, KY 40208 (Google, geocoded Dec 2026)
@@ -595,6 +618,7 @@ export const manualCoords = {
     "On Your Left Cycles": [38.2455, -85.72829], // addr: 625 BAXTER AVE, LOUISVILLE, KY, 40204
     "Open Caribbean Kitchen": [38.17582, -85.68799], // addr: 4735 Poplar Level Rd, Louisville, KY 40213
     "Oriental House": [38.25127, -85.63614], // address: 4302 Shelbyville Road, St. Matthews (geocoded from the street address, Dec 2026)
+    "Origin Park": [38.29029, -85.77865], // OSM, geocoded 2026-12-26: The Vista at Origin Park, 1784, Francis Avenue, Clarksville, Clark County, Indiana, 47129, (spot-check on the map)
     "Osaka Japanese Restaurant": [38.25457, -85.70955], // addr: 2039 Frankfort Ave, Louisville, KY 40206
     "Oscars Hardware": [38.25433, -85.69497], // addr: 2628 FRANKFORT AVE, LOUISVILLE, KY, 40206
     "Oskar's Slider Bar": [38.20547, -85.71294], // address: 3799 Poplar Level Rd, Louisville, KY 40213 (Google, geocoded Dec 2026)
@@ -609,6 +633,7 @@ export const manualCoords = {
     "Panchitos": [38.13446, -85.68462], // addr: 8118 Preston Hwy, Louisville, KY 40219
     "Pandora Productions": [38.2486, -85.75632], // addr: 604 S 3RD ST, LOUISVILLE, KY, 40202
     "Papalino's": [38.2118, -85.7378], // approx: 1022 Clarks Ln
+    "Pappy & Company": [38.25329, -85.73611], // OSM, geocoded 2026-12-26: 843, East Market Street, Louisville, Jefferson County, Kentucky, 40206, United States (spot-check on the map)
     "Paristown Hall": [38.24268, -85.73456], // address: 724 Brent St, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Parkland": [38.23808, -85.79935], // addr: 2743 VIRGINIA AVE, LOUISVILLE, KY, 40211
     "Parklands of Floyds Fork": [38.22472, -85.47062], // address: Beckley Creek Pkwy, Louisville, KY 40245 (Google, geocoded Dec 2026)
@@ -650,11 +675,13 @@ export const manualCoords = {
     "Portland Museum": [38.26973, -85.78643], // address: 2308 Portland Avenue (geocoded from the street address, Dec 2026)
     "Prado 264": [38.23165, -85.7085], // addr: 1514 Bardstown Rd, Louisville, KY 40205
     "Preston Arts Center": [38.2629, -85.60767], // addr: 8101 WARWICK AVE, LOUISVILLE, KY, 40222
+    "Pretty Decent": [38.25363, -85.70437], // OSM, geocoded 2026-12-26: 2235, Frankfort Avenue, Clifton, Metro Council District 9, Louisville, Jefferson County, K (spot-check on the map)
     "Primo Oils and Vinegars": [38.22448, -85.69212], // address: 2237 Bardstown Rd, Louisville, KY 40205 (Google Places, Dec 2026)
     "Proof on Main": [38.25711, -85.7616], // address: 702 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "Prova Spirits": [38.25025, -85.73611], // address: 917 E Liberty St, Louisville, KY 40204 (Google, geocoded Dec 2026)
     "Purdue Polytechnic": [38.34177, -85.79692], // address: 3000 Technology Avenue, New Albany IN (geocoded from the street address, Dec 2026)
     "Purrfect Day Cat Cafe": [38.22907, -85.70166], // address: 1741 Bardstown Rd, Louisville, KY 40205 (Google Places, Dec 2026)
+    "Pursuit Spirits": [38.25691, -85.76262], // OSM, geocoded 2026-12-26: Boomer's Cafe, 722, West Main Street, Louisville, Jefferson County, Kentucky, 40202, Unite (spot-check on the map)
     "Quail Chase": [38.10964, -85.62878], // address: 7000 Cooper Chapel Rd, Louisville, KY 40229 (Google, geocoded Dec 2026)
     "Queen of Sheba": [38.22277, -85.66788], // address: 2804 Taylorsville Rd, Louisville, KY 40205 (Google, geocoded Dec 2026)
     "Quills Coffee": [38.2545, -85.73769], // addr: 802 E MAIN ST, LOUISVILLE, KY, 40206
@@ -662,9 +689,10 @@ export const manualCoords = {
     "Rabbit Hole Distillery": [38.25204, -85.74002], // addr: 711 E JEFFERSON ST, LOUISVILLE, KY, 40202
     "Racing Louisville FC": [38.26021, -85.73307], // address: 350 Adams St, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Rainbow Blossom": [38.21339, -85.67308], // addr: 3046 BARDSTOWN RD, LOUISVILLE, KY, 40205
+    "Rainbow Blossom Sunday Farmers Market": [38.25205, -85.65897], // OSM, geocoded 2026-12-26: Rainbow Blossom, 3738, Lexington Road, Cherrywood Village, Metro Council District 9, Louis (spot-check on the map)
     "Ramen House": [38.25239, -85.71966], // addr: 204 S SPRING ST, LOUISVILLE, KY, 40206
     "Ramsi's Cafe on the World": [38.2356, -85.71574], // address: 1293 Bardstown Rd, Louisville, KY 40204 (Google, geocoded Dec 2026)
-    "Recbar": [38.19551, -85.56665], // address: 10301 Taylorsville Road, Jeffersontown (geocoded from the street address, Dec 2026)
+    "Recbar": [38.28594, -85.82265], // OSM, geocoded 2026-12-26: Recbar 812, 336, Pearl Street, New Albany Downtown Historic District, New Albany, Floyd Co (spot-check on the map)
     "Red Hog": [38.2543, -85.69522], // address: 2622 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Red Hot Roasters": [38.25066, -85.72075], // addr: 1399 LEXINGTON RD, LOUISVILLE, KY, 40206
     "Red River Gorge & Natural Bridge": [37.7682, -83.69698], // OSM: Natural Bridge State Resort Park, 2135, Powell County, Kentucky, 40376
@@ -726,6 +754,7 @@ export const manualCoords = {
     "Shirley's Deals": [38.15182, -85.83719], // address: 6802 Dixie Hwy, Louisville, KY 40258 (Google Places, Dec 2026)
     "Shively": [38.19467, -85.80642], // addr: 3920 DIXIE HWY, LOUISVILLE, KY, 40216
     "Shively": [38.19467, -85.80642], // addr: 3920 DIXIE HWY, LOUISVILLE, KY, 40216
+    "Shively Farmers & Artisans Market": [38.20647, -85.82049], // OSM, geocoded 2026-12-26: Ralph Avenue Baptist Church, 2900, Ralph Avenue, Heatherfield, Shively, Jefferson County,  (spot-check on the map)
     "Shreeji Indian Vegetarian Street Food": [38.21765, -85.58657], // addr: 1987 S Hurstbourne Pkwy, Louisville, KY 40220
     "Sichuan House": [38.14627, -85.69097], // addr: 7309 Preston Hwy, Louisville, KY 40219
     "Sidebar at Whiskey Row": [38.25711, -85.75295], // addr: 129 N 2ND ST, LOUISVILLE, KY, 40202
@@ -754,6 +783,7 @@ export const manualCoords = {
     "St. Albert the Great Picnic": [38.27121, -85.62161], // addr: 1395 GIRARD DR, LOUISVILLE, KY, 40222
     "St. Athanasius Fish Fry": [38.13856, -85.65234], // addr: 5915 OUTER LOOP, LOUISVILLE, KY, 40219
     "St. Augustine Fish Fry": [38.24776, -85.77348], // addr: 1310 W BROADWAY, LOUISVILLE, KY, 40203
+    "St. Bernard Fish Fry": [38.14689, -85.62096], // OSM, geocoded 2026-12-26: 7500, Tangelo Drive, Highview, Louisville, Jefferson County, Kentucky, 40228, United State (spot-check on the map)
     "St. Bernard Picnic": [38.14701, -85.62281], // addr: 7500 TANGELO DR, LOUISVILLE, KY, 40228
     "St. Edward Picnic": [38.19481, -85.58112], // addr: 9608 SUE HELEN DR, JEFFERSONTOWN, KY, 40299
     "St. Gabriel Picnic": [38.16566, -85.60001], // addr: 5505 BARDSTOWN RD, LOUISVILLE, KY, 40291
@@ -773,11 +803,11 @@ export const manualCoords = {
     "Stage One": [38.25686, -85.75824], // performs at the Kentucky Center, 501 W Main St
     "Stansbury Park": [38.21516, -85.76296], // OSM: Stansbury Park, Louisville, Kentucky
     "Steakhouse Bourré Bonne": [38.25506, -85.75315], // address: 133 W Market St, Louisville, KY 40202 (Google Places, Dec 2026)
-    "Stevens & Stevens Deli": [38.23807, -85.72048], // addr: 1114 Bardstown Rd, Louisville, KY 40204
+    "Stevens Deli": [38.23807, -85.72048], // addr: 1114 Bardstown Rd, Louisville, KY 40204
     "Stevie Ray's Blues Bar": [38.25577, -85.74927], // addr: 230 E MAIN ST, LOUISVILLE, KY, 40202
     "Stitzel-Weller Distillery": [38.20952, -85.80722], // address: 3860 Fitzgerald Road, Shively (geocoded from the street address, Dec 2026)
     "Stooges": [38.14705, -85.73688], // addr: 7123 GRADE LN, LOUISVILLE, KY, 40213
-    "Suburban Social Club Fish Fry": [38.20003, -85.76482], // address: 3901 S 3rd St, Louisville, KY 40214 (Google, geocoded Dec 2026)
+    "Suburban Social Club Fish Fry": [38.20003, -85.76482], // OSM, geocoded 2026-12-26: Suburban Lodge No. 740 F&AM, 3901, South 3rd Street, Wilder Park, Louisville, Jefferson Co (spot-check on the map)
     "Sullivan University": [38.21355, -85.67227], // address: 2222 Wendell Avenue (geocoded from the street address, Dec 2026)
     "Sun Valley Park": [38.10956, -85.88829], // address: 6616 Ashby Ln, Louisville, KY 40272 (Google, geocoded Dec 2026)
     "Sunergos Coffee": [38.21682, -85.74527], // address: 2122 S Preston St, Louisville, KY 40217 (Google, geocoded Dec 2026)
@@ -804,7 +834,7 @@ export const manualCoords = {
     "TEN20": [38.25516, -85.73268], // address: 1020 East Washington Street (geocoded from the street address, Dec 2026)
     "TEN20 Anchorage": [38.26568, -85.54038], // address: 11505 Park Rd, Louisville, KY 40223 (Google Places, Dec 2026)
     "Tha Drippin Crab": [38.25543, -85.77103], // address: 1219 W Jefferson St (geocoded from the street address, Dec 2026)
-    "The Bard's Town": [38.22832, -85.70075], // addr: 1801 BARDSTOWN RD, LOUISVILLE, KY, 40205
+    "The Bard's Town": null,
     "The Barrel Of Fun Ice Cream": [38.11062, -85.64482], // address: 9421 Smyrna Pkwy, Louisville, KY 40229 (Google Places, Dec 2026)
     "The Belle of Louisville": [38.25877, -85.75697], // address: 401 W River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "The Big Four Bridge": [38.26163, -85.73666], // address: 1101 River Rd, Louisville, KY 40202 (Google, geocoded Dec 2026)
@@ -825,7 +855,9 @@ export const manualCoords = {
     "The Goose Eatery & Hangout": [38.26344, -85.60835], // addr: 812 Lyndon Ln, Louisville, KY 40222
     "The Great Escape": [38.22372, -85.68759], // address: 2433 Bardstown Rd, Louisville, KY 40205 (Google, geocoded Dec 2026)
     "The Grüv Sports Bar & Lounge": [38.25524, -85.75739], // address: 434 W Market St (geocoded from the street address, Dec 2026)
+    "The Hen House Café & Provisions": [38.27867, -85.63673], // OSM, geocoded 2026-12-26: Äta, 4864, Brownsboro Road, Maryhill Estates, Louisville, Jefferson County, Kentucky, 4020 (spot-check on the map)
     "The House Lounge & Grill": [38.23571, -85.76196], // address: 1148 Garvin Pl (geocoded from the street address, Dec 2026)
+    "The House of Marigold": [38.25314, -85.74093], // OSM, geocoded 2026-12-26: 624, East Market Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "The Hub": [38.23775, -85.71966], // address: 1133 Bardstown Rd (geocoded from the street address, Dec 2026)
     "The Irish Rover": [38.25346, -85.70254], // address: 2319 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "The Louisville Ballet": [38.25569, -85.74754], // address: 315 E Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
@@ -835,6 +867,8 @@ export const manualCoords = {
     "The Manhattan Project": [38.25423, -85.70844], // address: 2101 Frankfort Ave, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "The Merryweather": [38.22432, -85.7373], // address: 1101 Lydia St, Louisville, KY 40217 (Google, geocoded Dec 2026)
     "The Nitty Gritty": [38.23662, -85.72844], // address: 996 Barret Ave, Louisville, KY 40204 (Google, geocoded Dec 2026)
+    "The Old Seelbach Bar": [38.25093, -85.75783], // OSM, geocoded 2026-12-26: The Seelbach Hilton Hotel, 500, South 4th Street, Louisville, Jefferson County, Kentucky,  (spot-check on the map)
+    "The Old Seelbach Bar": [38.25108, -85.75757], // address: 500 S 4th St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "The Old Spaghetti Factory": [38.25498, -85.75404], // address: 235 West Market Street (geocoded from the street address, Dec 2026)
     "The Old Talbott Tavern": [37.80919, -85.46751], // address: 107 W Stephen Foster Ave, Bardstown, KY 40004 (Google, geocoded Dec 2026)
     "The Outlook Inn": [38.2421, -85.72585], // addr: 916 BAXTER AVE, LOUISVILLE, KY, 40204
@@ -849,8 +883,8 @@ export const manualCoords = {
     "The Streatery": [38.18143, -85.76684], // address: 304 W Woodlawn Ave Ste 1, Louisville, KY 40214 (Google, geocoded Dec 2026)
     "The Table": [38.26446, -85.77768], // address: 1800 Portland Ave, Louisville, KY 40203 (Google Places, Dec 2026)
     "The Thinker": [38.21554, -85.76198], // address: Grawemeyer Hall, 2301 S 3rd St, Louisville, KY 40208 (Google, geocoded Dec 2026)
+    "The Village Anchor": null,
     "The Well": [38.16109, -85.77895], // address: 5225 New Cut Road (geocoded from the street address, Dec 2026)
-    "The Well Coffee Co.": [38.15982, -85.77838], // address: 5225 New Cut Rd, Louisville, KY 40214 (Google Places, Dec 2026)
     "The Witches' Tree": [38.23178, -85.76427], // address: Park Ave & S 6th St, Louisville, KY 40208 (Google, geocoded Dec 2026)
     "The World's Largest Bat": [38.2573, -85.7639], // address: 800 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
     "The Wright Place": [38.27271, -85.80061], // address: 501 N 33rd St (geocoded from the street address, Dec 2026)
@@ -873,7 +907,7 @@ export const manualCoords = {
     "Trial + Error": [38.25701, -85.76259], // address: 722 W Main St Ste LL, Louisville, KY 40202 (Google Places, Dec 2026)
     "Troll Pub Under the Bridge": [38.25685, -85.75227], // address: 150 West Washington Street (geocoded from the street address, Dec 2026)
     "Trujillo": [38.12857, -85.68092], // addr: 4413 St Rita Dr, Louisville, KY 40219
-    "Tumbleweed": [38.11546, -85.86055], // address: 9701 Dixie Highway (geocoded from the street address, Dec 2026)
+    "Turkey Run Park": [38.14314, -85.56149], // OSM, geocoded 2026-12-26: Seatonville Road, Louisville, Jefferson County, Kentucky, 40291, United States (spot-check on the map)
     "Turmeric Indian Bistro": [38.17974, -85.62436], // addr: 4742 Bardstown Rd, Louisville, KY 40218
     "Turners Circus": [38.2807, -85.69474], // address: 3125 River Road (geocoded from the street address, Dec 2026)
     "Tuscany Italian": [38.12665, -85.78258], // addr: 165 Outer Loop, Louisville, KY 40214
@@ -881,11 +915,13 @@ export const manualCoords = {
     "Tyler Park": [38.23095, -85.71741], // OSM: Tyler Park, Highlands, Louisville, Kentucky
     "U.S. Marine Hospital": [38.27067, -85.78344], // address: 2214 Northwestern Parkway (geocoded from the street address, Dec 2026)
     "Ultra Pop": [38.23759, -85.72936], // address: 960 Barret Ave, Louisville, KY 40204 (Google Places, Dec 2026)
+    "Uncle Boojie's Homeplace": [38.24276, -85.7356], // OSM, geocoded 2026-12-26: 700, Vine Street, Louisville, Jefferson County, Kentucky, 40204, United States (spot-check on the map)
     "Unice's Kitchen": [38.19147, -85.6606], // addr: 3800 Shepherdsville Rd, Louisville, KY 40218
     "Union Station": [38.24705, -85.7684], // address: 1000 West Broadway (geocoded from the street address, Dec 2026)
     "University of Louisville": [38.21554, -85.76198], // address: 2301 S 3rd St, Louisville, KY 40292 (Google, geocoded Dec 2026)
     "UofL Theatre Arts": [38.21437, -85.75523], // addr: 2314 S FLOYD ST, LOUISVILLE, KY, 40208
     "Uptown Cafe": [38.23047, -85.70434], // address: 1624 Bardstown Road (geocoded from the street address, Dec 2026)
+    "ValuMarket": [38.17139, -85.77013], // OSM, geocoded 2026-12-26: ValuMarket, 5301, Mitscher Avenue, Kenwood, Louisville, Jefferson County, Kentucky, 40214, (spot-check on the map)
     "Vernon Lanes": [38.2587, -85.7219], // address: 1575 Story Avenue (geocoded from the street address, Dec 2026)
     "Veronica's Mexican": [38.16443, -85.67973], // addr: 5044 Poplar Level Rd, Louisville, KY 40219
     "Vic's Classic Bikes": [38.20333, -85.73518], // addr: 3141 PRESTON HWY, LOUISVILLE, KY, 40213
@@ -912,11 +948,13 @@ export const manualCoords = {
     "West Sixth Nulu": [38.2532, -85.73764], // addr: 817 E MARKET ST, LOUISVILLE, KY, 40206
     "Western": [38.24982, -85.76809], // OSM: Western Branch Library Louisville Free Public Library, 604, West Chestnut Street, Russell, Louisville, Je
     "Western Branch Library": [38.24994, -85.7679], // addr: 604 S 10TH ST, LOUISVILLE, KY, 40203
+    "Westport Road Farmers Market": [38.28874, -85.571], // OSM, geocoded 2026-12-26: 9707, Westport Road, Freys Hill, Louisville, Jefferson County, Kentucky, 40241, United Sta (spot-check on the map)
     "Wheated Pizza": [38.23129, -85.7064], // addr: 1553 Bardstown Rd, Louisville, KY 40205
     "WheelHouse Art": [38.25433, -85.69417], // address: 2650 Frankfort Ave, Louisville, KY 40206 (Google Places, Dec 2026)
     "Whirling Tiger": [38.25628, -85.72744], // address: 1335 Story Avenue (geocoded from the street address, Dec 2026)
     "Whirling Tiger Coffee": [38.25628, -85.72744], // address: 1335 Story Avenue (geocoded from the street address, Dec 2026)
     "Whiskey Row": [38.25612, -85.75198], // address: W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)
+    "Whiskey Thief Distilling Co.": [38.25274, -85.74166], // OSM, geocoded 2026-12-26: 610, Nanny Goat Strut, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)
     "White Buddha": [38.28858, -85.5117], // address: 12907 Factory Ln Ste D, Louisville, KY 40245 (Google Places, Dec 2026)
     "Whitehall": [38.24859, -85.67615], // address: 3110 Lexington Rd, Louisville, KY 40206 (Google, geocoded Dec 2026)
     "Wick's Pizza Parlor": [38.24078, -85.72463], // addr: 975 Baxter Ave, Louisville, KY 40204

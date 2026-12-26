@@ -1,6 +1,16 @@
 {
   "name": "Butchertown",
-  "tags": ["neighborhoods"],
-  "sections": {},
-  "note": "Founded in the 1830s as the epicenter of Louisville's meatpacking industry due to its location along Beargrass Creek. Fueled heavily by German and Irish immigrants, shaped by the stockyards and slaughterhouses that dominated its economy for a century."
+  "tags": ["neighborhoods", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Day Two: Walk the Neighborhoods"
+  },
+  "note": "Founded in the 1830s as the epicenter of Louisville's meatpacking industry due to its location along Beargrass Creek. Fueled heavily by German and Irish immigrants, shaped by the stockyards and slaughterhouses that dominated its economy for a century.",
+  "order": {
+    "here-for-a-day-or-a-weekend": 17
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Old brick blocks with distilling, beer and soccer nearby. Good on foot."
+  },
+  "coords": [38.2568, -85.73],
+  "coordsSource": "approximate neighborhood center"
 }

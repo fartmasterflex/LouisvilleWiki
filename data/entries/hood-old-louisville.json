@@ -1,6 +1,16 @@
 {
   "name": "Old Louisville",
-  "tags": ["neighborhoods"],
-  "sections": {},
-  "note": "Originally a suburb called the 'Southern Extension'. Built primarily between 1880 and 1910, fueled by the 1883 Southern Exposition. Home to the largest contiguous collection of Victorian mansions in the US, and the third largest historic preservation district overall."
+  "tags": ["neighborhoods", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Day Two: Walk the Neighborhoods"
+  },
+  "note": "Originally a suburb called the 'Southern Extension'. Built primarily between 1880 and 1910, fueled by the 1883 Southern Exposition. Home to the largest contiguous collection of Victorian mansions in the US, and the third largest historic preservation district overall.",
+  "order": {
+    "here-for-a-day-or-a-weekend": 11
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Victorian mansions and walking courts. Start at St. James Court."
+  },
+  "coords": [38.23341, -85.75287],
+  "coordsSource": "OSM, geocoded 2026-12-26: Old Louisville Dog Run, South Brook Street, Louisville, Jefferson County, Kentucky, 40203, (spot-check on the map)"
 }

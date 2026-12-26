@@ -1,0 +1,15 @@
+{
+  "name": "Brisé",
+  "tags": ["dining-directory"],
+  "sections": {},
+  "area": "East End",
+  "address": "6301 Meeting St, Prospect",
+  "cuisine": "International & Mediterranean",
+  "dish": "French bistro plates",
+  "dishCategory": "Date Night & Tasting Menus",
+  "price": "$$$",
+  "url": "",
+  "note": "French bistro in Norton Commons from the owner of Crust & Crumb, opened September 2026.",
+  "coords": [38.33113, -85.56629],
+  "coordsSource": "OSM, geocoded 2026-12-26: 6301, Meeting Street, Norton Commons, Prospect, Jefferson County, Kentucky, 40059, United  (spot-check on the map)"
+}

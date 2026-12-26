@@ -1,10 +1,17 @@
 {
   "name": "Kentucky Science Center",
-  "tags": ["museums-and-galleries"],
+  "tags": ["museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "The Heavy Hitters"
+    "museums-and-galleries": "The Heavy Hitters",
+    "here-for-a-day-or-a-weekend": "Rainy Day"
   },
   "note": "Great for kids, but the 4-story theater is great for everyone.",
   "coords": [38.25727, -85.76195],
-  "coordsSource": "address: 727 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: 727 W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 46
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Best rainy-day pick with kids."
+  }
 }

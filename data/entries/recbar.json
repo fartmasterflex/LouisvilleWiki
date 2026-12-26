@@ -5,16 +5,16 @@
     "attractions-and-outings": "Entertainment & Oddities",
     "late-night-eats": "Open Past 1 AM"
   },
-  "area": "Jeffersontown",
+  "area": "Southern Indiana",
   "cuisine": "Pub & Bar",
   "dish": "Cereal Milkshakes & Tater Tots",
   "dishCategory": "Pub Grub & Bar Bites",
   "price": "$$",
   "url": "https://recbarlouisville.com",
-  "note": "Jeffersontown. Massive arcade bar with 130+ vintage cabinets and pinball machines.",
-  "coords": [38.19551, -85.56665],
-  "coordsSource": "address: 10301 Taylorsville Road, Jeffersontown (geocoded from the street address, Dec 2026)",
+  "note": "New Albany. Arcade bar with vintage cabinets and pinball. The Jeffersontown location closed Dec. 19, 2026.",
   "notes": {
     "dining-directory": ""
-  }
+  },
+  "coords": [38.28594, -85.82265],
+  "coordsSource": "OSM, geocoded 2026-12-26: Recbar 812, 336, Pearl Street, New Albany Downtown Historic District, New Albany, Floyd Co (spot-check on the map)"
 }

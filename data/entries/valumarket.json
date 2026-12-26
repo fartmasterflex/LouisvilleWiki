@@ -1,0 +1,13 @@
+{
+  "name": "ValuMarket",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Grocers & Specialty Markets"
+  },
+  "area": "South End",
+  "address": "5301 Mitscher Ave",
+  "url": "https://www.valumarket.com/",
+  "note": "Local grocer; the Highlands store closed in June 2026.",
+  "coords": [38.17139, -85.77013],
+  "coordsSource": "OSM, geocoded 2026-12-26: ValuMarket, 5301, Mitscher Avenue, Kenwood, Louisville, Jefferson County, Kentucky, 40214, (spot-check on the map)"
+}

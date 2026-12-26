@@ -1,0 +1,13 @@
+{
+  "name": "Turkey Run Park",
+  "tags": ["parks"],
+  "sections": {
+    "parks": "Other Notable Parks"
+  },
+  "url": "https://theparklands.org/Parks/Turkey-Run-Park",
+  "note": "Parklands of Floyds Fork: the Silo Center lookout and mountain bike trails.",
+  "area": "East End",
+  "address": "Seatonville Rd, Louisville, KY",
+  "coords": [38.14314, -85.56149],
+  "coordsSource": "OSM, geocoded 2026-12-26: Seatonville Road, Louisville, Jefferson County, Kentucky, 40291, United States (spot-check on the map)"
+}

@@ -9,5 +9,6 @@
   "price": "$$",
   "url": "https://bourbon-burgers.com",
   "coords": [38.26111, -85.65704],
-  "coordsSource": "address: 117 St Matthews Ave (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 117 St Matthews Ave (geocoded from the street address, Dec 2026)",
+  "closed": "2026"
 }

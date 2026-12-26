@@ -1,0 +1,13 @@
+{
+  "name": "Origin Park",
+  "tags": ["parks"],
+  "sections": {
+    "parks": "Other Notable Parks"
+  },
+  "url": "https://originpark.org/",
+  "note": "Clarksville riverfront park, partly open, with trails and The Vista event center (2026).",
+  "area": "Southern Indiana",
+  "address": "Clarksville, IN",
+  "coords": [38.29029, -85.77865],
+  "coordsSource": "OSM, geocoded 2026-12-26: The Vista at Origin Park, 1784, Francis Avenue, Clarksville, Clark County, Indiana, 47129, (spot-check on the map)"
+}

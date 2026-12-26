@@ -1,0 +1,13 @@
+{
+  "name": "Falls City Brewing",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Craft Breweries"
+  },
+  "area": "NuLu",
+  "address": "901 E Liberty St",
+  "url": "",
+  "note": "Revived historic Louisville beer brand with a Phoenix Hill taproom.",
+  "coords": [38.25037, -85.73626],
+  "coordsSource": "OSM, geocoded 2026-12-26: 901, East Liberty Street, Louisville, Jefferson County, Kentucky, 40204, United States (spot-check on the map)"
+}

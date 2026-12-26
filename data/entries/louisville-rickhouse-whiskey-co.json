@@ -1,0 +1,13 @@
+{
+  "name": "Louisville Rickhouse Whiskey Co.",
+  "tags": ["breweries-and-distilleries"],
+  "sections": {
+    "breweries-and-distilleries": "Distilleries: Craft & Indie"
+  },
+  "area": "NuLu",
+  "address": "717 E Market St",
+  "url": "",
+  "note": "Nashville Barrel Co's tasting room and rickhouse, opened July 2026.",
+  "coords": [38.25384, -85.7392],
+  "coordsSource": "OSM, geocoded 2026-12-26: 717, East Market Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Shively Farmers & Artisans Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Saturday Staples"
+  },
+  "area": "Shively",
+  "address": "2900 Ralph Ave",
+  "url": "",
+  "note": "Every other Saturday, June through October.",
+  "coords": [38.20647, -85.82049],
+  "coordsSource": "OSM, geocoded 2026-12-26: Ralph Avenue Baptist Church, 2900, Ralph Avenue, Heatherfield, Shively, Jefferson County,  (spot-check on the map)"
+}

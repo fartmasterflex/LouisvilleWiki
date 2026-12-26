@@ -1,0 +1,13 @@
+{
+  "name": "Urban Bourbon Trail",
+  "tags": ["here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Drink This"
+  },
+  "order": {
+    "here-for-a-day-or-a-weekend": 29
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "A passport-style crawl of bourbon bars and restaurants. Pace yourself."
+  }
+}

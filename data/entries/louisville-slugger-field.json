@@ -1,10 +1,17 @@
 {
   "name": "Louisville Slugger Field",
-  "tags": ["attractions-and-outings"],
+  "tags": ["attractions-and-outings", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces"
+    "attractions-and-outings": "Icons & Green Spaces",
+    "here-for-a-day-or-a-weekend": "Music, Games & Nights Out"
   },
   "note": "Home of the Bats. Cheap seats, river views, and Thirsty Thursdays.",
   "coords": [38.25645, -85.74362],
-  "coordsSource": "address: 401 East Main Street (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 401 East Main Street (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 42
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Affordable minor-league baseball downtown. Spring to September."
+  }
 }

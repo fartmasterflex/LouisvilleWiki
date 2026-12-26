@@ -1,14 +1,19 @@
 {
   "name": "Louisville Slugger Museum & Factory",
-  "tags": ["oldest-landmarks", "museums-and-galleries"],
+  "tags": ["oldest-landmarks", "museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "The Heavy Hitters"
+    "museums-and-galleries": "The Heavy Hitters",
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
   },
   "year": "1884",
   "note": "First bat in 1884; the museum opened in 1996",
   "notes": {
-    "museums-and-galleries": "Look for the 120-foot baseball bat leaning against the building."
+    "museums-and-galleries": "Look for the 120-foot baseball bat leaning against the building.",
+    "here-for-a-day-or-a-weekend": "Watch bats being made and look for the 120-foot bat out front."
   },
   "coords": [38.25729, -85.76323],
-  "coordsSource": "address: 800 West Main Street (geocoded from the street address, Dec 2026)"
+  "coordsSource": "address: 800 West Main Street (geocoded from the street address, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 4
+  }
 }

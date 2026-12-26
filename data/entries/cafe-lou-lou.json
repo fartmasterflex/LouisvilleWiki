@@ -1,13 +1,11 @@
 {
-  "name": "Cafe Lou Lou",
+  "name": "Lou Lou Food + Drink",
   "tags": ["dining-directory"],
   "sections": {},
-  "area": "Highlands",
+  "area": "St. Matthews",
   "cuisine": "Pizza",
   "dish": "Calzones & Cajun Pizza",
   "dishCategory": "Pizza",
   "price": "$$",
-  "url": "",
-  "coords": [38.22393, -85.69373],
-  "coordsSource": "addr: 2216 Dundee Rd, Louisville, KY 40205"
+  "url": "https://www.louloufoodanddrink.com/"
 }

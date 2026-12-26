@@ -1,7 +1,9 @@
 {
   "name": "Shirley Mae's Cafe",
-  "tags": ["dining-directory", "black-owned"],
-  "sections": {},
+  "tags": ["dining-directory", "black-owned", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Eat This"
+  },
   "area": "Smoketown",
   "cuisine": "Southern & Soul Food",
   "dish": "Soul Food (Ribs & Wings)",
@@ -9,5 +11,11 @@
   "price": "$",
   "url": "https://shirleymaescafe.com",
   "coords": [38.24149, -85.74219],
-  "coordsSource": "addr: 802 S Clay St, Louisville, KY 40203"
+  "coordsSource": "addr: 802 S Clay St, Louisville, KY 40203",
+  "order": {
+    "here-for-a-day-or-a-weekend": 27
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "Smoketown soul food institution. Limited days."
+  }
 }

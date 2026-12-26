@@ -1,6 +1,16 @@
 {
   "name": "Crescent Hill",
-  "tags": ["neighborhoods"],
-  "sections": {},
-  "note": "A late-1800s streetcar suburb along Frankfort Ave, built around the 1879 Crescent Hill Reservoir and its walking path. Big trees, big porches and a busy stretch of shops."
+  "tags": ["neighborhoods", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "If You Have Extra Time"
+  },
+  "note": "A late-1800s streetcar suburb along Frankfort Ave, built around the 1879 Crescent Hill Reservoir and its walking path. Big trees, big porches and a busy stretch of shops.",
+  "order": {
+    "here-for-a-day-or-a-weekend": 53
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "A relaxed, local stretch of cafes, shops and restaurants."
+  },
+  "coords": [38.2559, -85.70107],
+  "coordsSource": "OSM, geocoded 2026-12-26: Crescent Hill, Louisville, Jefferson County, Kentucky, 40206, United States (spot-check on the map)"
 }

@@ -1,15 +1,17 @@
 {
   "name": "Muhammad Ali Childhood Home",
-  "tags": [
-    "museums-and-galleries"
-  ],
+  "tags": ["museums-and-galleries", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "museums-and-galleries": "Independent Galleries & Niche Museums"
+    "museums-and-galleries": "Independent Galleries & Niche Museums",
+    "here-for-a-day-or-a-weekend": "If You Have Extra Time"
   },
-  "note": "West End (3302 Grand Ave). Ali's restored boyhood home, with tours.",
-  "coords": [
-    38.24134,
-    -85.80828
-  ],
-  "coordsSource": "address: 3302 Grand Ave, Louisville, KY 40211 (Google Places, Dec 2026)"
+  "note": "Ali's boyhood home in the West End. Tours are not currently offered, so see it from the street.",
+  "coords": [38.24134, -85.80828],
+  "coordsSource": "address: 3302 Grand Ave, Louisville, KY 40211 (Google Places, Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 54
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "The pink house on Grand Avenue. Tours are not currently offered, so see it from the street."
+  }
 }

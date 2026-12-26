@@ -1,6 +1,19 @@
 {
   "name": "Highlands",
-  "tags": ["neighborhoods"],
-  "sections": {},
-  "note": "Stretching along the Bardstown Road corridor. Earliest settlements post-date the original city limits, with major residential development beginning in the 1890s following the extension of streetcar lines. Grew as a string of streetcar suburbs (Cherokee Triangle, Bonnycastle, Tyler Park) rather than one planned neighborhood."
+  "tags": ["neighborhoods", "here-for-a-day-or-a-weekend"],
+  "sections": {
+    "here-for-a-day-or-a-weekend": "Day Two: Walk the Neighborhoods"
+  },
+  "note": "Stretching along the Bardstown Road corridor. Earliest settlements post-date the original city limits, with major residential development beginning in the 1890s following the extension of streetcar lines. Grew as a string of streetcar suburbs (Cherokee Triangle, Bonnycastle, Tyler Park) rather than one planned neighborhood.",
+  "order": {
+    "here-for-a-day-or-a-weekend": 15
+  },
+  "notes": {
+    "here-for-a-day-or-a-weekend": "The city’s favorite strip to wander: records, books, bars and food."
+  },
+  "aka": {
+    "here-for-a-day-or-a-weekend": "Bardstown Road and the Highlands"
+  },
+  "coords": [38.22729, -85.70829],
+  "coordsSource": "OSM, geocoded 2026-12-26: Highlands, Louisville, Jefferson County, Kentucky, 40204, United States (spot-check on the map)"
 }

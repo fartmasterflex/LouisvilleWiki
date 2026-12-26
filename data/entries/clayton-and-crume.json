@@ -1,0 +1,13 @@
+{
+  "name": "Clayton & Crume",
+  "tags": ["made-in-louisville"],
+  "sections": {
+    "made-in-louisville": "Pottery, Goods & Gifts"
+  },
+  "area": "NuLu",
+  "address": "216 S Shelby St",
+  "url": "https://www.claytonandcrume.com/",
+  "note": "Handcrafted leather belts, bags and barware made in Louisville.",
+  "coords": [38.2526, -85.73837],
+  "coordsSource": "OSM, geocoded 2026-12-26: 216, South Shelby Street, Louisville, Jefferson County, Kentucky, 40202, United States (spot-check on the map)"
+}

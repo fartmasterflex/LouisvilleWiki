@@ -1,0 +1,13 @@
+{
+  "name": "Westport Road Farmers Market",
+  "tags": ["groceries-and-markets"],
+  "sections": {
+    "groceries-and-markets": "Farmers Markets: Saturday Staples"
+  },
+  "area": "East End",
+  "address": "9707 Westport Rd",
+  "url": "",
+  "note": "Saturday mornings through late October.",
+  "coords": [38.28874, -85.571],
+  "coordsSource": "OSM, geocoded 2026-12-26: 9707, Westport Road, Freys Hill, Louisville, Jefferson County, Kentucky, 40241, United Sta (spot-check on the map)"
+}

@@ -1,14 +1,19 @@
 {
   "name": "Whiskey Row",
-  "tags": ["oldest-landmarks", "free", "attractions-and-outings"],
+  "tags": ["oldest-landmarks", "free", "attractions-and-outings", "here-for-a-day-or-a-weekend"],
   "sections": {
-    "attractions-and-outings": "Icons & Green Spaces"
+    "attractions-and-outings": "Icons & Green Spaces",
+    "here-for-a-day-or-a-weekend": "Day One: The Icons"
   },
   "year": "1850s",
   "note": "The cast-iron storefronts of West Main, built 1850s-1900s for the bourbon trade",
   "notes": {
-    "attractions-and-outings": "The W Main St blocks of 1800s cast-iron and bourbon distilleries. Walk it end to end."
+    "attractions-and-outings": "The W Main St blocks of 1800s cast-iron and bourbon distilleries. Walk it end to end.",
+    "here-for-a-day-or-a-weekend": "Cast-iron bourbon-era storefronts on West Main. An easy walk from the museums."
   },
   "coords": [38.25612, -85.75198],
-  "coordsSource": "address: W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)"
+  "coordsSource": "address: W Main St, Louisville, KY 40202 (Google, geocoded Dec 2026)",
+  "order": {
+    "here-for-a-day-or-a-weekend": 6
+  }
 }
